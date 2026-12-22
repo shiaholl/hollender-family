@@ -330,7 +330,7 @@
   var FAMILIES = {
     "sib-elyakim": { spouse: { yi: "העני (גרין)", en: "Henny Green", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
     "sib-bracha-eidel": { spouse: { yi: "שמילי בראדי", en: "Shmily Brody", img: "./photos/shmily-brody.jpg" }, children: [
-      { yi: "שמואל יואל", en: "Shmeal Yoel" }, { yi: "שרה", en: "Sura" }, { yi: "אברהם יצחק", en: "Avrum Yitzchok" },
+      { yi: "חיים יואל", en: "Chaim Yoel" }, { yi: "שרה", en: "Sura" }, { yi: "אברהם יצחק", en: "Avrum Yitzchok" },
       { yi: "מרים", en: "Miriam" }, { yi: "רחל", en: "Ruchel" }, { yi: "יודת", en: "Yides" } ] },
     "sib-yaakov-yosef": { single: true, children: [{ yi: "אברהם יצחק", en: "Avrum Yitzchok" }] },
     "sib-shmuel-yoel": { spouse: { yi: "ביילא ווירצבערגער", en: "Beilu Wurtzberger", img: "./photos/beilu-eisdorfer.jpg" }, children: [
@@ -341,13 +341,16 @@
   function familyBlock(id) {
     var f = FAMILIES[id]; if (!f) return "";
     function thumb(o) { return o && o.img ? '<img class="fam-thumb" src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async">' : ""; }
+    function zl(o) { return (yi() ? "פארגרעסערן בילד פון " : "Enlarge photo of ") + t(o); }
+    function openTag(o, cls) { return o.img ? '<button type="button" class="' + cls + ' fam-zoom" data-zoom="' + esc(o.img) + '" data-cap="' + esc(t(o)) + '" aria-label="' + esc(zl(o)) + '">' : '<span class="' + cls + '">'; }
+    function closeTag(o) { return o.img ? "</button>" : "</span>"; }
     var h = '<div class="fam"><div class="fam-title">' + (yi() ? "משפחה" : "Family") + '</div>';
     if (f.spouse) {
-      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "בן/בת זוג" : "Spouse") + '</span><span class="fam-v fam-person">' + thumb(f.spouse) + esc(t(f.spouse)) + "</span></div>";
+      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "בן/בת זוג" : "Spouse") + '</span>' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div>";
     }
     if (f.children && f.children.length) {
       h += '<div class="fam-row"><span class="fam-k">' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</span><span class="fam-kids">' +
-        f.children.map(function (c, i) { return '<span class="fam-kid' + (c.img ? " with-pic" : "") + '">' + (f.children.length > 1 ? '<span class="n">' + (i + 1) + "</span>" : "") + thumb(c) + esc(t(c)) + "</span>"; }).join("") + "</span></div>";
+        f.children.map(function (c, i) { return openTag(c, "fam-kid" + (c.img ? " with-pic" : "")) + (f.children.length > 1 ? '<span class="n">' + (i + 1) + "</span>" : "") + thumb(c) + esc(t(c)) + closeTag(c); }).join("") + "</span></div>";
     }
     return h + "</div>";
   }
@@ -371,9 +374,10 @@
     var cp = d.id ? couplePortraits(d.id) : null;
     var pav = d.id ? avatarObj(d.id) : null;
     if (pav && (MODERN_PORTRAIT.indexOf(d.id) >= 0 || !img)) img = pav;
-    var av = pav ? '<span class="av"><img src="' + esc(pav.src) + '" alt=""></span>' : "";
-    if (cp && cp.length > 1) av = '<span class="avpair">' + cp.map(function (a) { return '<span class="av"><img src="' + esc(a.src) + '" alt=""></span>'; }).join("") + "</span>";
-    else if (cp && cp.length === 1) av = '<span class="av"><img src="' + esc(cp[0].src) + '" alt=""></span>';
+    function hav(a, cap) { return '<span class="av av-zoom" data-zoom="' + esc(a.src) + '" data-cap="' + esc(cap || "") + '" role="button" tabindex="0" title="' + esc(cap || "") + '"><img src="' + esc(a.src) + '" alt="' + esc(cap || "") + '"></span>'; }
+    var av = pav ? hav(pav, t(pav.alt) || d.name) : "";
+    if (cp && cp.length > 1) av = '<span class="avpair">' + cp.map(function (a) { return hav(a, t(a.caption) || t(a.alt)); }).join("") + "</span>";
+    else if (cp && cp.length === 1) av = hav(cp[0], t(cp[0].caption) || t(cp[0].alt) || d.name);
     var h = '<div class="m-head">' + av + "<div>" + (d.badge ? '<div class="badge">' + esc(d.badge) + "</div>" : "") + '<div class="m-name">' + esc(d.name) + "</div>" + (d.role ? '<div class="m-role">' + esc(d.role) + "</div>" : "") + "</div></div>";
     if (d.dates) h += '<div class="m-line">' + esc(d.dates) + "</div>";
     if (d.yahrzeit) h += '<div class="m-line"><b>' + (yi() ? "יארצייט: " : "Yahrzeit: ") + "</b>" + esc(d.yahrzeit) + "</div>";
@@ -406,7 +410,7 @@
   }
 
   document.addEventListener("click", function (e) {
-    var b = e.target.closest("button, img");
+    var b = e.target.closest("button, img, [data-zoom]");
     if (!b) return;
     if (b.dataset.tab) { state.tab = b.dataset.tab; renderAll(); window.scrollTo({ top: 0 }); return; }
     if (b.dataset.branch) { state.branch = b.dataset.branch; renderTree(); return; }
@@ -418,7 +422,7 @@
       var list = visibleGallery().map(function (g) { return { src: g.src, cap: t(g.title) + " — " + t(g.caption) }; });
       openLb(null, null, list, +b.dataset.lb); return;
     }
-    if (b.dataset.zoom) { openLb(b.dataset.zoom, b.alt); return; }
+    if (b.dataset.zoom) { openLb(b.dataset.zoom, b.dataset.cap || b.alt); return; }
     if (b.id === "langBtn") { state.lang = yi() ? "en" : "yi"; try { localStorage.setItem("fh-lang", state.lang); } catch (e2) {} closeDetail(); renderAll(); return; }
     if (b.id === "printBtn") { window.print(); return; }
     if (b.classList.contains("close")) { closeDetail(); return; }
@@ -430,6 +434,7 @@
   document.getElementById("lb").addEventListener("click", function (e) { if (e.target.id === "lb") document.getElementById("lb").hidden = true; });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { closeDetail(); document.getElementById("lb").hidden = true; }
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches('[role="button"][data-zoom]')) { e.preventDefault(); openLb(e.target.dataset.zoom, e.target.dataset.cap || ""); }
     var lb = document.getElementById("lb");
     if (!lb.hidden && e.key === "ArrowLeft") stepLb(-1);
     if (!lb.hidden && e.key === "ArrowRight") stepLb(1);
