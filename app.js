@@ -122,10 +122,6 @@
   // Combined couple cards: portrait of each spouse (only those who have a real portrait).
   var COUPLES = {
     "shia-yides": ["sib-shia", "sib-yides"],
-    "matisyahu-hollender": ["matisyahu-hollender", "chana-faiga-hollender"],
-    "chana-faiga-hollender": ["matisyahu-hollender", "chana-faiga-hollender"],
-    "gp-h-4": ["matisyahu-hollender", "chana-faiga-hollender"],
-    "gp-z-3": ["matisyahu-hollender", "chana-faiga-hollender"],
     "dovid-dov-zafir": ["dovid-dov-zafir", "rivkah-zafir"],
     "chaim-zafir": ["chaim-zafir", "chaya-sarah-zafir"],
     "shlomo-zev-breuer": ["shlomo-zev-breuer", "fraida-breuer"],
