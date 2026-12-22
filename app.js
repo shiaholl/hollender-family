@@ -342,9 +342,7 @@
     var f = FAMILIES[id]; if (!f) return "";
     function thumb(o) { return o && o.img ? '<img class="fam-thumb" src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async">' : ""; }
     var h = '<div class="fam"><div class="fam-title">' + (yi() ? "משפחה" : "Family") + '</div>';
-    if (f.single) {
-      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "סטאטוס" : "Status") + '</span><span class="fam-v">' + (yi() ? "בחור (נישט חתונה געהאט)" : "Single") + "</span></div>";
-    } else if (f.spouse) {
+    if (f.spouse) {
       h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "בן/בת זוג" : "Spouse") + '</span><span class="fam-v fam-person">' + thumb(f.spouse) + esc(t(f.spouse)) + "</span></div>";
     }
     if (f.children && f.children.length) {
