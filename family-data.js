@@ -651,143 +651,1254 @@
     { id: "g11", kind: "matzeivos", src: "./photos/matzeiva-chaim-zafir-184.jpg", ratio: "491/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D6"\u05DC`, en: `Matzeiva: R' Chaim Zafir z"l` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#184), \u05DB"\u05D0 \u05E1\u05D9\u05D5\u05DF \u05EA\u05E9\u05E1"\u05D3', en: "Kiryas Yoel (#184), 21 Sivan 5764" }, branch: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" } },
     { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "\u05DE\u05E6\u05D1\u05D4: \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Matzeiva: Sarah Hollender (n\xE9e Friedman)" }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1211), \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
     { id: "g13", kind: "matzeivos", src: "./photos/matzeiva-laks-1793.jpg", ratio: "544/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (\u05D4\u05D6\u05DB\u05E8\u05D4 \u05E4\u05D0\u05E8 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D4\u05D9"\u05D3)`, en: `Matzeiva: R' Yehosef Laks (memorializing R' Avraham David \u05D4\u05D9"\u05D3)` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1793), \u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9"\u05D3', en: "Kiryas Yoel (#1793), 18 Elul 5704" }, branch: { yi: "\u05DC\u05D0\u05E7\u05E1", en: "Laks" } },
-    { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: '\u05DE\u05E6\u05D1\u05D4: \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103), \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } }
+    { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: '\u05DE\u05E6\u05D1\u05D4: \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103), \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
+    {"id":"g24","kind":"portraits","src":"./photos/noda-biyehuda-portrait.jpg","ratio":"190/210","people":["h8e"],"title":{"yi":"הגה\"ק בעל נודע ביהודה (ר' יחזקאל לנדא זצ\"ל)","en":"The Noda BiYehuda (R' Yechezkel Landau zt\"l)"},"caption":{"yi":"היסטארישע גראווירונג פון 18טן יארהונדערט (וויקימעדיא, רשות הרבים)","en":"Authentic 18th-century historical engraving (Wikimedia Commons, Public Domain)"},"branch":{"yi":"לאקס / צדיקים","en":"Laks / Tzadikim"}},
+    {"id":"g25","kind":"documents","src":"./photos/buczacz-great-synagogue.jpg","ratio":"960/1299","people":["buczacz-rav"],"title":{"yi":"די גרויסע שול אין בוטשאטש (פאר דער מלחמה)","en":"The Great Synagogue of Buczacz (pre-war)"},"caption":{"yi":"וואו דער בוטשאטשער רב זי\"ע האט געדינט אלס רב (וויקימעדיא, רשות הרבים)","en":"Where the Buczacz Rav zt\"l served as Rav (Wikimedia Commons, Public Domain)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
+    {"id":"g26","kind":"documents","src":"./photos/eshel-avraham-1906-title.jpg","ratio":"469/664","people":["buczacz-rav"],"title":{"yi":"שער-בלאט פון ספר אשל אברהם (בוטשאטש, תרס\"ו / 1906)","en":"Title page of Eshel Avraham (Buczacz, 1906)"},"caption":{"yi":"פונעם בוטשאטשער רב זי\"ע, געדרוקט אין בוטשאטש (HebrewBooks #14125)","en":"By the Buczacz Rav zt\"l, printed in Buczacz (HebrewBooks #14125)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
+    {"id":"g27","kind":"documents","src":"./photos/daas-kedoshim-1871-title.jpg","ratio":"771/1228","people":["buczacz-rav"],"title":{"yi":"שער-בלאט פון ספר דעת קדושים (לעמבערג, תרל\"א / 1871)","en":"Title page of Da'as Kedoshim (Lemberg, 1871)"},"caption":{"yi":"פונעם בוטשאטשער רב זי\"ע, געדרוקט אין לעמבערג (HebrewBooks #37192)","en":"By the Buczacz Rav zt\"l, printed in Lemberg (HebrewBooks #37192)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
+    {"id":"g28","kind":"documents","src":"./photos/yosher-divrei-emes-1905-title.jpg","ratio":"419/601","people":["h8a"],"title":{"yi":"שער-בלאט פון ספר יושר דברי אמת און נזירת שמשון (מונקאטש, 1905)","en":"Title page of Yosher Divrei Emes & Neziros Shimshon (Munkacs, 1905)"},"caption":{"yi":"פון הרה\"ק ר' משולם פייבוש מזבארוז און זיין זון ר' שמשון (HebrewBooks #46809)","en":"By R' Meshulam Feivish of Zbarazh & his son R' Shimshon (HebrewBooks #46809)"},"branch":{"yi":"לאקס / צדיקים","en":"Laks / Tzadikim"}},
+    {"id":"g29","kind":"documents","src":"./photos/tosafos-yom-tov-1615-title.png","ratio":"633/849","people":["h8b"],"title":{"yi":"ערשטע דרוק פון תוספות יום טוב (פראג, שע\"ה / 1615)","en":"First-edition title page of Tosafos Yom Tov (Prague, 1615)"},"caption":{"yi":"משניות סדר זרעים מיטן פירוש פונעם תוספות יום טוב (וויקימעדיא, רשות הרבים)","en":"Mishnayos Zeraim with the Tosafos Yom Tov commentary (Wikimedia Commons, Public Domain)"},"branch":{"yi":"לאקס / צדיקים","en":"Laks / Tzadikim"}},
+    {"id":"g30","kind":"documents","src":"./photos/maharal-altneuschul-prague.jpg","ratio":"960/666","people":["w_mah"],"title":{"yi":"די אלטניישול אין פראג (שול פונעם מהר\"ל)","en":"The Altneuschul (Old New Synagogue) in Prague"},"caption":{"yi":"די היסטארישע שול וואו דער מהר\"ל מפראג זי\"ע האט געדינט (וויקימעדיא, CC BY-SA)","en":"Historic synagogue where the Maharal of Prague zt\"l served (Wikimedia Commons, CC BY-SA)"},"branch":{"yi":"וועבער / צדיקים","en":"Weber / Tzadikim"}},
+    {"id":"g31","kind":"documents","src":"./photos/rema-synagogue-krakow.jpg","ratio":"960/524","people":["w_rema"],"title":{"yi":"די רמ\"א שול אין קראקא (געבויט 1553)","en":"The Rema Synagogue in Krakow (built 1553)"},"caption":{"yi":"שול פון רבינו הרמ\"א זצ\"ל אין קאזימיעזש, קראקא (וויקימעדיא, CC BY-SA)","en":"Synagogue of the Rema zt\"l in Kazimierz, Krakow (Wikimedia Commons, CC BY-SA)"},"branch":{"yi":"וועבער / צדיקים","en":"Weber / Tzadikim"}}
   ];
   var CHAIN_HOLLENDER = [
-    { node: { key: "h1", person: "matisyahu-hollender", name: { yi: "\u05E8' \u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "R' Matisyahu Dov Hollender" }, sibs: "hollender", sibCount: 8 } },
-    { node: { key: "h2", person: "yaakov-zalman-hollender", name: { yi: "\u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 (\u05D5\u05D5\u05D9\u05D9\u05E1)", en: "R' Yaakov Zalman & Frimet (Weiss)" } } },
     {
-      pair: [
-        { key: "h3a", person: "getzil-hollender", name: { yi: "\u05E8' \u05D0\u05DC\u05D9\u05E7\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D2\u05E2\u05E6\u05D9\u05DC) \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "R' Elyakim Tzvi (Getzil) Hollender" }, tag: { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5", en: "Rahov" } },
-        { key: "h3b", person: "sarah-hollender", name: { yi: "\u05E9\u05E8\u05D4 (\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Sarah (Friedman)" } }
-      ]
-    },
-    {
-      node: {
-        key: "h4",
-        name: { yi: "\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \u05D0\u05D5\u05DF \u05D2\u05D9\u05D8\u05DC (\u05DC\u05D0\u05E7\u05E1)", en: "R' Mordechai Friedman & Gittel (Laks)" },
-        tag: { yi: "\u05E9\u05D5\u05D7\u05D8", en: "Shochet" },
-        detail: {
-          role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Parents of Sarah Hollender" },
-          story: {
-            yi: `\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF, \u05D3\u05E2\u05E8 \u05E9\u05D5\u05D7\u05D8, \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D5\u05D5\u05D9\u05D9\u05D1 \u05D2\u05D9\u05D8\u05DC \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05DC\u05D0\u05E7\u05E1, \u05D3\u05D9 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8. \u05D2\u05D9\u05D8\u05DC \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D0 \u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9"\u05D3, \u05D0\u05D5\u05DF \u05D0\u05D6\u05D5\u05D9 \u05E4\u05D0\u05E8\u05D1\u05D9\u05E0\u05D3\u05D8 \u05D6\u05D9\u05DA \u05D3\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E6\u05D5 \u05D3\u05D9 \u05DC\u05D0\u05E7\u05E1 \u05D0\u05D5\u05DF \u05E6\u05D5\u05DD \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1.`,
-            en: `R' Mordechai Friedman, the shochet, and his wife Gittel n\xE9e Laks, parents of Sarah Hollender. Gittel was a daughter of Mekubal R' Avraham David Laks \u05D4\u05D9"\u05D3, which connects the Hollender family to the Laks and the Buczacz Rav.`
-          }
+        "node": {
+            "key": "h1",
+            "person": "matisyahu-hollender",
+            "name": {
+                "yi": "ר' מתתיהו דוב האללענדער",
+                "en": "R' Matisyahu Dov Hollender"
+            },
+            "sibs": "hollender",
+            "sibCount": 8
         }
-      }
-    },
-    { node: { key: "h5", person: "avraham-david-laks", name: { yi: `\u2605 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9"\u05D3`, en: `\u2605 Mekubal R' Avraham David Laks \u05D4\u05D9"\u05D3` }, tzadik: true } },
-    { node: { key: "h6", person: "yisrael-dov-laks", name: { yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1", en: "R' Yisrael Dov Laks" }, tag: { yi: "\u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD", en: "Both sides" } } },
-    { node: { key: "h7", person: "buczacz-rav", name: { yi: '\u2605 \u05D4\u05E8\u05D4"\u05E7 \u05DE\u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9', en: "\u2605 The Buczacz Rav" }, tzadik: true, gold: true }, bridge: true },
-    {
-      node: {
-        key: "h8",
-        person: "buczacz-rav",
-        tzadik: true,
-        name: { yi: `\u2605 \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05DF \xB7 \u2605 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5 \xB7 \u2605 \u05EA\u05D5\u05E1\u05E4\u05D5\u05EA \u05D9\u05D5"\u05D8 \xB7 \u2605 \u05E9"\u05DA \xB7 \u2605 \u05E0\u05D5\u05D3\u05E2 \u05D1\u05D9\u05D4\u05D5\u05D3\u05D4 \xB7 \u2605 \u05E1\u05DE"\u05E7 \xB7 \u2605 \u05E8' \u05D9\u05D4\u05D5\u05D3\u05D4 \u05D4\u05D7\u05E1\u05D9\u05D3`, en: "\u2605 Premishlan \xB7 \u2605 Zlotchov \xB7 \u2605 Tosafos Yom Tov \xB7 \u2605 Shach \xB7 \u2605 Noda BiYehuda \xB7 \u2605 Semak \xB7 \u2605 R' Yehuda HeChasid" }
-      }
-    }
-  ];
-  var CHAIN_ZAFIR = [
-    { node: { key: "z1", person: "chana-faiga-hollender", name: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05D6\u05D0\u05E4\u05D9\u05E8)", en: "Chana Faiga (Zafir)" }, sibs: "zafir", sibCount: 8 } },
-    { node: { key: "z2", person: "dovid-dov-zafir", name: { yi: "\u05E8' \u05D3\u05D5\u05D3 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 (\u05D0\u05D9\u05D9\u05DE\u05E2\u05E8) \u05D6\u05D0\u05E4\u05D9\u05E8", en: "R' Dovid Dov & Rivkah (Eimer) Zafir" } } },
-    {
-      pair: [
-        { key: "z3a", person: "chaim-zafir", name: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8", en: "R' Chaim & Chaya Sarah Zafir" } },
-        { key: "z3b", person: "yehoshua-esther-eimer", name: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Yehoshua & Esther Yenta Eimer" }, tag: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Bnei Brak" } }
-      ]
     },
     {
-      pair: [
-        {
-          key: "z4a",
-          name: { yi: "\u05E8' \u05D0\u05E4\u05E8\u05D9\u05DD \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05D4\u05E2\u05E0\u05D9\u05D0", en: "R' Ephraim Tzvi & Henya" },
-          tag: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD", en: "Parents of R' Chaim" },
-          detail: { role: { yi: `\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D6"\u05DC`, en: `Parents of R' Chaim Zafir z"l` }, story: { yi: `\u05E8' \u05D0\u05E4\u05E8\u05D9\u05DD \u05E6\u05D1\u05D9 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D4\u05E2\u05E0\u05D9\u05D0 \u05E2"\u05D4, \u05D3\u05D9 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D6"\u05DC.`, en: `R' Ephraim Tzvi Zafir & Henya a"h, parents of R' Chaim Zafir z"l.` } }
-        },
-        {
-          key: "z4b",
-          name: { yi: "\u05E8' \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0", en: "R' Eliezer Zev & Chana Feiga" },
-          tag: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4", en: "Parents of Chaya Sarah" },
-          detail: { role: { yi: '\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05E2"\u05D4', en: 'Parents of Baba Chaya Sarah Zafir a"h' }, story: { yi: `\u05E8' \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0, \u05D3\u05D9 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05E2"\u05D4. \u05E0\u05D0\u05DA \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D9\u05D9\u05E1\u05D8 \u05D1\u05D0\u05D1\u05E2 \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8.`, en: `R' Eliezer Zev & Chana Feiga, parents of Baba Chaya Sarah Zafir a"h. Bubby Chana Faiga Hollender is named after Chana Feiga.` } }
+        "node": {
+            "key": "h2",
+            "person": "yaakov-zalman-hollender",
+            "name": {
+                "yi": "ר' יעקב זלמן און פרומעט (ווייס)",
+                "en": "R' Yaakov Zalman & Frimet (Weiss)"
+            }
         }
-      ]
     },
     {
-      pair: [
-        {
-          key: "z5a",
-          name: { yi: `\u05E8' \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D9"\u05D3`, en: `R' Tzvi & Feiga \u05D4\u05D9"\u05D3` },
-          tag: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Parents of R' Yehoshua Eimer" },
-          detail: { role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Parents of R' Yehoshua Eimer" }, story: { yi: `\u05E8' \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 (\u05D9"\u05D1/\u05D9"\u05D2 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D1\u05EA \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05DB"\u05D7 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD \u05DE\u05D9\u05D8 9 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8.`, en: "R' Tzvi ben R' Naftali (12/13 Iyar 5704) & Feiga bas R' Yitzchak Isaac (28 Iyar 5704) perished in the Holocaust with 9 children." } }
-        },
-        {
-          key: "z5b",
-          name: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D4\u05D9"\u05D3`, en: `R' Avraham Tzvi & Rivkah \u05D4\u05D9"\u05D3` },
-          tag: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0", en: "Parents of Esther Yenta" },
-          detail: { role: { yi: '\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05E2"\u05D4', en: 'Parents of Esther Yenta Eimer a"h' }, story: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05D2' \u05E1\u05D9\u05D5\u05DF) \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D1\u05EA \u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 \u05D4\u05D9"\u05D3, \u05D3\u05D9 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05E2"\u05D4.`, en: `R' Avraham Tzvi ben R' Yisrael Moshe (3 Sivan) & Rivkah bas R' Zev Dov \u05D4\u05D9"\u05D3, parents of Esther Yenta Eimer a"h.` } }
-        }
-      ]
-    }
-  ];
-  var CHAIN_EISDORFER = [
-    { node: { key: "e1", person: "moshe-dov-eisdorfer", name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Moshe Dov Eisdorfer" }, sibs: "eisdorfer", sibCount: 6 } },
-    { node: { key: "e2", person: "avraham-yitzchak-eisdorfer", name: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D9\u05DB\u05D8 (\u05D5\u05D5\u05E2\u05D1\u05E2\u05E8)`, en: `R' Avraham Yitzchak z"l & Yachet (Weber)` }, tag: { yi: "\u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF 1946", en: "Debrecen 1946" } } },
-    {
-      tracks: [
-        [
-          {
-            pair: [
-              { key: "e3a", person: "dov-eisdorfer", name: { yi: `\u05E8' \u05D3\u05D5\u05D1 \u05D4\u05D9"\u05D3`, en: `R' Dov \u05D4\u05D9"\u05D3` } },
-              { key: "e3b", person: "rachel-eisdorfer", name: { yi: "\u05E8\u05D7\u05DC (\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9)", en: "Rachel (Lebovits)" } }
-            ]
-          },
-          {
-            node: {
-              key: "e4",
-              name: { yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D4\u05DC\u05D5\u05D9 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u05D0\u05D5\u05DF \u05DC\u05D0\u05D4 (\u05DC\u05D0\u05E7\u05E1)", en: "R' Yitzchak HaLevi Lebovits & Leah (Laks)" },
-              tag: { yi: "\u05D7\u05D5\u05E1\u05D8", en: "Chust" },
-              detail: { role: { yi: '\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Parents of Bubby Rachel Eisdorfer a"h' }, story: { yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D4\u05DC\u05D5\u05D9 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u05DE\u05D7\u05D5\u05E1\u05D8 \u05D0\u05D5\u05DF \u05DC\u05D0\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05DC\u05D0\u05E7\u05E1, \u05D3\u05D9 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC. \u05DC\u05D0\u05D4 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D0 \u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1, \u05D0\u05D5\u05DF \u05D0\u05D6\u05D5\u05D9 \u05E7\u05D5\u05DE\u05D8 \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05E6\u05D3 \u05E6\u05D5 \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1 \u05D0\u05D5\u05DF \u05E6\u05D5\u05DD \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1.", en: "R' Yitzchak HaLevi Lebovits of Chust & Leah n\xE9e Laks, parents of Bubby Rachel. Leah was a daughter of R' Moshe Laks, which connects Yides's side to R' Yisrael Dov Laks and the Buczacz Rav." } }
+        "pair": [
+            {
+                "key": "h3a",
+                "person": "getzil-hollender",
+                "name": {
+                    "yi": "ר' אליקים צבי (געציל) האללענדער",
+                    "en": "R' Elyakim Tzvi (Getzil) Hollender"
+                },
+                "tag": {
+                    "yi": "ראחאוו",
+                    "en": "Rahov"
+                }
+            },
+            {
+                "key": "h3b",
+                "person": "sarah-hollender",
+                "name": {
+                    "yi": "שרה (פרידמאן)",
+                    "en": "Sarah (Friedman)"
+                }
             }
-          },
-          {
-            node: {
-              key: "e5",
-              name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1", en: "R' Moshe Laks" },
-              detail: { role: { yi: "\u05D8\u05D0\u05D8\u05E2 \u05E4\u05D5\u05DF \u05DC\u05D0\u05D4 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9", en: "Father of Leah Lebovits" }, story: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1, \u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1 \u05D0\u05D5\u05DF \u05D8\u05D0\u05D8\u05E2 \u05E4\u05D5\u05DF \u05DC\u05D0\u05D4 (\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9).", en: "R' Moshe Laks, son of R' Yisrael Dov Laks and father of Leah (Lebovits)." } }
-            }
-          },
-          { node: { key: "e6", person: "yisrael-dov-laks", name: { yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1", en: "R' Yisrael Dov Laks" }, tag: { yi: "\u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD", en: "Both sides" } } },
-          { node: { key: "e7", person: "buczacz-rav", name: { yi: '\u2605 \u05D4\u05E8\u05D4"\u05E7 \u05DE\u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9', en: "\u2605 The Buczacz Rav" }, tzadik: true, gold: true }, bridge: true }
-        ],
-        [
-          {
-            node: {
-              key: "w1",
-              person: "avraham-yitzchak-eisdorfer",
-              name: { yi: "\u05D9\u05DB\u05D8 (\u05D5\u05D5\u05E2\u05D1\u05E2\u05E8)", en: "Yachet (Weber)" },
-              detail: { role: { yi: `\u05D5\u05D5\u05D9\u05D9\u05D1 \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC`, en: `Wife of R' Avraham Yitzchak Eisdorfer z"l` }, story: { yi: `\u05D9\u05DB\u05D8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8, \u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 (\u05E4\u05D0\u05E4\u05D0 \u05D2\u05E8\u05D9\u05E0\u05D3\u05E2\u05E8), \u05DE\u05D9\u05D8 \u05D9\u05D7\u05D5\u05E1 \u05E6\u05D5\u05DD \u05E8\u05DE"\u05D0, \u05DE\u05D4\u05E8"\u05DC, \u05E9"\u05DA, \u05E8\u05E9"\u05D9 \u05D0\u05D5\u05DF \u05D3\u05D5\u05D3 \u05D4\u05DE\u05DC\u05DA.`, en: "Yachet n\xE9e Weber, daughter of R' Avraham Yuda Weber (Pupa founder), with lineage to the Rema, Maharal, Shach, Rashi, and King David." } }
-            }
-          },
-          {
-            node: {
-              key: "w2",
-              person: "weber-yichus",
-              tzadik: true,
-              name: { yi: "\u2605 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8", en: "\u2605 R' Avraham Yuda Weber" },
-              tag: { yi: "\u05E4\u05D0\u05E4\u05D0 \u05D2\u05E8\u05D9\u05E0\u05D3\u05E2\u05E8", en: "Pupa founder" }
-            }
-          },
-          { node: { key: "w3", person: "weber-yichus", tzadik: true, name: { yi: '\u2605 \u05E8\u05DE"\u05D0 \xB7 \u2605 \u05E9"\u05DA \xB7 \u2605 \u05DE\u05D4\u05E8"\u05DC \xB7 \u2605 \u05E8\u05E9"\u05D9 \xB7 \u2605 \u05D3\u05D5\u05D3 \u05D4\u05DE\u05DC\u05DA', en: "\u2605 Rema \xB7 \u2605 Shach \xB7 \u2605 Maharal \xB7 \u2605 Rashi \xB7 \u2605 King David" } } }
         ]
-      ]
+    },
+    {
+        "tracks": [
+            [
+                {
+                    "node": {
+                        "key": "h_ym",
+                        "person": "yisrael-moshe-hollender",
+                        "name": {
+                            "yi": "ר' ישראל משה און אלטא גאלדא האללענדער הי\"ד",
+                            "en": "R' Yisrael Moshe & Alta Golda Hollender הי\"ד"
+                        },
+                        "tag": {
+                            "yi": "ראחאוו · תש\"ד-תש\"ה",
+                            "en": "Rahov · 1944-1945"
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h_yz0",
+                        "name": {
+                            "yi": "ר' יעקב זלמן האללענדער און ר' אברהם משה",
+                            "en": "R' Yaakov Zalman Hollender & R' Avraham Moshe"
+                        },
+                        "tag": {
+                            "yi": "ראחאוו · דור 6",
+                            "en": "Rahov · Gen 6"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "עלטערן פון ר' ישראל משה און אלטא גאלדא האללענדער",
+                                "en": "Parents of R' Yisrael Moshe & Alta Golda Hollender"
+                            },
+                            "town": {
+                                "yi": "ראחאוו, מאראמאראש",
+                                "en": "Rahov (Rakhiv), Maramures"
+                            },
+                            "story": {
+                                "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט בפירוש: אביו ר' ישראל משה בן ר' יעקב זלמן, און אמו אלטא גאלדא בת ר' אברהם משה. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו.",
+                                "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman, and his mother was Alta Golda bas R' Avraham Moshe. The name Yaakov Zalman goes back two generations earlier in Rahov."
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "node": {
+                        "key": "h4",
+                        "name": {
+                            "yi": "ר' מרדכי פרידמאן און גיטל (לאקס)",
+                            "en": "R' Mordechai Friedman & Gittel (Laks)"
+                        },
+                        "tag": {
+                            "yi": "שוחט",
+                            "en": "Shochet"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "עלטערן פון שרה האללענדער",
+                                "en": "Parents of Sarah Hollender"
+                            },
+                            "story": {
+                                "yi": "ר' מרדכי פרידמאן, דער שוחט, און זיין ווייב גיטל געבוירן לאקס, די עלטערן פון שרה האללענדער. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב.",
+                                "en": "R' Mordechai Friedman, the shochet, and his wife Gittel née Laks, parents of Sarah Hollender. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h5",
+                        "person": "avraham-david-laks",
+                        "name": {
+                            "yi": "★ המקובל ר' אברהם דוד לאקס הי\"ד",
+                            "en": "★ Mekubal R' Avraham David Laks הי\"ד"
+                        },
+                        "tzadik": true
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h5b",
+                        "name": {
+                            "yi": "ר' מרדכי צבי לאקס",
+                            "en": "R' Mordechai Tzvi Laks"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "טאטע פון ר' אברהם דוד לאקס",
+                                "en": "Father of R' Avraham David Laks"
+                            },
+                            "story": {
+                                "yi": "ר' מרדכי צבי לאקס, זון פון ר' ישראל דוב לאקס און טאטע פון המקובל ר' אברהם דוד לאקס, ווי עס שטייט אויפן שלשלת היחוסין בלאט פון ר' יהוסף לאקס.",
+                                "en": "R' Mordechai Tzvi Laks, son of R' Yisrael Dov Laks and father of Mekubal R' Avraham David Laks, recorded on R' Yehosef Laks's lineage sheet."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h6",
+                        "person": "yisrael-dov-laks",
+                        "name": {
+                            "yi": "ר' ישראל דוב לאקס",
+                            "en": "R' Yisrael Dov Laks"
+                        },
+                        "tag": {
+                            "yi": "ביידע צדדים",
+                            "en": "Both sides"
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h6b",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' אברהם דוד וואהרמאן",
+                            "en": "★ R' Avraham David Wahrmann"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "זון פון ר' ישראל ליב און איידעם פון ר' יעקב יצחק מפאלטישאן",
+                                "en": "Son of R' Yisrael Leib & son-in-law of R' Yaakov Yitzchak of Falticeni"
+                            },
+                            "story": {
+                                "yi": "ר' אברהם דוד, זון פון ר' ישראל ליב (זון פונעם בוטשאטשער רב) און טאטע פון ר' ישראל דוב לאקס. ער איז אויך געווען אן איידעם ביי ר' יעקב יצחק מפאלטישאן (זון פון ר' יוסף יהושע בן הבוטשאטשער רב), וואס פארבינדט די משפחה צו פרעמישלאן און וואלאטשיסק.",
+                                "en": "R' Avraham David, son of R' Yisrael Leib (son of the Buczacz Rav) and father of R' Yisrael Dov Laks. He was also son-in-law of R' Yaakov Yitzchak of Falticeni (son of R' Yosef Yehoshua ben Buczacz Rav), linking the family to the Premishlan and Volochysk dynasties."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h6c",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' ישראל ליב וואהרמאן",
+                            "en": "★ R' Yisrael Leib Wahrmann"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "זון פונעם בוטשאטשער רב זי\"ע",
+                                "en": "Son of the Buczacz Rav zt\"l"
+                            },
+                            "story": {
+                                "yi": "הגה\"צ ר' ישראל ליב זצ\"ל, זון פונעם בוטשאטשער רב זי\"ע. אויפן לאקס יחוס-בלאט איז ער אויך פארבונדן מיטן זבארוזער (יושר דברי אמת), נזירות שמשון, און דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ צום מגיד מזלאטשאוו.",
+                                "en": "R' Yisrael Leib zt\"l, son of the Buczacz Rav zt\"l. On the Laks lineage sheet, his line also connects to R' Shimshon (Neziros Shimshon), R' Meshulam Feivish of Zbarazh (Yosher Divrei Emes), and through R' Yeshayahu Shor and R' Yoske of Lashkovitz to the Zlotchover Maggid."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h7",
+                        "person": "buczacz-rav",
+                        "name": {
+                            "yi": "★ הרה\"ק מבוטשאטש",
+                            "en": "★ The Buczacz Rav"
+                        },
+                        "tzadik": true,
+                        "gold": true
+                    },
+                    "bridge": true
+                },
+                {
+                    "node": {
+                        "key": "h7b",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' אשר אנטשיל און ר' נתן נטע קרא (נטע שעשועים)",
+                            "en": "★ R' Asher Anschel & R' Nosson Nota Kara (Neta Sha'ashuim)"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "טאטע און זיידע פונעם בוטשאטשער רב זי\"ע",
+                                "en": "Father & grandfather of the Buczacz Rav zt\"l"
+                            },
+                            "town": {
+                                "yi": "בוטשאטש, גאליציע",
+                                "en": "Buczacz, Galicia"
+                            },
+                            "story": {
+                                "yi": "דער בוטשאטשער רב איז געווען א זון פון ר' אשר אנטשיל ז\"ל, און אן אייניקל פונעם גאון הקדוש ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים.",
+                                "en": "The Buczacz Rav was the son of R' Asher Anschel z\"l, and a descendant of R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h8a",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' שמשון (נזירות שמשון) ← ★ ר' משולם פייבוש מזבארוז (יושר דברי אמת)",
+                            "en": "★ R' Shimshon (Neziros Shimshon) ← ★ R' Meshulam Feivish of Zbarazh"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "זבארוזער צדיקים אויפן לאקס יחוס-בלאט",
+                                "en": "Zbarazh Tzadikim on the Laks lineage sheet"
+                            },
+                            "dates": {
+                                "yi": "ת\"ק-תקנ\"ה (1742-1794)",
+                                "en": "1742-1794"
+                            },
+                            "town": {
+                                "yi": "זבארוז און אזשיראן, גאליציע",
+                                "en": "Zbarazh & Oziran, Galicia"
+                            },
+                            "story": {
+                                "yi": "הרה\"ק ר' משולם פייבוש העלער מזבארוז זי\"ע, תלמיד פונעם מעזריטשער מגיד און מחבר פון יושר דברי אמת, און זיין זון הרה\"ק ר' שמשון מאזשיראן, בעל קונטרס נזירות שמשון. דער יחוס גייט ווייטער בן אחר בן צום תוספות יום טוב און ר' יהודה החסיד.",
+                                "en": "R' Meshulam Feivish Heller of Zbarazh zt\"l (1742-1794), disciple of the Maggid of Mezeritch and author of Yosher Divrei Emes, and his son R' Shimshon of Oziran, author of Neziros Shimshon. Their paternal line continues directly to the Tosafos Yom Tov and R' Yehuda HeChasid."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h8b",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ בעל תוספות יום טוב ← ★ ר' יהודה החסיד",
+                            "en": "★ Tosafos Yom Tov ← ★ R' Yehuda HeChasid"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "גדולי הראשונים והאחרונים",
+                                "en": "Great Sages of Ashkenaz & Prague"
+                            },
+                            "dates": {
+                                "yi": "1150-1654",
+                                "en": "1150-1654"
+                            },
+                            "town": {
+                                "yi": "פראג, וויען, קראקא און רעגענסבורג",
+                                "en": "Prague, Vienna, Krakow & Regensburg"
+                            },
+                            "story": {
+                                "yi": "רבינו יום טוב ליפמאן העלער (1579-1654), בעל תוספות יום טוב אויף משניות (געזען דא דער ערשטער דרוק פון פראג שע\"ה / 1615), בן אחר בן ביז רבינו יהודה החסיד (1150-1217), מחבר פון ספר חסידים.",
+                                "en": "R' Yom-Tov Lipmann Heller (1579-1654), author of the Tosafos Yom Tov commentary on Mishnayos (1615 Prague first edition pictured), direct paternal descendant of R' Yehuda HeChasid (1150-1217), author of Sefer Chasidim."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h8c",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' מרדכי מקרעמניץ ← ★ המגיד מזלאטשאוו",
+                            "en": "★ R' Mordechai of Kremnitz ← ★ The Zlotchover Maggid"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "זלאטשאווער חסידות קייט",
+                                "en": "Zlotchov Chassidic lineage"
+                            },
+                            "dates": {
+                                "yi": "1726-1820",
+                                "en": "1726-1820"
+                            },
+                            "town": {
+                                "yi": "קרעמניץ און זלאטשאוו",
+                                "en": "Kremenets & Zolochiv"
+                            },
+                            "story": {
+                                "yi": "דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ קומט דער לאקס יחוס צו הרה\"ק ר' מרדכי מקרעמניץ זי\"ע, זון פונעם הייליגן מגיד מזלאטשאוו, הרה\"ק ר' יחיאל מיכל מזלאטשאוו זי\"ע (1726-1786).",
+                                "en": "Through R' Yeshayahu Shor and R' Yoske of Lashkovitz, the Laks lineage reaches R' Mordechai of Kremnitz zt\"l, son of the Zlotchover Maggid, R' Yechiel Michel of Zlotchov zt\"l (1726-1786)."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h8d",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' מאיר, ר' אהרן לייב און ר' מאיר הגדול מפרעמישלאן ← ★ סמ\"ק",
+                            "en": "★ R' Meir, R' Aharon Leib & R' Meir HaGadol of Premishlan ← ★ Semak"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "פרעמישלאנער רבי'ס ביזן סמ\"ק",
+                                "en": "Premishlan Rebbes back to the Semak"
+                            },
+                            "dates": {
+                                "yi": "1200s-1850",
+                                "en": "1200s-1850"
+                            },
+                            "town": {
+                                "yi": "פרעמישלאן און קורביל",
+                                "en": "Peremyshliany & Corbeil"
+                            },
+                            "story": {
+                                "yi": "דורך ר' יעקב יצחק מפאלטישאן און ר' יוסף יוסקה מלאשקוביץ קומט דער יחוס צו הרה\"ק ר' מאיר מפרעמישלאן (1783-1850), זון פון ר' אהרן לייב מפרעמישלאן, זון פון ר' מאיר הגדול מפרעמישלאן, אן אייניקל פון רבינו יצחק מקורביל (בעל הסמ\"ק, מבעלי התוספות).",
+                                "en": "Through R' Yaakov Yitzchak of Falticeni and R' Yosef Yoske of Lashkovitz, the line reaches R' Meir of Premishlan (1783-1850), son of R' Aharon Leib, son of R' Meir HaGadol of Premishlan, descending from R' Yitzchak of Corbeil (author of the Semak, of the Ba'alei HaTosafos)."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "h8e",
+                        "tzadik": true,
+                        "gold": true,
+                        "name": {
+                            "yi": "★ נודע ביהודה · ★ ר' צבי הירש מרימנוב · ★ ש\"ך",
+                            "en": "★ Noda BiYehuda · ★ R' Tzvi Hirsh of Rimanov · ★ Shach"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "גדולי ישראל אויפן לאקס און אייזדארפער יחוס",
+                                "en": "Great Sages on the Laks & Eisdorfer lineage"
+                            },
+                            "dates": {
+                                "yi": "1621-1846",
+                                "en": "1621-1846"
+                            },
+                            "town": {
+                                "yi": "פראג, רימנוב און האלעשוי",
+                                "en": "Prague, Rymanow & Holesov"
+                            },
+                            "story": {
+                                "yi": "ביידע יחוס-מקורות (דאס לאקס בלאט און דאס אייזדארפער זכרון-בוך) צייכענען אן דעם יחוס צום נודע ביהודה (ר' יחזקאל לנדא, 1713-1793, אב\"ד פראג), הרה\"ק ר' צבי הירש מרימנוב (1778-1846), און דעם הייליגן ש\"ך (ר' שבתי הכהן, 1621-1662).",
+                                "en": "Both the Laks lineage sheet and the Eisdorfer memorial book record descent from the Noda BiYehuda (R' Yechezkel Landau, 1713-1793, Chief Rabbi of Prague, 18th-century engraving shown), R' Tzvi Hirsh of Rimanov (1778-1846), and the Shach (R' Shabsai HaKohen, 1621-1662)."
+                            }
+                        }
+                    }
+                }
+            ]
+        ]
     }
-  ];
+];
+  var CHAIN_ZAFIR = [
+    {
+        "node": {
+            "key": "z1",
+            "person": "chana-faiga-hollender",
+            "name": {
+                "yi": "חנה פייגא (זאפיר)",
+                "en": "Chana Faiga (Zafir)"
+            },
+            "sibs": "zafir",
+            "sibCount": 9
+        }
+    },
+    {
+        "node": {
+            "key": "z2",
+            "person": "dovid-dov-zafir",
+            "name": {
+                "yi": "ר' דוד דוב און רבקה (איימער) זאפיר",
+                "en": "R' Dovid Dov & Rivkah (Eimer) Zafir"
+            }
+        }
+    },
+    {
+        "pair": [
+            {
+                "key": "z3a",
+                "person": "chaim-zafir",
+                "name": {
+                    "yi": "ר' חיים און חיה שרה זאפיר",
+                    "en": "R' Chaim & Chaya Sarah Zafir"
+                }
+            },
+            {
+                "key": "z3b",
+                "person": "yehoshua-esther-eimer",
+                "name": {
+                    "yi": "ר' יהושע און אסתר יענטא איימער",
+                    "en": "R' Yehoshua & Esther Yenta Eimer"
+                }
+            }
+        ]
+    },
+    {
+        "pair": [
+            {
+                "key": "z4a",
+                "name": {
+                    "yi": "ר' אפרים צבי און העניא זאפיר",
+                    "en": "R' Ephraim Tzvi & Henya Zafir"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "עלטערן פון ר' חיים זאפיר",
+                        "en": "Parents of R' Chaim Zafir"
+                    },
+                    "story": {
+                        "yi": "ר' אפרים צבי זאפיר און זיין ווייב העניא, די עלטערן פון ר' חיים זאפיר (פון דער מצבה אין קרית יואל #184). ר' דוד דוב זאפיר'ס בכור אפרים צבי טראגט זיין נאמען.",
+                        "en": "R' Ephraim Tzvi Zafir and his wife Henya, parents of R' Chaim Zafir (confirmed on Kiryas Yoel matzeiva #184). R' Dovid Dov Zafir's eldest son Ephraim Tzvi carries his name."
+                    }
+                }
+            },
+            {
+                "key": "z4b",
+                "name": {
+                    "yi": "ר' אליעזר זאב און חנה פייגא",
+                    "en": "R' Eliezer Zev & Chana Feiga"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "עלטערן פון באבע חיה שרה זאפיר",
+                        "en": "Parents of Baba Chaya Sarah Zafir"
+                    },
+                    "story": {
+                        "yi": "ר' אליעזר זאב און חנה פייגא, די עלטערן פון באבע חיה שרה זאפיר ע\"ה (פון דער מצבה אין קרית יואל #784). חנה פייגא האללענדער טראגט איר נאמען.",
+                        "en": "R' Eliezer Zev and Chana Feiga, parents of Baba Chaya Sarah Zafir a\"h (Kiryas Yoel matzeiva #784). Chana Faiga Hollender carries her name."
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "pair": [
+            {
+                "key": "z5a",
+                "name": {
+                    "yi": "ר' צבי און פייגא איימער הי\"ד",
+                    "en": "R' Tzvi & Feiga Eimer הי\"ד"
+                },
+                "tag": {
+                    "yi": "אייר תש\"ד · 1944",
+                    "en": "May 1944"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "עלטערן פון ר' יהושע איימער",
+                        "en": "Parents of R' Yehoshua Eimer"
+                    },
+                    "dates": {
+                        "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
+                        "en": "Murdered in the Holocaust, May 1944"
+                    },
+                    "story": {
+                        "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
+                        "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga bas R' Yitzchak Isaac הי\"ד, parents of R' Yehoshua Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
+                    }
+                }
+            },
+            {
+                "key": "z5b",
+                "name": {
+                    "yi": "ר' אברהם צבי און רבקה הי\"ד",
+                    "en": "R' Avraham Tzvi & Rivkah הי\"ד"
+                },
+                "tag": {
+                    "yi": "אייר תש\"ד · 1944",
+                    "en": "May 1944"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "עלטערן פון אסתר יענטא איימער",
+                        "en": "Parents of Esther Yenta Eimer"
+                    },
+                    "dates": {
+                        "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
+                        "en": "Murdered in the Holocaust, May 1944"
+                    },
+                    "story": {
+                        "yi": "ר' אברהם צבי בן ר' ישראל משה הי\"ד און זיין ווייב רבקה בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
+                        "en": "R' Avraham Tzvi ben R' Yisrael Moshe הי\"ד and his wife Rivkah bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Rivkah Zafir carries her name."
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "pair": [
+            {
+                "key": "z6a",
+                "name": {
+                    "yi": "ר' נפתלי איימער און ר' יצחק אייזיק",
+                    "en": "R' Naftali Eimer & R' Yitzchak Isaac"
+                },
+                "tag": {
+                    "yi": "דור 6 · בני ברק מצבה",
+                    "en": "Gen 6 · Bnei Brak stone"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "עלטערן פון ר' צבי און פייגא איימער הי\"ד",
+                        "en": "Fathers of R' Tzvi & Feiga Eimer הי\"ד"
+                    },
+                    "story": {
+                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער, און פייגא בת ר' יצחק אייזיק. באבע רבקה זאפיר'ס זין נפתלי און יצחק אייזיק טראגן זייערע נעמען.",
+                        "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer, and Feiga bas R' Yitzchak Isaac. Bubby Rivkah's sons Naftali and Yitzchak Isaac carry their names."
+                    }
+                }
+            },
+            {
+                "key": "z6b",
+                "name": {
+                    "yi": "ר' ישראל משה און ר' זאב דוב",
+                    "en": "R' Yisrael Moshe & R' Zev Dov"
+                },
+                "tag": {
+                    "yi": "דור 6 · בני ברק מצבה",
+                    "en": "Gen 6 · Bnei Brak stone"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "עלטערן פון ר' אברהם צבי און רבקה הי\"ד",
+                        "en": "Fathers of R' Avraham Tzvi & Rivkah הי\"ד"
+                    },
+                    "story": {
+                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה, און רבקה בת ר' זאב דוב.",
+                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe, and Rivkah bas R' Zev Dov."
+                    }
+                }
+            }
+        ]
+    }
+];
+  var CHAIN_EISDORFER = [
+    {
+        "node": {
+            "key": "e1",
+            "person": "moshe-dov-eisdorfer",
+            "name": {
+                "yi": "ר' משה דוב אייזדארפער",
+                "en": "R' Moshe Dov Eisdorfer"
+            },
+            "sibs": "eisdorfer",
+            "sibCount": 7
+        }
+    },
+    {
+        "node": {
+            "key": "e2",
+            "person": "avraham-yitzchak-eisdorfer",
+            "name": {
+                "yi": "ר' אברהם יצחק ז\"ל און יכט (וועבער)",
+                "en": "R' Avraham Yitzchak z\"l & Yachet (Weber)"
+            }
+        }
+    },
+    {
+        "tracks": [
+            [
+                {
+                    "pair": [
+                        {
+                            "key": "e3a",
+                            "person": "dov-eisdorfer",
+                            "name": {
+                                "yi": "ר' דוב הי\"ד",
+                                "en": "R' Dov הי\"ד"
+                            }
+                        },
+                        {
+                            "key": "e3b",
+                            "person": "rachel-eisdorfer",
+                            "name": {
+                                "yi": "רחל (לעבאוויטש)",
+                                "en": "Rachel (Lebovits)"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "pair": [
+                        {
+                            "key": "e_ap",
+                            "tzadik": true,
+                            "name": {
+                                "yi": "★ ר' אברהם פנחס אייזדארפער זצ\"ל",
+                                "en": "★ R' Avraham Pinchas Eisdorfer zt\"l"
+                            },
+                            "tag": {
+                                "yi": "אונגוואר / יענקאוויטץ",
+                                "en": "Ungvar / Yankowitz"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "טאטע פון ר' דוב אייזדארפער הי\"ד",
+                                    "en": "Father of R' Dov Eisdorfer הי\"ד"
+                                },
+                                "town": {
+                                    "yi": "אונגוואר און יענקאוויטץ",
+                                    "en": "Ungvar (Uzhhorod) & Yankowitz"
+                                },
+                                "story": {
+                                    "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער זצ\"ל, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ. ער איז געווען אן איידעם ביי ר' ישעיה מנחם ראזענבוים (איידעם פון ר' אברהם אליהו מיולניצא). זיין אייניקל ר' אברהם יצחק טראגט זיין נאמען.",
+                                    "en": "R' Avraham Pinchas Eisdorfer zt\"l, Marbitz Torah in Ungvar and earlier shochet in Yankowitz. He was son-in-law of R' Yeshaya Menachem Rosenbaum (son-in-law of R' Avraham Eliyahu of Yulnitza). His grandson R' Avraham Yitzchak was named after him."
+                                }
+                            }
+                        },
+                        {
+                            "key": "e4",
+                            "name": {
+                                "yi": "ר' יצחק הלוי לעבאוויטש און לאה (לאקס)",
+                                "en": "R' Yitzchak HaLevi Lebovits & Leah (Laks)"
+                            },
+                            "tag": {
+                                "yi": "חוסט",
+                                "en": "Chust"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "עלטערן פון באבע רחל אייזדארפער ע\"ה",
+                                    "en": "Parents of Bubby Rachel Eisdorfer a\"h"
+                                },
+                                "town": {
+                                    "yi": "חוסט, קארפאטן",
+                                    "en": "Chust (Khust), Carpathian Ruthenia"
+                                },
+                                "story": {
+                                    "yi": "ר' יצחק הלוי לעבאוויטש מחוסט (זון פון ר' יחיאל מיכל הלוי לעבאוויטש) און לאה געבוירן לאקס, די עלטערן פון באבע רחל. לאה איז געווען א טאכטער פון ר' משה לאקס, און אזוי קומט יודת'ס צד צו ר' ישראל דוב לאקס און צום בוטשאטשער רב.",
+                                    "en": "R' Yitzchak HaLevi Lebovits of Chust (son of R' Yechiel Michel HaLevi Lebovits) & Leah née Laks, parents of Bubby Rachel. Leah was a daughter of R' Moshe Laks, connecting Yides's side to R' Yisrael Dov Laks and the Buczacz Rav."
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "pair": [
+                        {
+                            "key": "e_km",
+                            "name": {
+                                "yi": "ר' קלונימוס מאיר ← ר' אליהו צבי ← ר' נתן אברהם אייזדארפער",
+                                "en": "R' Kalonymus Meir ← R' Eliyahu Tzvi ← R' Nosson Avraham Eisdorfer"
+                            },
+                            "tag": {
+                                "yi": "יולניצא · 3 דורות",
+                                "en": "Yulnitza · 3 gens"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "די עלטערע אייזדארפער דורות (עמוד 1 אין זכרון-בוך)",
+                                    "en": "Earlier Eisdorfer paternal generations (Memorial Book p. 1)"
+                                },
+                                "town": {
+                                    "yi": "יולניצא, קארפאטן",
+                                    "en": "Yulnitza, Carpathian Ruthenia"
+                                },
+                                "story": {
+                                    "yi": "דריי עלטערע דורות פון דער אייזדארפער משפחה אויף עמוד 1 פונעם זכרון-בוך: ר' אברהם פנחס בן הרה\"ח ר' קלונימוס מאיר ז\"ל מיולניצא, בן הרה\"ח ר' אליהו צבי ז\"ל, בן הרה\"ח ר' נתן אברהם ז\"ל.",
+                                    "en": "Three earlier Eisdorfer paternal generations recorded on page 1 of the memorial book: R' Avraham Pinchas, son of R' Kalonymus Meir of Yulnitza, son of R' Eliyahu Tzvi, son of R' Nosson Avraham Eisdorfer."
+                                }
+                            }
+                        },
+                        {
+                            "key": "e5",
+                            "name": {
+                                "yi": "ר' משה לאקס",
+                                "en": "R' Moshe Laks"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "טאטע פון לאה לעבאוויטש",
+                                    "en": "Father of Leah Lebovits"
+                                },
+                                "story": {
+                                    "yi": "ר' משה לאקס, זון פון ר' ישראל דוב לאקס און טאטע פון לאה (לעבאוויטש). דאס זכרון-בוך שרייבט אז ער איז געווען מגזע הגה\"ק בעל נודע ביהודה.",
+                                    "en": "R' Moshe Laks, son of R' Yisrael Dov Laks and father of Leah (Lebovits). The memorial book notes he descended from the Noda BiYehuda."
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "node": {
+                        "key": "e6",
+                        "person": "yisrael-dov-laks",
+                        "name": {
+                            "yi": "ר' ישראל דוב לאקס",
+                            "en": "R' Yisrael Dov Laks"
+                        },
+                        "tag": {
+                            "yi": "ביידע צדדים",
+                            "en": "Both sides"
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "e6b",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' אברהם דוד ← ★ ר' ישראל ליב וואהרמאן",
+                            "en": "★ R' Avraham David ← ★ R' Yisrael Leib Wahrmann"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "זון און אייניקל פונעם בוטשאטשער רב",
+                                "en": "Son & grandson of the Buczacz Rav"
+                            },
+                            "story": {
+                                "yi": "ר' ישראל דוב לאקס בן הרה\"צ ר' אברהם דוד זצ\"ל בן הגה\"צ ר' ישראל ליב זצ\"ל בן הגה\"ק רבי אברהם דוד מבוטשאטש זי\"ע.",
+                                "en": "R' Yisrael Dov Laks, son of R' Avraham David zt\"l, son of R' Yisrael Leib zt\"l, son of the Buczacz Rav zt\"l."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "e7",
+                        "person": "buczacz-rav",
+                        "name": {
+                            "yi": "★ הרה\"ק מבוטשאטש",
+                            "en": "★ The Buczacz Rav"
+                        },
+                        "tzadik": true,
+                        "gold": true
+                    },
+                    "bridge": true
+                },
+                {
+                    "node": {
+                        "key": "e7b",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' נתן נטע קרא מבוטשאטש (נטע שעשועים)",
+                            "en": "★ R' Nosson Nota Kara of Buczacz (Neta Sha'ashuim)"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "זיידע פונעם בוטשאטשער רב זי\"ע",
+                                "en": "Grandfather of the Buczacz Rav zt\"l"
+                            },
+                            "town": {
+                                "yi": "בוטשאטש",
+                                "en": "Buczacz"
+                            },
+                            "story": {
+                                "yi": "הגה\"ק ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים, זיידע פונעם בוטשאטשער רב זי\"ע (עמוד 2 אין זכרון-בוך).",
+                                "en": "R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim, grandfather of the Buczacz Rav zt\"l (Memorial Book p. 2)."
+                            }
+                        }
+                    }
+                }
+            ],
+            [
+                {
+                    "node": {
+                        "key": "w1",
+                        "person": "avraham-yitzchak-eisdorfer",
+                        "name": {
+                            "yi": "יכט (וועבער)",
+                            "en": "Yachet (Weber)"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "ווייב פון ר' אברהם יצחק אייזדארפער ז\"ל",
+                                "en": "Wife of R' Avraham Yitzchak Eisdorfer z\"l"
+                            },
+                            "story": {
+                                "yi": "באבע יכט געבוירן וועבער, טאכטער פון ר' אברהם יודא און רחל וועבער (פאפא גרינדער), מיט א רייכע יחוס-קייט ביזן רמ\"א, מהר\"ל, ש\"ך, סמיכת חכמים, רש\"י און דוד המלך.",
+                                "en": "Baba Yachet née Weber, daughter of R' Avraham Yuda & Ruchel Weber (Pupa founder), carrying a documented lineage to the Rema, Maharal, Shach, Semichas Chachamim, Rashi, and King David."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "w2",
+                        "person": "weber-yichus",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' אברהם יודא און רחל (טעללער) וועבער",
+                            "en": "★ R' Avraham Yuda & Ruchel (Teller) Weber"
+                        },
+                        "tag": {
+                            "yi": "פאפא גרינדער",
+                            "en": "Pupa founder"
+                        }
+                    }
+                },
+                {
+                    "pair": [
+                        {
+                            "key": "w_ys",
+                            "name": {
+                                "yi": "ר' ישראל וועבער (און מרת זאבעל)",
+                                "en": "R' Yisrael Weber (& Mrs. Zabel)"
+                            },
+                            "tag": {
+                                "yi": "בעקעס-טשאבע",
+                                "en": "Bekescsaba"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "טאטע פון ר' אברהם יודא וועבער",
+                                    "en": "Father of R' Avraham Yuda Weber"
+                                },
+                                "town": {
+                                    "yi": "בעקעס-טשאבע, אונגארן",
+                                    "en": "Bekescsaba, Hungary"
+                                },
+                                "story": {
+                                    "yi": "ר' ישראל וועבער, מראשי הקהילה אין בעקעס-טשאבע, איידעם ביי ר' אשר זאבעל (איידעם ביי ר' מרדכי אהרן מענצער, זון פון ר' ישכר דוב מענצער אב\"ד יאקא, זון פונעם מקובל ר' יצחק באנהארד מחבר פון 33 ספרים). ר' אשר זאבעל'ס טאטע ר' ישעיה יחיאל זאבעל איז געווען אן איידעם ביי ר' שמואל צילץ (אב\"ד יאקא און ראב\"ד ניקלסבורג), זון פון ר' משה ליב צילץ (ראב\"ד ניקלסבורג), איידעם פון ר' אברהם אבעלעס מסערדאהעלי ← ר' אלכסנדר מייזליש ← ר' רפאל בעל תוספת שבת ← הב\"ח, הרמ\"א, המשאת בנימין והחלקת מחוקק.",
+                                    "en": "R' Yisrael Weber, communal leader of Bekescsaba, son-in-law of R' Asher Zabel. Through the Zabel marriage this line connects to R' Yissachar Dov Mentzer (ABD Jelka) and Kabbalist R' Yitzchak Banhard (33 seforim), and through R' Yeshaya Yechiel Zabel to R' Shmuel & R' Moshe Leib Tziltz (Ra'avad of Nikolsburg), R' Avraham Abeles of Szerdahely, R' Alexander Meisels, and R' Refael Baal Tosafos Shabbos (descendant of the Bach, Rema, Mas'as Binyamin & Chelkas Mechokek)."
+                                }
+                            }
+                        },
+                        {
+                            "key": "w_ymt",
+                            "name": {
+                                "yi": "ר' יחזקאל משולם טעללער (און מרת מאנן)",
+                                "en": "R' Yechezkel Meshulam Teller (& Mrs. Mann)"
+                            },
+                            "tag": {
+                                "yi": "נירעדהאזע",
+                                "en": "Nyiregyhaza"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "טאטע פון רחל וועבער (געב' טעללער)",
+                                    "en": "Father of Ruchel Weber (née Teller)"
+                                },
+                                "town": {
+                                    "yi": "נירעדהאזע און ראצפערט, אונגארן",
+                                    "en": "Nyiregyhaza & Ujfeherto, Hungary"
+                                },
+                                "story": {
+                                    "yi": "ר' יחזקאל משולם טעללער מנירעדהאזע, שווער פון ר' אברהם יודא וועבער. ער איז געווען אן איידעם ביי ר' מנחם צבי הלוי מאנן (שוחט אין ראצפערט, בן ר' אברהם הלוי בן ר' יעקב דוב בן ר' עקיבא סג\"ל), איידעם ביי ר' משה דוד גוטמאן (בן ר' יושע, איידעם ביי ר' יצחק אייזיק האלפערט).",
+                                    "en": "R' Yechezkel Meshulam Teller of Nyiregyhaza, father-in-law of R' Avraham Yuda Weber. He was son-in-law of R' Menachem Tzvi HaLevi Mann (shochet of Ujfeherto, son of R' Avraham -> R' Yaakov Dov -> R' Akiva Segal, and son-in-law of R' Moshe David Gutman -> R' Yitzchak Isaac Halpert)."
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "pair": [
+                        {
+                            "key": "w_yos",
+                            "name": {
+                                "yi": "ר' יוסף ← ר' שמואל ← ר' אפרים וועבער",
+                                "en": "R' Yosef ← R' Shmuel ← R' Ephraim Weber"
+                            },
+                            "tag": {
+                                "yi": "מאקעווע · גזע הרמ\"א",
+                                "en": "Mako · Rema line"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "3 עלטערע וועבער דורות (עמוד 1-2 אין זכרון-בוך)",
+                                    "en": "3 earlier Weber generations (Memorial Book pp. 1-2)"
+                                },
+                                "town": {
+                                    "yi": "מאקעווע, אונגארן",
+                                    "en": "Mako, Hungary"
+                                },
+                                "story": {
+                                    "yi": "ר' יוסף וועבער ממאקעווע (איידעם ביי ר' מרדכי קליין, נכד הרמ\"א), זון פון ר' שמואל, זון פון ר' אפרים וועבער מגזע רבינו הרמ\"א. דער בעלזער רב (מהר\"א זי\"ע) האט בפירוש עדות געזאגט אז משפחת וועבער איז א מיוחסת'ע משפחה מצאצאי הרמ\"א.",
+                                    "en": "R' Yosef Weber of Mako (son-in-law of R' Mordechai Klein, descendant of the Rema), son of R' Shmuel, son of R' Ephraim Weber of the lineage of the Rema. The Belzer Rebbe (Mahara zt\"l) attested that the Weber family descends directly from the Rema."
+                                }
+                            }
+                        },
+                        {
+                            "key": "w_tel2",
+                            "tzadik": true,
+                            "name": {
+                                "yi": "ר' יודא דוב ← ר' יצחק אהרן ← ★ ר' יחזקאל משולם אב\"ד נירמאדע",
+                                "en": "R' Yuda Dov ← R' Yitzchak Aharon ← ★ R' Yechezkel Meshulam (ABD Nyirmada)"
+                            },
+                            "tag": {
+                                "yi": "נירמאדע / קאמרן",
+                                "en": "Nyirmada / Komarom"
+                            },
+                            "detail": {
+                                "role": {
+                                    "yi": "טעללער רבנים קייט",
+                                    "en": "Teller rabbinic chain"
+                                },
+                                "town": {
+                                    "yi": "נירמאדע און קאמרן",
+                                    "en": "Nyirmada & Komarom"
+                                },
+                                "story": {
+                                    "yi": "ר' יחזקאל משולם טעללער בן ר' יודא דוב בן ר' יצחק אהרן בן הגה\"צ ר' יחזקאל משולם אבדק\"ק נירמאדע (בן הגביר הצדיק ר' אליהו מקאמרן בן הצדיק ר' דוד). דער נירמאדער רב איז געווען אן איידעם ביי ר' פנחס סאמאטארער.",
+                                    "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom -> R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer."
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "node": {
+                        "key": "w_rap",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' פנחס אריה הכהן ראפופרט (ר' פנחס סאמאטארער)",
+                            "en": "★ R' Pinchas Aryeh Rapoport (R' Pinchas Samatarer)"
+                        },
+                        "tag": {
+                            "yi": "איהעל · בעל תוקע פון ישמח משה",
+                            "en": "Ujhely · Baal Tokea of Yismach Moshe"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "שווער פונעם נירמאדער רב · אייניקל פונעם מגן אברהם",
+                                "en": "Father-in-law of Nyirmada Rav · Magen Avraham line"
+                            },
+                            "town": {
+                                "yi": "סאמאטאר און איהעל (Satoraljaujhely)",
+                                "en": "Somotor & Satoraljaujhely (Ujhely)"
+                            },
+                            "story": {
+                                "yi": "הגה\"צ ר' פנחס אריה הכהן ראפופרט (באקאנט אלס ר' פנחס סאמאטארער), פון די נאנטע תלמידים און דער בעל תוקע ביים ישמח משה זי\"ע, באגראבן אין איהעל לעבן אוהל פונעם ישמח משה. ער איז אויך געווען אן איידעם ביי ר' יחיאל מיכל, אייניקל פונעם מגן אברהם און ר' יחיאל מיכל מנעמרוב.",
+                                "en": "R' Pinchas Aryeh HaKohen Rapoport ('R' Pinchas Samatarer'), close disciple and Baal Tokea of the Yismach Moshe zt\"l, buried in Ujhely right beside the Yismach Moshe's Ohel. He was also son-in-law of R' Yechiel Michel, grandson of the Magen Avraham and R' Yechiel Michel of Nemirov."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "w_yk",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' יעקב הכהן כ\"ץ ראפופרט זצ\"ל",
+                            "en": "★ R' Yaakov HaKohen Katz Rapoport zt\"l"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "טאטע פון ר' פנחס סאמאטארער · נכד בעל סמיכת חכמים",
+                                "en": "Father of R' Pinchas Samatarer · Semichas Chachamim line"
+                            },
+                            "story": {
+                                "yi": "הגה\"צ ר' יעקב הכהן כ\"ץ ראפופרט זצ\"ל, טאטע פון ר' פנחס סאמאטארער און אייניקל פונעם הייליגן בעל סמיכת חכמים (ר' נפתלי כ\"ץ), וועמענס מצבה פירט דעם כ\"ץ יחוס ביז אהרן הכהן.",
+                                "en": "R' Yaakov HaKohen Katz Rapoport zt\"l, father of R' Pinchas Samatarer and descendant of R' Naftali HaKohen Katz (Baal Semichas Chachamim), whose tombstone traces the Kohanic line to Aharon HaKohen."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "w_sc",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' נפתלי הכהן כ\"ץ (בעל סמיכת חכמים)",
+                            "en": "★ R' Naftali HaKohen Katz (Baal Semichas Chachamim)"
+                        },
+                        "tag": {
+                            "yi": "1649-1719 · רא\"ש ← ראב\"ן",
+                            "en": "1649-1719 · Rosh ← Ra'avan"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "אב\"ד פוזנא און פראנקפורט · בעל סמיכת חכמים",
+                                "en": "Chief Rabbi of Poznan & Frankfurt · Semichas Chachamim"
+                            },
+                            "dates": {
+                                "yi": "ת\"ט-תע\"ט (1649-1719)",
+                                "en": "1649-1719"
+                            },
+                            "town": {
+                                "yi": "פוזנא, פראנקפורט און קושטא",
+                                "en": "Poznan, Frankfurt & Constantinople"
+                            },
+                            "story": {
+                                "yi": "הגה\"ק רבי נפתלי הכהן כ\"ץ זי\"ע, מחבר פון סמיכת חכמים, מגדולי הגאונים והמקובלים. ער איז געווען אן איידעם ביי ר' שמואל שמעלקא ז\"ק מאוסטרהא, מגזע רבינו אשר (הרא\"ש) ביזן ראב\"ן (רבינו אליעזר ב\"ר נתן).",
+                                "en": "R' Naftali HaKohen Katz zt\"l (1649-1719), author of Semichas Chachamim and Chief Rabbi of Poznan and Frankfurt. He was son-in-law of R' Shmuel Shmelka Zak of Ostroh, descending from the Rosh (Rabbeinu Asher) back to the Ra'avan."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "w_ys2",
+                        "tzadik": true,
+                        "name": {
+                            "yi": "★ ר' יצחק כ\"ץ מסטעפאן ← ★ ר' נפתלי כ\"ץ מלובלין ← ר' יצחק מפראג",
+                            "en": "★ R' Yitzchak Katz of Stepan ← ★ R' Naftali Katz of Lublin ← R' Yitzchak of Prague"
+                        },
+                        "tag": {
+                            "yi": "שאול וואהל · מהר\"ם פדובה · מהרש\"ל",
+                            "en": "Shaul Wahl · Maharam Padua · Maharshal"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "עלטערן פונעם בעל סמיכת חכמים (עמוד 4-6)",
+                                "en": "Ancestors of the Semichas Chachamim (Memorial Book pp. 4-6)"
+                            },
+                            "story": {
+                                "yi": "ר' יצחק כ\"ץ מסטעפאן (איידעם ביי ר' יהודה וואהל קצנלבויגן בן ר' שאול וואהל מבריסק ← ר' שמואל יהודה ← המהר\"ם מפדובה ← מהר\"י מינץ ← ראבי\"ה; און אויך ביי ר' מנחם מענדל מרגליות ← ר' משה חריף מלבוב ← ר' שלום שכנא מלובלין ← מהרש\"ל השני), זון פון ר' נפתלי כ\"ץ מלובלין, זון פון ר' יצחק מפראג (איידעם פונעם מהר\"ל מפראג).",
+                                "en": "R' Yitzchak Katz of Stepan (married into the lines of R' Shaul Wahl of Brisk -> Maharam Padua -> Mahari Mintz -> Ra'avyah, and R' Moshe Charif of Lviv -> R' Shalom Shachna of Lublin -> Maharshal II), son of R' Naftali Katz of Lublin, son of R' Yitzchak Katz of Prague (son-in-law of the Maharal of Prague)."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "w_mah",
+                        "tzadik": true,
+                        "gold": true,
+                        "name": {
+                            "yi": "★ המהר\"ל מפראג (ר' יהודה ליוואי זי\"ע)",
+                            "en": "★ The Maharal of Prague (R' Yehuda Loew zt\"l)"
+                        },
+                        "tag": {
+                            "yi": "פראג · 1520-1609",
+                            "en": "Prague · 1520-1609"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "אב\"ד פראג · שווער פון ר' יצחק כ\"ץ מפראג",
+                                "en": "Chief Rabbi of Prague · Father-in-law of R' Yitzchak Katz"
+                            },
+                            "dates": {
+                                "yi": "בערך 1520-1609",
+                                "en": "c. 1520-1609"
+                            },
+                            "town": {
+                                "yi": "פראג, טשעכיע",
+                                "en": "Prague, Bohemia"
+                            },
+                            "story": {
+                                "yi": "רבינו יהודה ליוואי בן בצלאל, המהר\"ל מפראג זי\"ע, מחבר פון גור אריה, נצח ישראל און תפארת ישראל, וואס האט געדינט אין דער אלטניישול אין פראג. זיין טאכטער פאגעל איז געווען די ווייב פון ר' יצחק כ\"ץ מפראג, און זיין יחוס גייט צוריק ביז רב האי גאון און דוד המלך.",
+                                "en": "R' Yehuda Loew ben Bezalel, the Maharal of Prague zt\"l (c. 1520-1609), author of Gur Aryeh, Netzach Yisrael, and Tiferes Yisrael, who served at Prague's Altneuschul. His daughter married R' Yitzchak Katz of Prague, carrying the lineage back to Rav Hai Gaon and King David."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "w_rema",
+                        "tzadik": true,
+                        "gold": true,
+                        "name": {
+                            "yi": "★ רבינו הרמ\"א און ★ הש\"ך זצ\"ל",
+                            "en": "★ The Rema & ★ The Shach zt\"l"
+                        },
+                        "tag": {
+                            "yi": "קראקא · 1530-1662",
+                            "en": "Krakow · 1530-1662"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "עמודי ההלכה באשכנז",
+                                "en": "Pillars of Ashkenazi Halacha"
+                            },
+                            "dates": {
+                                "yi": "1530-1572 (רמ\"א) · 1621-1662 (ש\"ך)",
+                                "en": "1530-1572 (Rema) · 1621-1662 (Shach)"
+                            },
+                            "town": {
+                                "yi": "קראקא, פוילן און האלעשוי",
+                                "en": "Krakow, Poland & Holesov"
+                            },
+                            "story": {
+                                "yi": "רבינו משה איסרליס (הרמ\"א זצ\"ל), פוסק פון גאנץ אשכנז אין קראקא (דא געזען די רמ\"א שול געבויט אין 1553), און דער הייליגער ש\"ך (ר' שבתי הכהן). די וועבער משפחה פארבינדט זיך צום רמ\"א דורך עטלעכע צווייגן: ר' אפרים וועבער, ר' מרדכי קליין, ר' שמחה בונם מייזליס, און דורך דער ראפופרט קייט.",
+                                "en": "R' Moshe Isserles (the Rema zt\"l, 1530-1572), Halachic authority of Ashkenaz in Krakow (Rema Synagogue built 1553 pictured), and the Shach (R' Shabsai HaKohen, 1621-1662). The Weber line connects to the Rema through multiple branches: R' Ephraim Weber, R' Mordechai Klein, R' Simcha Bunem Meisels, and the Rapoport chain."
+                            }
+                        }
+                    }
+                },
+                {
+                    "node": {
+                        "key": "w_rashi",
+                        "tzadik": true,
+                        "gold": true,
+                        "name": {
+                            "yi": "★ רש\"י ← ★ רב האי גאון ← ★ הלל הזקן ← ★ דוד המלך",
+                            "en": "★ Rashi ← ★ Rav Hai Gaon ← ★ Hillel HaZaken ← ★ King David"
+                        },
+                        "tag": {
+                            "yi": "שלשלת הדורות",
+                            "en": "Golden Chain"
+                        },
+                        "detail": {
+                            "role": {
+                                "yi": "שורש היחוס (עמודים 3-8 אין זכרון-בוך)",
+                                "en": "Root of the Golden Chain (Memorial Book pp. 3-8)"
+                            },
+                            "town": {
+                                "yi": "טרואה (פראנקרייך), בבל און ירושלים",
+                                "en": "Troyes (France), Babylonia & Jerusalem"
+                            },
+                            "story": {
+                                "yi": "די גאלדענע קייט אין זכרון-בוך פירט דורך רש\"י הקדוש (ר' שלמה יצחקי, 1040-1105, טרואה) צו ר' יוחנן הסנדלר, רבן גמליאל הזקן און הלל הזקן, און דורך דעם מהר\"ל צו רב האי גאון, רב שרירא גאון, זרובבל פחת יהודה, ביז דוד מלך ישראל.",
+                                "en": "The Golden Chain in the memorial book traces through Rashi (R' Shlomo Yitzchaki, 1040-1105, Troyes) to R' Yochanan HaSandlar, Rabban Gamliel, and Hillel HaZaken, and through the Maharal to Rav Hai Gaon, Rav Sherira Gaon, and Zerubavel back to King David."
+                            }
+                        }
+                    }
+                }
+            ]
+        ]
+    }
+];
   var CHAIN_BREUER = [
-    { node: { key: "b1", person: "esther-perl-eisdorfer", name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05E4\u05E2\u05E8\u05DC (\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8)", en: "Esther Perl (Breuer)" } } },
-    { node: { key: "b2", person: "shlomo-zev-breuer", name: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D4 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 (\u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF)`, en: 'Reb Shlomo Zev z"l & Chasya Freida Tirtza (Waldman)' } } },
-    { node: { key: "b3", person: "moshe-bracha-breuer", name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel Breuer" } } }
-  ];
+    {
+        "node": {
+            "key": "b1",
+            "person": "esther-perl-eisdorfer",
+            "name": {
+                "yi": "אסתר פערל (ברייער)",
+                "en": "Esther Perl (Breuer)"
+            }
+        }
+    },
+    {
+        "node": {
+            "key": "b2",
+            "person": "shlomo-zev-breuer",
+            "name": {
+                "yi": "ר' שלמה זאב ז\"ל און חסיה פריידא תרצה (וואלדמאן)",
+                "en": "Reb Shlomo Zev z\"l & Chasya Freida Tirtza (Waldman)"
+            }
+        }
+    },
+    {
+        "node": {
+            "key": "b3",
+            "person": "moshe-bracha-breuer",
+            "name": {
+                "yi": "ר' משה און ברכה איידל ברייער",
+                "en": "R' Moshe & Bracha Eidel Breuer"
+            }
+        }
+    },
+    {
+        "pair": [
+            {
+                "key": "b4a",
+                "name": {
+                    "yi": "ר' חיים אריה ברייער",
+                    "en": "R' Chaim Aryeh Breuer"
+                },
+                "tag": {
+                    "yi": "דור 5 · מצבה #10099",
+                    "en": "Gen 5 · Stone #10099"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "טאטע פון ר' משה ברייער",
+                        "en": "Father of R' Moshe Breuer"
+                    },
+                    "story": {
+                        "yi": "פארשריבן אויף ר' משה ברייער'ס מצבה אין קרית יואל (#10099): ר' משה בן ר' חיים אריה ברייער (נפטר כ' אב תשל\"ג).",
+                        "en": "Recorded on R' Moshe Breuer's Kiryas Yoel matzeiva (#10099): R' Moshe ben R' Chaim Aryeh Breuer (d. 20 Av 5733 / 1973)."
+                    }
+                }
+            },
+            {
+                "key": "b4b",
+                "name": {
+                    "yi": "ר' ראובן אליעזר ליפמאן הלוי",
+                    "en": "R' Reuven Eliezer Lipman HaLevi"
+                },
+                "tag": {
+                    "yi": "דור 5 · מצבה #10464",
+                    "en": "Gen 5 · Stone #10464"
+                },
+                "detail": {
+                    "role": {
+                        "yi": "טאטע פון ברכה איידל ברייער",
+                        "en": "Father of Bracha Eidel Breuer"
+                    },
+                    "story": {
+                        "yi": "פארשריבן אויף ברכה איידל ברייער'ס מצבה אין קרית יואל (#10464): מרת ברכה איידל בת ר' ראובן אליעזר ליפמאן הלוי (נפטרה ט' ניסן תשמ\"ט), אשת ר' משה ברייער.",
+                        "en": "Recorded on Bracha Eidel Breuer's Kiryas Yoel matzeiva (#10464): Bracha Eidel bas R' Reuven Eliezer Lipman HaLevi (d. 9 Nissan 5749 / 1989), wife of R' Moshe Breuer."
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "node": {
+            "key": "b5",
+            "tzadik": true,
+            "gold": true,
+            "name": {
+                "yi": "★ יחוס צום ישמח משה און ★ בני יששכר",
+                "en": "★ Yismach Moshe & ★ Bnei Yissaschar Lineage"
+            },
+            "tag": {
+                "yi": "פארשריבן אויף ברכה איידל'ס מצבה",
+                "en": "On Bracha Eidel's matzeiva"
+            },
+            "detail": {
+                "role": {
+                    "yi": "יחוס אבות אויף ברכה איידל ברייער'ס מצבה",
+                    "en": "Tzadikim lineage on Bracha Eidel Breuer's matzeiva"
+                },
+                "town": {
+                    "yi": "איהעל (אונגארן) און דינאוו (גאליציע)",
+                    "en": "Ujhely (Hungary) & Dinov (Galicia)"
+                },
+                "story": {
+                    "yi": "אויף ברכה איידל ברייער'ס מצבה אין קרית יואל (#10464) ווערט אנגעצייכנט איר יחוס צום הייליגן ישמח משה (ר' משה טייטלבוים מאיהעל, 1759-1841) און צום הייליגן בני יששכר (ר' צבי אלימלך מדינאוו, 1783-1841).",
+                    "en": "Bracha Eidel Breuer's Kiryas Yoel matzeiva (#10464) records her lineage back to the Yismach Moshe (R' Moshe Teitelbaum of Ujhely, 1759-1841) and the Bnei Yissaschar (R' Tzvi Elimelech of Dinov, 1783-1841)."
+                }
+            }
+        }
+    }
+];
   var COLUMNS = [
     { key: "hollender", title: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" }, side: { yi: "\u05E6\u05D3 \u05D4\u05D0\u05D1, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E6\u05D3", en: "Father's side, Shia" }, chain: CHAIN_HOLLENDER },
     { key: "zafir", title: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" }, side: { yi: "\u05E6\u05D3 \u05D4\u05D0\u05D1, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E6\u05D3", en: "Father's side, Shia" }, chain: CHAIN_ZAFIR },
