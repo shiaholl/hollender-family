@@ -1196,6 +1196,6 @@
     if (!lb.hidden && e.key === "ArrowLeft") stepLb(-1);
     if (!lb.hidden && e.key === "ArrowRight") stepLb(1);
   });
-  window.addEventListener("beforeprint", function () { if (mapObj) mapObj.invalidateSize(); });
+  window.addEventListener("beforeprint", function () { if (mapObj) mapObj.invalidateSize(); if (state.view === "fan") { state.fanZoom = 1; state.fanX = 0; state.fanY = 0; updateFanTransform(); } });
   renderAll();
 })();

@@ -1900,10 +1900,10 @@
     }
 ];
   var COLUMNS = [
-    { key: "hollender", title: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" }, side: { yi: "\u05E6\u05D3 \u05D4\u05D0\u05D1, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E6\u05D3", en: "Father's side, Shia" }, chain: CHAIN_HOLLENDER },
-    { key: "zafir", title: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" }, side: { yi: "\u05E6\u05D3 \u05D4\u05D0\u05D1, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E6\u05D3", en: "Father's side, Shia" }, chain: CHAIN_ZAFIR },
-    { key: "eisdorfer", title: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" }, side: { yi: "\u05E6\u05D3 \u05D4\u05D0\u05DD, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05E6\u05D3", en: "Mother's side, Yides" }, chain: CHAIN_EISDORFER },
-    { key: "breuer", title: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breuer" }, side: { yi: "\u05E6\u05D3 \u05D4\u05D0\u05DD, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05E6\u05D3", en: "Mother's side, Yides" }, chain: CHAIN_BREUER }
+    { key: "hollender", title: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" }, side: { yi: "יושע'ס זייט", en: "Shia's Side" }, chain: CHAIN_HOLLENDER },
+    { key: "zafir", title: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" }, side: { yi: "יושע'ס זייט", en: "Shia's Side" }, chain: CHAIN_ZAFIR },
+    { key: "eisdorfer", title: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" }, side: { yi: "יודת'ס זייט", en: "Yides's Side" }, chain: CHAIN_EISDORFER },
+    { key: "breuer", title: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breuer" }, side: { yi: "יודת'ס זייט", en: "Yides's Side" }, chain: CHAIN_BREUER }
   ];
   var COL_COLORS = {
     hollender: "#8B3A3A",
