@@ -27,7 +27,6 @@
     { id: "x10", kind: "documents", src: "./photos/paroches-1-crown.jpg", title: { yi: "פרוכת לע\"נ ר' דוב אייזדארפער הי\"ד", en: "Sefer Torah mantle l'ilui nishmas R' Dov Eisdorfer הי\"ד" }, caption: { yi: "געשטיקט, קרוין און טייטלביימער", en: "Embroidered, crown & palms" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x11", kind: "documents", src: "./photos/paroches-2-pillars.jpg", title: { yi: "פרוכת לע\"נ ר' דוב אייזדארפער הי\"ד", en: "Sefer Torah mantle l'ilui nishmas R' Dov Eisdorfer הי\"ד" }, caption: { yi: "געשטיקט, זיילן", en: "Embroidered, pillars" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x12", kind: "documents", src: "./photos/aron-kodesh-1.jpg", title: { yi: "ארון קודש מיטן פרוכת לע\"נ ר' דוב הי\"ד", en: "Aron Kodesh with the memorial paroches" }, caption: { yi: "קרוין און טייטלביימער", en: "Crown & palms" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
-    { id: "x13", kind: "documents", src: "./photos/aron-kodesh-2.jpg", title: { yi: "ארון קודש מיטן פרוכת לע\"נ ר' דוב הי\"ד", en: "Aron Kodesh with the memorial paroches" }, caption: { yi: "זיילן", en: "Pillars" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x14", kind: "matzeivos", src: "./photos/avraham-yitzchak-eisdorfer-matzeiva.jpg", title: { yi: "מצבה: ר' אברהם יצחק אייזדארפער ז\"ל", en: "Matzeiva: R' Avraham Yitzchak Eisdorfer z\"l" }, caption: { yi: "כ\"ב אדר א' תשע\"א", en: "22 Adar I 5771" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x15", kind: "matzeivos", src: "./photos/matzeiva-chaya-sarah-zafir-784.jpg", title: { yi: "מצבה: באבא חיה שרה זאפיר ע\"ה", en: "Matzeiva: Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "קרית יואל (#784), כ\"ח כסלו תשס\"ב", en: "Kiryas Yoel (#784), 28 Kislev 5762" }, branch: { yi: "זאפיר", en: "Zafir" } },
     { id: "x16", kind: "matzeivos", src: "./photos/matzeiva-1893.jpg", title: { yi: "מצבה: ר' חיים יוסף ברייער (מאנטרעאל)", en: "Matzeiva: R' Chaim Yosef Breuer (Montreal)" }, caption: { yi: "קרית יואל (#1893), כ\"ח אב תשנ\"ח", en: "Kiryas Yoel (#1893), 28 Av 5758" }, branch: { yi: "ברייער", en: "Breuer" } },
@@ -38,7 +37,8 @@
     { id: "x24", kind: "documents", src: "./photos/crop_phoenix-jewish-news_1962-11-09_p1_jta.jpg", ratio: "878/1346", title: { yi: "צייטונג 1962, JTA באריכט (Phoenix Jewish News)", en: "1962 newspaper, JTA follow-up (Phoenix Jewish News)" }, caption: { yi: "פעניקס דזשואיש ניוס, 9 נאוועמבער 1962, זייט 1, בארויבט פון $2,000 ישיבה-נדבות פאר שמחת תורה", en: "Phoenix Jewish News, Nov 9, 1962, p. 1, robbed of $2,000 in yeshiva donations for Simchas Torah" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" }, people: ["dov-eisdorfer"], url: "https://www.loc.gov/resource/sn78001213/1962-11-09/ed-1/?sp=1" },
     { id: "x19", kind: "portraits", src: "./photos/hollender-vintage-wedding.jpg", ratio: "900/1122", title: { yi: "חתונה בילד, ר' יעקב זלמן און פרומעט האללענדער", en: "Wedding photo, R' Yaakov Zalman & Frimet Hollender" }, caption: { yi: "ר' יעקב זלמן און פרומעט (ווייס) האללענדער", en: "R' Yaakov Zalman & Frimet (Weiss) Hollender" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x20", kind: "portraits", src: "./photos/hollender-vintage-family.jpg", ratio: "880/1444", title: { yi: "אלטע משפחה בילד, ר' יעקב זלמן און פרומעט האללענדער מיט קינדער", en: "Vintage family photo, R' Yaakov Zalman & Frimet Hollender with children" }, caption: { yi: "ר' יעקב זלמן און פרומעט מיט זייערע קינדער", en: "R' Yaakov Zalman & Frimet with their children" }, branch: { yi: "האללענדער", en: "Hollender" } },
-    { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breuer ben R' Chaim Aryeh" }, caption: { yi: "(#10099), כ' אב תשל\"ג", en: "(#10099), 20 Av 5733" }, branch: { yi: "ברייער", en: "Breuer" } }
+    { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breuer ben R' Chaim Aryeh" }, caption: { yi: "(#10099), כ' אב תשל\"ג", en: "(#10099), 20 Av 5733" }, branch: { yi: "ברייער", en: "Breuer" } },
+    { id: "x25", kind: "matzeivos", src: "./photos/matzeiva-getzil-hollender.jpg", ratio: "1206/2580", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, caption: { yi: 'קרית יואל (#1732), כ"א כסלו תשנ"ז', en: "Kiryas Yoel (#1732), 21 Kislev 5757" }, branch: { yi: "האללענדער", en: "Hollender" } }
   ];
   // Gallery (בילדער) is strictly historical photos, archival documents and matzeivos.
   var MODERN_GALLERY = ["avrum-yitzchok.jpg", "yisroel-yosef-hollender.jpg", "mordechai-hollender.jpg", "esther-yenta-hollender.jpg", "shmuel-yoel-eisdorfer.jpg", "shimon-eisdorfer.jpg", "yaakov-yosef-eisdorfer.jpg", "chaim-zanvil-hollender.jpg", "moshe-hollender.jpg", "elyakim-tzvi-hollender.jpg", "hershy-henny-yitty.jpg", "moshe-avrum-chaim-group.jpg", "eisdorfer-brothers-group.jpg"];
@@ -73,6 +73,7 @@
     "sib-sarah": pic("sarah-hollender.jpg", "שרה האללענדער", "Suri Hollender"),
     "sib-shmuel-yoel": pic("shmuel-yoel-eisdorfer.jpg", "שמואל יואל אייזדארפער", "Yoely Eisdorfer"),
     "sib-bracha-eidel": pic("bracha-eidel-eisdorfer.jpg", "ברכה איידל אייזדארפער", "Idy Eisdorfer"),
+    "sib-chanani": pic("chanani-lipa-eisdorfer.jpg", "חנני יום טוב ליפא אייזדארפער", "Lippy Eisdorfer"),
     "sib-yaakov-yosef": pic("yaakov-yosef-eisdorfer.jpg", "יעקב יוסף אייזדארפער", "Yanky Eisdorfer"),
     "sib-shimon": pic("av-shimon-eisdorfer.jpg", "שמעון אייזדארפער", "Shimmy Eisdorfer"),
     "moshe-dov-eisdorfer": pic("moshe-dov-eisdorfer.jpg", "ר' משה דוב אייזדארפער", "R' Moshe Dov Eisdorfer"),
@@ -94,7 +95,7 @@
   function avCap(a, fallback) { var k = a && AVATAR_OWNER[a.src]; var en = k ? enName(k) : null; if (en && k === 'gp-h-4') en = 'Matis Hollender'; if (en && k === 'gp-z-3') en = 'Chani Hollender'; return en || fallback; }
   var MODERN_SRC = ["shia-hollender.jpg", "yides-hollender.jpg", "dovid-dov-zafir.jpg", "rivkah-zafir.jpg", "matisyahu-dov-hollender.jpg", "chana-faiga-hollender.jpg", "shloma-zev-hollender.jpg", "shlomo-zev-breuer.jpg", "fraida-breuer.jpg", "av-avraham-yitzchak-eisdorfer.jpg", "yachet-eisdorfer.jpg"].map(function (f) { return "./photos/" + f; });
   // Modern portrait headshots that are also shown (cropped) in the detail pop-up.
-  var MODERN_PORTRAIT = ["sib-shia", "sib-yides", "sib-elyakim", "sib-mordechai", "sib-yisrael-yosef", "sib-esther-yenta", "sib-chaim-zanvil", "sib-moshe", "sib-sarah", "sib-shmuel-yoel", "sib-yaakov-yosef", "sib-shimon", "sib-bracha-eidel", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "shlomo-zev-breuer", "avrum-yitzchok", "zev", "matisyahu-hollender", "chana-faiga-hollender", "gp-h-4", "gp-z-3"];
+  var MODERN_PORTRAIT = ["sib-shia", "sib-yides", "sib-elyakim", "sib-mordechai", "sib-yisrael-yosef", "sib-esther-yenta", "sib-chaim-zanvil", "sib-moshe", "sib-sarah", "sib-shmuel-yoel", "sib-yaakov-yosef", "sib-chanani", "sib-shimon", "sib-bracha-eidel", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "shlomo-zev-breuer", "avrum-yitzchok", "zev", "matisyahu-hollender", "chana-faiga-hollender", "gp-h-4", "gp-z-3"];
   function isMatzeiva(img) { return !!(img && /matzeiva/i.test(img.src)); }
   function imageFor(id) {
     var p = person(id); if (p && p.image) return p.image;
@@ -155,7 +156,7 @@
 
   // ---------- header ----------
   var TABS = [
-    { key: "tree", yi: "שטאמבוים", en: "Family Tree" },
+    { key: "tree", yi: "יוחס", en: "Family Tree" },
     { key: "map", yi: "מאפע", en: "Roots Map" },
     { key: "stories", yi: "מעשיות", en: "Stories" },
     { key: "photos", yi: "בילדער", en: "Photos" }
@@ -234,7 +235,7 @@
     h += '<div class="treebody" id="treebody"><div class="col" style="--b:' + COLORS.shared + '">';
     h += '<div class="children">' + ["avrum-yitzchok", "zev"].map(function (cid) {
       var tag = D.TAGS[cid];
-      return '<button class="child" data-open="' + cid + '" data-pid="' + cid + '"><div class="row" style="gap:8px">' + avatar(cid, "av-lg ring") + '<div class="nm">' + (yi() ? (cid === "zev" ? "שלמה זאב" : "אברהם יצחק") : (cid === "zev" ? "Shloma Zev" : "Avrum Yitzchok")) + "</div></div>" + (tag ? '<div class="tag">' + esc(t(tag)) + "</div>" : "") + "</button>";
+      return '<button class="child" data-open="' + cid + '" data-pid="' + cid + '"><div class="row" style="gap:8px">' + avatar(cid, "av-lg ring") + '<div class="nm">' + (yi() ? (cid === "zev" ? "שלמה זאב" : "אברהם יצחק") : (cid === "zev" ? "Shloma Zev" : "Avrum Yitzchok")) + "</div></div>" + "</button>";
     }).join("") + "</div>";
     h += arrow(30);
     h += '<div class="parents">' + parentCol("shia", yi() ? "יושע" : "Shia", yi() ? "(האללענדער)" : "(Hollender)") +
@@ -303,8 +304,8 @@
     var yides = yi() ? ["יודת", "אייזדארפער", "באבע רחל (לעבאוויטש)", "לאה (לאקס)", "ר' משה לאקס", "ר' ישראל דוב לאקס"] : ["Yides", "Eisdorfer", "Bubby Rachel (Lebovits)", "Leah (Laks)", "R' Moshe Laks", "R' Yisrael Dov Laks"];
     function steps(a) { return a.map(function (s, i) { return "<div>" + personLinks(s) + "</div>" + (i < a.length - 1 ? '<div style="color:var(--muted)">↓</div>' : ""); }).join(""); }
     h += '<section class="nsec"><h2>' + (yi() ? "וואו ביידע זייטן טרעפן זיך" : "Where both sides meet") + '</h2><div class="conv">' +
-      '<div class="sidebox" style="--b:' + COLORS.hollender + '"><b>' + (yi() ? "צד האב, יושע'ס צד" : "Father's side, Shia") + '</b><div class="steps">' + steps(shia) + "</div></div>" +
-      '<div class="sidebox" style="--b:' + COLORS.eisdorfer + '"><b>' + (yi() ? "צד האם, יודת'ס צד" : "Mother's side, Yides") + '</b><div class="steps">' + steps(yides) + "</div></div>" +
+      '<div class="sidebox" style="--b:' + COLORS.hollender + '"><b>' + (yi() ? "יושע'ס זייט" : "Father's side, Shia") + '</b><div class="steps">' + steps(shia) + "</div></div>" +
+      '<div class="sidebox" style="--b:' + COLORS.eisdorfer + '"><b>' + (yi() ? "יודת'ס זייט" : "Mother's side, Yides") + '</b><div class="steps">' + steps(yides) + "</div></div>" +
       '<div class="root"><h3>' + personLinks(yi() ? "★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי\"ע)" : "★ The Buczacz Rav (R' Avraham David Wahrmann)") + '</h3><div class="bridge" style="display:inline-block">' + (yi() ? "★ דא טרעפן זיך ביידע זייטן" : "★ Both sides meet here") + "</div></div></div></section>";
     h += '<section class="nsec"><h2>' + (yi() ? "געשיכטעס פון דער משפחה" : "Family stories") + '</h2><div class="timeline">' + D.STORIES.map(function (s) {
       return '<div class="tl" style="--b:' + COLORS[s.branch] + '"><div class="yr">' + esc(s.year) + "</div><h3>" + personLinks(t(s.title)) + "</h3><div>" + personLinks(t(s.body)) + "</div></div>";
@@ -342,7 +343,7 @@
     var lb = document.getElementById("lb");
     lb.hidden = false;
     lb.querySelector("img").src = it.src;
-    lb.querySelector(".cap").innerHTML = esc(it.cap || "") + ((it.people && it.people.length) ? '<div class=\"lb-people\">' + it.people.map(function (id) { return '<button type=\"button\" class=\"plink pchip\" data-open=\"' + esc(id) + '\">' + esc(personLabel(id)) + '</button>'; }).join("") + '</div>' : "");
+    lb.querySelector(".cap").innerHTML = esc(it.cap || "") + ((it.people && it.people.length) ? '<div class=\"lb-people\">' + it.people.map(function (id) { return '<button type=\"button\" class=\"plink pchip\" data-open=\"' + esc(id) + '\">' + esc(it.g ? galleryLinkLabel(it.g, id) : personLabel(id)) + '</button>'; }).join("") + '</div>' : "");
     var multi = state.lbList.length > 1;
     lb.querySelector(".prev").style.display = multi ? "" : "none";
     lb.querySelector(".next").style.display = multi ? "" : "none";
@@ -369,7 +370,7 @@
     function closeTag(o) { return o.img ? "</button>" : "</span>"; }
     var h = '<div class="fam"><div class="fam-title">' + (yi() ? "משפחה" : "Family") + '</div>';
     if (f.spouse) {
-      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "בן/בת זוג" : "Spouse") + '</span>' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div>";
+      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "מאן אדער ווייב" : "Spouse") + '</span>' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div>";
     }
     if (f.children && f.children.length) {
       h += '<div class="fam-row"><span class="fam-k">' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</span><span class="fam-kids">' +
@@ -379,6 +380,19 @@
   }
 
   var POPUP_PHOTOS = {
+    "getzil-hollender": [
+      { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, sub: { yi: "קרית יואל (#1732), כ\"א כסלו תשנ\"ז", en: "Kiryas Yoel (#1732), 21 Kislev 5757" } }
+    ],
+    "shlomo-zev-breuer": [
+      { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shloma Zev Breuer z\"l with Avrum Yitzchok" } }
+    ],
+    "avrum-yitzchok": [
+      { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shloma Zev Breuer z\"l with Avrum Yitzchok" } },
+      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } }
+    ],
+    "avraham-yitzchak-eisdorfer": [
+      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } }
+    ],
     "dov-eisdorfer": [
       { src: "./photos/crop_keywest-citizen_1962-10-19_p1_rabbi-slain.jpg", title: { yi: "צייטונג 1962, \"In Vicious Street Attack\" (Key West Citizen)", en: "1962 newspaper, \"In Vicious Street Attack\" (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 1, ר׳ בערנארד (דוב) אייזדארפער, 55 יאר אלט", en: "Key West Citizen, Oct 19, 1962, p. 1, Rabbi Bernard (Dov) Eisdorfer, 55" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=1" },
       { src: "./photos/crop_keywest-citizen_1962-10-19_p10_funeral.jpg", title: { yi: "צייטונג 1962, די לוויה פון ר׳ דוב אייזדארפער הי\"ד (Key West Citizen)", en: "1962 newspaper, Funeral of R’ Dov Eisdorfer הי\"ד (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 10, ארום 10,000 מלווים ביי ישיבה יטב לב דסאטמאר", en: "Key West Citizen, Oct 19, 1962, p. 10, about 10,000 mourners at Yeshiva Yetev Lev D’Satmar" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=10" },
@@ -402,13 +416,13 @@
     ["matisyahu-hollender", ["ר' מתתיהו דוב האללענדער", "מתתיהו דוב", "R' Matisyahu Dov Hollender", "Matisyahu Dov"]],
     ["getzil-hollender", ["ר' אליקים צבי (געציל)", "ר' געציל האללענדער", "ר' געציל", "געציל", "R' Elyakim Tzvi (Getzil)", "R' Getzil Hollender", "R' Getzil", "Getzil"]],
     ["sarah-hollender", ["שרה האללענדער", "שרה (פרידמאן)", "Sarah Hollender", "Sarah (Friedman)"]],
-    ["yisrael-moshe-hollender", ["ר' ישראל משה ואלטא גאלדא האללענדער", "ר' ישראל משה האללענדער", "ר' ישראל משה", "R' Yisrael Moshe & Alta Golda Hollender", "R' Yisrael Moshe Hollender", "R' Yisrael Moshe", "Alta Golda"]],
+    ["yisrael-moshe-hollender", ["ר' ישראל משה און אלטא גאלדא האללענדער", "ר' ישראל משה ואלטא גאלדא האללענדער", "ר' ישראל משה האללענדער", "ר' ישראל משה", "R' Yisrael Moshe & Alta Golda Hollender", "R' Yisrael Moshe Hollender", "R' Yisrael Moshe", "Alta Golda"]],
     ["h4", ["ר' מרדכי פרידמאן", "גיטל (לאקס)", "גיטל לאקס", "R' Mordechai Friedman", "Gittel (Laks)", "Gittel Laks"]],
     ["avraham-david-laks", ["המקובל ר' אברהם דוד לאקס", "ר' אברהם דוד לאקס", "Mekubal R' Avraham David Laks", "R' Avraham David Laks"]],
     ["yisrael-dov-laks", ["ר' ישראל דוב לאקס", "R' Yisrael Dov Laks"]],
     ["buczacz-rav", ["דעם בוטשאטשער רב", "דער בוטשאטשער רב", "בוטשאטשער רב", "the Buczacz Rav", "The Buczacz Rav", "Buczacz Rav"]],
     ["dovid-dov-zafir", ["ר' דוד דוב זאפיר", "ר' דוד דוב", "R' Dovid Dov Zafir", "R' Dovid Dov"]],
-    ["chaim-zafir", ["ר' חיים זאפיר", "ר' חיים & חיה שרה זאפיר", "R' Chaim Zafir", "R' Chaim & Baba Chaya Sarah Zafir", "R' Chaim & Chaya Sarah Zafir"]],
+    ["chaim-zafir", ["ר' חיים זאפיר", "ר' חיים און חיה שרה זאפיר", "ר' חיים & חיה שרה זאפיר", "R' Chaim Zafir", "R' Chaim & Baba Chaya Sarah Zafir", "R' Chaim & Chaya Sarah Zafir"]],
     ["chaya-sarah-zafir", ["באבע חיה שרה זאפיר", "באבע חיה שרה", "חיה שרה זאפיר", "Baba Chaya Sarah Zafir", "Baba Chaya Sarah", "Chaya Sarah Zafir"]],
     ["yehoshua-esther-eimer", ["ר' יהושע און אסתר יענטא איימער", "אסתר יענטא איימער", "ר' יהושע איימער", "R' Yehoshua & Esther Yenta Eimer", "Esther Yenta Eimer", "R' Yehoshua Eimer"]],
     ["moshe-dov-eisdorfer", ["ר' משה דוב אייזדארפער", "משה דוב", "R' Moshe Dov Eisdorfer", "Moshe Dov"]],
@@ -474,12 +488,12 @@
     "paroches-1-crown.jpg": ["dov-eisdorfer"],
     "paroches-2-pillars.jpg": ["dov-eisdorfer"],
     "aron-kodesh-1.jpg": ["dov-eisdorfer"],
-    "aron-kodesh-2.jpg": ["dov-eisdorfer"],
     "avraham-yitzchak-eisdorfer-matzeiva.jpg": ["avraham-yitzchak-eisdorfer"],
     "matzeiva-chaya-sarah-zafir-784.jpg": ["chaya-sarah-zafir"],
     "matzeiva-1893.jpg": ["shlomo-zev-breuer"],
     "matzeiva-1468.jpg": ["moshe-bracha-breuer"],
     "matzeiva-10099.jpg": ["moshe-bracha-breuer"],
+    "matzeiva-getzil-hollender.jpg": ["getzil-hollender"],
     "matzeiva-r-dov-eisdorfer-10713.jpg": ["dov-eisdorfer"],
     "matzeiva-chaim-zafir-184.jpg": ["chaim-zafir"],
     "matzeiva-sarah-hollender-1211.jpg": ["sarah-hollender"],
@@ -512,10 +526,45 @@
     if (!ids) return [];
     return ids.filter(linkable);
   }
+  var GALLERY_SOLO_LABEL = {
+    "avraham-yitzchak-eisdorfer": { yi: "ר' אברהם יצחק אייזדארפער ז\"ל", en: "R' Avraham Yitzchak Eisdorfer z\"l" },
+    "chaim-zafir": { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" },
+    "yehoshua-esther-eimer": { yi: "מרת אסתר יענטא איימער ע\"ה", en: "Esther Yenta Eimer a\"h" }
+  };
+  var GALLERY_SOLO = {
+    "esther-yenta-eimer-portrait.jpg": 1,
+    "esther-yenta-eimer-wedding.jpg": 1,
+    "learning-with-r-dov.jpg": 1,
+    "avraham-yitzchak-eisdorfer-portrait.jpg": 1,
+    "avraham-yitzchak-eisdorfer-child.jpg": 1,
+    "1946-debrecen-birth-cert.jpg": 1,
+    "debrecen-32-simonffy-house.jpg": 1,
+    "debrecen-house-1998-return.jpg": 1,
+    "debrecen-synagogue.jpg": 1,
+    "debrecen-road-sign.jpg": 1,
+    "avraham-yitzchak-eisdorfer-matzeiva.jpg": 1,
+    "matzeiva-chaim-zafir-184.jpg": 1,
+    "matzeiva-1893.jpg": 1,
+    "matzeiva-1468.jpg": 1,
+    "matzeiva-10099.jpg": 1,
+    "matzeiva-laks-1793.jpg": 1
+  };
+  var GALLERY_LABEL_OVERRIDE = {
+    "matzeiva-1893.jpg": { yi: "ר' חיים יוסף ברייער ז\"ל", en: "R' Chaim Yosef Breuer z\"l" },
+    "matzeiva-1468.jpg": { yi: "ר' אברהם ברייער ז\"ל", en: "R' Avraham Breuer z\"l" },
+    "matzeiva-10099.jpg": { yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breuer z\"l" },
+    "matzeiva-laks-1793.jpg": { yi: "המקובל ר' אברהם דוד לאקס הי\"ד", en: "Mekubal R' Avraham David Laks הי\"ד" }
+  };
+  function galleryLinkLabel(g, id) {
+    var f = g.src.split("/").pop();
+    if (GALLERY_LABEL_OVERRIDE[f]) return t(GALLERY_LABEL_OVERRIDE[f]);
+    if (GALLERY_SOLO[f] && GALLERY_SOLO_LABEL[id]) return t(GALLERY_SOLO_LABEL[id]);
+    return personLabel(id);
+  }
   function galleryPeopleHtml(g) {
     var ids = galleryPeople(g);
     if (!ids.length) return "";
-    return '<div class="gpeople">' + ids.map(function (id) { return '<button type="button" class="plink pchip" data-open="' + esc(id) + '">' + esc(personLabel(id)) + "</button>"; }).join("") + "</div>";
+    return '<div class="gpeople">' + ids.map(function (id) { return '<button type="button" class="plink pchip" data-open="' + esc(id) + '">' + esc(galleryLinkLabel(g, id)) + "</button>"; }).join("") + "</div>";
   }
   var YV = "https://collections.yadvashem.org/en/names/";
   var POPUP_SOURCES = {
@@ -728,7 +777,7 @@
     var r = relOf(id);
     var groups = [
       ["parents", { yi: "עלטערן", en: "Parents" }, "↑"],
-      ["spouse", { yi: "בן/בת זוג", en: "Spouse" }, "⚭"],
+      ["spouse", { yi: "מאן אדער ווייב", en: "Spouse" }, "⚭"],
       ["children", { yi: "קינדער", en: "Children" }, "↓"],
       ["siblings", { yi: "געשוויסטער", en: "Siblings" }, "↔"]
     ];
@@ -785,7 +834,7 @@
     if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
     if (s) h += familyBlock(s.id);
     var px = POPUP_PHOTOS[d.id];
-    if (px) h += '<div class="m-strip-title">' + (yi() ? "אלטע בילדער און צייטונגען" : "Vintage photos & clippings") + '</div><div class="m-photos m-strip">' + px.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.title)) + '" data-zoom="' + esc(a.src) + '" data-cap="' + esc(t(a.title)) + (a.sub ? ", " + esc(t(a.sub)) : "") + '"><figcaption>' + esc(t(a.title)) + (a.sub ? '<div class="arch-note">' + esc(t(a.sub)) + '</div>' : "") + (a.url ? '<a class="srclink" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + (yi() ? "מקור: Library of Congress ↗" : "Source: Library of Congress ↗") + '</a>' : "") + '</figcaption></figure>'; }).join("") + "</div>";
+    if (px) h += '<div class="m-strip-title">' + (yi() ? "בילדער" : "Photos") + '</div><div class="m-photos m-strip">' + px.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.title)) + '" data-zoom="' + esc(a.src) + '" data-cap="' + esc(t(a.title)) + (a.sub ? ", " + esc(t(a.sub)) : "") + '"><figcaption>' + esc(t(a.title)) + (a.sub ? '<div class="arch-note">' + esc(t(a.sub)) + '</div>' : "") + (a.url ? '<a class="srclink" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + (yi() ? "מקור: Library of Congress ↗" : "Source: Library of Congress ↗") + '</a>' : "") + '</figcaption></figure>'; }).join("") + "</div>";
     if (cp && cp.length > 1 && (!img || cp.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
       h += '<div class="m-couple">' + cp.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + esc(avCap(a, t(a.caption))) + "</figcaption></figure>"; }).join("") + "</div>";
     } else if (img) {
@@ -860,7 +909,7 @@
     if (b.dataset.lb != null) {
       var list = visibleGallery().map(function (g) { return { src: g.src, cap: t(g.title) + ", " + t(g.caption) }; });
       var ppl = visibleGallery().map(galleryPeople);
-      list.forEach(function (x, j) { x.people = ppl[j]; });
+      list.forEach(function (x, j) { x.people = ppl[j]; x.g = visibleGallery()[j]; });
       openLb(null, null, list, +b.dataset.lb); return;
     }
     if (b.dataset.zoom) { openLb(b.dataset.zoom, b.dataset.cap || b.alt); return; }
