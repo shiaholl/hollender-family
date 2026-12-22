@@ -50,6 +50,11 @@
     "avrum-yitzchok": pic("av-avrum-yitzchok.jpg", "אברהם יצחק האללענדער", "Avrum Yitzchok Hollender"),
     "sib-shia": pic("shia-hollender.jpg", "יושע האללענדער", "Shia Hollender"),
     "sib-yides": pic("yides-hollender.jpg", "יודת האללענדער", "Yides Hollender"),
+    "zev": pic("shloma-zev-hollender.jpg", "שלמה זאב האללענדער", "Shloma Zev Hollender"),
+    "matisyahu-hollender": pic("matisyahu-dov-hollender.jpg", "ר' מתתיהו דוב האללענדער", "R' Matisyahu Dov Hollender"),
+    "gp-h-4": pic("matisyahu-dov-hollender.jpg", "ר' מתתיהו דוב האללענדער", "R' Matisyahu Dov Hollender"),
+    "chana-faiga-hollender": pic("chana-faiga-hollender.jpg", "חנה פיגא האללענדער", "Chana Faiga Hollender"),
+    "gp-z-3": pic("chana-faiga-hollender.jpg", "חנה פיגא האללענדער", "Chana Faiga Hollender"),
     "sib-elyakim": pic("elyakim-tzvi-hollender.jpg", "אליקים צבי האללענדער", "Hershy Hollender"),
     "sib-mordechai": pic("av-mordechai-hollender.jpg", "מרדכי האללענדער", "Motty Hollender"),
     "sib-yisrael-yosef": pic("av-yisroel-yosef-hollender.jpg", "ישראל יוסף האללענדער", "Yossi Hollender"),
@@ -71,9 +76,9 @@
     "chaya-sarah-zafir": pic("av-chaya-sarah-zafir.jpg", "באבע חיה שרה זאפיר ע\"ה", "Baba Chaya Sarah Zafir a\"h"),
     "dov-eisdorfer": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד")
   };
-  var MODERN_SRC = ["shia-hollender.jpg", "yides-hollender.jpg", "dovid-dov-zafir.jpg", "rivkah-zafir.jpg"].map(function (f) { return "./photos/" + f; });
+  var MODERN_SRC = ["shia-hollender.jpg", "yides-hollender.jpg", "dovid-dov-zafir.jpg", "rivkah-zafir.jpg", "matisyahu-dov-hollender.jpg", "chana-faiga-hollender.jpg", "shloma-zev-hollender.jpg"].map(function (f) { return "./photos/" + f; });
   // Modern portrait headshots that are also shown (cropped) in the detail pop-up.
-  var MODERN_PORTRAIT = ["sib-shia", "sib-yides", "sib-elyakim", "sib-mordechai", "sib-yisrael-yosef", "sib-esther-yenta", "sib-chaim-zanvil", "sib-moshe", "sib-sarah", "sib-shmuel-yoel", "sib-yaakov-yosef", "sib-shimon", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "shlomo-zev-breuer", "avrum-yitzchok"];
+  var MODERN_PORTRAIT = ["sib-shia", "sib-yides", "sib-elyakim", "sib-mordechai", "sib-yisrael-yosef", "sib-esther-yenta", "sib-chaim-zanvil", "sib-moshe", "sib-sarah", "sib-shmuel-yoel", "sib-yaakov-yosef", "sib-shimon", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "shlomo-zev-breuer", "avrum-yitzchok", "zev", "matisyahu-hollender", "chana-faiga-hollender", "gp-h-4", "gp-z-3"];
   function isMatzeiva(img) { return !!(img && /matzeiva/i.test(img.src)); }
   function imageFor(id) {
     var p = person(id); if (p && p.image) return p.image;
@@ -97,6 +102,10 @@
   // Combined couple cards: portrait of each spouse (only those who have a real portrait).
   var COUPLES = {
     "shia-yides": ["sib-shia", "sib-yides"],
+    "matisyahu-hollender": ["matisyahu-hollender", "chana-faiga-hollender"],
+    "chana-faiga-hollender": ["matisyahu-hollender", "chana-faiga-hollender"],
+    "gp-h-4": ["matisyahu-hollender", "chana-faiga-hollender"],
+    "gp-z-3": ["matisyahu-hollender", "chana-faiga-hollender"],
     "dovid-dov-zafir": ["dovid-dov-zafir", "rivkah-zafir"],
     "chaim-zafir": ["chaim-zafir", "chaya-sarah-zafir"],
     "shlomo-zev-breuer": ["shlomo-zev-breuer"]
