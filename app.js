@@ -14,6 +14,7 @@
 
   // Extra archival photos with captions documented in the family research notes.
   var EXTRA = [
+    { id: "x0", kind: "portraits", src: "./photos/hershy-henny-yitty.jpg", title: { yi: "אליקים צבי, העני און יטי", en: "Elyakim Tzvi (Hershy), Henny & Yitty" }, caption: { yi: "ביי ניאגארא פאלס", en: "At Niagara Falls" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x1", kind: "portraits", src: "./photos/moshe-avrum-chaim-group.jpg", title: { yi: "משה, אברהם יצחק און חיים זאנוויל", en: "Moshe, Avrum Yitzchok & Chaim Zanvil" }, caption: { yi: "משה (לינקס), אברהם יצחק (אינמיטן), חיים זאנוויל (רעכטס)", en: "Moshe (left), Avrum Yitzchok (center), Chaim Zanvil (right)" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x2", kind: "portraits", src: "./photos/eisdorfer-brothers-group.jpg", title: { yi: "שמואל יואל, שמעון און יעקב יוסף אייזדארפער", en: "Shmuel Yoel, Shimon & Yaakov Yosef Eisdorfer" }, caption: { yi: "פון לינקס צו רעכטס: שמואל יואל, שמעון, יעקב יוסף", en: "Left to right: Shmuel Yoel, Shimon, Yaakov Yosef" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x3", kind: "portraits", src: "./photos/avraham-yitzchak-eisdorfer-child.jpg", title: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל אלס קינד", en: "R' Avraham Yitzchak Eisdorfer z\"l as a child" }, caption: { yi: "אין דרויסן פון 32 Simonffy utca, דעברעצין", en: "Outside 32 Simonffy utca, Debrecen" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
@@ -43,7 +44,14 @@
   })();
   function person(id) { return D.PEOPLE.find(function (p) { return p.id === id; }); }
   function sibling(id) { return D.ALL_SIBLINGS.find(function (p) { return p.id === id; }); }
+  var PHOTO_OVERRIDE = {
+    "sib-elyakim": { src: "./photos/elyakim-tzvi-hollender.jpg", alt: { yi: "אליקים צבי האללענדער", en: "Elyakim Tzvi Hollender" }, caption: { yi: "אליקים צבי האללענדער", en: "Elyakim Tzvi Hollender" } }
+  };
+  var MODAL_EXTRA = {
+    "sib-elyakim": { src: "./photos/hershy-henny-yitty.jpg", alt: { yi: "אליקים צבי, העני און יטי", en: "Elyakim Tzvi, Henny & Yitty" }, caption: { yi: "אליקים צבי, העני און יטי ביי ניאגארא פאלס", en: "Elyakim Tzvi, Henny & Yitty at Niagara Falls" } }
+  };
   function imageFor(id) {
+    if (PHOTO_OVERRIDE[id]) return PHOTO_OVERRIDE[id];
     var p = person(id); if (p && p.image) return p.image;
     var s = sibling(id); if (s && s.image) return s.image;
     var n = chainNodes[id];
@@ -281,7 +289,7 @@
       D.COLUMNS.forEach(function (c) { var found = false; (function w(items) { items.forEach(function (it) { if (it.node && it.node.key === n.key) found = true; if (it.pair) it.pair.forEach(function (q) { if (q.key === n.key) found = true; }); if (it.tracks) it.tracks.forEach(w); }); })(c.chain); if (found) d.branch = c.key; });
     } else if (n && n.person) { return openDetail(n.person); }
     else return;
-    var img = d.image;
+    var img = d.image || (d.id ? imageFor(d.id) : null);
     var av = img ? '<span class="av"><img src="' + esc(img.src) + '" alt=""></span>' : '<span class="av ph">' + SIL + "</span>";
     var h = '<div class="m-head">' + av + "<div>" + (d.badge ? '<div class="badge">' + esc(d.badge) + "</div>" : "") + '<div class="m-name">' + esc(d.name) + "</div>" + (d.role ? '<div class="m-role">' + esc(d.role) + "</div>" : "") + "</div></div>";
     if (d.dates) h += '<div class="m-line">' + esc(d.dates) + "</div>";
@@ -291,6 +299,8 @@
     if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
     if (s) h += familyBlock(s.id);
     if (img) h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + esc(t(img.caption)) + "</div></div>";
+    var mx = s ? MODAL_EXTRA[s.id] : null;
+    if (mx) h += '<div class="m-img"><img src="' + esc(mx.src) + '" alt="' + esc(t(mx.alt)) + '" data-zoom="' + esc(mx.src) + '"><div class="m-cap">' + esc(t(mx.caption)) + "</div></div>";
     if (!img) h += '<div class="m-cap" style="margin-top:10px">' + (yi() ? "נאך קיין בילד — מען קען צולייגן א בילד." : "No photo yet — a photo can be added.") + "</div>";
     var m = document.getElementById("modal");
     m.style.setProperty("--b", COLORS[d.branch] || COLORS.shared);
