@@ -74,7 +74,7 @@ button.card:hover{transform:translateY(-2px)}
 
 /* avatars */
 .av{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;overflow:hidden;flex:0 0 auto;background:var(--soft);border:1.5px solid var(--border)}
-.av img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.av img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .av.ph{background:linear-gradient(180deg,#F6F0E4,#EDE3D1);border:1.5px dashed #D8CBB4;color:#B9A98C}
 .av.ph svg{width:70%;height:70%;display:block}
 .av.ring{border:2px solid var(--shared)}
@@ -210,3 +210,19 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 .fam-kids{display:flex;flex-wrap:wrap;gap:4px 6px}
 .fam-kid{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--border);background:var(--card);border-radius:999px;padding:0 9px;font-size:13.5px}
 .fam-kid .n{font-size:10.5px;color:var(--muted)}
+.fam-thumb{width:24px;height:24px;border-radius:50%;object-fit:cover;object-position:center;border:1px solid var(--border);flex:0 0 auto;display:inline-block}
+.fam-person{display:inline-flex;align-items:center;gap:6px}
+.fam-row{align-items:center}
+.fam-kid{align-items:center}
+.fam-kid.with-pic{padding-inline-start:3px}
+#printBtn{display:inline-flex;align-items:center;justify-content:center;padding:6px 10px;line-height:0}
+#printBtn svg{display:block}
+
+.avpair{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.avpair .av{box-shadow:0 0 0 2px #fff, 0 0 0 3px var(--border)}
+.avpair .av + .av{margin-inline-start:-7px}
+.m-head .avpair .av{width:60px;height:60px}
+.m-couple{display:flex;gap:12px;justify-content:center;margin-top:12px}
+.m-couple figure{margin:0;flex:1 1 0;max-width:240px;text-align:center}
+.m-couple img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:12px;border:1px solid var(--border);cursor:zoom-in}
+.m-couple figcaption{font-size:12.5px;color:var(--muted);margin-top:4px}

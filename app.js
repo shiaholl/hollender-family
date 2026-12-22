@@ -14,9 +14,6 @@
 
   // Extra archival photos with captions documented in the family research notes.
   var EXTRA = [
-    { id: "x0", kind: "portraits", src: "./photos/hershy-henny-yitty.jpg", title: { yi: "אליקים צבי, העני און יטי", en: "Elyakim Tzvi (Hershy), Henny & Yitty" }, caption: { yi: "ביי ניאגארא פאלס", en: "At Niagara Falls" }, branch: { yi: "האללענדער", en: "Hollender" } },
-    { id: "x1", kind: "portraits", src: "./photos/moshe-avrum-chaim-group.jpg", title: { yi: "משה, אברהם יצחק און חיים זאנוויל", en: "Moshe, Avrum Yitzchok & Chaim Zanvil" }, caption: { yi: "משה (לינקס), אברהם יצחק (אינמיטן), חיים זאנוויל (רעכטס)", en: "Moshe (left), Avrum Yitzchok (center), Chaim Zanvil (right)" }, branch: { yi: "האללענדער", en: "Hollender" } },
-    { id: "x2", kind: "portraits", src: "./photos/eisdorfer-brothers-group.jpg", title: { yi: "שמואל יואל, שמעון און יעקב יוסף אייזדארפער", en: "Shmuel Yoel, Shimon & Yaakov Yosef Eisdorfer" }, caption: { yi: "פון לינקס צו רעכטס: שמואל יואל, שמעון, יעקב יוסף", en: "Left to right: Shmuel Yoel, Shimon, Yaakov Yosef" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x3", kind: "portraits", src: "./photos/avraham-yitzchak-eisdorfer-child.jpg", title: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל אלס קינד", en: "R' Avraham Yitzchak Eisdorfer z\"l as a child" }, caption: { yi: "אין דרויסן פון 32 Simonffy utca, דעברעצין", en: "Outside 32 Simonffy utca, Debrecen" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x4", kind: "portraits", src: "./photos/nitra-yeshiva-1.jpg", title: { yi: "לערנען אין ניטרא ישיבה", en: "Learning in Nitra Yeshiva" }, caption: { yi: "אינעווייניג", en: "Indoors" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x5", kind: "portraits", src: "./photos/nitra-yeshiva-2.jpg", title: { yi: "לערנען אין ניטרא ישיבה", en: "Learning in Nitra Yeshiva" }, caption: { yi: "אינדרויסן", en: "Outdoors" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
@@ -34,7 +31,9 @@
     { id: "x17", kind: "matzeivos", src: "./photos/matzeiva-1468.jpg", title: { yi: "מצבה: ר' אברהם ברייער", en: "Matzeiva: R' Avraham Breuer" }, caption: { yi: "קרית יואל (#1468) — ט\"ו כסלו תשע\"ב", en: "Kiryas Yoel (#1468) — 15 Kislev 5772" }, branch: { yi: "ברייער", en: "Breuer" } },
     { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breuer ben R' Chaim Aryeh" }, caption: { yi: "(#10099) — כ' אב תשל\"ג", en: "(#10099) — 20 Av 5733" }, branch: { yi: "ברייער", en: "Breuer" } }
   ];
-  var GALLERY = D.GALLERY.concat(EXTRA);
+  // Gallery (בילדער) is strictly historical photos, archival documents and matzeivos.
+  var MODERN_GALLERY = ["avrum-yitzchok.jpg", "yisroel-yosef-hollender.jpg", "mordechai-hollender.jpg", "esther-yenta-hollender.jpg", "shmuel-yoel-eisdorfer.jpg", "shimon-eisdorfer.jpg", "yaakov-yosef-eisdorfer.jpg", "chaim-zanvil-hollender.jpg", "moshe-hollender.jpg", "elyakim-tzvi-hollender.jpg", "hershy-henny-yitty.jpg", "moshe-avrum-chaim-group.jpg", "eisdorfer-brothers-group.jpg"];
+  var GALLERY = D.GALLERY.concat(EXTRA).filter(function (g) { return MODERN_GALLERY.indexOf(g.src.split("/").pop()) < 0; });
 
   // ---------- lookups ----------
   var chainNodes = {};
@@ -44,25 +43,88 @@
   })();
   function person(id) { return D.PEOPLE.find(function (p) { return p.id === id; }); }
   function sibling(id) { return D.ALL_SIBLINGS.find(function (p) { return p.id === id; }); }
-  var PHOTO_OVERRIDE = {
-    "sib-elyakim": { src: "./photos/elyakim-tzvi-hollender.jpg", alt: { yi: "אליקים צבי האללענדער", en: "Elyakim Tzvi Hollender" }, caption: { yi: "אליקים צבי האללענדער", en: "Elyakim Tzvi Hollender" } }
+  // Face-centered square portrait crops used for the circular avatars.
+  // Only real portrait photos appear here — never matzeivos.
+  function pic(src, yiName, enName) { return { src: "./photos/" + src, alt: { yi: yiName, en: enName }, caption: { yi: yiName, en: enName } }; }
+  var AVATARS = {
+    "avrum-yitzchok": pic("av-avrum-yitzchok.jpg", "אברהם יצחק האללענדער", "Avrum Yitzchok Hollender"),
+    "sib-shia": pic("shia-hollender.jpg", "יושע האללענדער", "Shia Hollender"),
+    "sib-yides": pic("yides-hollender.jpg", "יודת האללענדער", "Yides Hollender"),
+    "sib-elyakim": pic("elyakim-tzvi-hollender.jpg", "אליקים צבי האללענדער", "Hershy Hollender"),
+    "sib-mordechai": pic("av-mordechai-hollender.jpg", "מרדכי האללענדער", "Motty Hollender"),
+    "sib-yisrael-yosef": pic("av-yisroel-yosef-hollender.jpg", "ישראל יוסף האללענדער", "Yossi Hollender"),
+    "sib-esther-yenta": pic("av-esther-yenta-hollender.jpg", "אסתר יענטא האללענדער", "Esty Hollender"),
+    "sib-chaim-zanvil": pic("av-chaim-zanvil-hollender.jpg", "חיים זאנוויל האללענדער", "Chaim Hollender"),
+    "sib-moshe": pic("av-moshe-hollender.jpg", "משה האללענדער", "Moshe Hollender"),
+    "sib-sarah": pic("sarah-hollender.jpg", "שרה האללענדער", "Suri Hollender"),
+    "sib-shmuel-yoel": pic("shmuel-yoel-eisdorfer.jpg", "שמואל יואל אייזדארפער", "Yoely Eisdorfer"),
+    "sib-yaakov-yosef": pic("yaakov-yosef-eisdorfer.jpg", "יעקב יוסף אייזדארפער", "Yanky Eisdorfer"),
+    "sib-shimon": pic("av-shimon-eisdorfer.jpg", "שמעון אייזדארפער", "Shimmy Eisdorfer"),
+    "moshe-dov-eisdorfer": pic("moshe-dov-eisdorfer.jpg", "ר' משה דוב אייזדארפער", "R' Moshe Dov Eisdorfer"),
+    "esther-perl-eisdorfer": pic("esther-perl-eisdorfer.jpg", "אסתר פערל אייזדארפער", "Esther Perl Eisdorfer"),
+    "shlomo-zev-breuer": pic("fraida-breuer.jpg", "באבע פריידא ברייער", "Baba Fraida Breuer"),
+    "avraham-yitzchak-eisdorfer": pic("av-avraham-yitzchak-eisdorfer.jpg", "ר' אברהם יצחק אייזדארפער ז\"ל", "R' Avraham Yitzchak Eisdorfer z\"l"),
+    "chaim-zafir": pic("av-chaim-zafir.jpg", "ר' חיים זאפיר", "R' Chaim Zafir"),
+    "yehoshua-esther-eimer": pic("av-esther-yenta-eimer.jpg", "מרת אסתר יענטא איימער ע\"ה", "Esther Yenta Eimer a\"h"),
+    "dovid-dov-zafir": pic("dovid-dov-zafir.jpg", "ר' דוד דוב זאפיר", "R' Dovid Dov Zafir"),
+    "rivkah-zafir": pic("rivkah-zafir.jpg", "רבקה זאפיר", "Rivkah Zafir"),
+    "chaya-sarah-zafir": pic("av-chaya-sarah-zafir.jpg", "באבע חיה שרה זאפיר ע\"ה", "Baba Chaya Sarah Zafir a\"h"),
+    "dov-eisdorfer": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד")
   };
-  var MODAL_EXTRA = {
-    "sib-elyakim": { src: "./photos/hershy-henny-yitty.jpg", alt: { yi: "אליקים צבי, העני און יטי", en: "Elyakim Tzvi, Henny & Yitty" }, caption: { yi: "אליקים צבי, העני און יטי ביי ניאגארא פאלס", en: "Elyakim Tzvi, Henny & Yitty at Niagara Falls" } }
-  };
+  var MODERN_SRC = ["shia-hollender.jpg", "yides-hollender.jpg", "dovid-dov-zafir.jpg", "rivkah-zafir.jpg"].map(function (f) { return "./photos/" + f; });
+  // Modern portrait headshots that are also shown (cropped) in the detail pop-up.
+  var MODERN_PORTRAIT = ["sib-shia", "sib-yides", "sib-elyakim", "sib-mordechai", "sib-yisrael-yosef", "sib-esther-yenta", "sib-chaim-zanvil", "sib-moshe", "sib-sarah", "sib-shmuel-yoel", "sib-yaakov-yosef", "sib-shimon", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "shlomo-zev-breuer", "avrum-yitzchok"];
+  function isMatzeiva(img) { return !!(img && /matzeiva/i.test(img.src)); }
   function imageFor(id) {
-    if (PHOTO_OVERRIDE[id]) return PHOTO_OVERRIDE[id];
     var p = person(id); if (p && p.image) return p.image;
     var s = sibling(id); if (s && s.image) return s.image;
     var n = chainNodes[id];
     if (n) { if (n.person) { var pp = person(n.person); if (pp && pp.image && !n.detail) return pp.image; } }
     return null;
   }
-  var SIL = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="4" fill="currentColor"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z" fill="currentColor"/></svg>';
+  function avatarSrc(id) {
+    if (AVATARS[id]) return AVATARS[id].src;
+    var n = chainNodes[id];
+    if (n && n.person && !n.detail && AVATARS[n.person]) return AVATARS[n.person].src;
+    return null;
+  }
+  function avatarObj(id) {
+    if (AVATARS[id]) return AVATARS[id];
+    var n = chainNodes[id];
+    if (n && n.person && !n.detail && AVATARS[n.person]) return AVATARS[n.person];
+    return null;
+  }
+  // Combined couple cards: portrait of each spouse (only those who have a real portrait).
+  var COUPLES = {
+    "shia-yides": ["sib-shia", "sib-yides"],
+    "dovid-dov-zafir": ["dovid-dov-zafir", "rivkah-zafir"],
+    "chaim-zafir": ["chaim-zafir", "chaya-sarah-zafir"],
+    "shlomo-zev-breuer": ["shlomo-zev-breuer"]
+  };
+  function coupleKey(id) {
+    if (COUPLES[id]) return id;
+    var n = chainNodes[id];
+    if (n && n.person && !n.detail && COUPLES[n.person]) return n.person;
+    return null;
+  }
+  function couplePortraits(id) {
+    var k = coupleKey(id);
+    if (!k) return null;
+    return COUPLES[k].map(function (m) { return AVATARS[m]; }).filter(Boolean);
+  }
+  function avatarGroup(id, cls) {
+    var list = couplePortraits(id);
+    if (list && list.length > 1) {
+      return '<span class="avpair">' + list.map(function (a) { return '<span class="av ' + (cls || "") + '"><img src="' + esc(a.src) + '" alt="" loading="lazy" decoding="async"></span>'; }).join("") + "</span>";
+    }
+    if (list && list.length === 1) return '<span class="av ' + (cls || "") + '"><img src="' + esc(list[0].src) + '" alt="" loading="lazy" decoding="async"></span>';
+    return avatar(id, cls);
+  }
+  // Circular avatar only when there is a real portrait photo; otherwise nothing.
   function avatar(id, cls) {
-    var img = imageFor(id);
-    if (img) return '<span class="av ' + (cls || "") + '"><img src="' + esc(img.src) + '" alt="" loading="lazy" decoding="async"></span>';
-    return '<span class="av ph ' + (cls || "") + '" title="' + (yi() ? "נאך קיין בילד" : "No photo yet") + '">' + SIL + "</span>";
+    var src = avatarSrc(id);
+    if (!src) return "";
+    return '<span class="av ' + (cls || "") + '"><img src="' + esc(src) + '" alt="" loading="lazy" decoding="async"></span>';
   }
 
   // ---------- header ----------
@@ -77,7 +139,10 @@
     document.documentElement.dir = yi() ? "rtl" : "ltr";
     document.getElementById("title").textContent = yi() ? "אונזער משפחה-יוחס — אברהם יצחק און שלמה זאב" : "Our Family Lineage — Avrum Yitzchok & Shloma Zev";
     document.getElementById("langBtn").textContent = yi() ? "English" : "אידיש";
-    document.getElementById("printBtn").textContent = yi() ? "דרוקן / PDF" : "Print / PDF";
+    var pb = document.getElementById("printBtn");
+    var pl = yi() ? "דרוקן / PDF" : "Print / PDF";
+    pb.title = pl; pb.setAttribute("aria-label", pl);
+    pb.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8V3h10v5"/><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 14h10v7H7z"/><circle cx="17.5" cy="11" r=".6" fill="currentColor"/></svg>';
     document.getElementById("tabs").innerHTML = TABS.map(function (tb) {
       return '<button class="tab" role="tab" data-tab="' + tb.key + '" aria-selected="' + (state.tab === tb.key) + '">' + esc(yi() ? tb.yi : tb.en) + "</button>";
     }).join("");
@@ -109,7 +174,7 @@
     var name = n.tzadik ? raw.replace(/^★\s*/, "") : raw;
     var id = n.detail ? n.key : (n.person || n.key);
     var avId = n.detail ? n.key : (n.person || n.key);
-    var inner = (n.tzadik ? '<span class="seal">★</span>' : "") + avatar(avId, "av-lg") + '<div class="nm">' + esc(name) + "</div>" + (n.tag ? '<div class="tg">' + esc(t(n.tag)) + "</div>" : "");
+    var inner = (n.tzadik ? '<span class="seal">★</span>' : "") + avatarGroup(avId, "av-lg") + '<div class="nm">' + esc(name) + "</div>" + (n.tag ? '<div class="tg">' + esc(t(n.tag)) + "</div>" : "");
     var btn = clickable ? '<button class="card' + (n.gold ? " gold" : "") + '" data-open="' + id + '">' + inner + "</button>" : '<div class="card' + (n.gold ? " gold" : "") + '">' + inner + "</div>";
     return '<div class="cc">' + btn + (n.sibs ? sibToggle(n.sibs) + sibList(n.sibs) : "") + "</div>";
   }
@@ -254,22 +319,28 @@
 
 
   var FAMILIES = {
-    "sib-elyakim": { spouse: { yi: "העני (גרין)", en: "Henny Green" }, children: [{ yi: "יטי", en: "Yitty" }] },
-    "sib-bracha-eidel": { spouse: { yi: "שמילי בראדי", en: "Shmily Brody" }, children: [
+    "sib-elyakim": { spouse: { yi: "העני (גרין)", en: "Henny Green", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
+    "sib-bracha-eidel": { spouse: { yi: "שמילי בראדי", en: "Shmily Brody", img: "./photos/shmily-brody.jpg" }, children: [
       { yi: "שמואל יואל", en: "Shmeal Yoel" }, { yi: "שרה", en: "Sura" }, { yi: "אברהם יצחק", en: "Avrum Yitzchok" },
       { yi: "מרים", en: "Miriam" }, { yi: "רחל", en: "Ruchel" }, { yi: "יודת", en: "Yides" } ] },
-    "sib-shmuel-yoel": { spouse: { yi: "ביילא ווירצבערגער", en: "Beilu Wurtzberger" }, children: [
-      { yi: "מרדכי", en: "Mordechai" }, { yi: "יטי", en: "Yitty" }, { yi: "שעיה", en: "Shaya" },
+    "sib-yaakov-yosef": { single: true, children: [{ yi: "אברהם יצחק", en: "Avrum Yitzchok" }] },
+    "sib-shmuel-yoel": { spouse: { yi: "ביילא ווירצבערגער", en: "Beilu Wurtzberger", img: "./photos/beilu-eisdorfer.jpg" }, children: [
+      { yi: "מרדכי", en: "Mordechai" }, { yi: "יטי", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg" }, { yi: "שעיה", en: "Shaya" },
       { yi: "רחל", en: "Ruchel" }, { yi: "אייגי", en: "Aigy" } ] },
-    "sib-shimon": { spouse: { yi: "גאלדי שפיצער", en: "Goldy Spitzer" }, children: [{ yi: "אלי", en: "Eli" }] }
+    "sib-shimon": { spouse: { yi: "גאלדי שפיצער", en: "Goldy Spitzer", img: "./photos/goldy-eisdorfer.jpg" }, children: [{ yi: "אלי", en: "Eli", img: "./photos/eli-eisdorfer.jpg" }] }
   };
   function familyBlock(id) {
     var f = FAMILIES[id]; if (!f) return "";
+    function thumb(o) { return o && o.img ? '<img class="fam-thumb" src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async">' : ""; }
     var h = '<div class="fam"><div class="fam-title">' + (yi() ? "משפחה" : "Family") + '</div>';
-    h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "בן/בת זוג" : "Spouse") + '</span><span class="fam-v">' + esc(t(f.spouse)) + "</span></div>";
+    if (f.single) {
+      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "סטאטוס" : "Status") + '</span><span class="fam-v">' + (yi() ? "בחור (נישט חתונה געהאט)" : "Single") + "</span></div>";
+    } else if (f.spouse) {
+      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "בן/בת זוג" : "Spouse") + '</span><span class="fam-v fam-person">' + thumb(f.spouse) + esc(t(f.spouse)) + "</span></div>";
+    }
     if (f.children && f.children.length) {
-      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "קינדער" : "Children") + '</span><span class="fam-kids">' +
-        f.children.map(function (c, i) { return '<span class="fam-kid">' + (f.children.length > 1 ? '<span class="n">' + (i + 1) + "</span>" : "") + esc(t(c)) + "</span>"; }).join("") + "</span></div>";
+      h += '<div class="fam-row"><span class="fam-k">' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</span><span class="fam-kids">' +
+        f.children.map(function (c, i) { return '<span class="fam-kid' + (c.img ? " with-pic" : "") + '">' + (f.children.length > 1 ? '<span class="n">' + (i + 1) + "</span>" : "") + thumb(c) + esc(t(c)) + "</span>"; }).join("") + "</span></div>";
     }
     return h + "</div>";
   }
@@ -290,7 +361,12 @@
     } else if (n && n.person) { return openDetail(n.person); }
     else return;
     var img = d.image || (d.id ? imageFor(d.id) : null);
-    var av = img ? '<span class="av"><img src="' + esc(img.src) + '" alt=""></span>' : '<span class="av ph">' + SIL + "</span>";
+    var cp = d.id ? couplePortraits(d.id) : null;
+    var pav = d.id ? avatarObj(d.id) : null;
+    if (pav && (MODERN_PORTRAIT.indexOf(d.id) >= 0 || !img)) img = pav;
+    var av = pav ? '<span class="av"><img src="' + esc(pav.src) + '" alt=""></span>' : "";
+    if (cp && cp.length > 1) av = '<span class="avpair">' + cp.map(function (a) { return '<span class="av"><img src="' + esc(a.src) + '" alt=""></span>'; }).join("") + "</span>";
+    else if (cp && cp.length === 1) av = '<span class="av"><img src="' + esc(cp[0].src) + '" alt=""></span>';
     var h = '<div class="m-head">' + av + "<div>" + (d.badge ? '<div class="badge">' + esc(d.badge) + "</div>" : "") + '<div class="m-name">' + esc(d.name) + "</div>" + (d.role ? '<div class="m-role">' + esc(d.role) + "</div>" : "") + "</div></div>";
     if (d.dates) h += '<div class="m-line">' + esc(d.dates) + "</div>";
     if (d.yahrzeit) h += '<div class="m-line"><b>' + (yi() ? "יארצייט: " : "Yahrzeit: ") + "</b>" + esc(d.yahrzeit) + "</div>";
@@ -298,10 +374,12 @@
     if (d.namesake) h += '<div class="m-line"><b>' + (yi() ? "נאמען: " : "Namesake: ") + "</b>" + esc(d.namesake) + "</div>";
     if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
     if (s) h += familyBlock(s.id);
-    if (img) h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + esc(t(img.caption)) + "</div></div>";
-    var mx = s ? MODAL_EXTRA[s.id] : null;
-    if (mx) h += '<div class="m-img"><img src="' + esc(mx.src) + '" alt="' + esc(t(mx.alt)) + '" data-zoom="' + esc(mx.src) + '"><div class="m-cap">' + esc(t(mx.caption)) + "</div></div>";
-    if (!img) h += '<div class="m-cap" style="margin-top:10px">' + (yi() ? "נאך קיין בילד — מען קען צולייגן א בילד." : "No photo yet — a photo can be added.") + "</div>";
+    if (cp && cp.length > 1 && (!img || cp.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
+      h += '<div class="m-couple">' + cp.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + esc(t(a.caption)) + "</figcaption></figure>"; }).join("") + "</div>";
+    } else if (img) {
+      h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + esc(t(img.caption)) + "</div></div>";
+      if (cp && cp.length > 1) cp.slice(1).forEach(function (a) { h += '<div class="m-img"><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><div class="m-cap">' + esc(t(a.caption)) + "</div></div>"; });
+    }
     var m = document.getElementById("modal");
     m.style.setProperty("--b", COLORS[d.branch] || COLORS.shared);
     m.querySelector(".m-body").innerHTML = h;
