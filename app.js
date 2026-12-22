@@ -38,7 +38,20 @@
     { id: "x19", kind: "portraits", src: "./photos/hollender-vintage-wedding.jpg", ratio: "900/1122", title: { yi: "חתונה בילד, ר' יעקב זלמן און פרומעט האללענדער", en: "Wedding photo, R' Yaakov Zalman & Frimet Hollender" }, caption: { yi: "ר' יעקב זלמן און פרומעט (ווייס) האללענדער", en: "R' Yaakov Zalman & Frimet (Weiss) Hollender" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x20", kind: "portraits", src: "./photos/hollender-vintage-family.jpg", ratio: "880/1444", title: { yi: "אלטע משפחה בילד, ר' יעקב זלמן און פרומעט האללענדער מיט קינדער", en: "Vintage family photo, R' Yaakov Zalman & Frimet Hollender with children" }, caption: { yi: "ר' יעקב זלמן און פרומעט מיט זייערע קינדער", en: "R' Yaakov Zalman & Frimet with their children" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breuer ben R' Chaim Aryeh" }, caption: { yi: "(#10099), כ' אב תשל\"ג", en: "(#10099), 20 Av 5733" }, branch: { yi: "ברייער", en: "Breuer" } },
-    { id: "x25", kind: "matzeivos", src: "./photos/matzeiva-getzil-hollender.jpg", ratio: "1206/2580", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, caption: { yi: 'קרית יואל (#1732), כ"א כסלו תשנ"ז', en: "Kiryas Yoel (#1732), 21 Kislev 5757" }, branch: { yi: "האללענדער", en: "Hollender" } }
+    { id: "x25", kind: "matzeivos", src: "./photos/matzeiva-getzil-hollender.jpg", ratio: "1206/2580", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, caption: { yi: 'קרית יואל (#1732), כ"א כסלו תשנ"ז', en: "Kiryas Yoel (#1732), 21 Kislev 5757" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    {"id": "x26", "kind": "matzeivos", "src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "people": ["moshe-bracha-breuer", "b4b", "b5"], "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breuer a\"h"}, "caption": {"yi": "קרית יואל (#10464), ט' ניסן תשמ\"ט, מיט איר יחוס צום ישמח משה און בני יששכר", "en": "Kiryas Yoel (#10464), 9 Nissan 5749, with her Yismach Moshe and Bnei Yissaschar lineage"}, "branch": {"yi": "ברייער", "en": "Breuer"}},
+    {"id": "x27", "kind": "matzeivos", "src": "./photos/eimer-yehoshua-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5a", "z6a"], "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Yehoshua Eimer z\"l"}, "caption": {"yi": "בני ברק, מיט זיין טאטע ר' צבי בן ר' נפתלי איימער", "en": "Bnei Brak, naming his father R' Tzvi ben R' Naftali Eimer"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x28", "kind": "matzeivos", "src": "./photos/eimer-esther-yenta-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5b", "z6b"], "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "caption": {"yi": "בני ברק, מיט אירע עלטערן ר' אברהם צבי און רבקה הי\"ד", "en": "Bnei Brak, naming her parents R' Avraham Tzvi & Rivkah הי\"ד"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x29", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "caption": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999", "en": "Submitted by Shmuel Berenblut Kehati, 1999"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
+    {"id": "x30", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-2.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: פנחס אברהם אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: Pinkas Abraham Eisdorfer הי\"ד"}, "caption": {"yi": "געב' 1881 אילניצע, געוואוינט אין אוזשהאראד", "en": "b. 1881 Ilnice, lived in Uzhorod"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
+    {"id": "x31", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "caption": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן 2016", "en": "Lived in Debrecen, submitted 2016"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
+    {"id": "x32", "kind": "documents", "src": "./photos/yv-naftali-eimer-pot-1.jpg", "people": ["yehoshua-esther-eimer", "z5a"], "title": {"yi": "יד ושם דף עד: נפתלי (נאנדאר) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Naftali (Nandor) Eimer הי\"ד"}, "caption": {"yi": "געב' 1920 מאטעסאלקא, זון פון צבי און פייגא", "en": "b. 1920 Mátészalka, son of Tzvi & Feiga"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x33", "kind": "documents", "src": "./photos/yv-naftali-eimer-pot-2.jpg", "people": ["yehoshua-esther-eimer"], "title": {"yi": "יד ושם דף עד: נאנדאר (נפתלי) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Nandor (Naftali) Eimer הי\"ד"}, "caption": {"yi": "געב' 1900 מאטעסאלקא, ווייב גאלדיע", "en": "b. 1900 Mátészalka, wife Goldie"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x34", "kind": "documents", "src": "./photos/yv-feiga-eimer-pot.jpg", "people": ["yehoshua-esther-eimer", "z5a"], "title": {"yi": "יד ושם דף עד: פייגא איימער (געב' גינסלער) הי\"ד", "en": "Yad Vashem Page of Testimony: Feiga Eimer (née Guncsler) הי\"ד"}, "caption": {"yi": "19 יאר, מאטעסאלקא, טאטע יצחק", "en": "Age 19, Mátészalka, father Yitzchak"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x35", "kind": "documents", "src": "./photos/yv-albert-eimer-pot.jpg", "people": ["yehoshua-esther-eimer"], "title": {"yi": "יד ושם דף עד: אלבערט איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Albert Eimer הי\"ד"}, "caption": {"yi": "געב' 1942 מאטעסאלקא, זון פון נאנדאר (נפתלי) און גאלדיע", "en": "b. 1942 Mátészalka, son of Nandor (Naftali) & Goldie"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x36", "kind": "portraits", "src": "./photos/shlomo-zev-breuer-with-ay.jpg", "people": ["shlomo-zev-breuer", "avrum-yitzchok"], "title": {"yi": "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", "en": "R' Shloma Zev Breuer z\"l with Avrum Yitzchok"}, "caption": {"yi": "דער זיידע מיטן אייניקל", "en": "The grandfather with his grandson"}, "branch": {"yi": "ברייער", "en": "Breuer"}},
+    {"id": "x37", "kind": "portraits", "src": "./photos/yachet-eisdorfer-with-ay.jpg", "people": ["avraham-yitzchak-eisdorfer", "avrum-yitzchok"], "title": {"yi": "באבע יכט אייזדארפער מיט אברהם יצחק", "en": "Baba Yachet Eisdorfer with Avrum Yitzchok"}, "caption": {"yi": "די באבע מיטן אייניקל", "en": "The grandmother with her grandson"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
+    {"id": "x38", "kind": "portraits", "src": "./photos/ruchel-weber.jpg", "people": ["weber-yichus"], "title": {"yi": "רחל וועבער ע\"ה", "en": "Ruchel Weber a\"h"}, "caption": {"yi": "ווייב פון ר' אברהם יודא וועבער", "en": "Wife of R' Avraham Yuda Weber"}, "branch": {"yi": "וועבער", "en": "Weber"}}
   ];
   // Gallery (בילדער) is strictly historical photos, archival documents and matzeivos.
   var MODERN_GALLERY = ["avrum-yitzchok.jpg", "yisroel-yosef-hollender.jpg", "mordechai-hollender.jpg", "esther-yenta-hollender.jpg", "shmuel-yoel-eisdorfer.jpg", "shimon-eisdorfer.jpg", "yaakov-yosef-eisdorfer.jpg", "chaim-zanvil-hollender.jpg", "moshe-hollender.jpg", "elyakim-tzvi-hollender.jpg", "hershy-henny-yitty.jpg", "moshe-avrum-chaim-group.jpg", "eisdorfer-brothers-group.jpg"];
@@ -569,7 +582,7 @@
     return h + "</div>";
   }
 
-  var POPUP_PHOTOS = {
+  var POPUP_PHOTOS = { /* ASS21 */
     "weber-yichus": [
       { src: "./photos/ruchel-weber.jpg", title: { yi: "רחל וועבער", en: "Ruchel Weber" } },
     ],
@@ -577,20 +590,39 @@
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, sub: { yi: "קרית יואל (#1732), כ\"א כסלו תשנ\"ז", en: "Kiryas Yoel (#1732), 21 Kislev 5757" } }
     ],
     "shlomo-zev-breuer": [
-      { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shloma Zev Breuer z\"l with Avrum Yitzchok" } }
+      { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shloma Zev Breuer z\"l with Avrum Yitzchok" } },
+      {"src": "./photos/matzeiva-1893.jpg", "title": {"yi": "מצבה: ר' חיים יוסף ברייער (מאנטרעאל)", "en": "Matzeiva: R' Chaim Yosef Breuer (Montreal)"}, "sub": {"yi": "קרית יואל (#1893), כ\"ח אב תשנ\"ח", "en": "Kiryas Yoel (#1893), 28 Av 5758"}}
     ],
     "avrum-yitzchok": [
       { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shloma Zev Breuer z\"l with Avrum Yitzchok" } },
       { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } }
     ],
     "avraham-yitzchak-eisdorfer": [
-      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } }
+      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } },
+      {"src": "./photos/avraham-yitzchak-eisdorfer-portrait.jpg", "title": {"yi": "ר' אברהם יצחק אייזדארפער ז\"ל", "en": "R' Avraham Yitzchak Eisdorfer z\"l"}, "sub": {"yi": "נאך וועמען אברהם יצחק הייסט", "en": "Avrum Yitzchok's namesake"}},
+      {"src": "./photos/avraham-yitzchak-eisdorfer-child.jpg", "title": {"yi": "ר' אברהם יצחק אייזדארפער ז\"ל אלס קינד", "en": "R' Avraham Yitzchak Eisdorfer z\"l as a child"}},
+      {"src": "./photos/nitra-yeshiva-1.jpg", "title": {"yi": "ר' אברהם יצחק אייזדארפער ז\"ל לערנען אין ניטרא ישיבה", "en": "R' Avraham Yitzchak Eisdorfer z\"l learning in Nitra Yeshiva"}, "sub": {"yi": "אינעווייניג", "en": "Indoors"}},
+      {"src": "./photos/nitra-yeshiva-2.jpg", "title": {"yi": "ר' אברהם יצחק אייזדארפער ז\"ל לערנען אין ניטרא ישיבה", "en": "R' Avraham Yitzchak Eisdorfer z\"l learning in Nitra Yeshiva"}, "sub": {"yi": "אינדרויסן", "en": "Outdoors"}},
+      {"src": "./photos/learning-with-r-dov.jpg", "title": {"yi": "לערנען מיט ר' דוב אייזדארפער", "en": "Learning with R' Dov Eisdorfer"}, "sub": {"yi": "ר' דוב לערנט מיט זיין זון אברהם יצחק", "en": "R' Dov learning with his son Avraham Yitzchak"}},
+      {"src": "./photos/1946-debrecen-birth-cert.jpg", "title": {"yi": "געבורט שיין, דעברעצין 1946", "en": "1946 Debrecen Birth Certificate"}, "sub": {"yi": "22 אפריל 1946, אברהם יצחק (טיבאר) אייזדארפער", "en": "Apr 22, 1946, Avraham Yitzchak (Tibor) Eisdorfer"}},
+      {"src": "./photos/debrecen-32-simonffy-house.jpg", "title": {"yi": "32א שימאנפי גאס, דעברעצין", "en": "32a Simonffy utca, Debrecen"}, "sub": {"yi": "די משפחה הויז אין דעברעצין, אונגארן", "en": "The family house in Debrecen, Hungary"}},
+      {"src": "./photos/debrecen-house-1998-return.jpg", "title": {"yi": "צוריק ביים הויז אין דעברעצין, 1998", "en": "Back at the Debrecen house, 1998"}},
+      {"src": "./photos/debrecen-synagogue.jpg", "title": {"yi": "די שול אין דעברעצין", "en": "The Debrecen synagogue"}},
+      {"src": "./photos/debrecen-road-sign.jpg", "title": {"yi": "דעברעצין שילד", "en": "Debrecen road sign"}},
+      {"src": "./photos/avraham-yitzchak-eisdorfer-matzeiva.jpg", "title": {"yi": "מצבה: ר' אברהם יצחק אייזדארפער ז\"ל", "en": "Matzeiva: R' Avraham Yitzchak Eisdorfer z\"l"}, "sub": {"yi": "כ\"ב אדר א' תשע\"א", "en": "22 Adar I 5771"}}
     ],
     "dov-eisdorfer": [
       { src: "./photos/crop_keywest-citizen_1962-10-19_p1_rabbi-slain.jpg", title: { yi: "צייטונג 1962, \"In Vicious Street Attack\" (Key West Citizen)", en: "1962 newspaper, \"In Vicious Street Attack\" (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 1, ר׳ בערנארד (דוב) אייזדארפער, 55 יאר אלט", en: "Key West Citizen, Oct 19, 1962, p. 1, Rabbi Bernard (Dov) Eisdorfer, 55" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=1" },
       { src: "./photos/crop_keywest-citizen_1962-10-19_p10_funeral.jpg", title: { yi: "צייטונג 1962, די לוויה פון ר׳ דוב אייזדארפער הי\"ד (Key West Citizen)", en: "1962 newspaper, Funeral of R’ Dov Eisdorfer הי\"ד (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 10, ארום 10,000 מלווים ביי ישיבה יטב לב דסאטמאר", en: "Key West Citizen, Oct 19, 1962, p. 10, about 10,000 mourners at Yeshiva Yetev Lev D’Satmar" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=10" },
       { src: "./photos/crop_evening-star_1962-10-19_p28_funeral.jpg", title: { yi: "צייטונג 1962, באריכט פון דער לוויה (Evening Star)", en: "1962 newspaper, Funeral report (Evening Star)" }, sub: { yi: "וואשינגטאן עוונינג סטאר, 19 אקטאבער 1962, זייט 28, געקומען פון טשעכאסלאוואקיי מיט זיין ווייב און פינף קינדער", en: "Washington Evening Star, Oct 19, 1962, p. 28, came from Czechoslovakia with his wife and five children" }, url: "https://www.loc.gov/resource/sn83045462/1962-10-19/ed-1/?sp=28" },
-      { src: "./photos/crop_phoenix-jewish-news_1962-11-09_p1_jta.jpg", title: { yi: "צייטונג 1962, JTA באריכט (Phoenix Jewish News)", en: "1962 newspaper, JTA follow-up (Phoenix Jewish News)" }, sub: { yi: "פעניקס דזשואיש ניוס, 9 נאוועמבער 1962, זייט 1, בארויבט פון $2,000 ישיבה-נדבות פאר שמחת תורה", en: "Phoenix Jewish News, Nov 9, 1962, p. 1, robbed of $2,000 in yeshiva donations for Simchas Torah" }, url: "https://www.loc.gov/resource/sn78001213/1962-11-09/ed-1/?sp=1" },
+      { src: "./photos/crop_phoenix-jewish-news_1962-11-09_p1_jta.jpg", title: { yi: "צייטונג 1962, JTA באריכט (Phoenix Jewish News)", en: "1962 newspaper, JTA follow-up (Phoenix Jewish News)" }, sub: { yi: "פעניקס דזשואיש ניוס, 9 נאוועמבער 1962, זייט 1, בארויבט פון $2,000 ישיבה-נדבות פאר שמחת תורה", en: "Phoenix Jewish News, Nov 9, 1962, p. 1, robbed of $2,000 in yeshiva donations for Simchas Torah" }, url: "https://www.loc.gov/resource/sn78001213/1962-11-09/ed-1/?sp=1" },,
+      {"src": "./photos/1962-wagner-telegram.jpg", "title": {"yi": "1962 טעלעגראם פון ניו יארק מעיאר וואגנער", "en": "1962 NYC Mayor Wagner Telegram"}, "sub": {"yi": "טרייסט טעלעגראם נאך ר' דוב אייזדארפער הי\"ד", "en": "Condolence telegram after R' Dov Eisdorfer הי\"ד"}},
+      {"src": "./photos/matzeiva-r-dov-eisdorfer-10713.jpg", "title": {"yi": "מצבה: ר' דוב אייזדארפער הי\"ד", "en": "Matzeiva: R' Dov Eisdorfer הי\"ד"}, "sub": {"yi": "כ' תשרי תשכ\"ג (#10713)", "en": "20 Tishrei 5723 (#10713)"}},
+      {"src": "./photos/satmar-rebbe-ship-r-berl.jpg", "title": {"yi": "דער סאטמארער רב אויפן שיף מיט ר' בערל", "en": "The Satmar Rebbe on the ship with R' Berl"}},
+      {"src": "./photos/learning-with-r-dov.jpg", "title": {"yi": "לערנען מיט ר' דוב אייזדארפער", "en": "Learning with R' Dov Eisdorfer"}, "sub": {"yi": "ר' דוב לערנט מיט זיין זון אברהם יצחק", "en": "R' Dov learning with his son Avraham Yitzchak"}},
+      {"src": "./photos/paroches-1-crown.jpg", "title": {"yi": "פרוכת לזכר ר' דוב אייזדארפער הי\"ד (קרוין)", "en": "Paroches in memory of R' Dov Eisdorfer הי\"ד (crown)"}},
+      {"src": "./photos/paroches-2-pillars.jpg", "title": {"yi": "פרוכת לזכר ר' דוב אייזדארפער הי\"ד (זיילן)", "en": "Paroches in memory of R' Dov Eisdorfer הי\"ד (pillars)"}},
+      {"src": "./photos/aron-kodesh-1.jpg", "title": {"yi": "ארון קודש לזכר ר' דוב אייזדארפער הי\"ד", "en": "Aron Kodesh in memory of R' Dov Eisdorfer הי\"ד"}}
     ],
     "yaakov-zalman-hollender": [
       { src: "./photos/hollender-vintage-wedding.jpg", title: { yi: "חתונה בילד, ר' יעקב זלמן און פרומעט האללענדער", en: "Wedding photo, R' Yaakov Zalman & Frimet Hollender" } },
@@ -615,6 +647,66 @@
     ],
     "w_rema": [
       { src: "./photos/rema-synagogue-krakow.jpg", title: { yi: "די רמ\"א שול אין קראקא (געבויט 1553)", en: "The Rema Synagogue in Krakow (built 1553)" }, sub: { yi: "וויקימעדיא, CC BY-SA", en: "Wikimedia Commons, CC BY-SA" } }
+    ],
+    "b4a": [
+      {"src": "./photos/matzeiva-10099.jpg", "title": {"yi": "מצבה: ר' משה ברייער בן ר' חיים אריה", "en": "Matzeiva: R' Moshe Breuer ben R' Chaim Aryeh"}, "sub": {"yi": "קרית יואל (#10099), כ' אב תשל\"ג", "en": "Kiryas Yoel (#10099), 20 Av 5733"}}
+    ],
+    "b4b": [
+      {"src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breuer a\"h"}, "sub": {"yi": "קרית יואל (#10464), ט' ניסן תשמ\"ט", "en": "Kiryas Yoel (#10464), 9 Nissan 5749"}}
+    ],
+    "b5": [
+      {"src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breuer a\"h"}, "sub": {"yi": "קרית יואל (#10464), ט' ניסן תשמ\"ט", "en": "Kiryas Yoel (#10464), 9 Nissan 5749"}}
+    ],
+    "moshe-bracha-breuer": [
+      {"src": "./photos/matzeiva-10099.jpg", "title": {"yi": "מצבה: ר' משה ברייער בן ר' חיים אריה", "en": "Matzeiva: R' Moshe Breuer ben R' Chaim Aryeh"}, "sub": {"yi": "קרית יואל (#10099), כ' אב תשל\"ג", "en": "Kiryas Yoel (#10099), 20 Av 5733"}},
+      {"src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breuer a\"h"}, "sub": {"yi": "קרית יואל (#10464), ט' ניסן תשמ\"ט", "en": "Kiryas Yoel (#10464), 9 Nissan 5749"}},
+      {"src": "./photos/matzeiva-1468.jpg", "title": {"yi": "מצבה: ר' אברהם ברייער", "en": "Matzeiva: R' Avraham Breuer"}, "sub": {"yi": "קרית יואל (#1468), ט\"ו כסלו תשע\"ב", "en": "Kiryas Yoel (#1468), 15 Kislev 5772"}}
+    ],
+    "yisrael-moshe-hollender": [
+      {"src": "./photos/matzeiva-getzil-hollender.jpg", "title": {"yi": "מצבה: ר' אליקים צבי (געציל) האללענדער", "en": "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender"}, "sub": {"yi": "קרית יואל (#1732), כ\"א כסלו תשנ\"ז, מיט די הזכרה פאר די עלטערן און זיידעס אונטן", "en": "Kiryas Yoel (#1732), 21 Kislev 5757, with the memorial for his parents and grandparents at the bottom"}}
+    ],
+    "h_yz0": [
+      {"src": "./photos/matzeiva-getzil-hollender.jpg", "title": {"yi": "מצבה: ר' אליקים צבי (געציל) האללענדער", "en": "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender"}, "sub": {"yi": "קרית יואל (#1732), כ\"א כסלו תשנ\"ז, מיט די הזכרה פאר די עלטערן און זיידעס אונטן", "en": "Kiryas Yoel (#1732), 21 Kislev 5757, with the memorial for his parents and grandparents at the bottom"}}
+    ],
+    "z4a": [
+      {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}}
+    ],
+    "z4b": [
+      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבא חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
+    ],
+    "z5a": [
+      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Yehoshua Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/yv-naftali-eimer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: נפתלי (נאנדאר) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Naftali (Nandor) Eimer הי\"ד"}, "sub": {"yi": "געב' 1920 מאטעסאלקא, טאטע צבי, מאמע פייגא (נומער 1921493)", "en": "b. 1920 Mátészalka, father Tzvi, mother Feiga (Item 1921493)"}},
+      {"src": "./photos/yv-feiga-eimer-pot.jpg", "title": {"yi": "יד ושם דף עד: פייגא איימער (געב' גינסלער) הי\"ד", "en": "Yad Vashem Page of Testimony: Feiga Eimer (née Guncsler) הי\"ד"}, "sub": {"yi": "19 יאר, מאטעסאלקא, טאטע יצחק (נומער 1217506)", "en": "Age 19, Mátészalka, father Yitzchak (Item 1217506)"}}
+    ],
+    "z5b": [
+      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+    ],
+    "z6a": [
+      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Yehoshua Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+    ],
+    "z6b": [
+      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+    ],
+    "yehoshua-esther-eimer": [
+      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Yehoshua Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/esther-yenta-eimer-wedding.jpg", "title": {"yi": "חתונה בילד מיט אסתר יענטא איימער", "en": "Vintage wedding photo with Esther Yenta Eimer"}, "sub": {"yi": "אין צענטער מיט דער גאלדענער קייט, רעכטס פון דער כלה", "en": "Center with gold chain, right of the kallah"}},
+      {"src": "./photos/yv-naftali-eimer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: נפתלי (נאנדאר) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Naftali (Nandor) Eimer הי\"ד"}, "sub": {"yi": "געב' 1920 מאטעסאלקא, טאטע צבי, מאמע פייגא (נומער 1921493)", "en": "b. 1920 Mátészalka, father Tzvi, mother Feiga (Item 1921493)"}},
+      {"src": "./photos/yv-naftali-eimer-pot-2.jpg", "title": {"yi": "יד ושם דף עד: נאנדאר (נפתלי) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Nandor (Naftali) Eimer הי\"ד"}, "sub": {"yi": "געב' 1900 מאטעסאלקא, ווייב גאלדיע (נומער 1928659)", "en": "b. 1900 Mátészalka, wife Goldie (Item 1928659)"}},
+      {"src": "./photos/yv-feiga-eimer-pot.jpg", "title": {"yi": "יד ושם דף עד: פייגא איימער (געב' גינסלער) הי\"ד", "en": "Yad Vashem Page of Testimony: Feiga Eimer (née Guncsler) הי\"ד"}, "sub": {"yi": "19 יאר, מאטעסאלקא, טאטע יצחק (נומער 1217506)", "en": "Age 19, Mátészalka, father Yitzchak (Item 1217506)"}},
+      {"src": "./photos/yv-albert-eimer-pot.jpg", "title": {"yi": "יד ושם דף עד: אלבערט איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Albert Eimer הי\"ד"}, "sub": {"yi": "געב' 1942 מאטעסאלקא, זון פון נאנדאר (נפתלי) און גאלדיע (נומער 1857262)", "en": "b. 1942 Mátészalka, son of Nandor (Naftali) & Goldie (Item 1857262)"}}
+    ],
+    "chaim-zafir": [
+      {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}},
+      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבא חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
+    ],
+    "e_ap": [
+      {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "sub": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999 (נומער 1051442)", "en": "Submitted by Shmuel Berenblut Kehati, 1999 (Item 1051442)"}},
+      {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-2.jpg", "title": {"yi": "יד ושם דף עד: פנחס אברהם אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: Pinkas Abraham Eisdorfer הי\"ד"}, "sub": {"yi": "געב' 1881 אילניצע, געוואוינט אין אוזשהאראד, איינגעגעבן דורך אברהם פנחס אייזדארפער (נומער 1287666)", "en": "b. 1881 Ilnice, lived in Uzhorod, submitted by Avraham Pinchas Eisdorfer (Item 1287666)"}},
+      {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "sub": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן דורך מלכה לענסער, 2016 (נומער 13258466)", "en": "Lived in Debrecen, submitted by Malky Lencz, 2016 (Item 13258466)"}}
     ]
   };
 
@@ -702,13 +794,13 @@
     "paroches-2-pillars.jpg": ["dov-eisdorfer"],
     "aron-kodesh-1.jpg": ["dov-eisdorfer"],
     "avraham-yitzchak-eisdorfer-matzeiva.jpg": ["avraham-yitzchak-eisdorfer"],
-    "matzeiva-chaya-sarah-zafir-784.jpg": ["chaya-sarah-zafir"],
+    "matzeiva-chaya-sarah-zafir-784.jpg": ["chaim-zafir", "z4b"],
     "matzeiva-1893.jpg": ["shlomo-zev-breuer"],
     "matzeiva-1468.jpg": ["moshe-bracha-breuer"],
-    "matzeiva-10099.jpg": ["moshe-bracha-breuer"],
-    "matzeiva-getzil-hollender.jpg": ["getzil-hollender"],
+    "matzeiva-10099.jpg": ["moshe-bracha-breuer", "b4a"],
+    "matzeiva-getzil-hollender.jpg": ["getzil-hollender", "yisrael-moshe-hollender", "h_yz0"],
     "matzeiva-r-dov-eisdorfer-10713.jpg": ["dov-eisdorfer"],
-    "matzeiva-chaim-zafir-184.jpg": ["chaim-zafir"],
+    "matzeiva-chaim-zafir-184.jpg": ["chaim-zafir", "z4a"],
     "matzeiva-sarah-hollender-1211.jpg": ["sarah-hollender"],
     "matzeiva-laks-1793.jpg": ["avraham-david-laks"],
     "matzeiva-rachel-eisdorfer-1103.jpg": ["rachel-eisdorfer"],
@@ -716,7 +808,9 @@
     "1962-wagner-telegram.jpg": ["dov-eisdorfer"],
     "debrecen-32-simonffy-house.jpg": ["avraham-yitzchak-eisdorfer"],
     "hollender-vintage-wedding.jpg": ["yaakov-zalman-hollender"],
-    "hollender-vintage-family.jpg": ["yaakov-zalman-hollender"]
+    "hollender-vintage-family.jpg": ["yaakov-zalman-hollender"],
+    "nitra-yeshiva-1.jpg": ["avraham-yitzchak-eisdorfer"],
+    "nitra-yeshiva-2.jpg": ["avraham-yitzchak-eisdorfer"]
   };
   function personLabel(id) {
     var en = enName(id);
@@ -746,6 +840,8 @@
   };
   var GALLERY_SOLO = {
     "esther-yenta-eimer-portrait.jpg": 1,
+    "nitra-yeshiva-1.jpg": 1,
+    "nitra-yeshiva-2.jpg": 1,
     "esther-yenta-eimer-wedding.jpg": 1,
     "learning-with-r-dov.jpg": 1,
     "avraham-yitzchak-eisdorfer-portrait.jpg": 1,
@@ -763,14 +859,15 @@
     "matzeiva-laks-1793.jpg": 1
   };
   var GALLERY_LABEL_OVERRIDE = {
-    "matzeiva-1893.jpg": { yi: "ר' חיים יוסף ברייער ז\"ל", en: "R' Chaim Yosef Breuer z\"l" },
-    "matzeiva-1468.jpg": { yi: "ר' אברהם ברייער ז\"ל", en: "R' Avraham Breuer z\"l" },
-    "matzeiva-10099.jpg": { yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breuer z\"l" },
-    "matzeiva-laks-1793.jpg": { yi: "המקובל ר' אברהם דוד לאקס הי\"ד", en: "Mekubal R' Avraham David Laks הי\"ד" }
+    "matzeiva-1893.jpg": { id: "shlomo-zev-breuer", yi: "ר' חיים יוסף ברייער ז\"ל", en: "R' Chaim Yosef Breuer z\"l" },
+    "matzeiva-1468.jpg": { id: "moshe-bracha-breuer", yi: "ר' אברהם ברייער ז\"ל", en: "R' Avraham Breuer z\"l" },
+    "matzeiva-10099.jpg": { id: "moshe-bracha-breuer", yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breuer z\"l" },
+    "matzeiva-chaya-sarah-zafir-784.jpg": { id: "chaim-zafir", yi: "באבא חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" },
+    "matzeiva-laks-1793.jpg": { id: "avraham-david-laks", yi: "המקובל ר' אברהם דוד לאקס הי\"ד", en: "Mekubal R' Avraham David Laks הי\"ד" }
   };
   function galleryLinkLabel(g, id) {
     var f = g.src.split("/").pop();
-    if (GALLERY_LABEL_OVERRIDE[f]) return t(GALLERY_LABEL_OVERRIDE[f]);
+    if (GALLERY_LABEL_OVERRIDE[f] && GALLERY_LABEL_OVERRIDE[f].id === id) return t(GALLERY_LABEL_OVERRIDE[f]);
     if (GALLERY_SOLO[f] && GALLERY_SOLO_LABEL[id]) return t(GALLERY_SOLO_LABEL[id]);
     return personLabel(id);
   }
@@ -1041,6 +1138,7 @@
     if (!rows.length) return "";
     return '<div class="rels"><div class="rels-title">' + (yi() ? "משפחה" : "Family") + '<span class="rels-hint">' + (yi() ? "דרוקט אויף א נאמען צו זען זיין פראפיל" : "Tap a name to open their profile") + "</span></div>" + rows.join("") + "</div>";
   }
+  function noStars(x) { return String(x || "").replace(/★\s*/g, "").replace(/\s{2,}/g, " ").trim(); }
   // ---------- detail modal ----------
   var navStack = [], currentDetail = null;
   function openDetail(id, keepStack) {
@@ -1069,7 +1167,7 @@
     var tz = /★/.test(d.name) || /★/.test(d.role || "") || (d.id && chainIsTzadik(d.id));
     var h = '<div class="m-hero' + (av ? "" : " no-av") + '">' + (av ? '<div class="m-portrait">' + av + "</div>" : "") +
       '<div class="m-badges"><span class="bbadge"><span class="pdot" aria-hidden="true"></span>' + esc(branchName(d.branch)) + "</span>" + (d.badge ? '<span class="badge">' + esc(d.badge) + "</span>" : "") + (tz ? '<span class="tzbadge" title="' + esc(yi() ? "צדיק" : "Tzadik") + '">★</span>' : "") + "</div>" +
-      '<div class="m-name">' + esc(d.name.replace(/^★\s*/, "")) + "</div>" + (d.role ? '<div class="m-role">' + esc(d.role) + "</div>" : "") + "</div>";
+      '<div class="m-name">' + esc(noStars(d.name)) + "</div>" + (d.role ? '<div class="m-role">' + esc(d.role) + "</div>" : "") + "</div>";
     var facts = "";
     if (d.dates) facts += '<div class="m-line m-dates">' + esc(d.dates) + "</div>";
     if (d.yahrzeit) facts += '<div class="m-line"><b>' + (yi() ? "יארצייט: " : "Yahrzeit: ") + "</b>" + esc(d.yahrzeit) + "</div>";
@@ -1097,7 +1195,7 @@
     back.innerHTML = '<span aria-hidden="true">' + (yi() ? "→" : "←") + '</span><span class="sbtn-lbl">' + esc(yi() ? "צוריק" : "Back") + "</span>";
     back.setAttribute("aria-label", yi() ? "צוריק" : "Back");
     m.querySelector(".close").setAttribute("aria-label", yi() ? "פארמאכן" : "Close");
-    m.querySelector(".sheet-title").textContent = d.name.replace(/^★\s*/, "");
+    m.querySelector(".sheet-title").textContent = noStars(d.name);
     m.setAttribute("aria-label", d.name);
     m.querySelector(".m-scroll").scrollTop = 0;
     document.getElementById("overlay").hidden = false;
