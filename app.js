@@ -87,6 +87,9 @@
     "dovid-dov-zafir": pic("dovid-dov-zafir.jpg", "ר' דוד דוב זאפיר", "R' Dovid Dov Zafir"),
     "rivkah-zafir": pic("rivkah-zafir.jpg", "רבקה זאפיר", "Rivkah Zafir"),
     "chaya-sarah-zafir": pic("av-chaya-sarah-zafir.jpg", "באבע חיה שרה זאפיר ע\"ה", "Baba Chaya Sarah Zafir a\"h"),
+    "yaakov-zalman-hollender": pic("yaakov-zalman-hollender.jpg", "זיידע ר' יעקב זלמן האללענדער", "Zeide R' Yaakov Zalman Hollender"),
+    "frimet-hollender": pic("frimet-hollender.jpg", "באבע פרומעט האללענדער", "Baba Frimet Hollender"),
+    "w2": pic("ruchel-weber.jpg", "רחל וועבער", "Ruchel Weber"),
     "dov-eisdorfer": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד")
   };
   // Portrait captions in the profile sheet: everyday name in English, formal name in Yiddish.
@@ -126,7 +129,8 @@
     "dovid-dov-zafir": ["dovid-dov-zafir", "rivkah-zafir"],
     "chaim-zafir": ["chaim-zafir", "chaya-sarah-zafir"],
     "shlomo-zev-breuer": ["shlomo-zev-breuer", "fraida-breuer"],
-    "avraham-yitzchak-eisdorfer": ["avraham-yitzchak-eisdorfer", "yachet-eisdorfer"]
+    "avraham-yitzchak-eisdorfer": ["avraham-yitzchak-eisdorfer", "yachet-eisdorfer"],
+    "yaakov-zalman-hollender": ["yaakov-zalman-hollender", "frimet-hollender"]
   };
   function coupleKey(id) {
     if (COUPLES[id]) return id;
@@ -201,7 +205,7 @@
     var name = n.tzadik ? raw.replace(/^★\s*/, "") : raw;
     if (!yi()) { var en1 = enName(n.key) || ((!n.detail && n.person) ? enName(n.person) : null); if (en1) name = en1; }
     var id = n.detail ? n.key : (n.person || n.key);
-    var avId = n.detail ? n.key : (n.person || n.key);
+    var avId = (n.detail || AVATARS[n.key] || COUPLES[n.key]) ? n.key : (n.person || n.key);
     var inner = (n.tzadik ? '<span class="seal">★</span>' : "") + avatarGroup(avId, "av-lg") + '<div class="nm">' + esc(name) + "</div>" + (n.tag ? '<div class="tg">' + esc(t(n.tag)) + "</div>" : "");
     var btn = clickable ? '<button class="card' + (n.gold ? " gold" : "") + '" data-open="' + id + '" data-pid="' + esc(id) + '">' + inner + "</button>" : '<div class="card' + (n.gold ? " gold" : "") + '" data-pid="' + esc(id) + '">' + inner + "</div>";
     return '<div class="cc">' + btn + (n.sibs ? sibToggle(n.sibs) + sibList(n.sibs) : "") + "</div>";
@@ -380,6 +384,9 @@
   }
 
   var POPUP_PHOTOS = {
+    "weber-yichus": [
+      { src: "./photos/ruchel-weber.jpg", title: { yi: "רחל וועבער", en: "Ruchel Weber" } },
+    ],
     "getzil-hollender": [
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, sub: { yi: "קרית יואל (#1732), כ\"א כסלו תשנ\"ז", en: "Kiryas Yoel (#1732), 21 Kislev 5757" } }
     ],
