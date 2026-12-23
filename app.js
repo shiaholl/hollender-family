@@ -45,10 +45,6 @@
     {"id": "x29", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "caption": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999", "en": "Submitted by Shmuel Berenblut Kehati, 1999"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x30", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-2.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: פנחס אברהם אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: Pinkas Abraham Eisdorfer הי\"ד"}, "caption": {"yi": "געב' 1881 אילניצע, געוואוינט אין אוזשהאראד", "en": "b. 1881 Ilnice, lived in Uzhorod"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x31", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "caption": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן 2016", "en": "Lived in Debrecen, submitted 2016"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
-    {"id": "x32", "kind": "documents", "src": "./photos/yv-naftali-eimer-pot-1.jpg", "people": ["yehoshua-esther-eimer", "z5a"], "title": {"yi": "יד ושם דף עד: נפתלי (נאנדאר) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Naftali (Nandor) Eimer הי\"ד"}, "caption": {"yi": "געב' 1920 מאטעסאלקא, זון פון צבי און פייגא", "en": "b. 1920 Mátészalka, son of Tzvi & Feiga"}, "branch": {"yi": "איימער", "en": "Eimer"}},
-    {"id": "x33", "kind": "documents", "src": "./photos/yv-naftali-eimer-pot-2.jpg", "people": ["yehoshua-esther-eimer"], "title": {"yi": "יד ושם דף עד: נאנדאר (נפתלי) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Nandor (Naftali) Eimer הי\"ד"}, "caption": {"yi": "געב' 1900 מאטעסאלקא, ווייב גאלדיע", "en": "b. 1900 Mátészalka, wife Goldie"}, "branch": {"yi": "איימער", "en": "Eimer"}},
-    {"id": "x34", "kind": "documents", "src": "./photos/yv-feiga-eimer-pot.jpg", "people": ["yehoshua-esther-eimer", "z5a"], "title": {"yi": "יד ושם דף עד: פייגא איימער (געב' גינסלער) הי\"ד", "en": "Yad Vashem Page of Testimony: Feiga Eimer (née Guncsler) הי\"ד"}, "caption": {"yi": "19 יאר, מאטעסאלקא, טאטע יצחק", "en": "Age 19, Mátészalka, father Yitzchak"}, "branch": {"yi": "איימער", "en": "Eimer"}},
-    {"id": "x35", "kind": "documents", "src": "./photos/yv-albert-eimer-pot.jpg", "people": ["yehoshua-esther-eimer"], "title": {"yi": "יד ושם דף עד: אלבערט איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Albert Eimer הי\"ד"}, "caption": {"yi": "געב' 1942 מאטעסאלקא, זון פון נאנדאר (נפתלי) און גאלדיע", "en": "b. 1942 Mátészalka, son of Nandor (Naftali) & Goldie"}, "branch": {"yi": "איימער", "en": "Eimer"}},
     {"id": "x38", "kind": "portraits", "src": "./photos/ruchel-weber.jpg", "people": ["weber-yichus"], "title": {"yi": "רחל וועבער ע\"ה", "en": "Ruchel Weber a\"h"}, "caption": {"yi": "ווייב פון ר' אברהם יודא וועבער", "en": "Wife of R' Avraham Yuda Weber"}, "branch": {"yi": "וועבער", "en": "Weber"}}
   ];
   // Gallery (בילדער) is strictly historical photos, archival documents and matzeivos.
@@ -513,8 +509,7 @@
     }).join("") + "</div></section>";
     var ARCH = [
       { id: "dov-eisdorfer", yi: "אייזדארפער, ר׳ דוב (בערנארד) אייזדארפער הי״ד, 1962", en: "Eisdorfer, R’ Dov (Bernard) Eisdorfer הי״ד, 1962" },
-      { id: "chaim-zafir", yi: "זאפיר", en: "Zafir" },
-      { id: "yehoshua-esther-eimer", yi: "איימער", en: "Eimer" }
+      { id: "chaim-zafir", yi: "זאפיר", en: "Zafir" }
     ];
     h += '<section class="nsec archives"><h2>' + (yi() ? "ארכיוו מקורות" : "Archival sources") + '</h2><div class="arch-note">' + (yi() ? "צייטונגען פון Library of Congress און דפי-עד פון יד ושם, דרוקט צו עפענען דעם מקור." : "Library of Congress newspapers and Yad Vashem Pages of Testimony, click to open the original source.") + '</div>' + ARCH.map(function (g) {
       return '<div class="arch-group" style="--b:' + COLORS[person(g.id).branch] + '"><h3>' + personLinks(yi() ? g.yi : g.en) + '</h3><ul>' + POPUP_SOURCES[g.id].map(function (x) { return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(t(x)) + " ↗</a></li>"; }).join("") + "</ul></div>";
@@ -675,8 +670,6 @@
     "z5a": [
       {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Yehoshua Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
       {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
-      {"src": "./photos/yv-naftali-eimer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: נפתלי (נאנדאר) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Naftali (Nandor) Eimer הי\"ד"}, "sub": {"yi": "געב' 1920 מאטעסאלקא, טאטע צבי, מאמע פייגא (נומער 1921493)", "en": "b. 1920 Mátészalka, father Tzvi, mother Feiga (Item 1921493)"}},
-      {"src": "./photos/yv-feiga-eimer-pot.jpg", "title": {"yi": "יד ושם דף עד: פייגא איימער (געב' גינסלער) הי\"ד", "en": "Yad Vashem Page of Testimony: Feiga Eimer (née Guncsler) הי\"ד"}, "sub": {"yi": "19 יאר, מאטעסאלקא, טאטע יצחק (נומער 1217506)", "en": "Age 19, Mátészalka, father Yitzchak (Item 1217506)"}}
     ],
     "z5b": [
       {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
@@ -692,10 +685,6 @@
       {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Yehoshua Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
       {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
       {"src": "./photos/esther-yenta-eimer-wedding.jpg", "title": {"yi": "חתונה בילד מיט אסתר יענטא איימער", "en": "Vintage wedding photo with Esther Yenta Eimer"}, "sub": {"yi": "אין צענטער מיט דער גאלדענער קייט, רעכטס פון דער כלה", "en": "Center with gold chain, right of the kallah"}},
-      {"src": "./photos/yv-naftali-eimer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: נפתלי (נאנדאר) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Naftali (Nandor) Eimer הי\"ד"}, "sub": {"yi": "געב' 1920 מאטעסאלקא, טאטע צבי, מאמע פייגא (נומער 1921493)", "en": "b. 1920 Mátészalka, father Tzvi, mother Feiga (Item 1921493)"}},
-      {"src": "./photos/yv-naftali-eimer-pot-2.jpg", "title": {"yi": "יד ושם דף עד: נאנדאר (נפתלי) איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Nandor (Naftali) Eimer הי\"ד"}, "sub": {"yi": "געב' 1900 מאטעסאלקא, ווייב גאלדיע (נומער 1928659)", "en": "b. 1900 Mátészalka, wife Goldie (Item 1928659)"}},
-      {"src": "./photos/yv-feiga-eimer-pot.jpg", "title": {"yi": "יד ושם דף עד: פייגא איימער (געב' גינסלער) הי\"ד", "en": "Yad Vashem Page of Testimony: Feiga Eimer (née Guncsler) הי\"ד"}, "sub": {"yi": "19 יאר, מאטעסאלקא, טאטע יצחק (נומער 1217506)", "en": "Age 19, Mátészalka, father Yitzchak (Item 1217506)"}},
-      {"src": "./photos/yv-albert-eimer-pot.jpg", "title": {"yi": "יד ושם דף עד: אלבערט איימער הי\"ד", "en": "Yad Vashem Page of Testimony: Albert Eimer הי\"ד"}, "sub": {"yi": "געב' 1942 מאטעסאלקא, זון פון נאנדאר (נפתלי) און גאלדיע (נומער 1857262)", "en": "b. 1942 Mátészalka, son of Nandor (Naftali) & Goldie (Item 1857262)"}}
     ],
     "chaim-zafir": [
       {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}},
@@ -888,11 +877,6 @@
     "chaim-zafir": [
       { yi: "יד ושם: אפרים צבי זאפיר (קארעי, רומעניע), טאטע: דוד דוב, ווייב: העניא; איבערגעגעבן דורך אליעזר זאב זאפיר", en: "Yad Vashem: Efraim Tzvi Zafir (Carei, Romania), father David Dov, wife Henia; submitted by Eliezer Zeev Zafir", url: YV + "13231448" }
     ],
-    "yehoshua-esther-eimer": [
-      { yi: "יד ושם: נפתלי (נאנדאר) איימער, געב׳ 1920 מאטעסאלקא, זון פון צבי און פייגא, אומגעקומען אין בערגען-בעלזען 1944", en: "Yad Vashem: Naftali (Nandor) Eimer, b. 1920 Mátészalka, son of Tzvi & Feiga, perished at Bergen-Belsen 1944", url: YV + "13540774" },
-      { yi: "יד ושם: אלבערט איימער, געב׳ 1942 מאטעסאלקא", en: "Yad Vashem: Albert Eimer, b. 1942 Mátészalka", url: YV + "1857262" },
-      { yi: "יד ושם: פייגא איימער, 19 יאר, מאטעסאלקא", en: "Yad Vashem: Feiga Eimer, age 19, Mátészalka", url: YV + "1217506" }
-    ]
   };
   POPUP_SOURCES["dovid-dov-zafir"] = POPUP_SOURCES["chaim-zafir"];
   function sourcesBlock(id) {
