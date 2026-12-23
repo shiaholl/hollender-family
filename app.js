@@ -1072,7 +1072,15 @@
     "sib-shmuel-yoel": { spouse: { yi: "ביילא אייזדארפער (ווירצבערגער)", en: "Beilu Eisdorfer (Wurtzberger)", img: "./photos/beilu-eisdorfer.jpg" }, children: [
       { yi: "מרדכי", en: "Mordechai" }, { yi: "יטי", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg" }, { yi: "שעיה", en: "Shaya" },
       { yi: "רחל", en: "Ruchel" }, { yi: "אייגי", en: "Aigy" } ] },
-    "sib-shimon": { spouse: { yi: "גאלדי אייזדארפער (שפיצער)", en: "Goldy Eisdorfer (Spitzer)", img: "./photos/goldy-eisdorfer.jpg" }, children: [{ yi: "אלי", en: "Eli", img: "./photos/eli-eisdorfer.jpg" }] }
+    "sib-shimon": { spouse: { yi: "גאלדי אייזדארפער (שפיצער)", en: "Goldy Eisdorfer (Spitzer)", img: "./photos/goldy-eisdorfer.jpg" }, children: [{ yi: "אלי", en: "Eli", img: "./photos/eli-eisdorfer.jpg" }] },
+    "gp-z-1": { spouse: { yi: "חיה (סאמעט)", en: "Chaya (Samet)" } },
+    "gp-z-2": { spouse: { yi: "טאמי", en: "Tamee" } },
+    "gp-z-4": { spouse: { yi: "ברוכי", en: "Bruchy" } },
+    "gp-z-5": { spouse: { yi: "איידי", en: "Idy" } },
+    "gp-z-6": { spouse: { yi: "יואלי גליק", en: "Yoely Glick" } },
+    "gp-z-7": { spouse: { yi: "עטי", en: "Etty" } },
+    "gp-z-8": { spouse: { yi: "שירה", en: "Shira" } },
+    "gp-z-9": { spouse: { yi: "גיטי", en: "Gitty" } }
   };
   function familyBlock(id) {
     var f = FAMILIES[id]; if (!f) return "";
