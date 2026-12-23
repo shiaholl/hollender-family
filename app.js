@@ -2028,6 +2028,7 @@
     { type: "yahrzeit", open: "chaim-zafir", m: "Sivan", d: 21, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "כ\"א סיון", en: "21 Sivan" } },
     { type: "yahrzeit", open: "chaim-zafir", m: "Kislev", d: 28, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ח כסלו", en: "28 Kislev" } },
     { type: "yahrzeit", open: "yehoshua-esther-eimer", m: "Nisan", d: 10, name: { yi: "אסתר יענטא איימער ע\"ה", en: "Esther Yenta Eimer a\"h" }, heb: { yi: "י' ניסן", en: "10 Nissan" } },
+    { type: "yahrzeit", open: "yehoshua-esther-eimer", m: "Tevet", d: 17, name: { yi: "ר' יהושע איימער ז\"ל", en: "R' Shia Eimer z\"l" }, heb: { yi: "י\"ז טבת", en: "17 Tevet" } },
     { type: "yahrzeit", open: "dov-eisdorfer", m: "Tishrei", d: 20, name: { yi: "ר' דוב (בערל) אייזדארפער הי\"ד", en: "R' Dov (Berl) Eisdorfer הי\"ד" }, heb: { yi: "כ' תשרי", en: "20 Tishrei" } },
     { type: "yahrzeit", open: "rachel-eisdorfer", m: "Nisan", d: 24, name: { yi: "באבע רחל אייזדארפער (לעבאוויטש) ע\"ה", en: "Bubby Rachel Eisdorfer (Lebovits) a\"h" }, heb: { yi: "כ\"ד ניסן", en: "24 Nissan" } },
     { type: "yahrzeit", open: "avraham-yitzchak-eisdorfer", m: "Adar1", d: 22, name: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל", en: "R' Avraham Yitzchak Eisdorfer z\"l" }, heb: { yi: "כ\"ב אדר א'", en: "22 Adar I" } },
