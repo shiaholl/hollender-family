@@ -820,3 +820,9 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
   .modal.sheet.person-sheet .m-hero{margin:0 -16px 0;padding:8px 16px 16px}
   .modal.sheet.person-sheet .m-name{font-size:23px}
 }
+
+/* Sibling spouse and children inside the Family section */
+.modal.sheet.person-sheet .rel-row.fam-rel .fam-person{font-weight:600;font-size:14.5px}
+.modal.sheet.person-sheet .rel-row.fam-rel .fam-kids{display:flex;flex-wrap:wrap;gap:6px}
+.modal.sheet.person-sheet .rel-row.fam-rel .fam-kid{min-height:36px}
+.modal.sheet.person-sheet .rel-row.fam-rel .fam-thumb{width:30px;height:30px}

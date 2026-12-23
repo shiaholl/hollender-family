@@ -1080,15 +1080,15 @@
     function zl(o) { return (yi() ? "פארגרעסערן בילד פון " : "Enlarge photo of ") + t(o); }
     function openTag(o, cls) { return o.img ? '<button type="button" class="' + cls + ' fam-zoom" data-zoom="' + esc(o.full || o.img) + '" data-cap="' + esc(o.cap ? t(o.cap) : t(o)) + '" aria-label="' + esc(zl(o)) + '">' : '<span class="' + cls + '">'; }
     function closeTag(o) { return o.img ? "</button>" : "</span>"; }
-    var h = '<div class="fam"><div class="fam-title">' + (yi() ? "משפחה" : "Family") + '</div>';
+    var h = "";
     if (f.spouse) {
-      h += '<div class="fam-row"><span class="fam-k">' + (yi() ? "מאן אדער ווייב" : "Spouse") + '</span>' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div>";
+      h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true">⚭</span>' + (yi() ? "מאן אדער ווייב" : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
     }
     if (f.children && f.children.length) {
-      h += '<div class="fam-row"><span class="fam-k">' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</span><span class="fam-kids">' +
-        f.children.map(function (c, i) { return openTag(c, "fam-kid" + (c.img ? " with-pic" : "")) + (f.children.length > 1 ? '<span class="n">' + (i + 1) + "</span>" : "") + thumb(c) + esc(t(c)) + closeTag(c); }).join("") + "</span></div>";
+      h += '<div class="rel-row fam-rel" data-fam="children"><div class="rel-k"><span class="rel-ico" aria-hidden="true">↓</span>' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</div><div class="rel-v fam-kids">' +
+        f.children.map(function (c, i) { return openTag(c, "fam-kid" + (c.img ? " with-pic" : "")) + (f.children.length > 1 ? '<span class="n">' + (i + 1) + "</span>" : "") + thumb(c) + esc(t(c)) + closeTag(c); }).join("") + "</div></div>";
     }
-    return h + "</div>";
+    return h;
   }
 
   var POPUP_PHOTOS = { /* ASS21 */
@@ -1682,7 +1682,8 @@
     var s0 = personLabel(id).replace(/^★\s*/, "");
     return s0;
   }
-  function relChips(id) {
+  function relChips(id, famRows) {
+    famRows = famRows || "";
     var r = relOf(id);
     var groups = [
       ["parents", { yi: "עלטערן", en: "Parents" }, "↑"],
@@ -1701,6 +1702,14 @@
         return '<button type="button" class="rel-chip" data-walk="' + esc(x) + '" style="--b:' + COLORS[br] + '">' + av + '<span>' + esc(chipLabel(x)) + "</span></button>";
       }).join("") + "</div></div>";
     });
+    if (famRows) {
+      // Sibling spouse and children sit right after Parents and above Siblings, inside the one Family section.
+      var at = rows.length;
+      var sibIdx = -1, k = 0;
+      groups.forEach(function (g) { if (!r[g[0]].length) return; if (g[0] === "siblings" && sibIdx < 0) sibIdx = k; k++; });
+      if (sibIdx >= 0) at = sibIdx;
+      rows.splice(at, 0, famRows);
+    }
     if (!rows.length) return "";
     return '<div class="rels"><div class="rels-title">' + (yi() ? "משפחה" : "Family") + "</div>" + rows.join("") + "</div>";
   }
@@ -1773,13 +1782,12 @@
     if (d.namesake) facts += '<div class="m-line"><b>' + (yi() ? "נאמען: " : "Namesake: ") + "</b>" + esc(d.namesake) + "</div>";
     if (facts) h += '<div class="m-facts">' + facts + "</div>";
     if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
-    h += relChips(d.id);
+    h += relChips(d.id, s ? familyBlock(s.id) : "");
     if (d.siblings && d.siblings.length) {
       h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(yi() ? "געשוויסטער" : "Siblings") + '</div><div class="m-sibs-list">' +
         d.siblings.map(function (sb) { return '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
         '</div></div>';
     }
-    if (s) h += familyBlock(s.id);
     var px = POPUP_PHOTOS[d.id];
     if (px) h += '<div class="m-strip-title">' + (yi() ? "בילדער" : "Photos") + '</div><div class="m-photos m-strip">' + px.map(function (a) { return '<figure><img loading="lazy" decoding="async" src="' + esc(a.src) + '" alt="' + esc(t(a.title)) + '" data-zoom="' + esc(a.src) + '" data-cap="' + esc(t(a.title)) + (a.sub ? ", " + esc(t(a.sub)) : "") + '"><figcaption>' + esc(t(a.title)) + (a.sub ? '<div class="arch-note">' + esc(t(a.sub)) + '</div>' : "") + (a.url ? '<a class="srclink" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + (yi() ? "מקור: Library of Congress ↗" : "Source: Library of Congress ↗") + '</a>' : "") + '</figcaption></figure>'; }).join("") + "</div>";
     if (cp && cp.length > 1 && (!img || cp.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
