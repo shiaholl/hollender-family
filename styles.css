@@ -748,3 +748,30 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
 /* New York & Montreal inset in the Roots Map */
 .roots-eu.tall{aspect-ratio:1033.7/1110}
 .roots-us-title{transform:translate(0,-100%)}
+
+/* Bigger invisible tap area around each town pin on touch screens */
+@media (pointer:coarse){
+  .rp-town:before{content:"";position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%}
+  .rp-label:before{content:"";position:absolute;inset:-7px -6px}
+}
+/* Town pop-up (same sheet as a person's profile) */
+.town-pop{padding:4px 2px 8px}
+.tp-head{display:flex;align-items:center;gap:12px}
+.tp-dot{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--b);border:3px solid #FFFDF9;box-shadow:0 1px 4px rgba(60,40,15,.4);box-sizing:border-box}
+.tp-titles{min-width:0}
+.tp-name{font-family:var(--serif);font-size:26px;line-height:1.2;margin:0;color:var(--ink)}
+.tp-region{font-size:14px;color:#6E5429;margin-top:2px}
+.tp-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tp-badge{--b:var(--shared)}
+.tp-line{font-size:17px;font-weight:700;line-height:1.45;margin:14px 0 0;color:var(--ink)}
+.tp-detail{font-size:15px;line-height:1.5;margin:8px 0 0;color:var(--muted)}
+.tp-note{font-size:15.5px;line-height:1.55;margin:8px 0 0;color:var(--ink)}
+.tp-people{font-size:14.5px;line-height:1.5;margin:8px 0 0;color:var(--muted)}
+.tp-fam{margin-top:16px;padding-top:12px;border-top:1px solid var(--hair)}
+.tp-fam-title{font-size:13px;font-weight:700;color:#6E5429;margin-bottom:4px}
+@media (min-width:701px){
+  .overlay:has(.modal.town-sheet){align-items:center;justify-content:center;padding:24px}
+  .modal.sheet.town-sheet{width:min(560px,100%);height:auto;max-height:min(86vh,760px);border-radius:20px;animation:townPopIn .2s ease-out}
+  .modal.sheet.town-sheet .sheet-bar{border-radius:20px 20px 0 0}
+  @keyframes townPopIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+}

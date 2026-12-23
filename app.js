@@ -1417,7 +1417,7 @@
     }, 120);
   });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { layoutRootsLabels(); });
-  function focusPlace(id, fromCard) {
+  function focusPlace(id, fromCard, noScroll) {
     state.town = id;
     document.querySelectorAll(".placecard").forEach(function (c) { c.classList.toggle("active", c.getAttribute("data-place") === id); });
     document.querySelectorAll(".rp-label").forEach(function (c) { c.classList.toggle("active", c.getAttribute("data-mlabel") === id); });
@@ -1426,7 +1426,9 @@
       c.classList.toggle("active", on);
       if (c.hasAttribute("aria-pressed")) c.setAttribute("aria-pressed", on);
     });
-    if (!fromCard) {
+    if (noScroll) {
+      return;
+    } else if (!fromCard) {
       var card = document.querySelector('.placecard[data-place="' + id + '"]');
       if (card) card.scrollIntoView({ behavior: "smooth", block: "nearest" });
     } else if (window.innerWidth < 700) {
@@ -2124,6 +2126,8 @@
     }
     h += sourcesBlock(d.id);
     var m = document.getElementById("modal");
+    m.classList.remove("town-sheet");
+    currentTownSheet = null;
     m.style.setProperty("--b", COLORS[d.branch] || COLORS.shared);
     m.querySelector(".m-body").innerHTML = h;
     currentDetail = d.id;
@@ -2134,6 +2138,44 @@
     m.querySelector(".close").setAttribute("aria-label", yi() ? "פארמאכן" : "Close");
     m.querySelector(".sheet-title").textContent = noStars(d.name);
     m.setAttribute("aria-label", d.name);
+    m.querySelector(".m-scroll").scrollTop = 0;
+    document.getElementById("overlay").hidden = false;
+    document.body.classList.add("sheet-open");
+  }
+  // Town pop-up: tapping a town dot or label on the Roots Map opens that town's card details in the same sheet as a person's profile.
+  var currentTownSheet = null;
+  function openTownSheet(id) {
+    var tw = D.TOWNS.find(function (x) { return x.id === id; });
+    if (!tw) return;
+    navStack = [];
+    currentDetail = null;
+    currentTownSheet = id;
+    var brs = townBranches(id);
+    var name = t(tw.name) || t(MAP_SHORT[id]);
+    var region = t(tw.category);
+    var line = t(MAP_LINE[id]);
+    var note = t(tw.note);
+    var detail = t(tw.detail);
+    var badges = brs.map(function (b) { return '<span class="bbadge tp-badge" style="--b:' + COLORS[b] + '"><span class="pdot" aria-hidden="true"></span>' + esc(branchShort(b)) + '</span>'; }).join("");
+    var h = '<div class="town-pop" style="--b:' + (townColor(id)) + '">' +
+      '<div class="tp-head"><span class="tp-dot" aria-hidden="true"></span><div class="tp-titles"><h2 class="tp-name">' + esc(name) + '</h2>' +
+      (region ? '<div class="tp-region">' + esc(region) + '</div>' : "") + '</div></div>' +
+      (badges ? '<div class="tp-badges">' + badges + '</div>' : "") +
+      (line ? '<p class="tp-line">' + esc(line) + '</p>' : "") +
+      (detail && detail !== line ? '<p class="tp-detail">' + esc(detail) + '</p>' : "") +
+      (note && note !== line && note !== detail ? '<p class="tp-note">' + esc(note) + '</p>' : "") +
+      (tw.people && t(tw.people) ? '<p class="tp-people">' + esc(t(tw.people)) + '</p>' : "") +
+      ((MAP_PEOPLE[id] || []).length ? '<div class="tp-fam"><div class="tp-fam-title">' + esc(yi() ? "משפחה" : "Family") + '</div>' + mapChips(id) + '</div>' : "") +
+      '</div>';
+    var m = document.getElementById("modal");
+    m.classList.add("town-sheet");
+    m.style.setProperty("--b", townColor(id));
+    m.querySelector(".m-body").innerHTML = h;
+    var back = m.querySelector(".sheet-back");
+    back.hidden = true;
+    m.querySelector(".close").setAttribute("aria-label", yi() ? "פארמאכן" : "Close");
+    m.querySelector(".sheet-title").textContent = noStars(t(MAP_SHORT[id]) || name);
+    m.setAttribute("aria-label", name);
     m.querySelector(".m-scroll").scrollTop = 0;
     document.getElementById("overlay").hidden = false;
     document.body.classList.add("sheet-open");
@@ -2151,7 +2193,7 @@
     var prev = navStack.pop();
     if (prev) openDetail(prev, true);
   }
-  function closeDetail() { document.getElementById("overlay").hidden = true; document.body.classList.remove("sheet-open"); navStack = []; currentDetail = null; }
+  function closeDetail() { currentTownSheet = null; document.getElementById("modal").classList.remove("town-sheet"); document.getElementById("overlay").hidden = true; document.body.classList.remove("sheet-open"); navStack = []; currentDetail = null; }
 
   function printTitle(k) {
     var tb = TABS.find(function (x) { return x.key === k; });
@@ -2164,6 +2206,29 @@
     renderTree(); renderStories(); renderGallery(); if (state.tab === "map") renderMap();
   }
 
+  // On touch screens the tap areas around pins and labels are enlarged, so crowded towns can overlap.
+  // Pick whichever town's own pin or label is closest to where the finger landed.
+  function nearestMapTown(e) {
+    var eu = e.target.closest && e.target.closest(".roots-eu");
+    if (!eu || typeof e.clientX !== "number" || (e.clientX === 0 && e.clientY === 0)) return null;
+    var best = null, bestD = Infinity;
+    function consider(id, r, isPin) {
+      var dx, dy;
+      if (isPin) {
+        // distance to the pin center, so a selected pin's slightly bigger dot never swallows a neighbor
+        dx = (r.left + r.right) / 2 - e.clientX;
+        dy = (r.top + r.bottom) / 2 - e.clientY;
+      } else {
+        dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right);
+        dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom);
+      }
+      var d = Math.sqrt(dx * dx + dy * dy) + (isPin ? 0 : 0.5);
+      if (d < bestD) { bestD = d; best = id; }
+    }
+    eu.querySelectorAll(".rp-town[data-marker]").forEach(function (el) { consider(el.getAttribute("data-marker"), el.querySelector(".rp-dot").getBoundingClientRect(), true); });
+    eu.querySelectorAll(".rp-label[data-mlabel]").forEach(function (el) { if (el.style.display !== "none") consider(el.getAttribute("data-mlabel"), el.getBoundingClientRect(), false); });
+    return bestD <= 26 ? best : null;
+  }
   document.addEventListener("click", function (e) {
     if (e.target.closest("#psearchClear")) { clearSearch(); var pi = document.getElementById("psearch"); if (pi) pi.focus(); return; }
     var pk = e.target.closest("[data-pick]");
@@ -2182,7 +2247,15 @@
     var fw = e.target.closest("[data-fan-open]");
     if (fw && !fanDragged) { navStack = []; openDetail(fw.getAttribute("data-fan-open")); return; }
     var pc = e.target.closest("[data-place]");
-    if (pc && !e.target.closest("[data-open]")) { focusPlace(pc.getAttribute("data-place"), true); return; }
+    if (pc && !e.target.closest("[data-open]")) {
+      if (pc.closest(".roots-eu") && (pc.classList.contains("rp-town") || pc.classList.contains("rp-label"))) {
+        var tid = nearestMapTown(e) || pc.getAttribute("data-place");
+        focusPlace(tid, true, true);
+        openTownSheet(tid);
+        return;
+      }
+      focusPlace(pc.getAttribute("data-place"), true); return;
+    }
     var b = e.target.closest("button, img, [data-zoom]");
     // A photo inside a clickable card or row (no zoom of its own) should open that card, not swallow the tap
     if (b && b.tagName === "IMG" && b.dataset.zoom == null && !b.dataset.open) {
