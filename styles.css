@@ -715,3 +715,23 @@ html[lang=yi] .roots-clabel{letter-spacing:.04em;text-transform:none;font-weight
   .roots-eu{border-radius:14px}
 }
 @media (max-width:400px){ .rp-chips{grid-template-columns:1fr} }
+
+/* Stories: "Where both sides meet" lives inside the Buczacz Rav story card, collapsed by default */
+.meet-details{margin-top:10px}
+.meet-details>summary{display:inline-flex;align-items:center;gap:6px;cursor:pointer;list-style:none;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent);background:color-mix(in srgb,var(--gold) 9%,var(--card));color:#7a5510;border-radius:999px;padding:4px 13px;font-size:13px;font-weight:700;user-select:none}
+.meet-details>summary::-webkit-details-marker{display:none}
+.meet-details>summary::after{content:"";width:7px;height:7px;border-inline-end:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-1px,-1px);transition:transform .15s}
+.meet-details[open]>summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.meet-details>summary:hover{background:color-mix(in srgb,var(--gold) 16%,var(--card))}
+.meet-details .conv{margin-top:10px;max-width:none;gap:10px}
+.meet-details .sidebox{padding:10px 8px;border-radius:12px}
+.meet-details .steps{font-size:13px}
+.meet-details .root{padding:10px;border-radius:12px}
+.meet-details .root h3{font-size:16px;margin:0 0 4px}
+@media (max-width:640px){
+  .meet-details .conv{grid-template-columns:1fr 1fr;gap:6px}
+  .meet-details .sidebox{padding:8px 4px}
+  .meet-details .steps{font-size:12px;line-height:1.35}
+  .meet-details .root h3{font-size:15px}
+}
+@media print{.meet-details>summary{display:none}.meet-details .conv{display:grid}}
