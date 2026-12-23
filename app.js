@@ -7,7 +7,7 @@
   function yi() { return state.lang === "yi"; }
   function t(b) { return b ? (yi() ? b.yi : b.en) : ""; }
   // Everyday English names (English mode only; Yiddish keeps the formal names).
-  var EN_EVERYDAY = { "chana-faiga-hollender": "Chani Hollender", "gp-z-3": "Chani", "sib-chanani": "Lippy", "gp-z-6": "Esty", "matisyahu-hollender": "Matis Hollender", "gp-h-4": "Matis" };
+  var EN_EVERYDAY = { "chana-faiga-hollender": "Chani Hollender", "gp-z-3": "Chani", "sib-chanani": "Lippy", "gp-z-1": "Hershy", "gp-z-6": "Esty", "gp-z-8": "Mendy", "matisyahu-hollender": "Matis Hollender", "gp-h-4": "Matis" };
   function enName(id) { return (!yi() && id && EN_EVERYDAY[id]) ? EN_EVERYDAY[id] : null; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function el(html) { var d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstElementChild; }
