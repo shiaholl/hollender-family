@@ -333,11 +333,32 @@
         {
           "yi": "זישא ווייס",
           "en": "Zisha Weiss"
+        },
+        {
+          "yi": "פייגי בערגער",
+          "en": "Faigy Berger"
         }
       ],
       "story": {
-        "yi": "געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג.",
-        "en": "Born Weiss, wife of R' Yaakov Zalman Hollender in Williamsburg."
+        "yi": "טאכטער פון ר' מרדכי הערש ווייס (זון פון ר' יוסף חיים ווייס) און ברענדל לאה ווייס (פריעדמאן) (טאכטער פון ר' יצחק פריעדמאן). געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג.",
+        "en": "Daughter of R' Mordechai Hersh Weiss (son of R' Yosef Chaim Weiss) & Brandel Leah Weiss (Friedman) (daughter of R' Yitzchok Friedman). Born Weiss, wife of R' Yaakov Zalman Hollender in Williamsburg."
+      }
+    },
+    {
+      "id": "mordechai-hersh-weiss",
+      "branch": "hollender",
+      "gen": 4,
+      "name": {
+        "yi": "ר' מרדכי הערש ווייס און ברענדל לאה ווייס (פריעדמאן)",
+        "en": "R' Mordechai Hersh Weiss & Brandel Leah Weiss (Friedman)"
+      },
+      "role": {
+        "yi": "עלטער-עלטער-זיידע און באבע (ווייס)",
+        "en": "2x Great-grandparents (Weiss)"
+      },
+      "story": {
+        "yi": "עלטערן פון פרומעט האללענדער (ווייס). ר' מרדכי הערש ווייס איז א זון פון ר' יוסף חיים ווייס, און ברענדל לאה (פריעדמאן) איז א טאכטער פון ר' יצחק פריעדמאן.",
+        "en": "Parents of Frimet Hollender (Weiss). R' Mordechai Hersh Weiss is a son of R' Yosef Chaim Weiss, and Brandel Leah (Friedman) is a daughter of R' Yitzchok Friedman."
       }
     },
     {
@@ -1553,6 +1574,35 @@
                   "name": {
                     "yi": "פרומעט (ווייס)",
                     "en": "Frimet (Weiss)"
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h3b",
+                  "person": "mordechai-hersh-weiss",
+                  "name": {
+                    "yi": "ר' מרדכי הערש ווייס און ברענדל לאה (פריעדמאן)",
+                    "en": "R' Mordechai Hersh Weiss & Brandel Leah (Friedman)"
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h4b",
+                  "name": {
+                    "yi": "ר' יוסף חיים ווייס און ר' יצחק פריעדמאן",
+                    "en": "R' Yosef Chaim Weiss & R' Yitzchok Friedman"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "אור-עלטער-עלטער-זיידעס (ווייס און פריעדמאן)",
+                      "en": "3x Great-grandfathers (Weiss & Friedman)"
+                    },
+                    "story": {
+                      "yi": "ר' יוסף חיים ווייס, טאטע פון ר' מרדכי הערש ווייס, און ר' יצחק פריעדמאן, טאטע פון ברענדל לאה ווייס (פריעדמאן). ביידע זענען זיידעס פון פרומעט האללענדער (ווייס).",
+                      "en": "R' Yosef Chaim Weiss, father of R' Mordechai Hersh Weiss, and R' Yitzchok Friedman, father of Brandel Leah Weiss (Friedman). Both are grandfathers of Frimet Hollender (Weiss)."
+                    }
                   }
                 }
               }

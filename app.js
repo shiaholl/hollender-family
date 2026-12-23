@@ -271,7 +271,10 @@
           ] }) })
         ] })
       ] }),
-      P("frimet-hollender", "hollender", "פרומעט (ווייס)", "Frimet (Weiss)")
+      P("frimet-hollender", "hollender", "פרומעט (ווייס)", "Frimet (Weiss)", { parents: [
+        P("mordechai-hersh-weiss", "hollender", "ר' מרדכי הערש ווייס", "R' Mordechai Hersh Weiss", { onlyF: P("h4b", "hollender", "ר' יוסף חיים ווייס", "R' Yosef Chaim Weiss") }),
+        P("mordechai-hersh-weiss", "hollender", "ברענדל לאה (פריעדמאן)", "Brandel Leah (Friedman)", { onlyF: P("h4b", "hollender", "ר' יצחק פריעדמאן", "R' Yitzchok Friedman") })
+      ] })
     ] }),
     zafir: P("chana-faiga-hollender", "zafir", "חנה פייגא", "Chana Faiga", { parents: [
       P("dovid-dov-zafir", "zafir", "ר' דוד דוב", "R' Dovid Dov", { parents: [
@@ -1690,6 +1693,8 @@
     ["sib-yides", ["מאמע יודת", "יודת'ס", "יודת", "Yides's", "Yides"]],
     ["yaakov-zalman-hollender", ["זיידע ר' יעקב זלמן האללענדער", "ר' יעקב זלמן האללענדער", "ר' יעקב זלמן", "Zeide R' Yaakov Zalman Hollender", "R' Yaakov Zalman Hollender", "R' Yaakov Zalman"]],
     ["frimet-hollender", ["פרומעט (ווייס)", "פרומעט האללענדער", "פרומעט", "Frimet (Weiss)", "Frimet Hollender", "Frimet"]],
+    ["mordechai-hersh-weiss", ["ר' מרדכי הערש ווייס", "ר' מרדכי הערש", "ברענדל לאה ווייס (פריעדמאן)", "ברענדל לאה (פריעדמאן)", "ברענדל לאה", "R' Mordechai Hersh Weiss", "Brandel Leah Weiss (Friedman)", "Brandel Leah (Friedman)", "Brandel Leah"]],
+    ["h4b", ["ר' יוסף חיים ווייס", "ר' יצחק פריעדמאן", "R' Yosef Chaim Weiss", "R' Yitzchok Friedman"]],
     ["chana-faiga-hollender", ["באבע חנה פייגא האללענדער", "חנה פייגא האללענדער", "חנה פייגא", "חנה פיגא", "Bubby Chana Faiga Hollender", "Chana Faiga Hollender", "Chana Faiga", "Chana Feiga"]],
     ["matisyahu-hollender", ["ר' מתתיהו דוב האללענדער", "מתתיהו דוב", "R' Matisyahu Dov Hollender", "Matisyahu Dov"]],
     ["getzil-hollender", ["ר' אליקים צבי (געציל)", "ר' געציל האללענדער", "ר' געציל", "געציל", "R' Elyakim Tzvi (Getzil)", "R' Getzil Hollender", "R' Getzil", "Getzil"]],
@@ -1997,7 +2002,9 @@
     "moshe-dov-eisdorfer": { parents: ["avraham-yitzchak-eisdorfer", "yachet-eisdorfer"], spouse: ["esther-perl-eisdorfer"], children: ["sib-yides"] },
     "esther-perl-eisdorfer": { parents: ["shlomo-zev-breuer", "fraida-breuer"], spouse: ["moshe-dov-eisdorfer"], children: ["sib-yides"] },
     "yaakov-zalman-hollender": { parents: ["getzil-hollender", "sarah-hollender"], spouse: ["frimet-hollender"] },
-    "frimet-hollender": { spouse: ["yaakov-zalman-hollender"] },
+    "frimet-hollender": { parents: ["mordechai-hersh-weiss"], spouse: ["yaakov-zalman-hollender"] },
+    "mordechai-hersh-weiss": { parents: ["h4b"], children: ["frimet-hollender"] },
+    "h4b": { children: ["mordechai-hersh-weiss"] },
     "dovid-dov-zafir": { parents: ["chaim-zafir"], spouse: ["rivkah-zafir"] },
     "rivkah-zafir": { parents: ["yehoshua-esther-eimer"], spouse: ["dovid-dov-zafir"] },
     "avraham-yitzchak-eisdorfer": { parents: ["dov-eisdorfer", "rachel-eisdorfer"], spouse: ["yachet-eisdorfer"] },
