@@ -322,7 +322,10 @@
         P("b3", "breuer", "ר' משה ברייער", "R' Moshe Breier", { onlyF: P("b4a", "breuer", "ר' חיים אריה ברייער", "R' Chaim Aryeh Breier") }),
         P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליכטמאן", "R' Reuven E. Lichtman", { onlyF: P("b5", "breuer", "ר' חיים יעקב", "R' Chaim Yaakov", { onlyF: P("b5", "breuer", "ר' ליפמאן מאיהעל", "R' Lipman of Ujhel") }) }) })
       ] }),
-      P("fraida-breuer", "breuer", "פריידא (וואלדמאן)", "Freida (Waldman)", { onlyF: P("chaim-waldman", "breuer", "ר' חיים וואלדמאן", "R' Chaim Waldman") })
+      P("fraida-breuer", "breuer", "פריידא (וואלדמאן)", "Freida (Waldman)", { parents: [
+        P("chaim-waldman", "breuer", "ר' חיים וואלדמאן", "R' Chaim Waldman"),
+        P("chaim-waldman", "breuer", "יהודית (יודת)", "Yehudis (Yides)")
+      ] })
     ] })
   };
 
@@ -1824,6 +1827,9 @@
     ],
   };
   POPUP_SOURCES["dovid-dov-zafir"] = POPUP_SOURCES["chaim-zafir"];
+  POPUP_SOURCES["fraida-breuer"] = [
+    { yi: "מצבה פון ר' שמחה וואלדמאן ז\"ל, קרית יואל (#2339): בן הרה\"ח ר' חיים וואלדמאן, נפטר ט' ניסן תשע\"ו, שם אמו יהודית", en: "Matzeiva of R' Simcha Waldman z\"l, Kiryas Yoel (#2339): son of R' Chaim Waldman, niftar 9 Nissan 5776, mother's name Yehudis", url: "https://satmarck.com/?decedentProfileId=2339" }
+  ];
   function sourcesBlock(id) {
     var list = POPUP_SOURCES[id]; if (!list) return "";
     return '<div class="m-sources"><h4>' + (yi() ? "ארכיוו מקורות" : "Archival sources") + '</h4><ul>' + list.map(function (x) { return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(t(x)) + " ↗</a></li>"; }).join("") + "</ul></div>";

@@ -491,9 +491,16 @@
         "yi": "מאנטרעאל → בארא פארק",
         "en": "Montreal → Boro Park"
       },
+      "siblings": [
+        {
+          "yi": "ר' שמחה וואלדמאן ז\"ל",
+          "en": "R' Simcha Waldman z\"l"
+        }
+      ],
+      "siblingsPartial": true,
       "story": {
-        "yi": "געבוירן וואלדמאן, ווייב פון ר' שלמה זאב ברייער ז\"ל.",
-        "en": "Born Waldman, wife of R' Shlomo Zev Breier z\"l."
+        "yi": "טאכטער פון ר' חיים און יהודית (יודת) וואלדמאן, ווייב פון ר' שלמה זאב ברייער ז\"ל. איר ברודער ר' שמחה וואלדמאן ז\"ל איז נפטר געווארן ט' ניסן תשע\"ו (אפריל 2016) און ליגט אין קרית יואל.",
+        "en": "Daughter of R' Chaim & Yehudis (Yides) Waldman, wife of R' Shlomo Zev Breier z\"l. Her brother R' Simcha Waldman z\"l was niftar 9 Nissan 5776 (April 2016) and is buried in Kiryas Yoel."
       }
     },
     {
@@ -501,16 +508,16 @@
       "branch": "breuer",
       "gen": 4,
       "name": {
-        "yi": "ר' חיים וואלדמאן",
-        "en": "R' Chaim Waldman"
+        "yi": "ר' חיים און יהודית (יודת) וואלדמאן",
+        "en": "R' Chaim & Yehudis (Yides) Waldman"
       },
       "role": {
-        "yi": "עלטער-עלטער-זיידע (וואלדמאן)",
-        "en": "2x Great-grandfather (Waldman)"
+        "yi": "עלטער-עלטער-זיידע און באבע (וואלדמאן)",
+        "en": "2x Great-grandparents (Waldman)"
       },
       "story": {
-        "yi": "טאטע פון חסיה פריידא תרצה (וואלדמאן) ברייער.",
-        "en": "Father of Chasya Freida Tirtza (Waldman) Breier."
+        "yi": "עלטערן פון חסיה פריידא תרצה (וואלדמאן) ברייער און פון ר' שמחה וואלדמאן ז\"ל.",
+        "en": "Parents of Chasya Freida Tirtza (Waldman) Breier and of R' Simcha Waldman z\"l."
       }
     },
     // Generation 4: 2x Great-Grandparents
@@ -2269,8 +2276,8 @@
                   "key": "b3b",
                   "person": "chaim-waldman",
                   "name": {
-                    "yi": "ר' חיים וואלדמאן",
-                    "en": "R' Chaim Waldman"
+                    "yi": "ר' חיים און יהודית (יודת) וואלדמאן",
+                    "en": "R' Chaim & Yehudis (Yides) Waldman"
                   }
                 }
               }
