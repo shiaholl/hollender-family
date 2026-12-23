@@ -1091,15 +1091,19 @@
     "gp-e-2": { spouse: { yi: "רוחי", en: "Ruchy" } },
     "gp-e-4": { spouse: { yi: "נחום פישביין", en: "Nuchem Fishbein" } },
     "gp-e-5": { spouse: { yi: "רחל אסתר", en: "Ruchel Esther" } },
-    "gp-e-6": { single: true, children: [{ yi: "לאה (און איר מאן זלמי קליין)", en: "Leah (married to Zalmy Klein)" }] },
-    "gp-e-7": { spouse: { yi: "רבקי (רייך)", en: "Rivky (Reich)" } }
+    "gp-e-6": { single: true, children: [{ yi: "לאה (קליין)", en: "Leah (Klein)", open: "leah-klein" }] },
+    "gp-e-7": { spouse: { yi: "רבקי (רייך)", en: "Rivky (Reich)" } },
+    "leah-klein": { spouse: { yi: "זלמי קליין", en: "Zalmy Klein" } }
+  };
+  var EXTRA_PEOPLE = {
+    "leah-klein": { id: "leah-klein", branch: "eisdorfer", name: { yi: "לאה (קליין)", en: "Leah (Klein)" }, role: { yi: "טאכטער פון שבה רבקה חיה ע\"ה", en: "Daughter of Sheva Rivkah Chaya a\"h" } }
   };
   function familyBlock(id) {
     var f = FAMILIES[id]; if (!f) return "";
     function thumb(o) { return o && o.img ? '<img class="fam-thumb" src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async">' : ""; }
     function zl(o) { return (yi() ? "פארגרעסערן בילד פון " : "Enlarge photo of ") + t(o); }
-    function openTag(o, cls) { return o.img ? '<button type="button" class="' + cls + ' fam-zoom" data-zoom="' + esc(o.full || o.img) + '" data-cap="' + esc(o.cap ? t(o.cap) : t(o)) + '" aria-label="' + esc(zl(o)) + '">' : '<span class="' + cls + '">'; }
-    function closeTag(o) { return o.img ? "</button>" : "</span>"; }
+    function openTag(o, cls) { if (o.open) return '<button type="button" class="' + cls + ' fam-open" data-open="' + esc(o.open) + '">'; return o.img ? '<button type="button" class="' + cls + ' fam-zoom" data-zoom="' + esc(o.full || o.img) + '" data-cap="' + esc(o.cap ? t(o.cap) : t(o)) + '" aria-label="' + esc(zl(o)) + '">' : '<span class="' + cls + '">'; }
+    function closeTag(o) { return (o.open || o.img) ? "</button>" : "</span>"; }
     var h = "";
     if (f.spouse) {
       h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true">⚭</span>' + (yi() ? "מאן אדער ווייב" : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
@@ -1595,6 +1599,7 @@
     "h4b-g": { children: ["mordechai-hersh-weiss"] },
     "dovid-dov-zafir": { parents: ["chaim-zafir"], spouse: ["rivkah-zafir"] },
     "rivkah-zafir": { parents: ["yehoshua-esther-eimer"], spouse: ["dovid-dov-zafir"] },
+    "leah-klein": { parents: ["gp-e-6"] },
     "avraham-yitzchak-eisdorfer": { parents: ["dov-eisdorfer", "rachel-eisdorfer"], spouse: ["yachet-eisdorfer"] },
     "yachet-eisdorfer": { parents: ["weber-yichus"], spouse: ["avraham-yitzchak-eisdorfer"] },
     "shlomo-zev-breuer": { parents: ["moshe-bracha-breuer"], spouse: ["fraida-breuer"], children: ["esther-perl-eisdorfer"] },
@@ -1777,6 +1782,7 @@
       // find column branch
       D.COLUMNS.forEach(function (c) { var found = false; (function w(items) { items.forEach(function (it) { if (it.node && it.node.key === n.key) found = true; if (it.pair) it.pair.forEach(function (q) { if (q.key === n.key) found = true; }); if (it.tracks) it.tracks.forEach(w); }); })(c.chain); if (found) d.branch = c.key; });
     } else if (n && n.person) { return openDetail(n.person, true); }
+    else if (EXTRA_PEOPLE[id]) { var ep = EXTRA_PEOPLE[id]; d = { id: ep.id, branch: ep.branch, name: t(ep.name), role: t(ep.role) }; }
     else return;
     var img = d.image || (d.id ? imageFor(d.id) : null);
     var cp = d.id ? couplePortraits(d.id) : null;
@@ -1798,7 +1804,7 @@
     if (d.namesake) facts += '<div class="m-line"><b>' + (yi() ? "נאמען: " : "Namesake: ") + "</b>" + esc(d.namesake) + "</div>";
     if (facts) h += '<div class="m-facts">' + facts + "</div>";
     if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
-    h += relChips(d.id, s ? familyBlock(s.id) : "");
+    h += relChips(d.id, (s || EXTRA_PEOPLE[d.id]) ? familyBlock(d.id) : "");
     if (d.siblings && d.siblings.length) {
       h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(yi() ? "געשוויסטער" : "Siblings") + '</div><div class="m-sibs-list">' +
         d.siblings.map(function (sb) { return '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
