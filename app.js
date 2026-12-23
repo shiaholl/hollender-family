@@ -1788,14 +1788,26 @@
         d.siblings.map(function (sb) { return '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
         '</div></div>';
     }
+    var normSrc = function (u) { return String(u || "").replace(/^\.\//, ""); };
+    var shownSrc = {};
     var px = POPUP_PHOTOS[d.id];
-    if (px) h += '<div class="m-strip-title">' + (yi() ? "בילדער" : "Photos") + '</div><div class="m-photos m-strip">' + px.map(function (a) { return '<figure><img loading="lazy" decoding="async" src="' + esc(a.src) + '" alt="' + esc(t(a.title)) + '" data-zoom="' + esc(a.src) + '" data-cap="' + esc(t(a.title)) + (a.sub ? ", " + esc(t(a.sub)) : "") + '"><figcaption>' + esc(t(a.title)) + (a.sub ? '<div class="arch-note">' + esc(t(a.sub)) + '</div>' : "") + (a.url ? '<a class="srclink" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + (yi() ? "מקור: Library of Congress ↗" : "Source: Library of Congress ↗") + '</a>' : "") + '</figcaption></figure>'; }).join("") + "</div>";
-    if (cp && cp.length > 1 && (!img || cp.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
-      h += '<div class="m-couple">' + cp.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + esc(avCap(a, t(a.caption))) + "</figcaption></figure>"; }).join("") + "</div>";
-    } else if (img && !(d.id && /^sib-/.test(d.id) && pav && img.src === pav.src)) {
+    if (px) {
+      px.forEach(function (a) { shownSrc[normSrc(a.src)] = true; });
+      h += '<div class="m-strip-title">' + (yi() ? "בילדער" : "Photos") + '</div><div class="m-photos m-strip">' + px.map(function (a) { return '<figure><img loading="lazy" decoding="async" src="' + esc(a.src) + '" alt="' + esc(t(a.title)) + '" data-zoom="' + esc(a.src) + '" data-cap="' + esc(t(a.title)) + (a.sub ? ", " + esc(t(a.sub)) : "") + '"><figcaption>' + esc(t(a.title)) + (a.sub ? '<div class="arch-note">' + esc(t(a.sub)) + '</div>' : "") + (a.url ? '<a class="srclink" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + (yi() ? "מקור: Library of Congress ↗" : "Source: Library of Congress ↗") + '</a>' : "") + '</figcaption></figure>'; }).join("") + "</div>";
+    }
+    var cpExtra = cp ? cp.filter(function (a) { return !shownSrc[normSrc(a.src)]; }) : [];
+    if (cpExtra.length > 1 && (!img || cpExtra.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
+      cpExtra.forEach(function (a) { shownSrc[normSrc(a.src)] = true; });
+      h += '<div class="m-couple">' + cpExtra.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + esc(avCap(a, t(a.caption))) + "</figcaption></figure>"; }).join("") + "</div>";
+    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && /^sib-/.test(d.id) && pav && img.src === pav.src)) {
       // Siblings: the profile photo stays as the round header avatar (tap it to enlarge); no big photo box.
+      shownSrc[normSrc(img.src)] = true;
       h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + esc(avCap(img, t(img.caption))) + "</div></div>";
-      if (cp && cp.length > 1) cp.slice(1).forEach(function (a) { h += '<div class="m-img"><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><div class="m-cap">' + esc(avCap(a, t(a.caption))) + "</div></div>"; });
+      cpExtra.forEach(function (a) { if (!shownSrc[normSrc(a.src)]) { shownSrc[normSrc(a.src)] = true; h += '<div class="m-img"><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><div class="m-cap">' + esc(avCap(a, t(a.caption))) + "</div></div>"; } });
+    } else if (cpExtra.length === 1 && !shownSrc[normSrc(cpExtra[0].src)]) {
+      var only = cpExtra[0];
+      shownSrc[normSrc(only.src)] = true;
+      h += '<div class="m-img"><img src="' + esc(only.src) + '" alt="' + esc(t(only.alt)) + '" data-zoom="' + esc(only.src) + '"><div class="m-cap">' + esc(avCap(only, t(only.caption))) + "</div></div>";
     }
     h += sourcesBlock(d.id);
     var m = document.getElementById("modal");
