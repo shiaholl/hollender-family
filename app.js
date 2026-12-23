@@ -324,10 +324,7 @@
     breuer: P("esther-perl-eisdorfer", "breuer", "אסתר פערל", "Esther Perl", { parents: [
       P("shlomo-zev-breuer", "breuer", "ר' שלמה זאב", "R' Shlomo Zev", { parents: [
         P("b3", "breuer", "ר' משה ברייער", "R' Moshe Breier", { onlyF: P("b4a", "breuer", "ר' חיים אריה ברייער", "R' Chaim Aryeh Breier") }),
-        P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליכטמאן", "R' Reuven E. Lichtman", { kids: [
-          P("b5", "breuer", "★ ישמח משה", "★ Yismach Moshe", { tz: true, gold: true }),
-          P("b5", "breuer", "★ בני יששכר", "★ Bnei Yissaschar", { tz: true, gold: true })
-        ] }) })
+        P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליכטמאן", "R' Reuven E. Lichtman", { onlyF: P("b5", "breuer", "ר' חיים יעקב", "R' Chaim Yaakov", { onlyF: P("b5", "breuer", "ר' ליפמאן מאיהעל", "R' Lipman of Ujhel") }) }) })
       ] }),
       P("shlomo-zev-breuer", "breuer", "פריידא (וואלדמאן)", "Freida (Waldman)")
     ] })
