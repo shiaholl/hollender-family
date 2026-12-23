@@ -209,7 +209,7 @@
       branch: "shared",
       gen: 1,
       name: { yi: "\u05D9\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Shia & Yides Hollender" },
-      role: { yi: "\u05D8\u05D0\u05D8\u05E2 \u05D0\u05D5\u05DF \u05DE\u05D0\u05DE\u05E2", en: "Parents (Hollender & n\xE9e Eisdorfer)" },
+      role: { yi: "\u05D8\u05D0\u05D8\u05E2 \u05D0\u05D5\u05DF \u05DE\u05D0\u05DE\u05E2", en: "Parents (Hollender & Eisdorfer)" },
       towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
       story: {
         yi: "דא קומען צוזאמען אלע פיר גאלדענע צווייגן: האללענדער-פרידמאן-לאקס, זאפיר-איימער, אייזדארפער-וועבער, און ברייער-וואלדמאן. און וואס איז אזוי וואונדערליך: יושע און יודת טרעפן זיך צוריק ביים בוטשאטשער רב! יודת הייסט נאך איר עלטער-באבע יודת וואלדמאן (דייטש) ע\"ה (1912-1991).",
@@ -224,6 +224,10 @@
       name: { yi: "\u05E8' \u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "R' Matisyahu Dov Hollender" },
       role: { yi: "\u05D6\u05D9\u05D9\u05D3\u05E2 (\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D8\u05D0\u05D8\u05E2)", en: "Grandfather (Shia's father)" },
       towns: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Williamsburg, NY" },
+      namesake: {
+        yi: "גערופן נאך זיין באבע סורה (פריעדמאן)'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג",
+        en: "Named after his paternal grandmother Sarah Hollender (Friedman)'s brother, who was killed in the Holocaust הי\"ד"
+      },
       story: {
         yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1. \u05E4\u05D9\u05E8\u05D8 \u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D3\u05D9 \u05DE\u05E1\u05D5\u05E8\u05D4 \u05E4\u05D5\u05DF \u05E8\u05D0\u05D7\u05D0\u05D5\u05D5, \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \u05D0\u05D5\u05DF \u05DC\u05D0\u05E7\u05E1.",
         en: "Son of R' Yaakov Zalman Hollender & Frimet (Weiss), and carries on the Rahov Hollender, Friedman, and Laks family."
@@ -242,7 +246,7 @@
       },
       story: {
         yi: "\u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D3 \u05D3\u05D5\u05D1 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8.",
-        en: "Daughter of R' Dovid Dov Zafir & Rivkah n\xE9e Eimer."
+        en: "Daughter of R' Dovid Dov Zafir & Rivkah (Eimer)."
       }
     },
     {
@@ -252,9 +256,13 @@
       name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Moshe Dov Eisdorfer" },
       role: { yi: "\u05D6\u05D9\u05D9\u05D3\u05E2 (\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D8\u05D0\u05D8\u05E2)", en: "Grandfather (Yides's father)" },
       towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
+      namesake: {
+        yi: "הייסט דוב נאך זיין זיידן ר' דוב אייזדארפער הי\"ד, און דעם צוגעלייגטן נאמען משה נאכן ישמח משה",
+        en: "Named Dov after his grandfather R' Dov Eisdorfer הי\"ד, with the added name Moshe after the Yismach Moshe"
+      },
       story: {
         yi: `\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D9\u05DB\u05D8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8, \u05DE\u05D9\u05D8 \u05D0 \u05D9\u05D5\u05D7\u05E1 \u05E4\u05D5\u05DF \u05E4\u05D0\u05E4\u05D0, \u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8, \u05D7\u05D5\u05E1\u05D8, \u05D0\u05D5\u05DF \u05D3\u05E2\u05DD \u05E8\u05DE"\u05D0, \u05DE\u05D4\u05E8"\u05DC, \u05E9"\u05DA \u05D0\u05D5\u05DF \u05E8\u05E9"\u05D9.`,
-        en: `Son of R' Avraham Yitzchak Eisdorfer z"l & Yachet n\xE9e Weber, from Debrecen, Ungv\xE1r, Chust, and Pupa.`
+        en: `Son of R' Avraham Yitzchak Eisdorfer z"l & Yachet (Weber), from Debrecen, Ungv\xE1r, Chust, and Pupa.`
       }
     },
     {
@@ -266,7 +274,7 @@
       towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
       story: {
         yi: `\u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF.`,
-        en: 'Daughter of Reb Shlomo Zev Breier z"l & Chasya Freida Tirtza n\xE9e Waldman.'
+        en: 'Daughter of Reb Shlomo Zev Breier z"l & Chasya Freida Tirtza (Waldman).'
       }
     },
     // Generation 3: Great-Grandparents (8 individual profiles; add more siblings anytime)
@@ -339,9 +347,13 @@
           "en": "Faigy Berger"
         }
       ],
+      "namesake": {
+        "yi": "הייסט נאך איר באבע פרומט גוטמאן, די מאמע פון איר מאמע בריינדל לאה",
+        "en": "Named after her maternal grandmother Frimet Guttman, her mother Breindel Leah's mother"
+      },
       "story": {
-        "yi": "טאכטער פון ר' מרדכי הערש ווייס (זון פון ר' יוסף חיים ווייס) און ברענדל לאה ווייס (פריעדמאן) (טאכטער פון ר' יצחק פריעדמאן). געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג.",
-        "en": "Daughter of R' Mordechai Hersh Weiss (son of R' Yosef Chaim Weiss) & Brandel Leah Weiss (Friedman) (daughter of R' Yitzchok Friedman). Born Weiss, wife of R' Yaakov Zalman Hollender in Williamsburg."
+        "yi": "טאכטער פון ר' מרדכי צבי (הערש) הכהן ווייס (זון פון ר' יוסף חיים הכהן ווייס) און בריינדל לאה ווייס (גוטמאן) (טאכטער פון ר' יצחק גוטמאן און פרומט גוטמאן). געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג. באבע פרומעט הייסט נאך איר באבע פרומט גוטמאן, די מאמע פון איר מאמע בריינדל לאה.",
+        "en": "Daughter of R' Mordechai Tzvi (Hersh) HaKohen Weiss (son of R' Yosef Chaim HaKohen Weiss) & Breindel (Brandel) Leah Weiss (Guttman) (daughter of R' Yitzchok & Frimet Guttman). Born Weiss, wife of R' Yaakov Zalman Hollender in Williamsburg. Baba Frimet is named after her maternal grandmother Frimet Guttman, her mother Breindel Leah's mother."
       }
     },
     {
@@ -349,16 +361,28 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "ר' מרדכי הערש ווייס און ברענדל לאה ווייס (פריעדמאן)",
-        "en": "R' Mordechai Hersh Weiss & Brandel Leah Weiss (Friedman)"
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס און בריינדל לאה ווייס (גוטמאן)",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss & Breindel (Brandel) Leah Weiss (Guttman)"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און באבע (ווייס)",
         "en": "2x Great-grandparents (Weiss)"
       },
+      "dates": {
+        "yi": "ר' מרדכי צבי: נפטר י\"א תשרי תשנ\"ו (5 אקטאבער 1995) · בריינדל לאה (גוטמאן): געבוירן ארום תרע\"ז (1916-1917), נפטר י\"א סיון תשנ\"ח (5 יוני 1998), 81 יאר אלט",
+        "en": "R' Mordechai Tzvi: niftar 11 Tishrei 5756 (Oct 5, 1995) · Breindel Leah (Guttman): born ~1916-1917, niftar 11 Sivan 5758 (June 5, 1998), age 81"
+      },
+      "yahrzeit": {
+        "yi": "ר' מרדכי צבי: י\"א תשרי · בריינדל לאה: י\"א סיון",
+        "en": "R' Mordechai Tzvi: 11 Tishrei · Breindel Leah: 11 Sivan"
+      },
+      "towns": {
+        "yi": "סאטמאר → קרית יואל (ר' מרדכי צבי: ב 12 - 41 · בריינדל לאה: א 30 - 40)",
+        "en": "Satmar → Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
+      },
       "story": {
-        "yi": "עלטערן פון פרומעט האללענדער (ווייס). ר' מרדכי הערש ווייס איז א זון פון ר' יוסף חיים ווייס, און ברענדל לאה (פריעדמאן) איז א טאכטער פון ר' יצחק פריעדמאן.",
-        "en": "Parents of Frimet Hollender (Weiss). R' Mordechai Hersh Weiss is a son of R' Yosef Chaim Weiss, and Brandel Leah (Friedman) is a daughter of R' Yitzchok Friedman."
+        "yi": "עלטערן פון פרומעט האללענדער (ווייס). ר' מרדכי צבי (הערש) הכהן ווייס איז געווען א כהן, פון סאטמאר, א זון פון ר' יוסף חיים הכהן ווייס. ער איז נפטר געווארן י\"א תשרי תשנ\"ו (5 אקטאבער 1995) און ליגט אין קרית יואל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. בריינדל (ברענדל) לאה ווייס (גוטמאן) איז געווען א טאכטער פון ר' יצחק גוטמאן און פרומט גוטמאן. זי איז געבוירן געווארן ארום 1916-1917, נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998) צו 81 יאר, און ליגט אין קרית יואל. זייער טאכטער פרומעט הייסט נאך איר באבע פרומט גוטמאן.",
+        "en": "Parents of Frimet Hollender (Weiss). R' Mordechai Tzvi (Hersh) HaKohen Weiss was a Kohen from Satmar, a son of R' Yosef Chaim HaKohen Weiss. He was niftar 11 Tishrei 5756 (Oct 5, 1995) and is buried in Kiryas Yoel (section ב, row 12, grave 41). The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Breindel (Brandel) Leah Weiss (Guttman) was a daughter of R' Yitzchok Guttman and Frimet Guttman. She was born around 1916-1917, was niftar 11 Sivan 5758 (June 5, 1998) at age 81, and is buried in Kiryas Yoel (section א, row 30, grave 40). Their daughter Frimet is named after her grandmother Frimet Guttman."
       }
     },
     {
@@ -664,8 +688,8 @@
         "en": "Rahov (Maramures) → Kiryas Yoel (#1732, #1211)"
       },
       "story": {
-        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו (זון פון ר' ישראל משה און אלטא גאלדא הי\"ד) און שרה געבוירן פרידמאן (טאכטער פון ר' מרדכי פרידמאן און גיטל לאקס). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב!",
-        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Golda Hy\"d) and Sarah (Friedman) (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav!"
+        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו (זון פון ר' ישראל משה און אלטא גאלדא הי\"ד) און שרה געבוירן פרידמאן (טאכטער פון ר' מרדכי פרידמאן און גיטל לאקס). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! זייער אייניקל ר' מתתיהו דוב האללענדער הייסט נאך באבע שרה'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
+        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Golda Hy\"d) and Sarah (Friedman) (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav! Their grandson R' Matisyahu Dov Hollender is named after Bubby Sarah's brother, who was killed in the Holocaust הי\"ד."
       }
     },
     {
@@ -722,8 +746,8 @@
         "en": "Kiryas Yoel (#1211)"
       },
       "story": {
-        "yi": "טאכטער פון ר' מרדכי פרידמאן (שוחט) און גיטל געבוירן לאקס. דורך איר קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב!",
-        "en": "Daughter of R' Mordechai Friedman (shochet) & Gittel (Laks). Through her, the Hollender family goes back to R' Avraham David Laks הי\"ד and the Buczacz Rav!"
+        "yi": "טאכטער פון ר' מרדכי פרידמאן (שוחט) און גיטל געבוירן לאקס. דורך איר קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! איר אייניקל ר' מתתיהו דוב האללענדער הייסט נאך איר ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
+        "en": "Daughter of R' Mordechai Friedman (shochet) & Gittel (Laks). Through her, the Hollender family goes back to R' Avraham David Laks הי\"ד and the Buczacz Rav! Her grandson R' Matisyahu Dov Hollender is named after her brother, who was killed in the Holocaust הי\"ד."
       },
       "image": {
         "src": "./photos/matzeiva-sarah-hollender-1211.jpg",
@@ -808,6 +832,10 @@
       dates: { yi: "ארום תרס\"ז (~1907) - כ' תשרי תשכ\"ג (18 אקטאבער 1962)", en: "~1907 - 20 Tishrei 5723 (Oct 18, 1962)" },
       yahrzeit: { yi: "\u05DB' \u05EA\u05E9\u05E8\u05D9 (\u05D7\u05D5\u05DC \u05D4\u05DE\u05D5\u05E2\u05D3 \u05E1\u05D5\u05DB\u05D5\u05EA)", en: "20 Tishrei" },
       towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8 \u2192 \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u2192 \u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 (#10713)", en: "Ungv\xE1r \u2192 Debrecen \u2192 Williamsburg (#10713)" },
+      namesake: {
+        yi: "זיין אייניקל ר' משה דוב אייזדארפער הייסט דוב נאך אים",
+        en: "His grandson R' Moshe Dov Eisdorfer is named Dov after him"
+      },
       story: {
         yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E4\u05E0\u05D7\u05E1 \u2190 \u05E8' \u05E7\u05DC\u05D5\u05E0\u05D9\u05DE\u05D5\u05E1 \u05DE\u05D0\u05D9\u05E8 \u05DE\u05D9\u05D0\u05DC\u05E0\u05D9\u05E6\u05D0 \u2190 \u05E8' \u05D0\u05DC\u05D9\u05D4\u05D5 \u05E6\u05D1\u05D9 \u2190 \u05E8' \u05E0\u05EA\u05DF \u05D0\u05D1\u05E8\u05D4\u05DD. \u05D0\u05D9\u05D6 \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05D0\u05D9\u05DF \u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 \u05D1\u05E9\u05E2\u05EA \u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05D8\u05E8\u05D0\u05D2\u05DF \u05E0\u05D3\u05D1\u05D5\u05EA \u05E4\u05D0\u05E8 \u05D0 \u05D9\u05E9\u05D9\u05D1\u05D4; \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7'\u05E1 \u05DE\u05E2\u05D9\u05D0\u05E8 \u05E8\u05D0\u05D1\u05E2\u05E8\u05D8 \u05D5\u05D5\u05D0\u05D2\u05E0\u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05E9\u05D9\u05E7\u05D8 \u05D0 \u05D8\u05E2\u05DC\u05E2\u05D2\u05E8\u05D0\u05DE\u05E2 \u05E4\u05D5\u05DF \u05E0\u05D9\u05D7\u05D5\u05DD \u05D0\u05D1\u05DC\u05D9\u05DD. \u05DC\u05D5\u05D9\u05D8 \u05D3\u05D9 \u05E6\u05D9\u05D9\u05D8\u05D5\u05E0\u05D2\u05E2\u05DF \u05E4\u05D5\u05DF 1962 \u05D0\u05D9\u05D6 \u05E2\u05E8 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF 55 \u05D9\u05D0\u05E8 \u05D0\u05DC\u05D8, \u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E7\u05D9\u05D9\u05DF \u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05E8\u05D5\u05DD 1948 \u05DE\u05D9\u05D8 \u05D6\u05D9\u05D9\u05DF \u05D5\u05D5\u05D9\u05D9\u05D1 \u05D0\u05D5\u05DF \u05E4\u05D9\u05E0\u05E3 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8, \u05D0\u05D5\u05DF \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D3\u05E2\u05E8 \u05E7\u05D0\u05E1\u05D9\u05E8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05D9\u05E9\u05D9\u05D1\u05D4 \u05D9\u05D8\u05D1 \u05DC\u05D1 \u05D3\u05E1\u05D0\u05D8\u05DE\u05D0\u05E8; \u05D0\u05E8\u05D5\u05DD 10,000 \u05D0\u05D9\u05D3\u05DF \u05D4\u05D0\u05D1\u05DF \u05D0\u05D9\u05DD \u05DE\u05DC\u05D5\u05D5\u05D4 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05E6\u05D5 \u05D6\u05D9\u05D9\u05DF \u05DC\u05D5\u05D5\u05D9\u05D4.",
         en: "Lineage: R' Avraham Pinchas (Ungv\xE1r/Yankowitz) \u2190 R' Kalonymus Meir of Yolnitza \u2190 R' Eliyahu Tzvi \u2190 R' Natan Avraham. Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D\u2019Satmar; about 10,000 mourners attended his funeral."
@@ -830,7 +858,7 @@
       towns: { yi: "\u05D7\u05D5\u05E1\u05D8 \u2192 \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u2192 \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7 \u2192 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103)", en: "Chust \u2192 Debrecen \u2192 New York \u2192 Kiryas Yoel (#1103)" },
       story: {
         yi: "\u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D4\u05DC\u05D5\u05D9 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u05DE\u05D7\u05D5\u05E1\u05D8 \u05D0\u05D5\u05DF \u05DC\u05D0\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05DC\u05D0\u05E7\u05E1 (\u05D1\u05EA \u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1). \u05D4\u05D0\u05D8 \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05DC\u05E2\u05D1\u05D8 \u05D3\u05D9 \u05DE\u05DC\u05D7\u05DE\u05D4 \u05D1\u05D0\u05D4\u05D0\u05DC\u05D8\u05DF \u05D0\u05D9\u05DF \u05D0 \u05D4\u05D9\u05D9\u05DC! \u05E9\u05E4\u05E2\u05D8\u05E2\u05E8 \u05D7\u05EA\u05D5\u05E0\u05D4 \u05D2\u05E2\u05D4\u05D0\u05D8 \u05DE\u05D9\u05D8 \u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D5\u05DA \u05D2\u05DC\u05D9\u05E7\u05DE\u05D0\u05DF.",
-        en: "Daughter of R' Yitzchak HaLevi Lebovits of Chust & Leah n\xE9e Laks (\u2190 R' Moshe \u2190 R' Yisrael Dov Laks). Survived WWII hiding in a cave! Later remarried R' Yosef Baruch Gluckman."
+        en: "Daughter of R' Yitzchak HaLevi Lebovits of Chust & Leah (Laks) (\u2190 R' Moshe \u2190 R' Yisrael Dov Laks). Survived WWII hiding in a cave! Later remarried R' Yosef Baruch Gluckman."
       },
       image: {
         src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg",
@@ -1168,6 +1196,8 @@
     {"id": "g37", "kind": "portraits", "src": "./photos/mordechai-grunbaum.jpg", "ratio": "1/1", "people": ["mordechai-grunbaum"], "title": {"yi": "מרדכי (מארצעל) גרינבוים", "en": "Mordechai (Marczell) Grünbaum"}, "caption": {"yi": "געבוירן 1824 אין טעגלאש, אונגארן, נפטר געווארן 1 אקטאבער 1909, באערדיגט אין האדנאנאש", "en": "Born 1824 in Téglás, Hungary, passed away October 1, 1909, buried in Hajdúnánás"}, "branch": {"yi": "גרינבוים", "en": "Greenbaum"}},
     {"id": "g33", "kind": "portraits", "src": "./photos/chaim-waldman.jpg", "ratio": "1/1", "people": ["chaim-waldman"], "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "caption": {"yi": "געבוירן 31 דעצעמבער 1913 אין מיהאפאלווא, רומעניע", "en": "Born December 31, 1913 in Mihafolvo, Romania"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
     {"id": "g32", "kind": "matzeivos", "src": "./photos/matzeiva-simcha-waldman-2339.jpg", "ratio": "1300/2600", "people": ["fraida-breuer", "chaim-waldman"], "title": {"yi": "מצבה: ר' שמחה וואלדמאן ז\"ל", "en": "Matzeiva: R' Simcha Waldman z\"l"}, "caption": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן הרה\"ח ר' חיים וואלדמאן ז\"ל, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, son of R' Chaim Waldman z\"l, mother's name Yides"}, "branch": {"yi": "ברייער", "en": "Breier"}},
+    {"id": "g38", "kind": "matzeivos", "src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "ratio": "2014/4650", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss"}, "caption": {"yi": "קרית יואל (ב 12 - 41), י\"א תשרי תשנ\"ו, בן הרה\"ח ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
+    {"id": "g39", "kind": "matzeivos", "src": "./photos/matzeiva-breindel-leah-weiss.jpg", "ratio": "2507/4873", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "caption": {"yi": "קרית יואל (א 30 - 40), י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומט", "en": "Kiryas Yoel (א 30 - 40), 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
     {"id":"g24","kind":"portraits","src":"./photos/noda-biyehuda-portrait.jpg","ratio":"190/210","people":["h8e"],"title":{"yi":"הגה\"ק בעל נודע ביהודה (ר' יחזקאל לנדא זצ\"ל)","en":"The Noda BiYehuda (R' Yechezkel Landau zt\"l)"},"caption":{"yi":"היסטארישע גראווירונג פון 18טן יארהונדערט (וויקימעדיא, רשות הרבים)","en":"Authentic 18th-century historical engraving (Wikimedia Commons, Public Domain)"},"branch":{"yi":"לאקס / צדיקים","en":"Laks / Tzadikim"}},
     {"id":"g25","kind":"places","src":"./photos/buczacz-great-synagogue.jpg","ratio":"960/1299","people":["buczacz-rav"],"title":{"yi":"די גרויסע שול אין בוטשאטש (פאר דער מלחמה)","en":"The Great Synagogue of Buczacz (pre-war)"},"caption":{"yi":"וואו דער בוטשאטשער רב זי\"ע האט געדינט אלס רב (וויקימעדיא, רשות הרבים)","en":"Where the Buczacz Rav zt\"l served as Rav (Wikimedia Commons, Public Domain)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
     {"id":"g26","kind":"documents","src":"./photos/eshel-avraham-1906-title.jpg","ratio":"469/664","people":["buczacz-rav"],"title":{"yi":"שער-בלאט פון ספר אשל אברהם (בוטשאטש, תרס\"ו / 1906)","en":"Title page of Eshel Avraham (Buczacz, 1906)"},"caption":{"yi":"פונעם בוטשאטשער רב זי\"ע, געדרוקט אין בוטשאטש (HebrewBooks #14125)","en":"By the Buczacz Rav zt\"l, printed in Buczacz (HebrewBooks #14125)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
@@ -1582,8 +1612,8 @@
                   "key": "h3b",
                   "person": "mordechai-hersh-weiss",
                   "name": {
-                    "yi": "ר' מרדכי הערש ווייס און ברענדל לאה (פריעדמאן)",
-                    "en": "R' Mordechai Hersh Weiss & Brandel Leah (Friedman)"
+                    "yi": "ר' מרדכי צבי (הערש) הכהן ווייס און בריינדל לאה (גוטמאן)",
+                    "en": "R' Mordechai Tzvi (Hersh) Weiss & Breindel Leah (Guttman)"
                   }
                 }
               },
@@ -1591,17 +1621,17 @@
                 "node": {
                   "key": "h4b",
                   "name": {
-                    "yi": "ר' יוסף חיים ווייס און ר' יצחק פריעדמאן",
-                    "en": "R' Yosef Chaim Weiss & R' Yitzchok Friedman"
+                    "yi": "ר' יוסף חיים הכהן ווייס, און ר' יצחק און פרומט גוטמאן",
+                    "en": "R' Yosef Chaim HaKohen Weiss, and R' Yitzchok & Frimet Guttman"
                   },
                   "detail": {
                     "role": {
-                      "yi": "אור-עלטער-עלטער-זיידעס (ווייס און פריעדמאן)",
-                      "en": "3x Great-grandfathers (Weiss & Friedman)"
+                      "yi": "אור-עלטער-עלטער-זיידעס און באבע (ווייס און גוטמאן)",
+                      "en": "3x Great-grandparents (Weiss & Guttman)"
                     },
                     "story": {
-                      "yi": "ר' יוסף חיים ווייס, טאטע פון ר' מרדכי הערש ווייס, און ר' יצחק פריעדמאן, טאטע פון ברענדל לאה ווייס (פריעדמאן). ביידע זענען זיידעס פון פרומעט האללענדער (ווייס).",
-                      "en": "R' Yosef Chaim Weiss, father of R' Mordechai Hersh Weiss, and R' Yitzchok Friedman, father of Brandel Leah Weiss (Friedman). Both are grandfathers of Frimet Hollender (Weiss)."
+                      "yi": "ר' יוסף חיים הכהן ווייס, טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס, און ר' יצחק גוטמאן מיט זיין ווייב פרומט גוטמאן, די עלטערן פון בריינדל לאה ווייס (גוטמאן). זיי זענען די זיידעס און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומט גוטמאן.",
+                      "en": "R' Yosef Chaim HaKohen Weiss, father of R' Mordechai Tzvi (Hersh) HaKohen Weiss, and R' Yitzchok Guttman with his wife Frimet Guttman, the parents of Breindel Leah Weiss (Guttman). They are the grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
                     }
                   }
                 }
