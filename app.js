@@ -182,7 +182,7 @@
   function renderHeader() {
     document.documentElement.lang = yi() ? "yi" : "en";
     document.documentElement.dir = yi() ? "rtl" : "ltr";
-    document.getElementById("title").textContent = yi() ? "אונזער משפחה-יוחס" : "Our Family Lineage";
+    document.getElementById("title").textContent = yi() ? "אונזער משפחה יוחס" : "Our Family Lineage";
     document.getElementById("langBtn").textContent = yi() ? "English" : "אידיש";
     var pb = document.getElementById("printBtn");
     var pl = yi() ? "דרוקן" : "Print";
