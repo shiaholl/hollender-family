@@ -745,3 +745,6 @@ html[lang=yi] .roots-clabel{letter-spacing:.04em;text-transform:none;font-weight
   font:700 clamp(11px,1.5vw,18px)/1.2 var(--serif);color:#6E5429;letter-spacing:.06em;text-transform:uppercase}
 html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
 .roots-aways{grid-template-columns:1fr}
+/* New York & Montreal inset in the Roots Map */
+.roots-eu.tall{aspect-ratio:1033.7/1110}
+.roots-us-title{transform:translate(0,-100%)}
