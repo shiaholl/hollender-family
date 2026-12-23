@@ -72,7 +72,7 @@
     {
       id: "sib-bracha-eidel",
       side: "yides",
-      name: { yi: "\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05D0\u05D9\u05D3\u05D9)", en: "Bracha Eidel (Idy)" },
+      name: { yi: "\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05D0\u05D9\u05D9\u05D3\u05D9)", en: "Bracha Eidel (Idy)" },
       namesake: { yi: "\u05D0 \u05E0\u05D0\u05DE\u05E2\u05DF \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4", en: "A name carried from the Breier family" }
     },
     { id: "sib-shmuel-yoel", side: "yides", name: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
@@ -306,6 +306,10 @@
         {
           "yi": "דוד",
           "en": "Dovid"
+        },
+        {
+          "yi": "אידל",
+          "en": "Yidel"
         }
       ],
       "story": {
@@ -994,8 +998,8 @@
       id: "weber-yichus",
       branch: "eisdorfer",
       gen: 6,
-      name: { yi: '\u2605 \u05D3\u05D9 \u05D9\u05D7\u05D5\u05E1 \u05E7\u05D9\u05D9\u05D8 \u05E4\u05D5\u05DF \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8-\u05E4\u05D0\u05E4\u05D0 (\u05E8\u05DE"\u05D0 \xB7 \u05DE\u05D4\u05E8"\u05DC \xB7 \u05E9"\u05DA \xB7 \u05E8\u05E9"\u05D9)', en: "\u2605 Weber / Pupa Golden Chain (Rema \xB7 Maharal \xB7 Shach \xB7 Rashi)" },
-      role: { yi: "\u05D2\u05D0\u05D5\u05E0\u05D9\u05DD \u05D0\u05D5\u05DF \u05E8\u05D0\u05E9\u05D5\u05E0\u05D9\u05DD (\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D6\u05D9\u05D9\u05D8)", en: "Rishonim & Acharonim (Yides's Weber side)" },
+      name: { yi: "ר' אברהם יודא און רחל (טעללער) וועבער", en: "R' Avraham Yuda & Ruchel (Teller) Weber" },
+      role: { yi: "עלטער-עלטער-זיידע און באבע (וועבער / פאפא)", en: "2x Great-grandparents (Weber / Pupa)" },
       towns: { yi: "\u05E4\u05D0\u05E4\u05D0 (\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF) \u2192 \u05E7\u05E8\u05D0\u05E7\u05D0 \u2192 \u05E4\u05E8\u05D0\u05D2 \u2192 \u05D8\u05E8\u05D5\u05D9\u05E2\u05E1", en: "Pupa (Hungary) \u2192 Krak\xF3w \u2192 Prague \u2192 Troyes" },
       tzadik: true,
       story: {
