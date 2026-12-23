@@ -1079,7 +1079,20 @@
     "gp-z-6": { spouse: { yi: "יואלי גליק", en: "Yoely Glick" } },
     "gp-z-7": { spouse: { yi: "עטי", en: "Etty" } },
     "gp-z-8": { spouse: { yi: "שירה", en: "Shira" } },
-    "gp-z-9": { spouse: { yi: "גיטי", en: "Gitty" } }
+    "gp-z-9": { spouse: { yi: "גיטי", en: "Gitty" } },
+    "gp-h-1": { spouse: { yi: "חיה פריידי", en: "Chaya Fraidy" } },
+    "gp-h-2": { spouse: { yi: "יעקב קאפל ליכטענשטיין", en: "Yaakov Koppel Lichtenstein" } },
+    "gp-h-3": { spouse: { yi: "אברהם יודא אינדיג", en: "Avrum Yida Indig" } },
+    "gp-h-5": { spouse: { yi: "יואל יודא רובינפעלד", en: "Yoel Yida Rubinfeld" } },
+    "gp-h-7": { spouse: { yi: "לאה", en: "Leah" } },
+    "gp-h-8": { spouse: { yi: "עטל לאה", en: "Etel Leah" } },
+    "gp-h-9": { spouse: { yi: "שרה רייזי", en: "Sura Raizy" } },
+    "gp-e-3": { spouse: { yi: "גיטי", en: "Gitty" } },
+    "gp-e-2": { spouse: { yi: "רוחי", en: "Ruchy" } },
+    "gp-e-4": { spouse: { yi: "נחום פישביין", en: "Nuchem Fishbein" } },
+    "gp-e-5": { spouse: { yi: "רחל אסתר", en: "Ruchel Esther" } },
+    "gp-e-6": { single: true, children: [{ yi: "לאה (און איר מאן זלמי קליין)", en: "Leah (married to Zalmy Klein)" }] },
+    "gp-e-7": { spouse: { yi: "רבקי (רייך)", en: "Rivky (Reich)" } }
   };
   function familyBlock(id) {
     var f = FAMILIES[id]; if (!f) return "";
