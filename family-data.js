@@ -106,7 +106,16 @@
     { id: "gp-e-4", side: "eisdorfer", name: { yi: "\u05D2\u05E2\u05E0\u05E2\u05E0\u05D3\u05D9\u05DC (\u05E4\u05D9\u05E9\u05D1\u05D9\u05D9\u05DF)", en: "Genendel (Fishbein)" } },
     { id: "gp-e-5", side: "eisdorfer", name: { yi: "\u05D7\u05D6\u05E7\u05D9", en: "Chesky" } },
     { id: "gp-e-6", side: "eisdorfer", name: { yi: '\u05E9\u05D1\u05D4 \u05E8\u05D1\u05E7\u05D4 \u05D7\u05D9\u05D4 \u05E2"\u05D4', en: 'Sheva Rivkah Chaya a"h' } },
-    { id: "gp-e-7", side: "eisdorfer", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } }
+    { id: "gp-e-7", side: "eisdorfer", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } },
+    { id: "gp-b-1", side: "breier", name: { yi: "לייבי", en: "Leiby" } },
+    { id: "gp-b-2", side: "breier", name: { yi: "לייזער", en: "Lazer" } },
+    { id: "gp-b-3", side: "breier", name: { yi: "הערשי", en: "Hershy" } },
+    { id: "gp-b-4", side: "breier", name: { yi: "אסתר פערל (אייזדארפער)", en: "Esther Perl (Eisdorfer)" }, parent: true },
+    { id: "gp-b-5", side: "breier", name: { yi: "מינדי (הערשקא)", en: "Mindy (Hersko)" } },
+    { id: "gp-b-6", side: "breier", name: { yi: "גאלדי (פריעדמאן)", en: "Goldy (Friedman)" } },
+    { id: "gp-b-7", side: "breier", name: { yi: "רחל לאה (שווארץ)", en: "Ruchel Leah (Schwartz)" } },
+    { id: "gp-b-8", side: "breier", name: { yi: "שרה מלכי (בערקאוויטש)", en: "Sura Malky (Berkowitz)" } },
+    { id: "gp-b-9", side: "breier", name: { yi: "דיני (לעווי)", en: "Dini (Lowy)" } }
   ];
   var ALL_SIBLINGS = [...SIBLINGS, ...GRAND_SIBLINGS];
   var SIDE_INFO = {
@@ -149,6 +158,14 @@
       parents: { yi: `\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D9\u05DB\u05D8 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8`, en: `Child of R' Avraham Yitzchak z"l & Yachet Eisdorfer` },
       surname: { yi: "", en: "" },
       highlight: { yi: " \xB7 \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D8\u05D0\u05D8\u05E2", en: " \xB7 Yides's father" }
+    },
+    breier: {
+      accent: "#3D5A73",
+      strip: { yi: "ברייער, יודת'ס מאמע'ס געשוויסטער", en: "Breier, Yides's mother's siblings" },
+      label: { yi: "ברייער געשוויסטער", en: "Breier siblings" },
+      parents: { yi: 'קינד פון ר\' שלמה זאב ז"ל און חסיה פריידא תרצה ברייער', en: 'Child of R\' Shlomo Zev z"l & Chasya Freida Tirtza Breier' },
+      surname: { yi: "", en: "" },
+      highlight: { yi: " · יודת'ס מאמע", en: " · Yides's mother" }
     }
   };
   var GEN_SHORT = {
@@ -308,7 +325,7 @@
           "en": "Dovid"
         },
         {
-          "yi": "אידל",
+          "yi": "יידל",
           "en": "Yidel"
         }
       ],
@@ -2532,7 +2549,9 @@
             "name": {
               "yi": "אסתר פערל (ברייער)",
               "en": "Esther Perl (Breier)"
-            }
+            },
+            "sibs": "breier",
+            "sibCount": 9
           }
         },
         {

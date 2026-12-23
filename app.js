@@ -12,7 +12,7 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function el(html) { var d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstElementChild; }
 
-  var SIDE_BRANCH = { shia: "hollender", yides: "eisdorfer", hollender: "hollender", zafir: "zafir", eisdorfer: "eisdorfer" };
+  var SIDE_BRANCH = { shia: "hollender", yides: "eisdorfer", hollender: "hollender", zafir: "zafir", eisdorfer: "eisdorfer", breier: "breuer" };
   var COLORS = { hollender: "#8B3A3A", zafir: "#2F5D50", eisdorfer: "#9A6B16", breuer: "#3D5A73", shared: "#8A6A3B", gold: "#B8892B" };
 
   // Extra archival photos with captions documented in the family research notes.
@@ -1093,7 +1093,15 @@
     "gp-e-5": { spouse: { yi: "רחל אסתר", en: "Ruchel Esther" } },
     "gp-e-6": { single: true, children: [{ yi: "לאה (קליין)", en: "Leah (Klein)", open: "leah-klein" }] },
     "gp-e-7": { spouse: { yi: "רבקי (רייך)", en: "Rivky (Reich)" } },
-    "leah-klein": { spouse: { yi: "זלמי קליין", en: "Zalmy Klein" } }
+    "leah-klein": { spouse: { yi: "זלמי קליין", en: "Zalmy Klein" } },
+    "gp-b-1": { spouse: { yi: "אסטי", en: "Esty" } },
+    "gp-b-2": { spouse: { yi: "חיה רבקי", en: "Chaya Rifky" } },
+    "gp-b-3": { spouse: { yi: "פעסי", en: "Pessy" } },
+    "gp-b-5": { spouse: { yi: "שלמה זלמן הערשקא", en: "Shlome Zalmen Hersko" } },
+    "gp-b-6": { spouse: { yi: "יוסי פריעדמאן", en: "Yossi Friedman" } },
+    "gp-b-7": { spouse: { yi: "נפתלי שווארץ", en: "Naftula Schwartz" } },
+    "gp-b-8": { spouse: { yi: "ברוך בערקאוויטש", en: "Burich Berkowitz" } },
+    "gp-b-9": { spouse: { yi: "יואלי לעווי", en: "Yoely Lowy" } }
   };
   var EXTRA_PEOPLE = {
     "leah-klein": { id: "leah-klein", branch: "eisdorfer", name: { yi: "לאה (קליין)", en: "Leah (Klein)" }, role: { yi: "טאכטער פון שבה רבקה חיה ע\"ה", en: "Daughter of Sheva Rivkah Chaya a\"h" } }
@@ -1659,8 +1667,8 @@
     "b5": { children: ["b4b"] }
   };
   // Grandparents' children lists: the parent couple + all their children
-  var GP_PARENTS = { hollender: ["yaakov-zalman-hollender", "frimet-hollender"], zafir: ["dovid-dov-zafir", "rivkah-zafir"], eisdorfer: ["avraham-yitzchak-eisdorfer", "yachet-eisdorfer"] };
-  var GP_CHILD = { hollender: "matisyahu-hollender", zafir: "chana-faiga-hollender", eisdorfer: "moshe-dov-eisdorfer" };
+  var GP_PARENTS = { hollender: ["yaakov-zalman-hollender", "frimet-hollender"], zafir: ["dovid-dov-zafir", "rivkah-zafir"], eisdorfer: ["avraham-yitzchak-eisdorfer", "yachet-eisdorfer"], breier: ["shlomo-zev-breuer", "fraida-breuer"] };
+  var GP_CHILD = { hollender: "matisyahu-hollender", zafir: "chana-faiga-hollender", eisdorfer: "moshe-dov-eisdorfer", breier: "esther-perl-eisdorfer" };
   function relOf(id) {
     id = canon(id);
     var r = { parents: [], spouse: [], children: [], siblings: [] };
@@ -1680,10 +1688,11 @@
           r.spouse = (g.spouse || []).slice();
           r.children = (GP_CHILD[s.side] === "matisyahu-hollender" ? siblingsOf("shia") : GP_CHILD[s.side] === "moshe-dov-eisdorfer" ? siblingsOf("yides") : []).map(function (x) { return x.id; });
           if (GP_CHILD[s.side] === "chana-faiga-hollender") r.children = siblingsOf("shia").map(function (x) { return x.id; });
+          if (GP_CHILD[s.side] === "esther-perl-eisdorfer") r.children = siblingsOf("yides").map(function (x) { return x.id; });
         }
       }
     }
-    var GP_MAIN = { hollender: ["yaakov-zalman-hollender", "frimet-hollender"], zafir: ["dovid-dov-zafir", "rivkah-zafir"], eisdorfer: ["avraham-yitzchak-eisdorfer", "yachet-eisdorfer"] };
+    var GP_MAIN = { hollender: ["yaakov-zalman-hollender", "frimet-hollender"], zafir: ["dovid-dov-zafir", "rivkah-zafir"], eisdorfer: ["avraham-yitzchak-eisdorfer", "yachet-eisdorfer"], breier: ["shlomo-zev-breuer", "fraida-breuer"] };
     Object.keys(GP_MAIN).forEach(function (side) {
       if (GP_MAIN[side].indexOf(id) < 0) return;
       siblingsOf(side).forEach(function (x) { var cid = x.parent ? GP_CHILD[side] : x.id; if (r.children.indexOf(cid) < 0) r.children.push(cid); });
