@@ -393,7 +393,7 @@
       "siblingsPartial": true,
       "story": {
         "yi": "טאכטער פון ר' יהושע און אסתר יענטא איימער פון בני ברק, ווייב פון ר' דוד דוב זאפיר.",
-        "en": "Daughter of R' Yehoshua & Esther Yenta Eimer of Bnei Brak, wife of R' Dovid Dov Zafir."
+        "en": "Daughter of R' Shia & Esther Yenta Eimer of Bnei Brak, wife of R' Dovid Dov Zafir."
       }
     },
     {
@@ -499,8 +499,8 @@
       ],
       "siblingsPartial": true,
       "story": {
-        "yi": "טאכטער פון ר' חיים און יהודית (יודת) וואלדמאן, ווייב פון ר' שלמה זאב ברייער ז\"ל. איר ברודער ר' שמחה וואלדמאן ז\"ל איז נפטר געווארן ט' ניסן תשע\"ו (אפריל 2016) און ליגט אין קרית יואל.",
-        "en": "Daughter of R' Chaim & Yehudis (Yides) Waldman, wife of R' Shlomo Zev Breier z\"l. Her brother R' Simcha Waldman z\"l was niftar 9 Nissan 5776 (April 2016) and is buried in Kiryas Yoel."
+        "yi": "טאכטער פון ר' חיים און יהודית וואלדמאן, ווייב פון ר' שלמה זאב ברייער ז\"ל. איר ברודער ר' שמחה וואלדמאן ז\"ל איז נפטר געווארן ט' ניסן תשע\"ו (אפריל 2016) און ליגט אין קרית יואל.",
+        "en": "Daughter of R' Chaim & Yides Waldman, wife of R' Shlomo Zev Breier z\"l. Her brother R' Simcha Waldman z\"l was niftar 9 Nissan 5776 (April 2016) and is buried in Kiryas Yoel."
       }
     },
     {
@@ -508,8 +508,8 @@
       "branch": "breuer",
       "gen": 4,
       "name": {
-        "yi": "ר' חיים און יהודית (יודת) וואלדמאן",
-        "en": "R' Chaim & Yehudis (Yides) Waldman"
+        "yi": "ר' חיים און יהודית וואלדמאן",
+        "en": "R' Chaim & Yides Waldman"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און באבע (וואלדמאן)",
@@ -606,14 +606,14 @@
       id: "yehoshua-esther-eimer",
       branch: "zafir",
       gen: 4,
-      name: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Yehoshua & Esther Yenta Eimer" },
+      name: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Shia & Esther Yenta Eimer" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Eimer)" },
-      dates: { yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05E0\u05E4' \u05D8\u05D1\u05EA \u05EA\u05E9\u05E0"\u05D1 \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05E0\u05E4' \u05D9' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE"\u05D0`, en: "R' Yehoshua: d. Tevet 5752 \xB7 Esther Yenta: d. 10 Nissan 5741" },
-      yahrzeit: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05D8\u05D1\u05EA \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05D9' \u05E0\u05D9\u05E1\u05DF", en: "R' Yehoshua: Tevet \xB7 Esther Yenta: 10 Nissan" },
+      dates: { yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05E0\u05E4' \u05D8\u05D1\u05EA \u05EA\u05E9\u05E0"\u05D1 \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05E0\u05E4' \u05D9' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE"\u05D0`, en: "R' Shia: d. Tevet 5752 \xB7 Esther Yenta: d. 10 Nissan 5741" },
+      yahrzeit: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05D8\u05D1\u05EA \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05D9' \u05E0\u05D9\u05E1\u05DF", en: "R' Shia: Tevet \xB7 Esther Yenta: 10 Nissan" },
       towns: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Bnei Brak" },
       story: {
         yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E8' \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 (\u05D9"\u05D1/\u05D9"\u05D2 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D1\u05EA \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05DB"\u05D7 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05DE\u05D9\u05D8 9 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD. \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF: \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05D2' \u05E1\u05D9\u05D5\u05DF) \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D1\u05EA \u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 \u05D4\u05D9\"\u05D3.`,
-        en: `R' Yehoshua's parents R' Tzvi ben R' Naftali (12/13 Iyar 5704) & Feiga bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi ben R' Yisrael Moshe (3 Sivan) & Rivkah bas R' Zev Dov \u05D4\u05D9\"\u05D3.`
+        en: `R' Shia's parents R' Tzvi ben R' Naftali (12/13 Iyar 5704) & Feiga bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi ben R' Yisrael Moshe (3 Sivan) & Rivkah bas R' Zev Dov \u05D4\u05D9\"\u05D3.`
       },
       image: {
         src: "./photos/esther-yenta-eimer-portrait.jpg",
@@ -792,7 +792,7 @@
     { id: "pupa", lat: 47.33, lng: 17.47, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05E4\u05D0\u05E4\u05D0 (P\xE1pa)", en: "Pupa (P\xE1pa), Hungary" }, detail: { yi: "\u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 \xB7 \u05DE\u05D1\u05D5\u05E0\u05D9 \u05E7\u05D4\u05D9\u05DC\u05EA \u05E4\u05D0\u05E4\u05D0", en: "Weber \xB7 early Pupa builders" }, people: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 \u2190 \u2605 \u05E8\u05DE"\u05D0, \u2605 \u05DE\u05D4\u05E8"\u05DC, \u2605 \u05E9"\u05DA, \u2605 \u05E8\u05E9"\u05D9`, en: "R' Avraham Yuda Weber \u2190 \u2605 Rema, \u2605 Maharal, \u2605 Shach, \u2605 Rashi" }, note: { yi: "\u05D0\u05D9\u05D9\u05E0\u05E2 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF'\u05E1 \u05D1\u05D0\u05E8\u05D9\u05DE\u05D8\u05E1\u05D8\u05E2 \u05E7\u05D4\u05D9\u05DC\u05D5\u05EA.", en: "One of Hungary's most renowned Torah communities." } },
     { id: "premishlan", lat: 49.67, lng: 24.56, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u2605 \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05DF (Premishlan)", en: "\u2605 Premishlan" }, detail: { yi: "\u05D7\u05E1\u05D9\u05D3\u05D9\u05E9\u05E2\u05E8 \u05D9\u05D7\u05D5\u05E1", en: "Chasidic yichus" }, people: { yi: '\u2605 \u05D3\u05E2\u05E8 \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05E0\u05E2\u05E8 \u05E8\u05D1\u05D9 \u05D6\u05D9"\u05E2', en: "\u2605 The Premishlaner Rebbe" }, note: { yi: "\u05D0 \u05D8\u05D9\u05D9\u05DC \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8-\u05DC\u05D0\u05E7\u05E1 \u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2\u05E8 \u05E7\u05D9\u05D9\u05D8.", en: "Part of the Buczacz-Laks golden chain." } },
     { id: "zlotchov", lat: 49.81, lng: 24.9, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u2605 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5 (Zlotchov)", en: "\u2605 Zlotchov" }, detail: { yi: "\u05D3\u05E2\u05E8 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3", en: "The Zlotchover Maggid" }, people: { yi: "\u2605 \u05D3\u05E2\u05E8 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3 \u05D0\u05D5\u05DF \u2605 \u05D9\u05D5\u05E9\u05E8 \u05D3\u05D1\u05E8\u05D9 \u05D0\u05DE\u05EA", en: "\u2605 Zlotchover Maggid & \u2605 Yosher Divrei Emes" }, note: { yi: '\u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2 \u05E7\u05D9\u05D9\u05D8 \u05E4\u05D5\u05DF \u05EA\u05DC\u05DE\u05D9\u05D3\u05D9 \u05D4\u05D1\u05E2\u05E9"\u05D8.', en: "Golden chain of early Chasidic masters." } },
-    { id: "bnei-brak", lat: 32.08, lng: 34.83, category: { yi: "\u05D0\u05E8\u05E5 \u05D9\u05E9\u05E8\u05D0\u05DC", en: "Israel" }, name: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 (Bnei Brak)", en: "Bnei Brak, Israel" }, detail: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir & Eimer" }, people: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 (1958 '\u05E9\u05E2\u05E8\u05D9\u05DD'), \u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Chaim Zafir (1958 She'arim), R' Yehoshua & Esther Yenta Eimer" }, note: { yi: "\u05D0\u05D9\u05DF \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 \u05D4\u05D0\u05D1\u05DF \u05D3\u05D9 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D5\u05EA \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05D1\u05D5\u05D9\u05D8 \u05E0\u05D0\u05DA \u05D3\u05E2\u05E8 \u05DE\u05DC\u05D7\u05DE\u05D4.", en: "Postwar rebuilding home of the Zafir and Eimer families." } },
+    { id: "bnei-brak", lat: 32.08, lng: 34.83, category: { yi: "\u05D0\u05E8\u05E5 \u05D9\u05E9\u05E8\u05D0\u05DC", en: "Israel" }, name: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 (Bnei Brak)", en: "Bnei Brak, Israel" }, detail: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir & Eimer" }, people: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 (1958 '\u05E9\u05E2\u05E8\u05D9\u05DD'), \u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Chaim Zafir (1958 She'arim), R' Shia & Esther Yenta Eimer" }, note: { yi: "\u05D0\u05D9\u05DF \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 \u05D4\u05D0\u05D1\u05DF \u05D3\u05D9 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D5\u05EA \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05D1\u05D5\u05D9\u05D8 \u05E0\u05D0\u05DA \u05D3\u05E2\u05E8 \u05DE\u05DC\u05D7\u05DE\u05D4.", en: "Postwar rebuilding home of the Zafir and Eimer families." } },
     { id: "montreal", lat: 45.5, lng: -73.57, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC (Montreal)", en: "Montreal, Canada" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8", en: "Breier brothers" }, people: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1893)`, en: `Reb Shlomo Zev Breier z"l & brother R' Chaim Yosef Breier (#1893)` }, note: { yi: "\u05E2\u05E8\u05E9\u05D8\u05E2 \u05E1\u05D8\u05D0\u05E0\u05E6\u05D9\u05E2 \u05D0\u05D9\u05DF \u05E6\u05E4\u05D5\u05DF-\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05E4\u05D0\u05E8 \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4.", en: "First North American home for the Breier brothers." } },
     { id: "williamsburg", lat: 40.71, lng: -73.96, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 (Williamsburg)", en: "Williamsburg, Brooklyn" }, detail: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D5\u05DF \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D4\u05D9\u05D9\u05DD, \u05D0\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (1962)", en: "Hollender & Zafir home, and R' Dov Eisdorfer הי\"ד (1962)" }, people: { yi: "\u05E8' \u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05E8' \u05D3\u05D5\u05D3 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8, \u05D0\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Matisyahu Dov & Chana Faiga Hollender, R' Yaakov Zalman & Frimet Hollender, R' Dovid Dov & Rivkah Zafir, and R' Dov & Bubby Rachel Eisdorfer" }, note: { yi: "\u05D3\u05D0 \u05D5\u05D5\u05D0\u05D5\u05D9\u05E0\u05E2\u05DF \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05D0\u05D5\u05DF \u05D1\u05D9\u05D9\u05D3\u05E2 \u05D6\u05D9\u05D9\u05D3\u05E2\u05E1, \u05D0\u05D5\u05DF \u05D3\u05D0 \u05D4\u05D0\u05D8 \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D2\u05E2\u05D3\u05D9\u05E0\u05D8 \u05D3\u05E2\u05DD \u05DB\u05DC\u05DC \u05DE\u05D9\u05D8 \u05DE\u05E1\u05D9\u05E8\u05D5\u05EA \u05E0\u05E4\u05E9 \u05D1\u05D9\u05D6 \u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB\"\u05D2.", en: "Home today of Shia's parents and both of his grandfathers, and where R' Dov Eisdorfer served the community until he was killed al kiddush Hashem on Oct 18, 1962." } },
     { id: "boro-park", lat: 40.63, lng: -73.99, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7 (Boro Park)", en: "Boro Park, Brooklyn" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D9\u05D9\u05DD", en: "Breier family home" }, people: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Reb Shlomo Zev & Chasya Freida Tirtza Breier" }, note: { yi: "\u05D4\u05D9\u05D9\u05DD \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E0\u05D0\u05DA \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC.", en: "Home of Reb Shlomo Zev Breier after Montreal." } },
@@ -1471,7 +1471,7 @@
                   "person": "yehoshua-esther-eimer",
                   "name": {
                     "yi": "ר' יהושע און אסתר יענטא איימער",
-                    "en": "R' Yehoshua & Esther Yenta Eimer"
+                    "en": "R' Shia & Esther Yenta Eimer"
                   }
                 }
               },
@@ -1490,7 +1490,7 @@
                     "detail": {
                       "role": {
                         "yi": "עלטערן פון ר' יהושע איימער",
-                        "en": "Parents of R' Yehoshua Eimer"
+                        "en": "Parents of R' Shia Eimer"
                       },
                       "dates": {
                         "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
@@ -1498,7 +1498,7 @@
                       },
                       "story": {
                         "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
-                        "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga bas R' Yitzchak Isaac הי\"ד, parents of R' Yehoshua Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
+                        "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
                       }
                     }
                   },
@@ -2276,8 +2276,8 @@
                   "key": "b3b",
                   "person": "chaim-waldman",
                   "name": {
-                    "yi": "ר' חיים און יהודית (יודת) וואלדמאן",
-                    "en": "R' Chaim & Yehudis (Yides) Waldman"
+                    "yi": "ר' חיים און יהודית וואלדמאן",
+                    "en": "R' Chaim & Yides Waldman"
                   }
                 }
               }
