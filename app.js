@@ -877,7 +877,30 @@
   }
 
   // ---------- map ----------
-  var mapObj = null, markers = {}, mapLines = [];
+  var markers = {};
+  // Roots map outlines: Natural Earth 50m countries, lakes and rivers (public domain), simplified and projected.
+  var ROOTS_GEO = { w: 1033.7, h: 710.0, lon0: 13.6, lat1: 52.0, scale: 100.0, k: 0.662620,
+    land: [
+      "M-66.3 -100L42 -100L35.7 -93.3L35 -87.8L43.3 -78.3L60.6 -64.6L67.5 -52.9L63.3 -36L67.3 -27.8L71.6 -25L73.2 -20.7L73.2 -11L76.4 -8.2L71.2 9.5L66.4 16.8L67.8 22.9L74.5 33.8L75.5 37.3L73.6 45.5L74.5 47.6L86.5 53.7L88.5 56.5L93.9 74.7L87.3 99.1L77.3 118.2L74.4 118.5L67.2 114.4L67.8 108.5L65.9 108.1L62.7 100.6L47.7 96.2L45.3 97.1L43.5 99.8L46.3 104.7L51.5 108.6L51 110.1L39.9 113.9L19.8 123.9L6.7 128.3L-2.9 129.5L-4.9 130.7L-8.4 138.3L-10.9 139.9L-14.9 137.8L-19.5 141.4L-24 142.3L-27.8 149L-38.7 151L-43.6 159.4L-55.3 156.9L-66.3 160.4L-66.3 249.1L-64.1 253.9L-52.1 267.1L-45.3 267L-30.4 284.2L-24.7 288.8L-20.6 290.3L-13.2 302.2L-10.6 304.4L-3.5 304L11.3 318.4L14.2 323.3L12.3 341.3L8.2 345.8L5 347.7L-7.5 341.8L-9.3 343.5L-12.6 360.6L-14.9 363.9L-18.4 366.9L-34.3 372.5L-46.6 379.6L-52.1 383.9L-55.6 389.3L-55.7 392.4L-42.8 410.9L-42.8 419.2L-46.5 427.8L-37.5 430.1L-36.2 434.5L-38.8 452.2L-41.9 452.4L-52.4 445.8L-54.1 443.6L-53.3 439.3L-54.9 436.1L-60.6 433.1L-66.3 434.3Z", // DEU
+      "M346.7 248.9L341.2 250.6L331.1 250.9L319.1 260.9L315.7 266.4L302.2 274.3L298.8 282L297.2 293.5L294.9 296.3L285.8 300.1L275.6 311.2L266.7 315.8L257.3 317.2L237.8 313.9L234.3 315.9L229.5 321.9L224.3 332.3L222.2 340.1L217.6 329.6L206.3 326.6L195 320.4L190.7 320L183.4 326.1L162.8 324.5L147.4 313.6L139.2 314L119.5 304.3L113.4 302.6L103.5 305.4L97.2 300.2L92.3 299.9L90.9 301.6L87.6 322.9L81 322.6L78.6 325.3L73.3 332.8L72.3 340.1L58.9 337.4L55.1 338.4L50.9 342.4L39.1 342.1L29.8 339.8L25.8 330.8L14.2 323.3L5.6 312.3L-3.5 304L-10.6 304.4L-20.6 290.3L-24.7 288.8L-30.4 284.2L-45.3 267L-52.1 267.1L-64.1 253.9L-66.3 249.1L-66.3 160.4L-55.3 156.9L-43.6 159.4L-38.7 151L-27.8 149L-24 142.3L-19.5 141.4L-14.9 137.8L-10.9 139.9L-8.4 138.3L-4.9 130.7L-2.9 129.5L6.7 128.3L19.8 123.9L39.9 113.9L51 110.1L51.5 108.6L46.3 104.7L43.5 99.8L45.3 97.1L47.7 96.2L62.7 100.6L65.9 108.1L67.8 108.5L67.2 114.4L74.4 118.5L77.3 118.2L80.1 114.1L85.9 113.9L91.6 111.3L92.4 98.6L109.9 104.1L111.1 111.7L116.2 118.8L141.2 126L152 132.3L155.6 133L159.5 138.8L177.7 134.4L182.9 137.9L186.8 142.6L184.1 148.3L177.7 151.7L173 157.6L174.3 160.6L181.2 163.3L191.3 175.2L198.6 187.8L201.4 189.8L204 190.3L214.8 181.3L224.6 176.3L224.9 174L216.6 158.5L217.3 157.3L235.4 162.2L252.8 174.5L262 173.6L271.8 169.3L273 170.1L274 176.9L272.3 180.6L264.3 184.3L266.8 188.4L270.4 189.9L280.4 201.7L283.3 202.8L290.5 200.1L293.4 196.5L298.1 200.7L305.2 203.5L311.8 208.6L314.6 207L325.8 209.8L328.8 212.1L331 224.2L345 238.6L346.7 248.9Z", // CZE
+      "M-66.3 434.3L-60.6 433.1L-54.9 436.1L-53.3 439.3L-54.1 443.6L-52.4 445.8L-41.9 452.4L-38.8 452.2L-36.2 434.5L-37.5 430.1L-46.5 427.8L-42.8 419.2L-42.8 410.9L-55.7 392.4L-55.6 389.3L-52.1 383.9L-46.6 379.6L-34.3 372.5L-18.4 366.9L-14.9 363.9L-12.6 360.6L-9.3 343.5L-7.5 341.8L5 347.7L8.2 345.8L12.3 341.3L14.2 323.3L25.8 330.8L29.8 339.8L39.1 342.1L50.9 342.4L55.1 338.4L58.9 337.4L72.3 340.1L73.3 332.8L78.6 325.3L81 322.6L87.6 322.9L90.9 301.6L92.3 299.9L97.2 300.2L103.5 305.4L113.4 302.6L119.5 304.3L139.2 314L147.4 313.6L162.8 324.5L183.4 326.1L190.7 320L195 320.4L206.3 326.6L217.6 329.6L222.2 340.1L221.5 344.9L216.2 355.9L216.4 361.3L231 396L235.1 399.4L231.2 403.6L230.4 409.9L227.9 412.7L227.3 416.3L229.7 429.2L213.6 430.6L211.1 432.1L198.2 424.9L195.5 425.3L186.9 432.6L187.7 434.4L201.4 439.1L203.9 446.4L200.3 455.2L193.1 459.5L188.4 460L189.7 472.7L186.7 477.7L188.1 485.4L191 486L191.7 487.7L189.6 497.8L187.1 500.3L181 499.8L175.8 502.8L165.2 513.7L161.5 515.5L157.5 519.9L157.7 529.4L156.2 532.2L143.6 528.9L134.7 530.2L128.9 534.5L121.9 537L107.1 535.7L85.7 539.4L82.2 542L76.6 550.1L66.1 556.4L62.9 560L59.9 558.3L33.1 553.8L15.3 548.9L-7.3 544.4L-28.6 542.7L-66.3 534.6Z", // AUT
+      "M663 48.2L667.9 60.5L666.4 64.8L666.9 69L680.1 87.4L688.2 106L695.5 112.7L696.1 115.5L693.2 118L688.9 119.1L687.7 121.4L692.2 127.7L695.4 138.3L695.1 147L687.3 159L670 162.3L649.9 182.6L625.3 210.1L599.6 246.1L605.1 270.5L603.4 282.9L612.7 291.9L612.2 296.1L610.3 297.9L595 292.3L587.9 291.9L557.9 279L554.5 270.1L549.3 265.7L537.5 261.8L532.7 258.8L513.6 257.1L495.6 258.2L490.4 266L486.8 268.3L477.1 267.1L472.4 263L464.9 260.8L448.1 261.5L434.9 268.4L431.2 272.9L427.9 281.9L418.5 277.9L411 280.8L408 279.6L410 273L409.1 262.8L399.6 259.3L389.6 242.4L387.1 240.2L374.4 248.9L367.7 260L355.7 260.4L353.7 250.2L346.7 248.9L345 238.6L331 224.2L328.8 212.1L325.8 209.8L314.6 207L311.8 208.6L305.2 203.5L298.1 200.7L293.4 196.5L290.5 200.1L283.3 202.8L280.4 201.7L270.4 189.9L264.8 186L264.3 184.3L272.3 180.6L274 176.9L273 170.1L271.8 169.3L262 173.6L252.8 174.5L235.4 162.2L217.3 157.3L216.6 158.5L224.9 174L224.6 176.3L214.8 181.3L204 190.3L201.4 189.8L198.6 187.8L191.3 175.2L181.2 163.3L174.3 160.6L173 157.6L177.7 151.7L182.7 150L186.8 142.6L182.9 137.9L177.7 134.4L159.5 138.8L155.6 133L152 132.3L141.2 126L116.2 118.8L111.1 111.7L109.9 104.1L92.4 98.6L91.6 111.3L85.9 113.9L80.1 114.1L90.4 90.5L93.9 74.7L88.5 56.5L86.5 53.7L74.5 47.6L73.6 45.5L75.5 37.3L74.5 33.8L67.8 22.9L66.4 16.8L71.2 9.5L76.4 -8.2L73.2 -11L73.2 -20.7L71.6 -25L67.3 -27.8L63.3 -36L67.5 -52.9L60.6 -64.6L43.3 -78.3L35 -87.8L35.7 -93.3L42 -100L682 -100L683.6 -81.9L682.6 -70.4L678.8 -66.4L654.6 -55.2L650.1 -51.6L636.4 -33.8L634.5 -28.7L635.9 -25.7L653.2 -17L662.5 -10.3L666.1 -4L666 2.7L663.1 12L664.3 19.1L659 29L658.6 38.1L663 48.2Z", // POL
+      "M592.3 292.7L591.3 296.9L582.4 312.7L576.2 331.4L566.1 343.1L565.3 359.5L564 360.7L541.2 366.2L538.1 365.3L527.7 350.4L520.2 344.8L515.7 344.7L503.4 348.9L494.8 349.4L481.5 345.4L466.7 345L456.5 347.3L446.2 370.4L420.8 385.3L417.4 386.9L399.3 377.7L395.2 378.7L390.8 383.8L388.8 388.9L375.4 392.7L352.1 394.9L344 400L341.3 406.1L341.1 410.7L343.1 414.7L339.5 421.3L301.2 423.7L275.8 423L267.4 419L246.3 400.9L243.7 399.6L235.1 399.4L231 396L216.4 361.3L216.2 355.9L221.5 344.9L224.3 332.3L229.5 321.9L234.3 315.9L237.8 313.9L257.3 317.2L266.7 315.8L275.6 311.2L285.8 300.1L294.9 296.3L297.2 293.5L298.8 282L302.2 274.3L315.7 266.4L319.1 260.9L331.1 250.9L341.2 250.6L346.7 248.9L353.7 250.2L355.7 260.4L367.7 260L374.4 248.9L387.1 240.2L389.6 242.4L399.6 259.3L409.1 262.8L410 273L408 279.6L411 280.8L418.5 277.9L427.9 281.9L431.2 272.9L434.9 268.4L448.1 261.5L464.9 260.8L472.4 263L477.1 267.1L486.8 268.3L490.4 266L495.6 258.2L513.6 257.1L532.7 258.8L537.5 261.8L549.3 265.7L554.5 270.1L557.9 279L592.3 292.7Z", // SVK
+      "M565.3 359.5L573.4 359.3L579.8 374.4L591.1 379.5L595.2 386.6L601.4 389.6L607.6 389L613.4 397L612.7 400.3L614.7 405.3L601.4 420.1L596.9 423.4L593.9 424L589.2 422.7L575.9 427.2L564 442.8L556.6 449.5L556.3 460.4L547.9 469.5L542.4 486.2L534.2 495.6L533.6 503.6L523.1 521L521.9 524.7L523.3 529.6L511.6 539.2L507.1 551.4L507.9 558.8L503 560.8L500.4 569.6L493 575.8L479.5 574L474.5 575.4L471 582.7L464.7 586.7L457.7 583.3L442.7 586.7L440.1 589.1L434.8 585.8L419.7 583.9L413.8 585.4L398.5 583.1L393 584.5L385.7 593.6L376.2 599.7L371.6 601.6L367.5 601.3L363.6 598.4L358.9 604L353 606.9L339.4 610.1L335.7 609.3L329 618.7L320.5 623.3L315.3 624.7L289.2 623L278.8 621L267.7 613.2L265.5 608.6L260.4 605.9L252.2 604.9L245.9 600.4L241.3 592.3L221.3 574.6L216.8 566.1L208.6 558.4L193.2 550L184.3 536.1L184.5 531.9L181.3 527.8L177.8 514.3L165.2 513.7L175.8 502.8L181 499.8L189.1 499.3L191.7 487.7L191 486L188.1 485.4L186.7 477.7L189.7 472.7L188.4 460L193.1 459.5L200.3 455.2L203.9 446.4L201.4 439.1L187.7 434.4L186.9 432.6L195.5 425.3L198.2 424.9L211.1 432.1L213.6 430.6L229.7 429.2L227.3 416.3L227.9 412.7L230.4 409.9L231.2 403.6L235.1 399.4L243.7 399.6L246.3 400.9L267.4 419L275.8 423L301.2 423.7L339.5 421.3L343.1 414.7L341.1 410.7L341.3 406.1L344 400L352.1 394.9L375.4 392.7L388.8 388.9L390.8 383.8L395.2 378.7L399.3 377.7L417.4 386.9L420.8 385.3L446.2 370.4L456.5 347.3L466.7 345L481.5 345.4L494.8 349.4L503.4 348.9L515.7 344.7L520.2 344.8L527.7 350.4L538.1 365.3L541.2 366.2L565.3 359.5Z", // HUN
+      "M1099.9 614.2L1074.8 626.8L1065.8 624.5L1062.1 627.8L1060.3 631.7L1060.3 640L1064.9 645.9L1068.6 665.7L1067.2 674L1058.1 662.9L1047.2 658L1035.2 659.7L1022.3 667.9L1013.4 671L1006 669L1005.2 673.3L1006.6 674.8L1004.6 676.6L984.1 670.8L975.2 665.3L968.3 655L974.7 650.1L987.2 648.2L988.2 642.8L986.7 633.4L991.4 626.4L998.4 620.6L1002.5 614.8L1003.1 606.3L1010.5 602.1L1017 595L1020.8 582.4L1016.7 571.2L1015.8 563.8L1015.6 557.6L1017.7 554.2L1030.1 547.3L1032.8 547.6L1034 562.1L1037.3 560.7L1040.6 553.3L1046.5 556.3L1050.8 554.6L1057.2 559.2L1061.2 560.1L1067.3 555.1L1070.3 556.2L1076 564.9L1091.7 562.2L1095.4 557.7L1081.7 546.1L1082.9 527.6L1078.6 517.1L1068.1 511.7L1058.3 503.6L1057.8 495.2L1054.6 490.9L1054.3 487.2L1056.3 481.4L1056.2 472.9L1045.8 467.2L1042.6 462.4L1031 454.4L1029.4 451L1028.6 447L1034.4 426.8L1033.3 411.8L1028.7 403.5L1026.6 402.5L1018.7 406.7L1015.3 404.9L1011.5 400.4L1005.4 388L989.3 385L984.9 390.9L982.2 385.3L979.8 383.8L976.7 385.6L975.8 383.9L977.2 378.7L973.5 376.1L964.7 376.2L960 374.3L959.5 370.4L956.7 367.9L951.7 366.6L942.2 358.4L924.3 352.2L914.7 358.4L910.2 356.7L903.1 362.9L881.3 362.8L877.8 361.3L864.1 370.6L862.7 374L841.9 379.6L840 388.7L832.4 400.7L786.1 408.9L766.6 417.7L760.3 425.4L748.3 428.2L727.5 406.9L721.2 405.3L700.9 409.4L693.1 405.5L689.2 406.4L667.2 400.8L649.9 401L636.3 391.5L632.1 391.3L626.5 399.3L614.7 405.3L612.7 400.3L613.4 397L607.6 389L601.4 389.6L595.2 386.6L591.1 379.5L579.8 374.4L573.4 359.3L565.3 359.5L566.1 343.1L576.2 331.4L582.4 312.7L591.3 296.9L592.3 292.7L595 292.3L610.3 297.9L613.1 293.7L612.7 291.9L603.4 282.9L605.1 270.5L599.6 246.1L603.4 239.4L625.3 210.1L670 162.3L687.3 159L695.1 147L695.4 138.3L692.2 127.7L687.7 121.4L688.9 119.1L693.2 118L696.1 115.5L695.5 112.7L688.2 106L680.1 87.4L666.9 69L666.4 64.8L667.9 60.5L663 48.2L663.2 39L665.7 37.1L675.3 36.3L680.1 37.6L685.9 41.5L687.7 40.9L697.5 33.5L707.7 22.5L713.1 13.2L773.1 6.2L816.7 8.6L847.8 15.6L851.7 18.7L872.9 22.9L897.3 24.8L907.5 40.3L927.8 39.8L933.6 42.8L932.8 51L934.3 52.2L937 51.7L944.8 40.8L954.9 44L959.5 43.5L966.4 39.2L982.3 43.6L989.4 43.8L993.9 45.7L997.1 54.3L1002.6 56.7L1006.7 49L1010.5 46L1019 42.8L1024.5 37.5L1027.2 37.2L1032 41.9L1040.2 58.7L1043.4 61.7L1057.1 56.5L1080.7 54.2L1090.9 51.8L1097.3 52.2L1099.9 54Z", // UKR
+      "M968.3 655L975.2 665.3L984.1 670.8L1004.6 676.6L1006.6 674.8L1005.2 673.3L1006 669L1013.4 671L1022.3 667.9L1035.2 659.7L1047.2 658L1058.1 662.9L1067.2 674L1062.5 702L1057.4 715.7L1023.6 724.2L1025.8 720.1L1023.6 707.4L1026.8 702.5L1019.2 700.7L1015.8 703.4L1013.2 708.1L1015.5 719L1010.4 728.4L1010.3 736.3L1007.6 743.5L1013 742.5L1010.6 749.4L1000.5 762.6L996.9 770.4L997.8 801.6L995.8 810L952.1 810L946.5 801.3L936.9 804.4L932.4 800.2L925.1 798L916.1 797.9L893.7 783.3L877.8 785.4L854.1 791.6L835.9 799.3L821.3 810L613.4 810L614.1 805.2L624.5 795.3L624.8 792.2L602.2 775.2L601.9 771.4L591.8 762.2L589.4 756.5L589.9 751L593.3 746L597.7 743.8L603 744.4L605.3 743L604.4 739.4L589.6 729.4L579.8 732.4L569.9 743.9L562.8 745.8L558.4 738L550.6 733.4L539.4 731.9L532.5 729L529.9 724.5L525 721L514.2 717.3L514.1 713.8L524.8 711.9L525.6 709.9L525.7 708.1L515.4 702.7L513.7 699.1L518.2 696.7L519.1 692.5L522.9 687.8L522.8 685.2L518.9 680.7L505.3 675.9L500.1 670.8L497 670.6L491.9 667.8L476.7 653.2L475.4 651.6L476.2 646.4L474.8 640.3L475.4 625L474.4 624.2L471.1 626.5L462.6 613.1L447.8 602.5L440.1 589.1L442.7 586.7L457.7 583.3L464.7 586.7L471 582.7L474.5 575.4L479.5 574L493 575.8L498.4 571.8L500.4 569.6L503 560.8L507.9 558.8L507.1 551.4L511.6 539.2L523.3 529.6L521.9 524.7L523.1 521L533.6 503.6L534.2 495.6L542.4 486.2L547.9 469.5L556.3 460.4L556.6 449.5L564 442.8L575.9 427.2L589.2 422.7L593.9 424L596.9 423.4L601.4 420.1L614.7 405.3L626.5 399.3L632.1 391.3L636.3 391.5L649.9 401L667.2 400.8L689.2 406.4L693.1 405.5L700.9 409.4L721.2 405.3L727.5 406.9L748.3 428.2L760.3 425.4L766.6 417.7L786.1 408.9L832.4 400.7L840 388.7L841.9 379.6L862.7 374L868.9 373.7L873.8 374.4L881.3 378.9L886.6 384.5L898 404.1L910.2 436L918.7 446.3L928.6 465.9L938.8 477.2L944.5 488.5L958.9 502.2L964.1 520.8L970 535.9L968.9 549.2L970.4 554.9L962.1 586.1L960.8 602.7L964.8 635.3L959.1 640.1L968.3 655Z", // ROU
+      "M1099.9 -100L1099.9 54L1097.3 52.2L1090.9 51.8L1080.7 54.2L1057.1 56.5L1043.4 61.7L1040.2 58.7L1032 41.9L1027.2 37.2L1024.5 37.5L1019 42.8L1010.5 46L1006.7 49L1002.6 56.7L997.1 54.3L993.9 45.7L989.4 43.8L982.3 43.6L966.4 39.2L959.5 43.5L954.9 44L944.8 40.8L937 51.7L934.3 52.2L932.8 51L933.6 42.8L927.8 39.8L907.5 40.3L897.3 24.8L872.9 22.9L851.7 18.7L847.8 15.6L816.7 8.6L773.1 6.2L713.1 13.2L707.7 22.5L697.5 33.5L687.7 40.9L685.9 41.5L680.1 37.6L669.7 35.9L663.2 39L663 48.2L658.6 38.1L659 29L664.3 19.1L663.1 12L666 2.7L666.1 -4L662.5 -10.3L653.2 -17L635.9 -25.7L634.5 -28.7L636.4 -33.8L650.1 -51.6L654.6 -55.2L678.8 -66.4L682.6 -70.4L683.6 -81.9L682 -100Z", // BLR
+      "M862.7 374L864.1 370.6L877.8 361.3L881.3 362.8L903.1 362.9L910.2 356.7L914.7 358.4L924.3 352.2L942.2 358.4L951.7 366.6L956.7 367.9L959.5 370.4L960 374.3L964.7 376.2L973.5 376.1L977.2 378.7L975.8 383.9L976.7 385.6L979.8 383.8L982.2 385.3L984.9 390.9L989.3 385L1005.4 388L1011.5 400.4L1015.3 404.9L1018.7 406.7L1026.6 402.5L1028.7 403.5L1033.3 411.8L1034.4 426.8L1028.6 447L1029.4 451L1031 454.4L1042.6 462.4L1045.8 467.2L1056.2 472.9L1056.3 481.4L1054.3 487.2L1054.6 490.9L1057.8 495.2L1058.3 503.6L1068.1 511.7L1078.6 517.1L1082.9 527.6L1081.7 546.1L1095.4 557.7L1091.7 562.2L1076 564.9L1070.3 556.2L1067.3 555.1L1061.2 560.1L1057.2 559.2L1050.8 554.6L1046.5 556.3L1040.6 553.3L1037.3 560.7L1034 562.1L1032.8 547.6L1030.1 547.3L1017.7 554.2L1015.6 557.6L1015.8 563.8L1016.7 571.2L1020.8 582.4L1017 595L1010.5 602.1L1003.1 606.3L1002.5 614.8L998.4 620.6L991.4 626.4L986.7 633.4L988.2 642.8L987.2 648.2L985.4 649.3L974.7 650.1L968.3 655L959.1 640.1L964.8 635.3L960.8 602.7L962.1 586.1L970.4 554.9L968.9 549.2L970 535.9L964.1 520.8L958.9 502.2L944.5 488.5L938.8 477.2L928.6 465.9L918.7 446.3L910.2 436L898 404.1L886.6 384.5L881.3 378.9L873.8 374.4L862.7 374Z", // MDA
+      "M514.2 717.3L525 721L529.9 724.5L532.5 729L539.4 731.9L550.6 733.4L558.4 738L562.8 745.8L569.9 743.9L579.8 732.4L589.6 729.4L604.4 739.4L605.3 743L603 744.4L597.7 743.8L593.3 746L589.9 751L589.4 756.5L591.8 762.2L601.9 771.4L603.3 776.2L598.1 780.6L596.2 792.5L584.5 799.3L581.6 810L378 810L374.1 803.5L375.6 801.7L378 800.7L387.6 802.2L394.2 801.3L396.5 798.9L396.5 795.7L394.1 792.7L380.3 777.4L373.2 771.9L367.9 769.7L365.7 764L367.8 747.3L377.2 730.3L381.5 714.1L380.9 711.9L373.5 708.6L358.3 713.1L357.5 709.6L358.4 708.1L361.8 708.9L363.5 707.3L364.4 702.6L362 686.3L366.4 684.8L366.9 680.4L371.5 683.2L377.9 683.3L383.5 682.7L384.3 678.8L379.7 673.2L364 666.3L358.1 660L358.3 653.4L362.1 648.5L354.7 644.2L352.4 639.9L354.3 634.4L347.2 616.4L350.8 613.4L351.5 606.8L358.9 604L363.6 598.4L367.5 601.3L371.6 601.6L376.2 599.7L385.7 593.6L393 584.5L398.5 583.1L413.8 585.4L419.7 583.9L434.8 585.8L438 587.4L444 594.9L447.8 602.5L462.6 613.1L471.1 626.5L474.4 624.2L475.4 625L474.8 640.3L476.2 646.4L475.4 651.6L476.7 653.2L491.9 667.8L497 670.6L500.1 670.8L505.3 675.9L518.9 680.7L522.8 685.2L522.9 687.8L519.1 692.5L518.2 696.7L513.7 699.1L515.4 702.7L525.7 708.1L525.6 709.9L524.8 711.9L514.1 713.8L514.2 717.3Z", // SRB
+      "M-1.5 648.3L1 652.3L18.5 657.2L22.2 655L24.5 649.7L26 649.1L32.2 652.2L51 651.9L54.8 649.4L61.9 635.5L64.2 634.3L65.7 634.9L69.5 642.9L79.1 652.2L82.6 653.3L89.8 650L100.1 654.9L108.8 655.9L115.3 653.3L111.6 642L112 638.7L116.4 635.4L116.2 634L110.9 628.2L111.1 626.7L122.9 620.2L134.2 616.6L136 613.8L137.5 601.6L136.9 595.2L132.3 589.1L133.1 582.8L134.9 579.9L159.1 569.5L163.4 562.9L166.1 561.8L174.1 562.7L175.8 561.1L174.7 551.6L180.3 546.5L193.2 550L208.6 558.4L216.8 566.1L221.3 574.6L227.5 581.3L235.2 586L241.3 592.3L245.9 600.4L252.2 604.9L260.4 605.9L265.5 608.6L267.7 613.2L278.8 621L289.2 623L315.3 624.7L326.9 620.4L335.7 609.3L339.4 610.1L351.5 606.8L350.8 613.4L347.2 616.4L354.3 634.4L352.4 639.9L354.7 644.2L362.1 648.5L358.3 653.4L358.1 660L364 666.3L379.7 673.2L384.3 678.8L384.4 681.1L383.5 682.7L371.5 683.2L366.9 680.4L366.4 684.8L362 686.3L364.4 702.6L363.5 707.3L361.8 708.9L358.4 708.1L358.3 713.1L353.9 713.5L347 711.7L343.8 708.5L343.2 702.3L341 697.3L335.5 692.3L323.9 691.4L310.4 686.6L300.6 688.1L291.3 685.8L283.2 692.3L279.1 692.2L271 684.2L268.6 683.7L261.5 687.7L258.6 688L246.8 683.6L242.4 682.9L239.2 684.4L233.6 682.8L219.9 672.3L211.4 680.3L194.2 678.3L178.5 699.1L174.3 697.3L169.5 692.8L160.9 681L151.6 678.4L147.3 679.7L145 682.1L141.6 723.4L151.1 731.8L162.3 746.2L165.9 747.9L173.2 778.5L184 794L199 810L126.8 810L105.1 782.8L100.9 774.3L111.6 771.1L124 772.8L110.6 761.7L91.5 739.7L85.8 729.3L85.2 718.2L86.6 702.9L83.1 691.9L68.4 677.7L63 670.2L52.1 665.8L47.2 666.2L44.3 671.7L42.2 684L24.2 716.4L17.3 716.3L1.9 689.2L-5.5 651.8L-1.5 648.3ZM108.1 793.8L109.1 797.3L100.8 790.7L97.1 784.2L108.1 793.8ZM80.2 702.3L72 704.4L68.1 700.6L67.1 697.5L60.4 696.5L56.3 692.1L55.5 690.1L61.3 685.3L64.3 677.5L80.2 702.3ZM81.6 724.1L83.3 728.5L77 724.5L71.4 723L70.3 720L72.3 715.2L76.5 715.5L81.6 724.1ZM105.3 766.4L103.5 769.1L87 751.4L85.1 745.5L75.7 730.3L83.2 738.2L86 738.9L108.7 765L105.3 766.4ZM105.3 807.8L106.1 810L101.8 809.3L85.6 787.4L83.8 783.2L89.6 788.3L105.3 807.8ZM117.4 802.6L121.7 810L117.6 808.5L110.7 798.9L117.4 802.6ZM58.8 734L58.3 737.9L54.3 733L47.2 710L46.6 706L49.2 702L49 698L45.4 685.5L48.5 683.5L50.2 683.3L52.6 696.9L57.5 703L56.5 713.1L58.8 734Z", // HRV
+      "M193.2 550L180.3 546.5L174.7 551.6L175.8 561.1L174.1 562.7L166.1 561.8L163.4 562.9L159.1 569.5L154.6 572.2L134.9 579.9L132 586L132.3 589.1L136.9 595.2L137.5 601.6L136 613.8L134.2 616.6L122.9 620.2L111.1 626.7L110.9 628.2L116.2 634L116.4 635.4L112 638.7L111.6 642L115.3 653.3L108.8 655.9L100.1 654.9L89.8 650L82.6 653.3L79.1 652.2L69.5 642.9L65.7 634.9L64.2 634.3L61.9 635.5L54.8 649.4L51 651.9L32.2 652.2L26 649.1L24.5 649.7L22.2 655L18.5 657.2L1 652.3L-1.5 648.3L7.9 641.2L16.2 640.7L18.2 638.5L15.3 632L8.1 623.9L-1.1 618.8L-2 616.6L0.9 603.8L0 602L-6 602.6L-7.4 601.3L-7.5 596L1.1 586.7L2.2 582.3L-7.2 578.3L-10 577.6L-11.9 578.8L-14.7 573.8L-13.3 568.2L-2.4 558.5L5.3 553.7L6.6 548L59.9 558.3L62.9 560L66.1 556.4L76.6 550.1L82.2 542L85.7 539.4L107.1 535.7L121.9 537L128.9 534.5L134.7 530.2L143.6 528.9L156.2 532.2L157.7 529.4L157.5 519.9L165.2 513.7L177.8 514.3L181.3 527.8L184.5 531.9L184.3 536.1L193.2 550Z", // SVN
+      "M-66.3 810L-66.3 534.6L-28.6 542.7L-7.3 544.4L6.6 548L5.3 553.7L-2.4 558.5L-13.3 568.2L-14.7 573.8L-11.9 578.8L-10 577.6L-7.2 578.3L2.2 582.3L1.1 586.7L-7.5 596L-7.4 601.3L-6 602.6L0 602L0.9 603.8L-2 616.6L-1.1 618.8L8.1 623.9L15.3 632L18.2 638.5L16.2 640.7L7.9 641.2L12.1 637.3L1.9 622.9L-2.8 622.9L-8.9 629L-26.1 622.9L-37.8 636.2L-46.2 638.9L-55.6 645.6L-66.3 650.6L-66.3 794.3L-60.2 800.5L-43.6 810Z", // ITA
+      "M380.9 711.9L380 721.9L377.2 730.3L367.8 747.3L365.7 764L367.9 769.7L373.2 771.9L380.3 777.4L394.1 792.7L396.5 795.7L396.5 798.9L394.2 801.3L387.6 802.2L378 800.7L375.6 801.7L374.1 803.5L378 810L199 810L184 794L173.2 778.5L165.9 747.9L162.3 746.2L151.1 731.8L141.6 723.4L145 682.1L147.3 679.7L151.6 678.4L160.9 681L169.5 692.8L174.3 697.3L178.5 699.1L194.2 678.3L211.4 680.3L219.9 672.3L233.6 682.8L239.2 684.4L242.4 682.9L246.8 683.6L258.6 688L261.5 687.7L268.6 683.7L271 684.2L279.1 692.2L283.2 692.3L291.3 685.8L300.6 688.1L310.4 686.6L323.9 691.4L335.5 692.3L341 697.3L343.2 702.3L343.8 708.5L347 711.7L353.9 713.5L360.6 712.9L373.5 708.6L380.9 711.9Z", // BIH
+      "M581.6 810L584.5 799.3L596.2 792.5L598.1 780.6L603.3 776.2L624.8 792.2L624.5 795.3L614.1 805.2L613.4 810L821.3 810L835.9 799.3L854.1 791.6L877.8 785.4L893.7 783.3L916.1 797.9L925.1 798L932.4 800.2L936.9 804.4L946.5 801.3L952.1 810Z", // BGR
+    ],
+    lakes: ["M264.1 523.4L256.8 527.6L243.7 527.9L243.1 525.8L243.2 524L257 520L269.4 514.8L279.9 508.9L296.7 494.5L300.2 496.1L302.4 498.9L301 503.7L269.8 520.9L264.1 523.4Z"],
+    rivers: ["M239 393.9L257.1 411.2L267.4 419L275.8 423L301.2 423.7L341.5 421.2L344.2 419.1L357.8 418.1L362.5 419.3L364.7 422.1L366 429.1L361.8 451.9L359.8 458.7L355.1 463.5L351.7 474L350.1 484.9L353.1 491.7L354.2 519.6L356.7 526L355.6 531.5L350.8 536.2L349.4 541.4L351.5 547.2L352.4 557.7L352.3 572.9L348.5 584.9L341.1 593.7L339.7 598.6L341.9 606.5L350.8 623.3L354.3 634.4L352.4 639.9L354.7 644.2L361.5 647.3L362.1 648.5L360 649.8L358.3 653.4L358.1 660L364 666.3L375.9 672.2L389.3 675.7L404.1 676.7L412.7 675.9L415 673.1L417.9 674.1L421.4 678.7L427 681.4L434.9 682.1L440.9 685L444.9 690.1L446.5 696.2L445.6 703.1L447.5 708.9L452 713.6L457.2 715.7L463.2 715.3L466.2 717.2L466.1 721.4L468.2 725.9L472.5 730.7L484.6 729.2L514.2 717.3L525 721L529.9 724.5L532.5 729L539.4 731.9L550.6 733.4L558.4 738L562.8 745.8L569.9 743.9L579.8 732.4L589.6 729.4L599.1 734.9L604.4 739.4L605.3 743L603 744.4L597.7 743.8L593.3 746L589.9 751L589.4 756.5L591.8 762.2L595.2 766.2L599.5 768.4L601.9 771.4L602.2 775.2L608 780.5L619.2 787.3L624.8 792.2L624.5 795.3L621.9 798.3L617 801.3L614.1 805.2L613.3 810.1", "M817.2 812.9L835.9 799.3L854.1 791.6L877.8 785.4L893.7 783.3L905.6 786.2L915.2 786.2L927.3 782.1L944.9 773.7L955.6 765.7L959.5 758.1L959.7 752.4L956.3 748.7L955 744.2L955.8 738.9L953.7 733.6L948 728.1L942.9 720.4L943 717L945.1 713.5L947.2 703.2L951.8 673.1L954.9 664.2L959.4 658.6L968.3 655L975.2 665.3L984.1 670.8L1004.6 676.6", "M239 393.9L236.3 388.3L232.6 385.4L227.2 383.3L217.2 382.8L202.7 383.9L191.3 378.7L182.9 367.3L172.9 362L161.3 363.1L149.8 362.1L130.7 357.6L126.1 358.3L121.3 362.9L116.6 371.4L110.3 377.1L102.5 380.2L95.1 380.2L88.3 377.3L81.4 377.3L74.6 380.3L65.2 378.1L53 370.8L42.6 367.2L34 367.1L28.9 364.8L27.3 360.1L18 353.8L-7.5 341.8L-18.8 339.8L-26.5 336.4L-34.4 330.9L-39.4 325.2L-41.6 319.4L-45.8 316.4L-51.9 316.4L-59.4 314L-72.5 306.9", "M435.9 573.9L428.5 586.2L429.3 592.4L428.1 597.1L432.3 607.8L432.1 611L430.6 612.7L431 616.6L433.4 622.2L433.1 625.8L429.7 631.1L428.7 636.8L431 643.7L436.5 651.7L438.8 656.9L437.9 659.3L443.3 674.4L444.5 680.8L442.8 687.4", "M513.3 397.4L502.4 399.4L497.2 405.6L494.1 416.5L481.8 431L460.2 449L450.6 461.8L452.8 469.4L452.3 473L449 472.8L444.4 475.8L438.2 482.2L435.7 488.1L436.6 493.4L438.5 496.2L434.3 502L432.3 508.8L428.5 512.6L429.4 518.9L435.1 527.6L436.8 534.7L434.5 540.2L434.9 550L437.8 564L438.5 571.7L435.9 573.9", "M706.1 367.8L711.5 370.6L711.2 376.6L704.7 391.7L700.4 404.5L689.2 406.4L669.8 401.7L654.5 395.1L643.2 386.4L632.5 384.5L622.6 389.4L615.3 390.9L610.6 388.9L603.1 389.3L592.7 392.2L584.4 390.5L578.1 384.1L574.9 375.6L574.7 365L573.4 359.3L571.1 358.5L547.9 377.8L540 381.4L532.5 383L525.4 382.5L521.2 385.4L519.7 391.8L517.4 395.5L512.8 397.4"]
+  };
   var MAP_BRANCHES = {
     rahov: ["hollender"], chust: ["eisdorfer"], ungvar: ["eisdorfer"], debrecen: ["eisdorfer"],
     buczacz: ["hollender", "eisdorfer"], pupa: ["eisdorfer"], premishlan: ["hollender"], zlotchov: ["hollender"],
@@ -997,125 +1020,251 @@
         '<div class="placegrid">' + cards.map(placeCard).join("") + "</div>";
     }
     var h = '<div class="mappage"><div class="pills map-pills" role="group" aria-label="' + esc(yi() ? "צווייגן" : "Branches") + '">' + pills + "</div>" +
-      '<div class="mapbox"><div id="map"></div></div>' +
-      '<p class="map-hint">' + (yi() ? "די ליניעס ווייזן ווי די משפחה האט זיך געצויגן. דריקט אויף א קארטל צו זען דעם ארט אויף דער מאפע." : "The lines show how the family moved. Tap a card to find the place on the map.") + "</p>" +
+      rootsEuropeHtml(towns) + rootsAwayHtml(towns) +
+      '<p class="map-hint">' + (yi() ? "דריקט אויף א שטאט אויף דער מאפע צו זען ווער פון דער משפחה איז פון דארט." : "Tap a town on the map to see who in the family comes from there.") + "</p>" +
       body + "</div>";
     document.getElementById("mapPanel").innerHTML = printTitle("map") + h;
-    drawLeaflet(towns);
+    drawRootsMap(towns);
   }
-  function curvePoints(a, b) {
-    var pts = [], lat1 = a[0], lng1 = a[1], lat2 = b[0], lng2 = b[1];
-    var mx = (lat1 + lat2) / 2, my = (lng1 + lng2) / 2;
-    var dx = lat2 - lat1, dy = lng2 - lng1;
-    var clat = mx + dy * 0.12, clng = my - dx * 0.12;
-    for (var i = 0; i <= 32; i++) {
-      var s = i / 32, u = 1 - s;
-      pts.push([u * u * lat1 + 2 * u * s * clat + s * s * lat2, u * u * lng1 + 2 * u * s * clng + s * s * lng2]);
-    }
-    return pts;
+  // Preferred label spots around each pin, as compass angles (0 = right, 90 = down, 180 = left, 270 = up), in order of preference.
+  var ROOTS_PREF = {
+    zlotchov: [300, 270, 330, 0, 240],
+    premishlan: [180, 210, 150, 240, 120],
+    buczacz: [0, 30, 330, 60, 90],
+    ungvar: [180, 210, 150, 240, 270],
+    chust: [240, 270, 180, 210, 300],
+    rahov: [0, 30, 330, 60, 90],
+    debrecen: [180, 150, 210, 120, 90],
+    pupa: [180, 150, 210, 270, 90]
+  };
+  var ROOTS_CLABELS = [
+    { lon: 15.6, lat: 49.7, en: "Czechia", yi: "טשעכיי" },
+    { lon: 15.3, lat: 47.9, en: "Austria", yi: "עסטרייך" },
+    { lon: 20.3, lat: 50.9, en: "Poland", yi: "פוילן" },
+    { lon: 19.3, lat: 48.75, en: "Slovakia", yi: "סלאוואקיי" },
+    { lon: 19.55, lat: 46.75, en: "Hungary", yi: "אונגארן" },
+    { lon: 26.9, lat: 50.3, en: "Ukraine", yi: "אוקראינע" },
+    { lon: 23.3, lat: 46.3, en: "Romania", yi: "רומעניע" }
+  ];
+  function rootsXY(lat, lng) {
+    var G = ROOTS_GEO;
+    return [(lng - G.lon0) * G.k * G.scale, (G.lat1 - lat) * G.scale];
   }
-  function drawLeaflet(towns) {
-    if (!window.L) { document.getElementById("map").innerHTML = '<div style="padding:20px;color:#7A6F64">' + (yi() ? "די מאפע לאדט זיך נישט (קיין אינטערנעט)." : "Map could not load (offline).") + "</div>"; return; }
-    if (mapObj) { mapObj.remove(); mapObj = null; }
-    mapObj = L.map("map", { scrollWheelZoom: false, zoomControl: true, worldCopyJump: false });
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18, className: "map-tiles", attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(mapObj);
-    markers = {}; mapLines = [];
+  function townColor(id) {
+    var brs = townBranches(id), mb = mapBranch();
+    if (brs.length === 1) return COLORS[brs[0]];
+    if (mb !== "all" && brs.indexOf(mb) >= 0) return COLORS[mb];
+    return COLORS.shared;
+  }
+  function rootsCompass() {
+    var p = rootsXY(51.25, 14.75), x = p[0], y = p[1];
+    return '<g class="roots-compass" transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')">' +
+      '<circle r="25" class="rc-ring"/><circle r="19" class="rc-ring thin"/>' +
+      '<path d="M0 -23L4.5 0L0 23L-4.5 0Z" class="rc-minor" transform="rotate(90)"/>' +
+      '<path d="M0 -23L5.5 0L0 23L-5.5 0Z" class="rc-minor"/>' +
+      '<path d="M0 -23L0 0L-5.5 0Z" class="rc-north"/><path d="M0 -23L0 0L5.5 0Z" class="rc-north2"/>' +
+      '<text y="-30" class="rc-n">' + (yi() ? "צ" : "N") + '</text></g>';
+  }
+  function rootsSvg() {
+    var G = ROOTS_GEO;
+    var s = '<svg class="roots-svg" viewBox="0 0 ' + G.w + ' ' + G.h + '" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">';
+    s += '<rect class="roots-sea" x="0" y="0" width="' + G.w + '" height="' + G.h + '"/>';
+    s += '<g class="roots-land">' + G.land.map(function (d) { return '<path d="' + d + '"/>'; }).join("") + '</g>';
+    s += '<g class="roots-lakes">' + G.lakes.map(function (d) { return '<path d="' + d + '"/>'; }).join("") + '</g>';
+    s += '<g class="roots-rivers">' + G.rivers.map(function (d) { return '<path d="' + d + '"/>'; }).join("") + '</g>';
+    s += rootsCompass();
     var mb = mapBranch();
     var branches = mb === "all" ? ["hollender", "zafir", "eisdorfer", "breuer"] : [mb];
     var byId = {};
     D.TOWNS.forEach(function (tw) { byId[tw.id] = tw; });
+    s += '<g class="roots-journeys">';
     branches.forEach(function (b) {
       var path = MAP_JOURNEY[b];
       for (var i = 0; i < path.length - 1; i++) {
         var A = byId[path[i]], B = byId[path[i + 1]];
-        if (!A || !B) continue;
-        var line = L.polyline(curvePoints([A.lat, A.lng], [B.lat, B.lng]), { color: COLORS[b], weight: mb === "all" ? 2 : 3, opacity: mb === "all" ? 0.55 : 0.8, dashArray: "6 7", lineCap: "round" }).addTo(mapObj);
-        mapLines.push(line);
+        if (!A || !B || MAP_REGION[A.id] !== "europe" || MAP_REGION[B.id] !== "europe") continue;
+        var a = rootsXY(A.lat, A.lng), c = rootsXY(B.lat, B.lng);
+        var mx = (a[0] + c[0]) / 2, my = (a[1] + c[1]) / 2, dx = c[0] - a[0], dy = c[1] - a[1];
+        s += '<path d="M' + a[0].toFixed(1) + ' ' + a[1].toFixed(1) + 'Q' + (mx - dy * 0.12).toFixed(1) + ' ' + (my + dx * 0.12).toFixed(1) + ' ' + c[0].toFixed(1) + ' ' + c[1].toFixed(1) + '" stroke="' + COLORS[b] + '"/>';
       }
     });
-    var bounds = [];
-    var mobile = window.innerWidth < 700;
-    towns.forEach(function (tw) {
-      var brs = townBranches(tw.id);
-      var col = brs.length === 1 ? COLORS[brs[0]] : (mb !== "all" ? COLORS[mb] : "#8A6A3B");
-      var star = /★/.test(tw.name.yi);
-      var size = mobile ? 16 : 18;
-      var icon = L.divIcon({ className: "mmap-ico", iconSize: [size, size], iconAnchor: [size / 2, size / 2],
-        html: '<div class="mmap-dot' + (star ? " star" : "") + '" data-marker="' + tw.id + '" style="background:' + (star ? "#B8892B" : col) + '"></div>' });
-      var m = L.marker([tw.lat, tw.lng], { icon: icon, title: t(MAP_SHORT[tw.id]), keyboard: true }).addTo(mapObj);
-      m.on("click", function () { focusPlace(tw.id, false); });
-      markers[tw.id] = m;
-      bounds.push([tw.lat, tw.lng]);
-    });
-    if (bounds.length) mapObj.fitBounds(bounds, { padding: [36, 36] });
-    addMapLabels(towns, mobile);
-    mapObj.on("zoomend moveend", function () { addMapLabels(towns, window.innerWidth < 700); });
-    setTimeout(function () { if (mapObj) { mapObj.invalidateSize(); addMapLabels(towns, window.innerWidth < 700); } }, 250);
+    s += '</g>';
+    s += '<rect class="roots-frame" x="7" y="7" width="' + (G.w - 14) + '" height="' + (G.h - 14) + '" rx="6"/>';
+    s += '<rect class="roots-frame thin" x="13" y="13" width="' + (G.w - 26) + '" height="' + (G.h - 26) + '" rx="4"/>';
+    s += '</svg>';
+    return s;
   }
-  function addMapLabels(towns, mobile) {
-    if (!mapObj) return;
-    document.querySelectorAll(".mmap-label").forEach(function (el) { el.remove(); });
+  function rootsPinHtml(tw, leftPct, topPct) {
+    var star = /★/.test(tw.name.yi);
+    var act = state.town === tw.id;
+    return '<button type="button" class="rp-town' + (star ? " star" : "") + (act ? " active" : "") + '" data-place="' + tw.id + '" data-marker="' + tw.id + '" style="left:' + leftPct.toFixed(3) + '%;top:' + topPct.toFixed(3) + '%;--c:' + townColor(tw.id) + '" aria-label="' + esc(t(MAP_SHORT[tw.id])) + '" aria-pressed="' + act + '"><span class="rp-ring" aria-hidden="true"></span><span class="rp-dot" aria-hidden="true"></span></button>';
+  }
+  function rootsEuropeHtml(towns) {
+    var G = ROOTS_GEO;
+    var eu = towns.filter(function (tw) { return MAP_REGION[tw.id] === "europe"; });
+    var h = '<div class="roots-eu" id="map" role="group" aria-label="' + esc(yi() ? "די אלטע היים אין אייראפע" : "The old country in Europe") + '">' + rootsSvg();
+    h += '<svg class="roots-leaders" aria-hidden="true" focusable="false"></svg>';
+    h += ROOTS_CLABELS.map(function (c) {
+      var p = rootsXY(c.lat, c.lon);
+      return '<span class="roots-clabel" aria-hidden="true" style="left:' + (p[0] / G.w * 100).toFixed(3) + '%;top:' + (p[1] / G.h * 100).toFixed(3) + '%">' + esc(yi() ? c.yi : c.en) + '</span>';
+    }).join("");
+    h += eu.map(function (tw) {
+      var p = rootsXY(tw.lat, tw.lng);
+      return rootsPinHtml(tw, p[0] / G.w * 100, p[1] / G.h * 100);
+    }).join("");
+    h += eu.map(function (tw) {
+      return '<button type="button" class="rp-label' + (state.town === tw.id ? " active" : "") + '" data-place="' + tw.id + '" data-mlabel="' + tw.id + '" tabindex="-1" style="--c:' + townColor(tw.id) + '">' + esc(t(MAP_SHORT[tw.id])) + '</button>';
+    }).join("");
+    h += '</div>';
+    return h;
+  }
+  function rootsChipHtml(tw) {
+    var star = /★/.test(tw.name.yi);
+    var act = state.town === tw.id;
+    return '<button type="button" class="rp-chip' + (star ? " star" : "") + (act ? " active" : "") + '" data-place="' + tw.id + '" data-marker="' + tw.id + '" style="--c:' + townColor(tw.id) + '" aria-pressed="' + act + '">' +
+      '<span class="rp-cdot" aria-hidden="true"></span><span class="rp-ctext"><b>' + esc(t(MAP_SHORT[tw.id])) + '</b><small>' + esc(t(MAP_LINE[tw.id])) + '</small></span></button>';
+  }
+  function rootsAwayHtml(towns) {
+    var groups = [
+      { k: "america", yi: "ניו יארק און מאנטרעאל", en: "New York & Montreal", order: ["montreal", "kiryas-yoel", "suffern", "williamsburg", "boro-park"] },
+      { k: "israel", yi: "ארץ ישראל", en: "Israel", order: ["bnei-brak"] }
+    ];
+    var h = groups.map(function (g) {
+      var list = towns.filter(function (tw) { return MAP_REGION[tw.id] === g.k; });
+      if (!list.length) return "";
+      list.sort(function (a, b) { var ia = g.order.indexOf(a.id), ib = g.order.indexOf(b.id); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
+      return '<section class="roots-away roots-away-' + g.k + '"><h2 class="roots-away-title">' + esc(yi() ? g.yi : g.en) + '</h2><div class="rp-chips">' + list.map(rootsChipHtml).join("") + '</div></section>';
+    }).join("");
+    return h ? '<div class="roots-aways">' + h + '</div>' : "";
+  }
+  function drawRootsMap(towns) {
+    markers = {};
+    layoutRootsLabels();
+  }
+  function rectsHit(a, b, pad) {
+    pad = pad || 0;
+    return !(a.x1 + pad <= b.x0 || a.x0 - pad >= b.x1 || a.y1 + pad <= b.y0 || a.y0 - pad >= b.y1);
+  }
+  function layoutRootsLabels() {
+    var eu = document.querySelector(".roots-eu");
+    if (!eu || !eu.clientWidth) return;
+    var W = eu.clientWidth, H = eu.clientHeight;
+    var narrow = W < 560;
+    eu.classList.toggle("narrow", narrow);
+    var pins = Array.prototype.slice.call(eu.querySelectorAll(".rp-town"));
+    var labels = Array.prototype.slice.call(eu.querySelectorAll(".rp-label"));
+    var pinR = narrow ? 9 : 11;
+    var pinBoxes = {}, pinPos = {};
+    pins.forEach(function (p) {
+      var id = p.getAttribute("data-marker");
+      var cx = parseFloat(p.style.left) / 100 * W, cy = parseFloat(p.style.top) / 100 * H;
+      pinPos[id] = [cx, cy];
+      pinBoxes[id] = { x0: cx - pinR - 2, y0: cy - pinR - 2, x1: cx + pinR + 2, y1: cy + pinR + 2 };
+    });
+    var obstacles = Object.keys(pinBoxes).map(function (k) { return pinBoxes[k]; });
+    // keep labels off the compass rose
+    var cp = rootsXY(51.25, 14.75);
+    var ccx = cp[0] / ROOTS_GEO.w * W, ccy = cp[1] / ROOTS_GEO.h * H, cr = 34 * W / ROOTS_GEO.w + 6;
+    obstacles.push({ x0: ccx - cr, y0: ccy - cr - 8, x1: ccx + cr, y1: ccy + cr });
     var placed = [];
-    towns.forEach(function (tw) { var m0 = markers[tw.id]; if (!m0) return; var p0 = mapObj.latLngToContainerPoint([tw.lat, tw.lng]); placed.push({ x0: p0.x - 10, y0: p0.y - 10, x1: p0.x + 10, y1: p0.y + 10 }); });
-    var size = mapObj.getSize();
-    var order = towns.slice().sort(function (a, b) { return b.lat - a.lat; });
-    order.forEach(function (tw) {
-      var m = markers[tw.id]; if (!m) return;
-      var pt = mapObj.latLngToContainerPoint([tw.lat, tw.lng]);
-      var label = t(MAP_SHORT[tw.id]);
-      var wEst = label.length * (mobile ? 6.2 : 7.2) + 12, hEst = mobile ? 18 : 20;
-      var cands = [
-        { dx: 12, dy: -hEst / 2, anchor: "left" },
-        { dx: -12 - wEst, dy: -hEst / 2, anchor: "right" },
-        { dx: -wEst / 2, dy: -14 - hEst, anchor: "top" },
-        { dx: -wEst / 2, dy: 14, anchor: "bottom" },
-        { dx: 10, dy: 10, anchor: "left" },
-        { dx: -10 - wEst, dy: 10, anchor: "right" },
-        { dx: 10, dy: -14 - hEst, anchor: "left" },
-        { dx: -10 - wEst, dy: -14 - hEst, anchor: "right" },
-        { dx: 12, dy: -30 - hEst, anchor: "left" },
-        { dx: -12 - wEst, dy: -30 - hEst, anchor: "right" },
-        { dx: 12, dy: 30, anchor: "left" },
-        { dx: -12 - wEst, dy: 30, anchor: "right" },
-        { dx: -wEst / 2, dy: -32 - hEst, anchor: "top" },
-        { dx: -wEst / 2, dy: 32, anchor: "bottom" }
-      ];
-      var chosen = null;
-      for (var i = 0; i < cands.length && !chosen; i++) {
-        var c = cands[i];
-        var box = { x0: pt.x + c.dx, y0: pt.y + c.dy, x1: pt.x + c.dx + wEst, y1: pt.y + c.dy + hEst };
-        var hit = placed.some(function (p) { return !(box.x1 < p.x0 - 2 || box.x0 > p.x1 + 2 || box.y1 < p.y0 - 2 || box.y0 > p.y1 + 2); });
-        if (box.x0 < 4 || box.y0 < 4 || box.x1 > size.x - 4 || box.y1 > size.y - 4) hit = true;
-        if (!hit) chosen = { c: c, box: box };
-      }
-      if (!chosen) return; // no free spot: the cards below carry the name
-      placed.push(chosen.box);
-      var el = document.createElement("div");
-      el.className = "mmap-label" + (state.town === tw.id ? " active" : "");
-      el.setAttribute("data-mlabel", tw.id);
-      el.textContent = label;
-      el.style.left = chosen.box.x0 + "px";
-      el.style.top = chosen.box.y0 + "px";
-      el.addEventListener("click", function () { focusPlace(tw.id, false); });
-      mapObj.getContainer().appendChild(el);
+    var order = labels.slice().sort(function (a, b) {
+      var pa = pinPos[a.getAttribute("data-mlabel")], pb = pinPos[b.getAttribute("data-mlabel")];
+      return (pa ? pa[1] : 0) - (pb ? pb[1] : 0);
     });
+    var leaders = [];
+    var gap0 = narrow ? 5 : 6;
+    order.forEach(function (lb) {
+      var id = lb.getAttribute("data-mlabel");
+      var pos = pinPos[id];
+      if (!pos) { lb.style.display = "none"; return; }
+      lb.style.display = "";
+      var lw = lb.offsetWidth, lh = lb.offsetHeight;
+      var prefs = ROOTS_PREF[id] || [0, 180, 270, 90];
+      var best = null;
+      var radii = narrow ? [gap0, gap0 + 7, gap0 + 15, gap0 + 24, gap0 + 34, gap0 + 46] : [gap0, gap0 + 10, gap0 + 22, gap0 + 36, gap0 + 52];
+      var cands = [];
+      for (var ri = 0; ri < radii.length; ri++) {
+        for (var ai = 0; ai < 24; ai++) {
+          var deg = ai * 15;
+          var rank = 99;
+          for (var pi = 0; pi < prefs.length; pi++) {
+            var diff = Math.abs(((deg - prefs[pi]) % 360 + 540) % 360 - 180);
+            if (diff <= 25) { rank = Math.min(rank, pi); }
+          }
+          if (rank === 99 && ri === 0) rank = 20; // close labels should follow the preferred side
+          if (rank === 99) rank = 20;
+          var ang = deg * Math.PI / 180;
+          var ux = Math.cos(ang), uy = Math.sin(ang);
+          var ext = Math.min(Math.abs(ux) > 1e-6 ? (lw / 2) / Math.abs(ux) : 1e9, Math.abs(uy) > 1e-6 ? (lh / 2) / Math.abs(uy) : 1e9);
+          var dist = pinR + radii[ri] + ext;
+          var cx = pos[0] + ux * dist, cy = pos[1] + uy * dist;
+          var box = { x0: cx - lw / 2, y0: cy - lh / 2, x1: cx + lw / 2, y1: cy + lh / 2 };
+          var m = 5;
+          if (box.x0 < m || box.y0 < m || box.x1 > W - m || box.y1 > H - m) continue;
+          var hitsPin = obstacles.some(function (o) { return rectsHit(box, o, 2); });
+          var hitsLabel = placed.some(function (o) { return rectsHit(box, o, narrow ? 3 : 4); });
+          if (hitsPin || hitsLabel) continue;
+          cands.push({ box: box, r: radii[ri], score: ri * 10 + rank });
+        }
+      }
+      cands.sort(function (a, b) { return a.score - b.score; });
+      if (cands.length) best = cands[0];
+      if (!best) {
+        // last resort: put it to the right of the pin even if tight
+        var bx = pos[0] + pinR + gap0;
+        best = { box: { x0: bx, y0: pos[1] - lh / 2, x1: bx + lw, y1: pos[1] + lh / 2 }, r: gap0 };
+      }
+      placed.push(best.box);
+      lb.style.left = best.box.x0.toFixed(1) + "px";
+      lb.style.top = best.box.y0.toFixed(1) + "px";
+      lb.setAttribute("data-r", String(best.r));
+      if (best.r > gap0 + 2) {
+        // leader line from pin edge to the closest point on the label box
+        var b = best.box;
+        var tx = Math.max(b.x0, Math.min(pos[0], b.x1)), ty = Math.max(b.y0, Math.min(pos[1], b.y1));
+        var vx = tx - pos[0], vy = ty - pos[1], vl = Math.hypot(vx, vy) || 1;
+        leaders.push({ x0: pos[0] + vx / vl * (pinR - 1), y0: pos[1] + vy / vl * (pinR - 1), x1: tx, y1: ty, c: lb.style.getPropertyValue("--c") });
+      }
+    });
+    // country labels: hide any that would touch a town label or pin
+    var clabels = Array.prototype.slice.call(eu.querySelectorAll(".roots-clabel"));
+    clabels.forEach(function (cl) {
+      cl.style.visibility = "";
+      var cx = parseFloat(cl.style.left) / 100 * W, cy = parseFloat(cl.style.top) / 100 * H;
+      var w = cl.offsetWidth, h = cl.offsetHeight;
+      var box = { x0: cx - w / 2, y0: cy - h / 2, x1: cx + w / 2, y1: cy + h / 2 };
+      var hit = obstacles.some(function (o) { return rectsHit(box, o, 6); }) || placed.some(function (o) { return rectsHit(box, o, 6); });
+      if (hit) cl.style.visibility = "hidden";
+    });
+    var ls = eu.querySelector(".roots-leaders");
+    if (ls) {
+      ls.setAttribute("viewBox", "0 0 " + W + " " + H);
+      ls.innerHTML = leaders.map(function (l) {
+        return '<line x1="' + l.x0.toFixed(1) + '" y1="' + l.y0.toFixed(1) + '" x2="' + l.x1.toFixed(1) + '" y2="' + l.y1.toFixed(1) + '" stroke="' + (l.c || "#8A6A3B").trim() + '"/>';
+      }).join("");
+    }
   }
+  var rootsRz = null;
+  window.addEventListener("resize", function () {
+    clearTimeout(rootsRz);
+    rootsRz = setTimeout(layoutRootsLabels, 120);
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { layoutRootsLabels(); });
   function focusPlace(id, fromCard) {
     state.town = id;
     document.querySelectorAll(".placecard").forEach(function (c) { c.classList.toggle("active", c.getAttribute("data-place") === id); });
-    document.querySelectorAll(".mmap-label").forEach(function (c) { c.classList.toggle("active", c.getAttribute("data-mlabel") === id); });
-    document.querySelectorAll(".mmap-dot").forEach(function (c) { c.classList.toggle("active", c.getAttribute("data-marker") === id); });
-    var tw = D.TOWNS.find(function (x) { return x.id === id; });
-    if (mapObj && tw) {
-      mapObj.panTo([tw.lat, tw.lng]);
-      if (fromCard) {
-        var box = document.getElementById("map");
-        if (box && window.innerWidth < 700) box.scrollIntoView({ behavior: "smooth", block: "center" });
-      }
-    }
+    document.querySelectorAll(".rp-label").forEach(function (c) { c.classList.toggle("active", c.getAttribute("data-mlabel") === id); });
+    document.querySelectorAll("[data-marker]").forEach(function (c) {
+      var on = c.getAttribute("data-marker") === id;
+      c.classList.toggle("active", on);
+      if (c.hasAttribute("aria-pressed")) c.setAttribute("aria-pressed", on);
+    });
     if (!fromCard) {
       var card = document.querySelector('.placecard[data-place="' + id + '"]');
       if (card) card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    } else if (window.innerWidth < 700) {
+      var mk = document.querySelector('[data-marker="' + id + '"]');
+      if (mk) mk.scrollIntoView({ behavior: "smooth", block: "center" });
     }
   }
 
@@ -1872,7 +2021,7 @@
       if (host) b = host;
     }
     if (!b) return;
-    if (b.dataset.tab) { state.tab = b.dataset.tab; renderAll(); window.scrollTo({ top: 0 }); if (state.tab === "map" && mapObj) setTimeout(function () { mapObj.invalidateSize(); }, 100); return; }
+    if (b.dataset.tab) { state.tab = b.dataset.tab; renderAll(); window.scrollTo({ top: 0 }); return; }
     if (b.dataset.view) { state.view = b.dataset.view; state.fanZoom = 1; state.fanX = 0; state.fanY = 0; renderTree(); return; }
     if (b.dataset.tpz) {
       if (b.dataset.tpz === "in") tpzZoomBy(1.4, null, null, true);
@@ -1932,6 +2081,6 @@
     if (!lb.hidden && e.key === "ArrowLeft") stepLb(-1);
     if (!lb.hidden && e.key === "ArrowRight") stepLb(1);
   });
-  window.addEventListener("beforeprint", function () { if (mapObj) mapObj.invalidateSize(); if (state.view === "fan") { state.fanZoom = 1; state.fanX = 0; state.fanY = 0; updateFanTransform(); } });
+  window.addEventListener("beforeprint", function () { if (state.view === "fan") { state.fanZoom = 1; state.fanX = 0; state.fanY = 0; updateFanTransform(); } });
   renderAll();
 })();
