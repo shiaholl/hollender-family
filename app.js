@@ -1507,6 +1507,12 @@
   }
 
   var POPUP_PHOTOS = { /* ASS21 */
+    "fraida-breuer": [
+      {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, ברודער פון באבע פריידא", "en": "Matzeiva of R' Simcha Waldman z\"l, brother of Baba Fraida"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}}
+    ],
+    "chaim-waldman": [
+      {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, זייער זון", "en": "Matzeiva of R' Simcha Waldman z\"l, their son"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}}
+    ],
     "sib-yides": [
       { src: "./photos/yides-at-dov-eisdorfer-matzeiva.jpg", title: { yi: "יודת ביי די מצבה פון ר' דוב אייזדארפער הי\"ד", en: "Yides at the matzeiva of R' Dov Eisdorfer Hy\"d" } },
       { src: "./photos/yides-at-avraham-yitzchak-eisdorfer-matzeiva.jpg", title: { yi: "יודת ביי די מצבה פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Yides at the matzeiva of R' Avraham Yitzchak Eisdorfer z\"l" } },
@@ -1736,6 +1742,7 @@
     "matzeiva-getzil-hollender.jpg": ["getzil-hollender", "yisrael-moshe-hollender", "h_yz0"],
     "matzeiva-r-dov-eisdorfer-10713.jpg": ["dov-eisdorfer"],
     "matzeiva-chaim-zafir-184.jpg": ["chaim-zafir", "z4a"],
+    "matzeiva-simcha-waldman-2339.jpg": ["fraida-breuer", "chaim-waldman"],
     "matzeiva-sarah-hollender-1211.jpg": ["sarah-hollender"],
     "matzeiva-laks-1793.jpg": ["avraham-david-laks"],
     "matzeiva-rachel-eisdorfer-1103.jpg": ["rachel-eisdorfer"],
@@ -1827,6 +1834,7 @@
     ],
   };
   POPUP_SOURCES["dovid-dov-zafir"] = POPUP_SOURCES["chaim-zafir"];
+  POPUP_SOURCES["chaim-waldman"] = POPUP_SOURCES["fraida-breuer"];
   POPUP_SOURCES["fraida-breuer"] = [
     { yi: "מצבה פון ר' שמחה וואלדמאן ז\"ל, קרית יואל (#2339): בן הרה\"ח ר' חיים וואלדמאן, נפטר ט' ניסן תשע\"ו, שם אמו יהודית", en: "Matzeiva of R' Simcha Waldman z\"l, Kiryas Yoel (#2339): son of R' Chaim Waldman, niftar 9 Nissan 5776, mother's name Yides", url: "https://satmarck.com/?decedentProfileId=2339" }
   ];
