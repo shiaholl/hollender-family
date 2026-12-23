@@ -1079,7 +1079,7 @@
     "gp-z-6": { spouse: { yi: "יואלי גליק", en: "Yoely Glick" } },
     "gp-z-7": { spouse: { yi: "עטי (גראס)", en: "Etty (Gross)" } },
     "gp-z-8": { spouse: { yi: "שירה", en: "Shira" } },
-    "gp-z-9": { spouse: { yi: "גיטי (מאטיאס)", en: "Gitty (Matyas)" } },
+    "gp-z-9": { spouse: { yi: "גיטי (מאטיאש)", en: "Gitty (Matyas)" } },
     "gp-h-1": { spouse: { yi: "חיה פריידי", en: "Chaya Fraidy" } },
     "gp-h-2": { spouse: { yi: "יעקב קאפל ליכטענשטיין", en: "Yaakov Koppel Lichtenstein" } },
     "gp-h-3": { spouse: { yi: "אברהם יודא אינדיג", en: "Avrum Yida Indig" } },
