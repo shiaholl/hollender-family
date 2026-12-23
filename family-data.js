@@ -8,21 +8,21 @@
     shared: "#8A6A3B"
   };
   var BRANCH_LABELS = {
-    hollender: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \xB7 \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \xB7 \u05DC\u05D0\u05E7\u05E1 \xB7 \u05D5\u05D5\u05D9\u05D9\u05E1", en: "Hollender \xB7 Friedman \xB7 Laks \xB7 Weiss" },
-    zafir: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \xB7 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir \xB7 Eimer" },
-    eisdorfer: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \xB7 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8", en: "Eisdorfer \xB7 Weber" },
-    breuer: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \xB7 \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF", en: "Breier \xB7 Waldman" },
-    shared: { yi: "\u05D2\u05E2\u05DE\u05D9\u05D9\u05E0\u05D6\u05D0\u05DE\u05E2\u05E8 \u05D5\u05D5\u05D0\u05E8\u05E6\u05DC", en: "Shared root" }
+    hollender: { yi: "האללענדער \xB7 פריעדמאן \xB7 לאקס \xB7 ווייס", en: "Hollender \xB7 Friedman \xB7 Laks \xB7 Weiss" },
+    zafir: { yi: "זאפיר \xB7 איימער", en: "Zafir \xB7 Eimer" },
+    eisdorfer: { yi: "אייזדארפער \xB7 וועבער", en: "Eisdorfer \xB7 Weber" },
+    breuer: { yi: "ברייער \xB7 וואלדמאן", en: "Breier \xB7 Waldman" },
+    shared: { yi: "געמיינזאמער ווארצל", en: "Shared root" }
   };
   // === 1. SHORT CARD TAGS (shown under names on Tree cards) ===
   var TAGS = {
-    "avrum-yitzchok": { yi: `\u05D2\u05E2\u05D1' \u05D9' \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9\u05E2"\u05D7`, en: "b. Aug 21, 2018" },
-    zev: { yi: `\u05D2\u05E2\u05D1' \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E4"\u05D6`, en: "Born 15 Kislev 5787" },
-    "shia-yides": { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9", en: "Monsey" },
-    "matisyahu-hollender": { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" },
-    "chana-faiga-hollender": { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" },
-    "moshe-dov-eisdorfer": { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" },
-    "esther-perl-eisdorfer": { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breier" },
+    "avrum-yitzchok": { yi: `געב' י' אלול תשע"ח`, en: "b. Aug 21, 2018" },
+    zev: { yi: `געב' ט"ו כסלו תשפ"ז`, en: "Born 15 Kislev 5787" },
+    "shia-yides": { yi: "מאנסי", en: "Monsey" },
+    "matisyahu-hollender": { yi: "האללענדער", en: "Hollender" },
+    "chana-faiga-hollender": { yi: "זאפיר", en: "Zafir" },
+    "moshe-dov-eisdorfer": { yi: "אייזדארפער", en: "Eisdorfer" },
+    "esther-perl-eisdorfer": { yi: "ברייער", en: "Breier" },
     "yaakov-zalman-hollender": { yi: "וויליאמסבורג", en: "Williamsburg" },
     "frimet-hollender": { yi: "ווייס · וויליאמסבורג", en: "Weiss · Williamsburg" },
     "dovid-dov-zafir": { yi: "זאפיר · וויליאמסבורג", en: "Zafir · Williamsburg" },
@@ -34,84 +34,84 @@
     "chaim-waldman": { yi: "מיהאפאלווא · סיגעט", en: "Mihafolvo · Sighet" },
     "zalmen-leib-waldman": { yi: "תרמ\"ח-תש\"ד · הי\"ד", en: "1888-1944 · הי\"ד" },
     "getzil-sarah-hollender": { yi: "ראחאוו · פריעדמאן", en: "Rahov · Friedman" },
-    "getzil-hollender": { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \xB7 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Rahov \xB7 Kiryas Yoel" },
-    "sarah-hollender": { yi: "\u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \xB7 \u05DC\u05D0\u05E7\u05E1", en: "Friedman \xB7 Laks" },
-    "chaim-zafir": { yi: "\u05D1\u05D3\u05D7\u05DF \xB7 \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Badchan \xB7 Bnei Brak" },
-    "yehoshua-esther-eimer": { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Bnei Brak" },
-    "dov-eisdorfer": { yi: '\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 \u05EA\u05E9\u05DB\"\u05D2', en: "Williamsburg 1962" },
-    "rachel-eisdorfer": { yi: "\u05D7\u05D5\u05E1\u05D8 \xB7 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9", en: "Chust \xB7 Lebovits" },
-    "moshe-bracha-breuer": { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breier" },
-    "yisrael-moshe-hollender": { yi: '\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \xB7 \u05EA\u05E9"\u05D4', en: "Rahov \xB7 1944" },
-    "avraham-david-laks": { yi: '\u05DE\u05E7\u05D5\u05D1\u05DC \xB7 \u05EA\u05E9"\u05D3', en: "Mekubal \xB7 1944" },
-    "yisrael-dov-laks": { yi: "\u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD", en: "Both sides" },
-    "buczacz-rav": { yi: "\u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9", en: "Buczacz" },
-    "weber-yichus": { yi: "\u05E4\u05D0\u05E4\u05D0 \xB7 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8", en: "Pupa \xB7 Weber" }
+    "getzil-hollender": { yi: "ראחאוו \xB7 קרית יואל", en: "Rahov \xB7 Kiryas Yoel" },
+    "sarah-hollender": { yi: "פריעדמאן \xB7 לאקס", en: "Friedman \xB7 Laks" },
+    "chaim-zafir": { yi: "בדחן \xB7 בני ברק", en: "Badchan \xB7 Bnei Brak" },
+    "yehoshua-esther-eimer": { yi: "בני ברק", en: "Bnei Brak" },
+    "dov-eisdorfer": { yi: 'וויליאמסבורג תשכ\"ג', en: "Williamsburg 1962" },
+    "rachel-eisdorfer": { yi: "חוסט \xB7 לעבאוויטש", en: "Chust \xB7 Lebovits" },
+    "moshe-bracha-breuer": { yi: "ברייער", en: "Breier" },
+    "yisrael-moshe-hollender": { yi: 'ראחאוו \xB7 תש"ה', en: "Rahov \xB7 1944" },
+    "avraham-david-laks": { yi: 'מקובל \xB7 תש"ד', en: "Mekubal \xB7 1944" },
+    "yisrael-dov-laks": { yi: "ביידע צדדים", en: "Both sides" },
+    "buczacz-rav": { yi: "בוטשאטש", en: "Buczacz" },
+    "weber-yichus": { yi: "פאפא \xB7 וועבער", en: "Pupa \xB7 Weber" }
   };
   // === 2. SIBLINGS (Shia & Yides + Grandparents' children) ===
   var SIBLINGS = [
-    { id: "sib-shia", side: "shia", name: { yi: "\u05D9\u05D5\u05E9\u05E2", en: "Shia" }, parent: true },
-    { id: "sib-elyakim", side: "shia", name: { yi: "\u05D0\u05DC\u05D9\u05E7\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9\u05D9)", en: "Elyakim Tzvi (Hershy)" }, namesake: {"yi": "הייסט נאך זיין עלטער-זיידן ר' אליקים צבי (געציל) האללענדער ז\"ל", "en": "Named after his great-grandfather R' Elyakim Tzvi (Getzil) Hollender z\"l"} },
-    { id: "sib-mordechai", side: "shia", name: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9", en: "Mordechai" }, namesake: {"yi": "הייסט נאך ר' מרדכי פריעדמאן, דער שוחט, דער טאטע פון באבע שרה האללענדער", "en": "Named after R' Mordechai Friedman, the shochet, father of Bubby Sarah Hollender"}, image: { src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Mordechai Hollender" }, caption: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Mordechai Hollender, Shia's brother" } } },
-    { id: "sib-yisrael-yosef", side: "shia", name: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3", en: "Yisrael Yosef" }, image: { src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Yisroel Yosef Hollender" }, caption: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yisroel Yosef Hollender, Shia's brother" } } },
-    { id: "sib-esther-yenta", side: "shia", name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0", en: "Esther Yenta" }, namesake: {"yi": "הייסט נאך איר עלטער-באבע אסתר יענטא איימער ע\"ה", "en": "Named after her great-grandmother Esther Yenta Eimer a\"h"}, image: { src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Esther Yenta Hollender" }, caption: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E9\u05D5\u05D5\u05E2\u05E1\u05D8\u05E2\u05E8", en: "Esther Yenta Hollender, Shia's sister" } } },
+    { id: "sib-shia", side: "shia", name: { yi: "יושע", en: "Shia" }, parent: true },
+    { id: "sib-elyakim", side: "shia", name: { yi: "אליקים צבי (הערשי)", en: "Elyakim Tzvi (Hershy)" }, namesake: {"yi": "הייסט נאך זיין עלטער-זיידן ר' אליקים צבי (געציל) האללענדער ז\"ל", "en": "Named after his great-grandfather R' Elyakim Tzvi (Getzil) Hollender z\"l"} },
+    { id: "sib-mordechai", side: "shia", name: { yi: "מרדכי", en: "Mordechai" }, namesake: {"yi": "הייסט נאך ר' מרדכי פריעדמאן, דער שוחט, דער טאטע פון באבע שרה האללענדער", "en": "Named after R' Mordechai Friedman, the shochet, father of Bubby Sarah Hollender"}, image: { src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", alt: { yi: "מרדכי האללענדער", en: "Mordechai Hollender" }, caption: { yi: "מרדכי האללענדער, יושע'ס ברודער", en: "Mordechai Hollender, Shia's brother" } } },
+    { id: "sib-yisrael-yosef", side: "shia", name: { yi: "ישראל יוסף", en: "Yisrael Yosef" }, image: { src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", alt: { yi: "ישראל יוסף האללענדער", en: "Yisroel Yosef Hollender" }, caption: { yi: "ישראל יוסף האללענדער, יושע'ס ברודער", en: "Yisroel Yosef Hollender, Shia's brother" } } },
+    { id: "sib-esther-yenta", side: "shia", name: { yi: "אסתר יענטא", en: "Esther Yenta" }, namesake: {"yi": "הייסט נאך איר עלטער-באבע אסתר יענטא איימער ע\"ה", "en": "Named after her great-grandmother Esther Yenta Eimer a\"h"}, image: { src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", alt: { yi: "אסתר יענטא האללענדער", en: "Esther Yenta Hollender" }, caption: { yi: "אסתר יענטא האללענדער, יושע'ס שוועסטער", en: "Esther Yenta Hollender, Shia's sister" } } },
     {
       id: "sib-chaim-zanvil",
       side: "shia",
-      name: { yi: "\u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E0\u05D5\u05D5\u05D9\u05DC", en: "Chaim Zanvil" },
-      namesake: { yi: '\u05E0\u05D0\u05DA \u05E8\u05D9\u05D1\u05E0\u05D9\u05E5, \u05D3\u05E2\u05E8 \u05E8\u05D9\u05D1\u05E0\u05D9\u05E6\u05E2\u05E8 \u05E8\u05D1\u05D9 \u05D6\u05E6"\u05DC', en: 'Named after the Ribnitzer Rebbe zt"l' },
-      image: { src: "./photos/chaim-zanvil-hollender.jpg", ratio: "459/1100", alt: { yi: "\u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E0\u05D5\u05D5\u05D9\u05DC \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Chaim Zanvil Hollender" }, caption: { yi: "\u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E0\u05D5\u05D5\u05D9\u05DC \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Chaim Zanvil Hollender, Shia's brother" } }
+      name: { yi: "חיים זאנוויל", en: "Chaim Zanvil" },
+      namesake: { yi: 'נאך ריבניץ, דער ריבניצער רבי זצ"ל', en: 'Named after the Ribnitzer Rebbe zt"l' },
+      image: { src: "./photos/chaim-zanvil-hollender.jpg", ratio: "459/1100", alt: { yi: "חיים זאנוויל האללענדער", en: "Chaim Zanvil Hollender" }, caption: { yi: "חיים זאנוויל האללענדער, יושע'ס ברודער", en: "Chaim Zanvil Hollender, Shia's brother" } }
     },
     {
       id: "sib-moshe",
       side: "shia",
-      name: { yi: "\u05DE\u05E9\u05D4", en: "Moshe" },
-      namesake: { yi: '\u05E0\u05D0\u05DA \u05D1\u05E8\u05DA \u05DE\u05E9\u05D4, \u05D3\u05E2\u05E8 \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05E2\u05E8 \u05E8\u05D1\u05D9, \u05D3\u05E2\u05E8 \u05D1\u05E8\u05DA \u05DE\u05E9\u05D4 \u05D6\u05E6"\u05DC', en: 'Named after the Satmar Rebbe, the Beirach Moshe zt"l' },
-      image: { src: "./photos/moshe-hollender.jpg", ratio: "488/1100", alt: { yi: "\u05DE\u05E9\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Moshe Hollender" }, caption: { yi: "\u05DE\u05E9\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Moshe Hollender, Shia's brother" } }
+      name: { yi: "משה", en: "Moshe" },
+      namesake: { yi: 'נאך ברך משה, דער סאטמארער רבי, דער ברך משה זצ"ל', en: 'Named after the Satmar Rebbe, the Beirach Moshe zt"l' },
+      image: { src: "./photos/moshe-hollender.jpg", ratio: "488/1100", alt: { yi: "משה האללענדער", en: "Moshe Hollender" }, caption: { yi: "משה האללענדער, יושע'ס ברודער", en: "Moshe Hollender, Shia's brother" } }
     },
-    { id: "sib-sarah", side: "shia", name: { yi: "\u05E9\u05E8\u05D4", en: "Sarah" }, namesake: {"yi": "הייסט נאך איר עלטער-באבע שרה האללענדער ע\"ה", "en": "Named after her great-grandmother Sarah Hollender a\"h"} },
+    { id: "sib-sarah", side: "shia", name: { yi: "שרה", en: "Sarah" }, namesake: {"yi": "הייסט נאך איר עלטער-באבע שרה האללענדער ע\"ה", "en": "Named after her great-grandmother Sarah Hollender a\"h"} },
     {
       id: "sib-bracha-eidel",
       side: "yides",
-      name: { yi: "\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05D0\u05D9\u05D9\u05D3\u05D9)", en: "Bracha Eidel (Idy)" },
-      namesake: { yi: "\u05D0 \u05E0\u05D0\u05DE\u05E2\u05DF \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4", en: "A name carried from the Breier family" }
+      name: { yi: "ברכה איידל (איידי)", en: "Bracha Eidel (Idy)" },
+      namesake: { yi: "א נאמען פון דער ברייער משפחה", en: "A name carried from the Breier family" }
     },
-    { id: "sib-shmuel-yoel", side: "yides", name: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", alt: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
-    { id: "sib-yaakov-yosef", side: "yides", name: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3", en: "Yaakov Yosef" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", alt: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
-    { id: "sib-chanani", side: "yides", name: { yi: "\u05D7\u05E0\u05E0\u05D9 \u05D9\u05D5\u05DD \u05D8\u05D5\u05D1 \u05DC\u05D9\u05E4\u05D0", en: "Chananya Yom Tov Lipa" } },
-    { id: "sib-yides", side: "yides", name: { yi: "\u05D9\u05D5\u05D3\u05EA", en: "Yides" }, parent: true, namesake: { yi: "הייסט נאך איר עלטער-באבע יודת וואלדמאן ע\"ה (1912-1991)", en: "Named after her maternal great-grandmother Yides Waldman (1912-1991)" } },
-    { id: "sib-shimon", side: "yides", name: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF", en: "Shimon" }, image: { src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shimon Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shimon Eisdorfer, Yides's brother" } } }
+    { id: "sib-shmuel-yoel", side: "yides", name: { yi: "שמואל יואל", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", alt: { yi: "שמואל יואל אייזדארפער", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "שמואל יואל אייזדארפער, יודת'ס ברודער", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
+    { id: "sib-yaakov-yosef", side: "yides", name: { yi: "יעקב יוסף", en: "Yaakov Yosef" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", alt: { yi: "יעקב יוסף אייזדארפער", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "יעקב יוסף אייזדארפער, יודת'ס ברודער", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
+    { id: "sib-chanani", side: "yides", name: { yi: "חנני יום טוב ליפא", en: "Chananya Yom Tov Lipa" } },
+    { id: "sib-yides", side: "yides", name: { yi: "יודת", en: "Yides" }, parent: true, namesake: { yi: "הייסט נאך איר עלטער-באבע יודת וואלדמאן ע\"ה (1912-1991)", en: "Named after her maternal great-grandmother Yides Waldman (1912-1991)" } },
+    { id: "sib-shimon", side: "yides", name: { yi: "שמעון", en: "Shimon" }, image: { src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "שמעון אייזדארפער", en: "Shimon Eisdorfer" }, caption: { yi: "שמעון אייזדארפער, יודת'ס ברודער", en: "Shimon Eisdorfer, Yides's brother" } } }
   ];
   var GRAND_SIBLINGS = [
-    { id: "gp-h-1", side: "hollender", name: { yi: "\u05D9\u05D5\u05E1\u05E3 \u05D7\u05D9\u05D9\u05DD \u05DE\u05E9\u05D4", en: "Yosef Chaim Moshe" } },
-    { id: "gp-h-2", side: "hollender", name: { yi: "\u05DE\u05E8\u05D9\u05DD \u05D2\u05D9\u05D8\u05DC (\u05DC\u05D9\u05DB\u05D8\u05E2\u05E0\u05E9\u05D8\u05D9\u05D9\u05DF)", en: "Miriam Gittel (Lichtenstein)" } },
-    { id: "gp-h-3", side: "hollender", name: { yi: "\u05E4\u05D9\u05D9\u05D2\u05D0 \u05E4\u05E8\u05D0\u05D3\u05E2\u05DC (\u05D0\u05D9\u05E0\u05D3\u05D9\u05D2)", en: "Feiga Fradel (Indig)" } },
-    { id: "gp-h-4", side: "hollender", name: { yi: "\u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1", en: "Matisyahu Dov" }, parent: true },
-    { id: "gp-h-5", side: "hollender", name: { yi: "\u05E9\u05D9\u05D9\u05E0\u05D3\u05E2\u05DC (\u05E8\u05D5\u05D1\u05D9\u05E0\u05E4\u05E2\u05DC\u05D3)", en: "Sheindel (Rubinfeld)" } },
-    { id: "gp-h-6", side: "hollender", name: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D0\u05E8\u05D9\u05D4", en: "Yisrael Aryeh" } },
-    { id: "gp-h-7", side: "hollender", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } },
-    { id: "gp-h-8", side: "hollender", name: { yi: "\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7", en: "Avraham Yitzchak" } },
-    { id: "gp-h-9", side: "hollender", name: { yi: "\u05D0\u05D4\u05E8\u05DF", en: "Aharon" } },
-    { id: "gp-z-1", side: "zafir", name: { yi: "\u05D0\u05E4\u05E8\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9\u05D9)", en: "Efraim Tzvi (Hershy)" } },
-    { id: "gp-z-2", side: "zafir", name: { yi: "\u05E0\u05E4\u05EA\u05DC\u05D9", en: "Naftali" } },
-    { id: "gp-z-3", side: "zafir", name: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8)", en: "Chana Faiga (Hollender)" }, parent: true },
-    { id: "gp-z-4", side: "zafir", name: { yi: "\u05DE\u05E9\u05D4", en: "Moshe" } },
-    { id: "gp-z-5", side: "zafir", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } },
+    { id: "gp-h-1", side: "hollender", name: { yi: "יוסף חיים משה", en: "Yosef Chaim Moshe" } },
+    { id: "gp-h-2", side: "hollender", name: { yi: "מרים גיטל (ליכטענשטיין)", en: "Miriam Gittel (Lichtenstein)" } },
+    { id: "gp-h-3", side: "hollender", name: { yi: "פייגא פראדעל (אינדיג)", en: "Feiga Fradel (Indig)" } },
+    { id: "gp-h-4", side: "hollender", name: { yi: "מתתיהו דוב", en: "Matisyahu Dov" }, parent: true },
+    { id: "gp-h-5", side: "hollender", name: { yi: "שיינדעל (רובינפעלד)", en: "Sheindel (Rubinfeld)" } },
+    { id: "gp-h-6", side: "hollender", name: { yi: "ישראל אריה", en: "Yisrael Aryeh" } },
+    { id: "gp-h-7", side: "hollender", name: { yi: "יואל", en: "Yoel" } },
+    { id: "gp-h-8", side: "hollender", name: { yi: "אברהם יצחק", en: "Avraham Yitzchak" } },
+    { id: "gp-h-9", side: "hollender", name: { yi: "אהרן", en: "Aharon" } },
+    { id: "gp-z-1", side: "zafir", name: { yi: "אפרים צבי (הערשי)", en: "Efraim Tzvi (Hershy)" } },
+    { id: "gp-z-2", side: "zafir", name: { yi: "נפתלי", en: "Naftali" } },
+    { id: "gp-z-3", side: "zafir", name: { yi: "חנה פייגא (האללענדער)", en: "Chana Faiga (Hollender)" }, parent: true },
+    { id: "gp-z-4", side: "zafir", name: { yi: "משה", en: "Moshe" } },
+    { id: "gp-z-5", side: "zafir", name: { yi: "יואל", en: "Yoel" } },
     { id: "gp-z-6", side: "zafir", name: { yi: "אסתר יענטא (גליק)", en: "Esther Yenta (Glick)" } },
     { id: "gp-z-7", side: "zafir", name: { yi: "יצחק אייזיק (ייצי)", en: "Yitzchak Isaac (Itzy)" } },
-    { id: "gp-z-8", side: "zafir", name: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05DE\u05E2\u05E0\u05D3\u05DC", en: "Mordechai Mendel" } },
-    { id: "gp-z-9", side: "zafir", name: { yi: "\u05D9\u05D5\u05E9\u05E2", en: "Shia" } },
-    { id: "gp-e-1", side: "eisdorfer", name: { yi: "\u05DE\u05E9\u05D4 \u05D3\u05D5\u05D1", en: "Moshe Dov" }, parent: true },
-    { id: "gp-e-3", side: "eisdorfer", name: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC", en: "Yisrael" } },
-    { id: "gp-e-2", side: "eisdorfer", name: { yi: "\u05E7\u05DC\u05DE\u05DF", en: "Kalman" } },
-    { id: "gp-e-4", side: "eisdorfer", name: { yi: "\u05D2\u05E2\u05E0\u05E2\u05E0\u05D3\u05D9\u05DC (\u05E4\u05D9\u05E9\u05D1\u05D9\u05D9\u05DF)", en: "Genendel (Fishbein)" } },
-    { id: "gp-e-5", side: "eisdorfer", name: { yi: "\u05D7\u05D6\u05E7\u05D9", en: "Chesky" } },
-    { id: "gp-e-6", side: "eisdorfer", name: { yi: '\u05E9\u05D1\u05D4 \u05E8\u05D1\u05E7\u05D4 \u05D7\u05D9\u05D4 \u05E2"\u05D4', en: 'Sheva Rivkah Chaya a"h' } },
-    { id: "gp-e-7", side: "eisdorfer", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } },
+    { id: "gp-z-8", side: "zafir", name: { yi: "מרדכי מענדל", en: "Mordechai Mendel" } },
+    { id: "gp-z-9", side: "zafir", name: { yi: "יושע", en: "Shia" } },
+    { id: "gp-e-1", side: "eisdorfer", name: { yi: "משה דוב", en: "Moshe Dov" }, parent: true },
+    { id: "gp-e-3", side: "eisdorfer", name: { yi: "יוסף ישראל", en: "Yosef Yisrael" } },
+    { id: "gp-e-2", side: "eisdorfer", name: { yi: "קלמן", en: "Kalman" } },
+    { id: "gp-e-4", side: "eisdorfer", name: { yi: "גענענדיל (פישביין)", en: "Genendel (Fishbein)" } },
+    { id: "gp-e-5", side: "eisdorfer", name: { yi: "יחזקאל משולם (חזקי)", en: "Yechezkel Meshulam (Chesky)" } },
+    { id: "gp-e-6", side: "eisdorfer", name: { yi: 'שבה רבקה חיה ע"ה', en: 'Sheva Rivkah Chaya a"h' } },
+    { id: "gp-e-7", side: "eisdorfer", name: { yi: "יואל", en: "Yoel" } },
     { id: "gp-b-1", side: "breier", name: { yi: "לייבי", en: "Leiby" } },
     { id: "gp-b-2", side: "breier", name: { yi: "לייזער", en: "Lazer" } },
-    { id: "gp-b-3", side: "breier", name: { yi: "הערשי", en: "Hershy" } },
-    { id: "gp-b-4", side: "breier", name: { yi: "אסתר פערל (אייזדארפער)", en: "Esther Perl (Eisdorfer)" }, parent: true },
     { id: "gp-b-5", side: "breier", name: { yi: "מינדי (הערשקא)", en: "Mindy (Hersko)" } },
+    { id: "gp-b-4", side: "breier", name: { yi: "אסתר פערל (אייזדארפער)", en: "Esther Perl (Eisdorfer)" }, parent: true },
+    { id: "gp-b-3", side: "breier", name: { yi: "הערשי", en: "Hershy" } },
     { id: "gp-b-6", side: "breier", name: { yi: "גאלדי (פריעדמאן)", en: "Goldy (Friedman)" } },
     { id: "gp-b-7", side: "breier", name: { yi: "רחל לאה (שווארץ)", en: "Ruchel Leah (Schwartz)" } },
     { id: "gp-b-8", side: "breier", name: { yi: "שרה מלכי (בערקאוויטש)", en: "Sura Malky (Berkowitz)" } },
@@ -121,43 +121,43 @@
   var SIDE_INFO = {
     shia: {
       accent: "#8B3A3A",
-      strip: { yi: "\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Shia's siblings" },
-      label: { yi: "\u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05D9\u05D5\u05E9\u05E2", en: "Sibling of Shia" },
-      parents: { yi: "\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Child of R' Matisyahu Dov & Chana Faiga Hollender" },
-      surname: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" },
-      highlight: { yi: " \xB7 \u05D8\u05D0\u05D8\u05E2 \u05E4\u05D5\u05DF \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D5\u05DF \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1", en: " \xB7 Father of Avrum Yitzchok & Shloma Zev" }
+      strip: { yi: "יושע'ס געשוויסטער", en: "Shia's siblings" },
+      label: { yi: "געשוויסטער פון יושע", en: "Sibling of Shia" },
+      parents: { yi: "קינד פון ר' מתתיהו דוב און חנה פייגא האללענדער", en: "Child of R' Matisyahu Dov & Chana Faiga Hollender" },
+      surname: { yi: "האללענדער", en: "Hollender" },
+      highlight: { yi: " \xB7 טאטע פון אברהם יצחק און שלמה זאב", en: " \xB7 Father of Avrum Yitzchok & Shloma Zev" }
     },
     yides: {
       accent: "#9A6B16",
-      strip: { yi: "\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Yides's siblings" },
-      label: { yi: "\u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA", en: "Sibling of Yides" },
-      parents: { yi: "\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05DE\u05E9\u05D4 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05E4\u05E2\u05E8\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Child of R' Moshe Dov & Esther Perl Eisdorfer" },
-      surname: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" },
-      highlight: { yi: " \xB7 \u05DE\u05D0\u05DE\u05E2 \u05E4\u05D5\u05DF \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D5\u05DF \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1", en: " \xB7 Mother of Avrum Yitzchok & Shloma Zev" }
+      strip: { yi: "יודת'ס געשוויסטער", en: "Yides's siblings" },
+      label: { yi: "געשוויסטער פון יודת", en: "Sibling of Yides" },
+      parents: { yi: "קינד פון ר' משה דוב און אסתר פערל אייזדארפער", en: "Child of R' Moshe Dov & Esther Perl Eisdorfer" },
+      surname: { yi: "אייזדארפער", en: "Eisdorfer" },
+      highlight: { yi: " \xB7 מאמע פון אברהם יצחק און שלמה זאב", en: " \xB7 Mother of Avrum Yitzchok & Shloma Zev" }
     },
     hollender: {
       accent: "#8B3A3A",
-      strip: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D8\u05D0\u05D8\u05E2'\u05E1 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Hollender, Shia's father's siblings" },
-      label: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Hollender siblings" },
-      parents: { yi: "\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Child of R' Yaakov Zalman & Frimet Hollender" },
+      strip: { yi: "האללענדער, יושע'ס טאטע'ס געשוויסטער", en: "Hollender, Shia's father's siblings" },
+      label: { yi: "האללענדער געשוויסטער", en: "Hollender siblings" },
+      parents: { yi: "קינד פון ר' יעקב זלמן און פרומעט האללענדער", en: "Child of R' Yaakov Zalman & Frimet Hollender" },
       surname: { yi: "", en: "" },
-      highlight: { yi: " \xB7 \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D8\u05D0\u05D8\u05E2", en: " \xB7 Shia's father" }
+      highlight: { yi: " \xB7 יושע'ס טאטע", en: " \xB7 Shia's father" }
     },
     zafir: {
       accent: "#2F5D50",
-      strip: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05DE\u05D0\u05DE\u05E2'\u05E1 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Zafir, Shia's mother's siblings" },
-      label: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Zafir siblings" },
-      parents: { yi: "\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D3 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8", en: "Child of R' Dovid Dov & Rivkah Zafir" },
+      strip: { yi: "זאפיר, יושע'ס מאמע'ס געשוויסטער", en: "Zafir, Shia's mother's siblings" },
+      label: { yi: "זאפיר געשוויסטער", en: "Zafir siblings" },
+      parents: { yi: "קינד פון ר' דוד דוב און רבקה זאפיר", en: "Child of R' Dovid Dov & Rivkah Zafir" },
       surname: { yi: "", en: "" },
-      highlight: { yi: " \xB7 \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05DE\u05D0\u05DE\u05E2", en: " \xB7 Shia's mother" }
+      highlight: { yi: " \xB7 יושע'ס מאמע", en: " \xB7 Shia's mother" }
     },
     eisdorfer: {
       accent: "#9A6B16",
-      strip: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D8\u05D0\u05D8\u05E2'\u05E1 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Eisdorfer, Yides's father's siblings" },
-      label: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Eisdorfer siblings" },
-      parents: { yi: `\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D9\u05DB\u05D8 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8`, en: `Child of R' Avraham Yitzchak z"l & Yachet Eisdorfer` },
+      strip: { yi: "אייזדארפער, יודת'ס טאטע'ס געשוויסטער", en: "Eisdorfer, Yides's father's siblings" },
+      label: { yi: "אייזדארפער געשוויסטער", en: "Eisdorfer siblings" },
+      parents: { yi: `קינד פון ר' אברהם יצחק ז"ל און יכט אייזדארפער`, en: `Child of R' Avraham Yitzchak z"l & Yachet Eisdorfer` },
       surname: { yi: "", en: "" },
-      highlight: { yi: " \xB7 \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D8\u05D0\u05D8\u05E2", en: " \xB7 Yides's father" }
+      highlight: { yi: " \xB7 יודת'ס טאטע", en: " \xB7 Yides's father" }
     },
     breier: {
       accent: "#3D5A73",
@@ -169,13 +169,13 @@
     }
   };
   var GEN_SHORT = {
-    6: { yi: "\u2605 \u05E6\u05D3\u05D9\u05E7\u05D9\u05DD \u05D0\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D2\u05E2\u05DE\u05D9\u05D9\u05E0\u05D6\u05D0\u05DE\u05E2\u05E8 \u05D5\u05D5\u05D0\u05E8\u05E6\u05DC", en: "\u2605 Tzadikim & the shared root" },
-    5: { yi: "\u05D0\u05D5\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2\u05E1", en: "3x great-grandparents" },
-    4: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2\u05E1", en: "2x great-grandparents" },
-    3: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2\u05E1 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2\u05E1", en: "Great-grandparents" },
-    2: { yi: "\u05D6\u05D9\u05D9\u05D3\u05E2\u05E1 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2\u05E1", en: "Grandparents" },
-    1: { yi: "\u05D8\u05D0\u05D8\u05E2 \u05D0\u05D5\u05DF \u05DE\u05D0\u05DE\u05E2", en: "Parents" },
-    0: { yi: "\u05D0\u05D5\u05E0\u05D6\u05E2\u05E8\u05E2 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8", en: "Our children" }
+    6: { yi: "★ צדיקים און דער געמיינזאמער ווארצל", en: "★ Tzadikim & the shared root" },
+    5: { yi: "אור-עלטער-זיידעס", en: "3x great-grandparents" },
+    4: { yi: "עלטער-עלטער-זיידעס", en: "2x great-grandparents" },
+    3: { yi: "עלטער-זיידעס און באבעס", en: "Great-grandparents" },
+    2: { yi: "זיידעס און באבעס", en: "Grandparents" },
+    1: { yi: "טאטע און מאמע", en: "Parents" },
+    0: { yi: "אונזערע קינדער", en: "Our children" }
   };
   // === 3. PEOPLE PROFILES (pop-up bios, portraits, and optional siblings[]) ===
   var PEOPLE = [
@@ -184,39 +184,39 @@
       id: "avrum-yitzchok",
       branch: "shared",
       gen: 0,
-      name: { yi: "\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Avrum Yitzchok Hollender" },
-      role: { yi: "\u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D1\u05DB\u05D5\u05E8", en: "Eldest son" },
-      dates: { yi: `\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D9' \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9\u05E2"\u05D7 / 21 \u05D0\u05D5\u05D9\u05D2\u05D5\u05E1\u05D8 2018`, en: "Born 10 Elul 5778 / August 21, 2018" },
-      towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
+      name: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" },
+      role: { yi: "אונזער בכור", en: "Eldest son" },
+      dates: { yi: `געבוירן י' אלול תשע"ח / 21 אויגוסט 2018`, en: "Born 10 Elul 5778 / August 21, 2018" },
+      towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       namesake: {
-        yi: `\u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC`,
+        yi: `הייסט נאך אונזער זיידן ר' אברהם יצחק אייזדארפער ז"ל`,
         en: `Named after our grandfather R' Avraham Yitzchak Eisdorfer z"l`
       },
       story: {
-        yi: `\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D8\u05E8\u05D0\u05D2\u05D8 \u05D3\u05E2\u05DD \u05E0\u05D0\u05DE\u05E2\u05DF \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC, \u05D5\u05D5\u05E2\u05DC\u05DB\u05E2\u05E8 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u05E0\u05D0\u05DA \u05D3\u05E2\u05E8 \u05DE\u05DC\u05D7\u05DE\u05D4 \u05D0\u05D5\u05DF \u05D0\u05D5\u05D9\u05E4\u05D2\u05E2\u05D5\u05D5\u05D0\u05E7\u05E1\u05DF \u05E6\u05D5 \u05D6\u05D9\u05D9\u05DF \u05D0 \u05E9\u05D8\u05D0\u05DC\u05E6\u05E2\u05E8 \u05D0\u05D9\u05D3.`,
+        yi: `אברהם יצחק טראגט דעם נאמען פון זיין עלטער-זיידן ר' אברהם יצחק אייזדארפער ז"ל, וועלכער איז געבוירן אין דעברעצין נאך דער מלחמה און אויפגעוואקסן צו זיין א שטאלצער איד.`,
         en: `Avrum Yitzchok carries the name of his great-grandfather R' Avraham Yitzchak Eisdorfer z"l, born in postwar Debrecen in 1946.`
       },
       image: {
         src: "./photos/avrum-yitzchok.jpg",
         ratio: "1600/2400",
-        alt: { yi: "\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Avrum Yitzchok Hollender" },
-        caption: { yi: "\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Avrum Yitzchok Hollender" }
+        alt: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" },
+        caption: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }
       }
     },
     {
       id: "zev",
       branch: "shared",
       gen: 0,
-      name: { yi: "\u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Shloma Zev Hollender" },
-      role: { yi: "\u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05E6\u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8", en: "Our second" },
-      dates: { yi: '\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E4"\u05D6 / 24 \u05E0\u05D0\u05D5\u05D5\u05E2\u05DE\u05D1\u05E2\u05E8 2026', en: "Born 15 Kislev 5787 / November 24, 2026" },
-      towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
+      name: { yi: "שלמה זאב האללענדער", en: "Shloma Zev Hollender" },
+      role: { yi: "אונזער צווייטער", en: "Our second" },
+      dates: { yi: 'געבוירן ט"ו כסלו תשפ"ז / 24 נאוועמבער 2026', en: "Born 15 Kislev 5787 / November 24, 2026" },
+      towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       namesake: {
-        yi: `\u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D6\u05D9\u05D9\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC`,
+        yi: `הייסט נאך זיין עלטער-זיידן ר' שלמה זאב ברייער ז"ל`,
         en: 'Named after his great-grandfather Reb Shlomo Zev Breier z"l'
       },
       story: {
-        yi: `\u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D6\u05D9\u05D9\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF, \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u05D0\u05D5\u05DF \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7.`,
+        yi: `שלמה זאב הייסט נאך זיין עלטער-זיידן ר' שלמה זאב ברייער ז"ל פון אונגארן, מאנטרעאל און בארא פארק.`,
         en: 'Shloma Zev is named after his great-grandfather Reb Shlomo Zev Breier z"l, of Hungary, Montreal, and Boro Park.'
       }
     },
@@ -225,9 +225,9 @@
       id: "shia-yides",
       branch: "shared",
       gen: 1,
-      name: { yi: "\u05D9\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Shia & Yides Hollender" },
-      role: { yi: "\u05D8\u05D0\u05D8\u05E2 \u05D0\u05D5\u05DF \u05DE\u05D0\u05DE\u05E2", en: "Parents (Hollender & Eisdorfer)" },
-      towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
+      name: { yi: "יושע און יודת האללענדער", en: "Shia & Yides Hollender" },
+      role: { yi: "טאטע און מאמע", en: "Parents (Hollender & Eisdorfer)" },
+      towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       story: {
         yi: "דא קומען צוזאמען אלע פיר גאלדענע צווייגן: האללענדער-פריעדמאן-לאקס, זאפיר-איימער, אייזדארפער-וועבער, און ברייער-וואלדמאן. און וואס איז אזוי וואונדערליך: יושע און יודת טרעפן זיך צוריק ביים בוטשאטשער רב! יודת הייסט נאך איר עלטער-באבע יודת וואלדמאן ע\"ה (1912-1991).",
         en: "Here all four branches come together. And amazingly, both Shia's and Yides's trees meet back at R' Yisrael Dov Laks and the Buczacz Rav! Yides is named after her maternal great-grandmother Yides Waldman (1912-1991)."
@@ -238,15 +238,15 @@
       id: "matisyahu-hollender",
       branch: "hollender",
       gen: 2,
-      name: { yi: "\u05E8' \u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "R' Matisyahu Dov Hollender" },
-      role: { yi: "\u05D6\u05D9\u05D9\u05D3\u05E2 (\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D8\u05D0\u05D8\u05E2)", en: "Grandfather (Shia's father)" },
-      towns: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Williamsburg, NY" },
+      name: { yi: "ר' מתתיהו דוב האללענדער", en: "R' Matisyahu Dov Hollender" },
+      role: { yi: "זיידע (יושע'ס טאטע)", en: "Grandfather (Shia's father)" },
+      towns: { yi: "וויליאמסבורג, ניו יארק", en: "Williamsburg, NY" },
       namesake: {
         yi: "גערופן נאך זיין באבע שרה האללענדער'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג",
         en: "Named after his paternal grandmother Sarah Hollender's brother, who was killed in the Holocaust הי\"ד"
       },
       story: {
-        yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1. \u05E4\u05D9\u05E8\u05D8 \u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D3\u05D9 \u05DE\u05e1\u05d5\u05e8\u05d4 \u05E4\u05D5\u05DF \u05E8\u05D0\u05D7\u05D0\u05D5\u05D5, \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \u05D0\u05D5\u05DF \u05DC\u05D0\u05E7\u05E1.",
+        yi: "זון פון ר' יעקב זלמן האללענדער און פרומעט געבוירן ווייס. פירט ווייטער די מסורה פון ראחאוו, פריעדמאן און לאקס.",
         en: "Son of R' Yaakov Zalman Hollender & Frimet (Weiss), and carries on the Rahov Hollender, Friedman, and Laks family."
       }
     },
@@ -254,15 +254,15 @@
       id: "chana-faiga-hollender",
       branch: "zafir",
       gen: 2,
-      name: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05D6\u05D0\u05E4\u05D9\u05E8)", en: "Chana Faiga Hollender (Zafir)" },
-      role: { yi: "\u05D1\u05D0\u05D1\u05E2 (\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05DE\u05D0\u05DE\u05E2)", en: "Grandmother (Shia's mother)" },
-      towns: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Williamsburg, NY" },
+      name: { yi: "חנה פייגא האללענדער (זאפיר)", en: "Chana Faiga Hollender (Zafir)" },
+      role: { yi: "באבע (יושע'ס מאמע)", en: "Grandmother (Shia's mother)" },
+      towns: { yi: "וויליאמסבורג, ניו יארק", en: "Williamsburg, NY" },
       namesake: {
-        yi: "\u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D0\u05D9\u05E8 \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2 \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05DE\u05D0\u05DE\u05E2 \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8)",
+        yi: "הייסט נאך איר עלטער-באבע חנה פייגא (מאמע פון באבע חיה שרה זאפיר)",
         en: "Named after her great-grandmother Chana Feiga (mother of Baba Chaya Sarah Zafir)"
       },
       story: {
-        yi: "\u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D3 \u05D3\u05D5\u05D1 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8.",
+        yi: "טאכטער פון ר' דוד דוב זאפיר און רבקה געבוירן איימער.",
         en: "Daughter of R' Dovid Dov Zafir & Rivkah (Eimer)."
       }
     },
@@ -270,15 +270,15 @@
       id: "moshe-dov-eisdorfer",
       branch: "eisdorfer",
       gen: 2,
-      name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Moshe Dov Eisdorfer" },
-      role: { yi: "\u05D6\u05D9\u05D9\u05D3\u05E2 (\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D8\u05D0\u05D8\u05E2)", en: "Grandfather (Yides's father)" },
-      towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
+      name: { yi: "ר' משה דוב אייזדארפער", en: "R' Moshe Dov Eisdorfer" },
+      role: { yi: "זיידע (יודת'ס טאטע)", en: "Grandfather (Yides's father)" },
+      towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       namesake: {
         yi: "הייסט דוב נאך זיין זיידן ר' דוב אייזדארפער הי\"ד, און דעם צוגעלייגטן נאמען משה נאכן ישמח משה",
         en: "Named Dov after his grandfather R' Dov Eisdorfer הי\"ד, with the added name Moshe after the Yismach Moshe"
       },
       story: {
-        yi: `\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D9\u05DB\u05D8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8, \u05DE\u05D9\u05D8 \u05D0 \u05D9\u05D5\u05D7\u05E1 \u05E4\u05D5\u05DF \u05E4\u05D0\u05E4\u05D0, \u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8, \u05D7\u05D5\u05E1\u05D8, \u05D0\u05D5\u05DF \u05D3\u05E2\u05DD \u05E8\u05DE"\u05D0, \u05DE\u05D4\u05E8"\u05DC, \u05E9"\u05DA \u05D0\u05D5\u05DF \u05E8\u05E9"\u05D9.`,
+        yi: `זון פון ר' אברהם יצחק אייזדארפער ז"ל און יכט געבוירן וועבער, מיט א יוחס פון פאפא, אונגוואר, חוסט, און דעם רמ"א, מהר"ל, ש"ך און רש"י.`,
         en: `Son of R' Avraham Yitzchak Eisdorfer z"l & Yachet (Weber), from Debrecen, Ungv\xE1r, Chust, and Pupa.`
       }
     },
@@ -286,11 +286,11 @@
       id: "esther-perl-eisdorfer",
       branch: "breuer",
       gen: 2,
-      name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05E4\u05E2\u05E8\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8)", en: "Esther Perl Eisdorfer (Breier)" },
-      role: { yi: "\u05D1\u05D0\u05D1\u05E2 (\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05DE\u05D0\u05DE\u05E2)", en: "Grandmother (Yides's mother)" },
-      towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
+      name: { yi: "אסתר פערל אייזדארפער (ברייער)", en: "Esther Perl Eisdorfer (Breier)" },
+      role: { yi: "באבע (יודת'ס מאמע)", en: "Grandmother (Yides's mother)" },
+      towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       story: {
-        yi: `\u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF.`,
+        yi: `טאכטער פון ר' שלמה זאב ברייער ז"ל און חסיא פריידא תרצה געבוירן וואלדמאן.`,
         en: 'Daughter of Reb Shlomo Zev Breier z"l & Chasya Freida Tirtza (Waldman).'
       }
     },
@@ -485,6 +485,11 @@
         "yi": "אונזער אברהם יצחק הייסט נאך אים!",
         "en": "Our Avrum Yitzchok is named after him!"
       },
+      "siblings": [
+        { "yi": "רבקה (פערלשטיין)", "en": "Rivka (Perlstein)", "open": "aye-sib-rivka" },
+        { "yi": "אלישבע", "en": "Elisheva", "open": "aye-sib-elisheva" },
+        { "yi": "לאה (שענפעלד)", "en": "Leah (Schonfeld)", "open": "aye-sib-leah" }
+      ],
       "story": {
         "yi": "געבוירן אין דעברעצין, אונגארן (ציווילער נאמען: טיבאר) גלייך נאך דער מלחמה, זון פון ר' דוב הי\"ד און באבע רחל (לעבאוויטש). האט חתונה געהאט מיט יכט (וועבער).",
         "en": "Born in Debrecen, Hungary right after WWII (civil name Tibor), son of R' Dov Hy\"d and Bubby Rachel (Lebovits). Married Yachet (Weber)."
@@ -502,10 +507,23 @@
         "yi": "עלטער-באבע (געבוירן וועבער)",
         "en": "Great-grandmother (Weber)"
       },
-      "towns": {
-        "yi": "ניו יארק",
-        "en": "New York"
+      "dates": {
+        "yi": "געבוירן תש\"ז (1947) אין אנטווערפן, בעלגיע · חתונה תשכ\"ה (1965) אין ברוקלין",
+        "en": "Born 1947 in Antwerp, Belgium · married 1965 in Brooklyn"
       },
+      "towns": {
+        "yi": "אנטווערפן, בעלגיע → ברוקלין, ניו יארק",
+        "en": "Antwerp, Belgium → Brooklyn, NY"
+      },
+      "namesake": {
+        "yi": "הייסט נאך איר באבע יכט מאן הי\"ד, די ווייב פון ר' יחזקאל משולם טעללער",
+        "en": "Named after her grandmother Yachet Mann הי\"ד, the wife of R' Yechezkel Meshulam Teller"
+      },
+      "siblings": [
+        { "yi": "ישראל וועבער", "en": "Yisrael Weber", "open": "yw-sib-yisrael" },
+        { "yi": "גענענדל (אלטמאן)", "en": "Genendel (Altman)", "open": "yw-sib-genendel" },
+        { "yi": "יחזקאל משולם וועבער", "en": "Yechezkel Meshulam Weber", "open": "yw-sib-yechezkel" }
+      ],
       "story": {
         "yi": "טאכטער פון ר' אברהם יודא און רחל (טעללער) וועבער (מבוני קהילת פאפא, יחוס צום רמ\"א, מהר\"ל, ש\"ך און רש\"י), ווייב פון ר' אברהם יצחק אייזדארפער ז\"ל.",
         "en": "Daughter of R' Avraham Yuda & Ruchel (Teller) Weber (early builders of Pupa, with lineage to the Rema, Maharal, Shach, and Rashi), wife of R' Avraham Yitzchak Eisdorfer z\"l."
@@ -836,68 +854,68 @@
       id: "yehoshua-esther-eimer",
       branch: "zafir",
       gen: 4,
-      name: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Shia & Esther Yenta Eimer" },
-      role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Eimer)" },
+      name: { yi: "ר' יהושע און אסתר יענטא איימער", en: "R' Shia & Esther Yenta Eimer" },
+      role: { yi: "עלטער-עלטער-זיידע און באבע", en: "2x Great-grandparents (Eimer)" },
       dates: { yi: `ר' יהושע: געב' 15 אויגוסט 1912 (אונגארן), נפ' י"ז טבת תשנ"ב (24 דעצעמבער 1991) · אסתר יענטא: געב' נירבאטאר, אונגארן, נפ' י' ניסן תשמ"א (14 אפריל 1981) · ביידע באערדיגט אין בני ברק`, en: "R' Shia: b. Aug 15, 1912 (Hungary), d. Dec 24, 1991 (17 Tevet 5752), buried Bnei Brak · Esther Yenta: born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak" },
       yahrzeit: { yi: "ר' יהושע: י\"ז טבת · אסתר יענטא: י' ניסן", en: "R' Shia: 17 Tevet · Esther Yenta: 10 Nissan" },
-      towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF (\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05E0\u05D9\u05E8\u05D1\u05D0\u05D8\u05D0\u05E8) \u2190 \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Hungary (Esther Yenta born in Nyírbátor) \u2192 Bnei Brak" },
+      towns: { yi: "אונגארן (אסתר יענטא געבוירן אין נירבאטאר) ← בני ברק", en: "Hungary (Esther Yenta born in Nyírbátor) → Bnei Brak" },
       namesake: {
         "yi": "אסתר יענטא האללענדער, טאכטער פון חנה פייגא, הייסט נאך אסתר יענטא איימער ע\"ה",
         "en": "Esther Yenta Hollender, daughter of Chana Faiga, is named after Esther Yenta Eimer a\"h"
       },
       story: {
-        yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E8' \u05E6\u05D1\u05D9 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D1\u05DF \u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 (\u05D9"\u05D1/\u05D9"\u05D2 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05D2\u05D5\u05E0\u05E6\u05DC\u05E2\u05E8) \u05D1\u05EA \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05DB"\u05D7 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05DE\u05D9\u05D8 9 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD. \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF: \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05D2' \u05E1\u05D9\u05D5\u05DF) \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 (\u05E9\u05D5\u05D5\u05D0\u05E8\u05E5) \u05D1\u05EA \u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 \u05D4\u05D9\"\u05D3.`,
-        en: `R' Shia's parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov \u05D4\u05D9\"\u05D3.`
+        yi: `ר' יהושע'ס עלטערן ר' צבי איימער בן ר' נפתלי (י"ב/י"ג אייר תש"ד) און פייגא (גונצלער) בת ר' יצחק אייזיק (כ"ח אייר תש"ד) מיט 9 קינדער זענען אומגעקומען ע"ק השם. אסתר יענטא'ס עלטערן: ר' אברהם צבי שטיינבערגער בן ר' ישראל משה (ג' סיון) און רבקה (שווארץ) בת ר' זאב דוב הי\"ד.`,
+        en: `R' Shia's parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov הי\"ד.`
       },
       image: {
         src: "./photos/esther-yenta-eimer-portrait.jpg",
         ratio: "864/887",
-        alt: { yi: '\u05DE\u05E8\u05EA \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05E2"\u05D4', en: 'Esther Yenta Eimer a"h' },
-        caption: { yi: '\u05DE\u05E8\u05EA \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05E2"\u05D4 (\u05E8\u05E2\u05E1\u05D8\u05D0\u05E8\u05D9\u05E8\u05D8 \u05E4\u05D0\u05E8\u05D8\u05E8\u05E2\u05D8)', en: 'Esther Yenta Eimer a"h (restored portrait)' }
+        alt: { yi: 'מרת אסתר יענטא איימער ע"ה', en: 'Esther Yenta Eimer a"h' },
+        caption: { yi: 'מרת אסתר יענטא איימער ע"ה (רעסטארירט פארטרעט)', en: 'Esther Yenta Eimer a"h (restored portrait)' }
       }
     },
     {
       id: "dov-eisdorfer",
       branch: "eisdorfer",
       gen: 4,
-      name: { yi: `\u05E8' \u05D3\u05D5\u05D1 (\u05D1\u05E2\u05E8\u05DC) \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `R' Dov (Berl/Bernard) Eisdorfer \u05D4\u05D9\"\u05D3` },
-      role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2", en: "2x Great-grandfather" },
-      dates: { yi: "ארום תרס\"ז (~1907) - כ' תשרי תשכ\"ג (18 אקטאבער 1962)", en: "~1907 - 20 Tishrei 5723 (Oct 18, 1962)" },
-      yahrzeit: { yi: "\u05DB' \u05EA\u05E9\u05E8\u05D9 (\u05D7\u05D5\u05DC \u05D4\u05DE\u05D5\u05E2\u05D3 \u05E1\u05D5\u05DB\u05D5\u05EA)", en: "20 Tishrei" },
-      towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8 \u2192 \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u2192 \u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 (#10713)", en: "Ungv\xE1r \u2192 Debrecen \u2192 Williamsburg (#10713)" },
+      name: { yi: `ר' דוב (בערל) אייזדארפער הי\"ד`, en: `R' Dov (Berl/Bernard) Eisdorfer הי\"ד` },
+      role: { yi: "עלטער-עלטער-זיידע", en: "2x Great-grandfather" },
+      dates: { yi: "געבוירן ג' אייר תרס\"ז (17 אפריל 1907) אין אונגוואר · נפ' כ' תשרי תשכ\"ג (18 אקטאבער 1962)", en: "Born Apr 17, 1907 (3 Iyar 5667) in Ungvar · 20 Tishrei 5723 (Oct 18, 1962)" },
+      yahrzeit: { yi: "כ' תשרי (חול המועד סוכות)", en: "20 Tishrei" },
+      towns: { yi: "אונגוואר → דעברעצין → וויליאמסבורג · באערדיגט בית משה בית החיים, וועסט באבילון, ניו יארק (2-18-13 #6)", en: "Ungv\xE1r → Debrecen → Williamsburg · buried Beth Moses Cemetery, West Babylon, NY (2-18-13 #6)" },
       namesake: {
         yi: "זיין אייניקל ר' משה דוב אייזדארפער הייסט דוב נאך אים",
         en: "His grandson R' Moshe Dov Eisdorfer is named Dov after him"
       },
       story: {
-        yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E4\u05E0\u05D7\u05E1 \u2190 \u05E8' \u05E7\u05DC\u05D5\u05E0\u05D9\u05DE\u05D5\u05E1 \u05DE\u05D0\u05D9\u05E8 \u05DE\u05D9\u05D0\u05DC\u05E0\u05D9\u05E6\u05D0 \u2190 \u05E8' \u05D0\u05DC\u05D9\u05D4\u05D5 \u05E6\u05D1\u05D9 \u2190 \u05E8' \u05E0\u05EA\u05DF \u05D0\u05D1\u05E8\u05D4\u05DD. \u05D0\u05D9\u05D6 \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05D0\u05D9\u05DF \u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 \u05D1\u05E9\u05E2\u05EA \u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05D8\u05E8\u05D0\u05D2\u05DF \u05E0\u05D3\u05D1\u05D5\u05EA \u05E4\u05D0\u05E8 \u05D0 \u05D9\u05E9\u05D9\u05D1\u05D4; \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7'\u05E1 \u05DE\u05E2\u05D9\u05D0\u05E8 \u05E8\u05D0\u05D1\u05E2\u05E8\u05D8 \u05D5\u05D5\u05D0\u05D2\u05E0\u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05E9\u05D9\u05E7\u05D8 \u05D0 \u05D8\u05E2\u05DC\u05E2\u05D2\u05E8\u05D0\u05DE\u05E2 \u05E4\u05D5\u05DF \u05E0\u05D9\u05D7\u05D5\u05DD \u05D0\u05D1\u05DC\u05D9\u05DD. \u05DC\u05D5\u05D9\u05D8 \u05D3\u05D9 \u05E6\u05D9\u05D9\u05D8\u05D5\u05E0\u05D2\u05E2\u05DF \u05E4\u05D5\u05DF 1962 \u05D0\u05D9\u05D6 \u05E2\u05E8 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF 55 \u05D9\u05D0\u05E8 \u05D0\u05DC\u05D8, \u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E7\u05D9\u05D9\u05DF \u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05E8\u05D5\u05DD 1948 \u05DE\u05D9\u05D8 \u05D6\u05D9\u05D9\u05DF \u05D5\u05D5\u05D9\u05D9\u05D1 \u05D0\u05D5\u05DF \u05E4\u05D9\u05E0\u05E3 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8, \u05D0\u05D5\u05DF \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D3\u05E2\u05E8 \u05E7\u05D0\u05E1\u05D9\u05E8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05D9\u05E9\u05D9\u05D1\u05D4 \u05D9\u05D8\u05D1 \u05DC\u05D1 \u05D3\u05E1\u05D0\u05D8\u05DE\u05D0\u05E8; \u05D0\u05E8\u05D5\u05DD 10,000 \u05D0\u05D9\u05D3\u05DF \u05D4\u05D0\u05D1\u05DF \u05D0\u05D9\u05DD \u05DE\u05DC\u05D5\u05D5\u05D4 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05E6\u05D5 \u05D6\u05D9\u05D9\u05DF \u05DC\u05D5\u05D5\u05D9\u05D4.",
-        en: "Lineage: R' Avraham Pinchas (Ungv\xE1r/Yankowitz) \u2190 R' Kalonymus Meir of Yolnitza \u2190 R' Eliyahu Tzvi \u2190 R' Natan Avraham. Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D\u2019Satmar; about 10,000 mourners attended his funeral."
+        yi: "זון פון ר' אברהם פנחס ← ר' קלונימוס מאיר מיאלניצא ← ר' אליהו צבי ← ר' נתן אברהם. איז אומגעקומען אין וויליאמסבורג בשעת ער האט געטראגן נדבות פאר א ישיבה; ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים. לויט די צייטונגען פון 1962 איז ער געווען 55 יאר אלט, געקומען קיין אמעריקע ארום 1948 מיט זיין ווייב און פינף קינדער, און געווען דער קאסירער פון ישיבה יטב לב דסאטמאר; ארום 10,000 אידן האבן אים מלווה געווען צו זיין לוויה. ער איז געבוירן געווארן דעם 17טן אפריל 1907 אין אונגוואר, און ליגט אין בית משה בית החיים אין וועסט באבילון, ניו יארק. ער האט געהאט אכט געשוויסטער: דריי האבן איבערגעלעבט, אלעזר אין ירושלים, יחזקאל שרגא אין וויליאמסבורג, און שרה לאנדאן אין ברוקלין; פיר זענען אומגעקומען אין 1944, און איינס איז אוועק אלס פיצל קינד.",
+        en: "Lineage: R' Avraham Pinchas (Ungv\xE1r/Yankowitz) ← R' Kalonymus Meir of Yolnitza ← R' Eliyahu Tzvi ← R' Natan Avraham. Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D’Satmar; about 10,000 mourners attended his funeral. He was born April 17, 1907 in Ungvar, and he rests at Beth Moses Cemetery in West Babylon, NY. He had eight siblings: three survived, Elazar in Jerusalem, Yechezkel Shraga in Williamsburg, and Sara Landau in Brooklyn; four perished in 1944, and one died as a baby."
       },
       image: {
         src: "./photos/havdalah-with-r-dov.jpg",
         ratio: "1100/1075",
-        alt: { yi: "\u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05DE\u05D0\u05DB\u05D8 \u05D4\u05D1\u05D3\u05DC\u05D4", en: "R' Dov Eisdorfer making Havdalah" },
-        caption: { yi: `\u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3 \u05D1\u05D9\u05D9 \u05D4\u05D1\u05D3\u05DC\u05D4`, en: `R' Dov Eisdorfer \u05D4\u05D9\"\u05D3 making Havdalah` }
+        alt: { yi: "ר' דוב אייזדארפער מאכט הבדלה", en: "R' Dov Eisdorfer making Havdalah" },
+        caption: { yi: `ר' דוב אייזדארפער הי\"ד ביי הבדלה`, en: `R' Dov Eisdorfer הי\"ד making Havdalah` }
       }
     },
     {
       id: "rachel-eisdorfer",
       branch: "eisdorfer",
       gen: 4,
-      name: { yi: "\u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC (\u05E8\u05D0\u05D6\u05D0) \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9)", en: "Bubby Rachel (R\xF3za) Eisdorfer (Lebovits)" },
-      role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandmother" },
-      dates: { yi: "ארום תרפ\"א (~1921) - כ\"ד ניסן תשע\"ג (4 אפריל 2013, עלטער 91)", en: "~1921 - 24 Nissan 5773 (Apr 4, 2013, age 91)" },
-      yahrzeit: { yi: '\u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF', en: "24 Nissan" },
-      towns: { yi: "\u05D7\u05D5\u05E1\u05D8 \u2192 \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u2192 \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7 \u2192 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103)", en: "Chust \u2192 Debrecen \u2192 New York \u2192 Kiryas Yoel (#1103)" },
+      name: { yi: "באבע רחל (ראזא) אייזדארפער (לעבאוויטש)", en: "Bubby Rachel (R\xF3za) Eisdorfer (Lebovits)" },
+      role: { yi: "עלטער-עלטער-באבע", en: "2x Great-grandmother" },
+      dates: { yi: "געבוירן ב' סיון תרפ\"ב (29 מאי 1922) אין חוסט · חתונה תש\"א (1941) אין אונגוואר · נפ' כ\"ד ניסן תשע\"ג (4 אפריל 2013)", en: "Born May 29, 1922 (2 Sivan 5682) in Chust · married 1941 in Ungvar · d. 24 Nissan 5773 (Apr 4, 2013)" },
+      yahrzeit: { yi: 'כ"ד ניסן', en: "24 Nissan" },
+      towns: { yi: "חוסט → דעברעצין → ניו יארק → קרית יואל (#1103)", en: "Chust → Debrecen → New York → Kiryas Yoel (#1103)" },
       story: {
-        yi: "\u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D4\u05DC\u05D5\u05D9 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u05DE\u05D7\u05D5\u05E1\u05D8 \u05D0\u05D5\u05DF \u05DC\u05D0\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05DC\u05D0\u05E7\u05E1 (\u05D1\u05EA \u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1). \u05D4\u05D0\u05D8 \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05DC\u05E2\u05D1\u05D8 \u05D3\u05D9 \u05DE\u05DC\u05D7\u05DE\u05D4 \u05D1\u05D0\u05D4\u05D0\u05DC\u05D8\u05DF \u05D0\u05D9\u05DF \u05D0 \u05D4\u05D9\u05D9\u05DC! \u05E9\u05E4\u05E2\u05D8\u05E2\u05E8 \u05D7\u05EA\u05D5\u05E0\u05D4 \u05D2\u05E2\u05D4\u05D0\u05D8 \u05DE\u05D9\u05D8 \u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D5\u05DA \u05D2\u05DC\u05D9\u05E7\u05DE\u05D0\u05DF.",
-        en: "Daughter of R' Yitzchak HaLevi Lebovits of Chust & Leah (Laks) (\u2190 R' Moshe \u2190 R' Yisrael Dov Laks). Survived WWII hiding in a cave! Later remarried R' Yosef Baruch Gluckman."
+        yi: "טאכטער פון ר' יצחק הלוי לעבאוויטש מחוסט און לאה געבוירן לאקס (בת ר' משה בן ר' ישראל דוב לאקס). האט איבערגעלעבט די מלחמה באהאלטן אין א הייל! שפעטער חתונה געהאט מיט ר' יוסף ברוך גליקמאן.",
+        en: "Daughter of R' Yitzchak HaLevi Lebovits of Chust & Leah (Laks) (← R' Moshe ← R' Yisrael Dov Laks). Survived WWII hiding in a cave! Later remarried R' Yosef Baruch Gluckman."
       },
       image: {
         src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg",
         ratio: "578/1100",
-        alt: { yi: '\u05DE\u05E6\u05D1\u05D4 \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Matzeiva of Bubby Rachel Eisdorfer a"h' },
-        caption: { yi: "\u05DE\u05E6\u05D1\u05D4 \u05D0\u05D9\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103), \u05DE\u05E8\u05EA \u05E8\u05D7\u05DC \u05D1\u05EA \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D4\u05DC\u05D5\u05D9", en: "Kiryas Yoel matzeiva (#1103), Rachel bas R' Yitzchak HaLevi" }
+        alt: { yi: 'מצבה פון באבע רחל אייזדארפער ע"ה', en: 'Matzeiva of Bubby Rachel Eisdorfer a"h' },
+        caption: { yi: "מצבה אין קרית יואל (#1103), מרת רחל בת ר' יצחק הלוי", en: "Kiryas Yoel matzeiva (#1103), Rachel bas R' Yitzchak HaLevi" }
       }
     },
     {
@@ -967,20 +985,20 @@
       id: "avraham-david-laks",
       branch: "hollender",
       gen: 5,
-      name: { yi: `\u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E8\u05D7\u05DC \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3`, en: `Mekubal R' Avraham David & Chaya Rachel Laks \u05D4\u05D9\"\u05D3` },
-      role: { yi: "\u05D0\u05D5\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 (\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D6\u05D9\u05D9\u05D8 \u2192 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1)", en: "3x Great-grandfather (Shia's link to Buczacz Rav)" },
-      dates: { yi: `\u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD \u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9"\u05D3 (6 \u05E1\u05E2\u05E4\u05D8' 1944) \xB7 \u05D7\u05D9\u05D4 \u05E8\u05D7\u05DC: \u05D9"\u05D3 \u05DB\u05E1\u05DC\u05D5`, en: "Murdered 18 Elul 5704 (Sept 6, 1944) \xB7 Chaya Rachel: 14 Kislev" },
-      yahrzeit: { yi: '\u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \xB7 \u05D9"\u05D3 \u05DB\u05E1\u05DC\u05D5', en: "18 Elul \xB7 14 Kislev" },
+      name: { yi: `המקובל ר' אברהם דוד און חיה רחל לאקס הי\"ד`, en: `Mekubal R' Avraham David & Chaya Rachel Laks הי\"ד` },
+      role: { yi: "אור-עלטער-זיידע (יושע'ס זייט → בוטשאטשער רב)", en: "3x Great-grandfather (Shia's link to Buczacz Rav)" },
+      dates: { yi: `אומגעקומען ע"ק השם י"ח אלול תש"ד (6 סעפט' 1944) \xB7 חיה רחל: י"ד כסלו`, en: "Murdered 18 Elul 5704 (Sept 6, 1944) \xB7 Chaya Rachel: 14 Kislev" },
+      yahrzeit: { yi: 'י"ח אלול \xB7 י"ד כסלו', en: "18 Elul \xB7 14 Kislev" },
       tzadik: true,
       story: {
-        yi: `\u05D4\u05E8\u05D1 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D1\u05DF \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E8\u05D7\u05DC \u05D1\u05EA \u05E8' \u05D3\u05D5\u05D1 \u05E2"\u05D4. \u05D6\u05D9\u05D9\u05E2\u05E8 \u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05D2\u05D9\u05D8\u05DC \u05D4\u05D0\u05D8 \u05D7\u05EA\u05D5\u05E0\u05D4 \u05D2\u05E2\u05D4\u05D0\u05D8 \u05DE\u05D9\u05D8 \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df (\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8). \u05D3\u05E2\u05E8\u05DE\u05D0\u05E0\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05D3\u05E2\u05E8 \u05DE\u05E6\u05D1\u05D4 \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D6\u05D5\u05DF \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (#1793).`,
-        en: `Kabbalist R' Avraham David ben R' Mordechai Tzvi Laks \u05D4\u05D9\"\u05D3 & Chaya Rachel bas R' Dov a"h; their daughter Gittel married R' Mordechai Friedman (parents of Sarah Hollender). Memorialized on son R' Yehosef Laks's stone (#1793).`
+        yi: `הרב המקובל ר' אברהם דוד בן ר' מרדכי צבי לאקס הי\"ד און חיה רחל בת ר' דוב ע"ה. זייער טאכטער גיטל האט חתונה געהאט מיט ר' מרדכי פריעדמאן (עלטערן פון שרה האללענדער). דערמאנט אויף דער מצבה פון זיין זון ר' יהוסף לאקס (#1793).`,
+        en: `Kabbalist R' Avraham David ben R' Mordechai Tzvi Laks הי\"ד & Chaya Rachel bas R' Dov a"h; their daughter Gittel married R' Mordechai Friedman (parents of Sarah Hollender). Memorialized on son R' Yehosef Laks's stone (#1793).`
       },
       image: {
         src: "./photos/matzeiva-laks-1793.jpg",
         ratio: "544/1100",
-        alt: { yi: `\u05DE\u05E6\u05D1\u05D4 \u05E4\u05D5\u05DF \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 \u05DE\u05D9\u05D8 \u05D4\u05D6\u05DB\u05E8\u05D4 \u05E4\u05D0\u05E8 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3`, en: `Matzeiva of R' Yehosef Laks memorializing R' Avraham David Laks \u05D4\u05D9\"\u05D3` },
-        caption: { yi: `\u05DE\u05E6\u05D1\u05D4 \u05D0\u05D9\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1793), \u05D4\u05D6\u05DB\u05E8\u05D4 \u05E4\u05D0\u05E8 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3`, en: `Kiryas Yoel matzeiva (#1793) memorializing Mekubal R' Avraham David Laks \u05D4\u05D9\"\u05D3` }
+        alt: { yi: `מצבה פון ר' יהוסף לאקס מיט הזכרה פאר ר' אברהם דוד לאקס הי\"ד`, en: `Matzeiva of R' Yehosef Laks memorializing R' Avraham David Laks הי\"ד` },
+        caption: { yi: `מצבה אין קרית יואל (#1793), הזכרה פאר המקובל ר' אברהם דוד לאקס הי\"ד`, en: `Kiryas Yoel matzeiva (#1793) memorializing Mekubal R' Avraham David Laks הי\"ד` }
       }
     },
     // Generation 6: Shared Convergence & Tzadikim
@@ -988,27 +1006,27 @@
       id: "yisrael-dov-laks",
       branch: "shared",
       gen: 6,
-      name: { yi: "\u2605 \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1", en: "\u2605 R' Yisrael Dov Laks" },
-      role: { yi: "\u05D2\u05E2\u05DE\u05D9\u05D9\u05E0\u05D6\u05D0\u05DE\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05E2 \u05E4\u05D5\u05DF \u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD!", en: "Shared ancestor of BOTH Shia & Yides!" },
+      name: { yi: "★ ר' ישראל דוב לאקס", en: "★ R' Yisrael Dov Laks" },
+      role: { yi: "געמיינזאמער זיידע פון ביידע צדדים!", en: "Shared ancestor of BOTH Shia & Yides!" },
       tzadik: true,
       sharedRoot: true,
       story: {
-        yi: "\u05D3\u05D0 \u05E7\u05D5\u05DE\u05E2\u05DF \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05D1\u05D9\u05D9\u05D3\u05E2 \u05D9\u05D5\u05D7\u05E1: \u05D9\u05D5\u05E9\u05E2 \u05E7\u05D5\u05DE\u05D8 \u05D0\u05E8\u05D0\u05E4 \u05D3\u05D5\u05E8\u05DA \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u2192 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u2192 \u05D2\u05D9\u05D8\u05DC \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \u2192 \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8; \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA \u05E7\u05D5\u05DE\u05D8 \u05D0\u05E8\u05D0\u05E4 \u05D3\u05D5\u05E8\u05DA \u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1 \u2192 \u05DC\u05D0\u05D4 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u2192 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8!",
-        en: "Here both family trees meet: Shia descends via R' Mordechai Tzvi \u2192 R' Avraham David Laks \u2192 Gittel Friedman \u2192 Sarah Hollender; Yides descends via R' Moshe Laks \u2192 Leah Lebovits \u2192 Bubby Rachel Eisdorfer!"
+        yi: "דא קומען צוזאמען ביידע יוחס: יושע קומט אראפ דורך ר' מרדכי צבי → ר' אברהם דוד לאקס → גיטל פריעדמאן → שרה האללענדער; און יודת קומט אראפ דורך ר' משה לאקס → לאה לעבאוויטש → באבע רחל אייזדארפער!",
+        en: "Here both family trees meet: Shia descends via R' Mordechai Tzvi → R' Avraham David Laks → Gittel Friedman → Sarah Hollender; Yides descends via R' Moshe Laks → Leah Lebovits → Bubby Rachel Eisdorfer!"
       }
     },
     {
       id: "buczacz-rav",
       branch: "shared",
       gen: 6,
-      name: { yi: `\u2605 \u05D3\u05E2\u05E8 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1 (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D5\u05D5\u05D0\u05D4\u05E8\u05DE\u05D0\u05DF \u05D6\u05D9"\u05E2)`, en: `\u2605 The Buczacz Rav (R' Avraham David Wahrmann z"l)` },
-      role: { yi: "\u05D2\u05D0\u05D5\u05DF \u05D5\u05E7\u05D3\u05D5\u05E9 \xB7 \u05D2\u05E2\u05DE\u05D9\u05D9\u05E0\u05D6\u05D0\u05DE\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05E2 \u05E4\u05D5\u05DF \u05D9\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA", en: "Tzadik & Gadol \xB7 Shared ancestor of both parents" },
-      towns: { yi: "\u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9, \u05D2\u05D0\u05DC\u05D9\u05E6\u05D9\u05E2", en: "Buczacz, Galicia" },
+      name: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: `★ The Buczacz Rav (R' Avraham David Wahrmann z"l)` },
+      role: { yi: "גאון וקדוש \xB7 געמיינזאמער זיידע פון יושע און יודת", en: "Tzadik & Gadol \xB7 Shared ancestor of both parents" },
+      towns: { yi: "בוטשאטש, גאליציע", en: "Buczacz, Galicia" },
       tzadik: true,
       sharedRoot: true,
       story: {
-        yi: `\u05DE\u05D7\u05D1\u05E8 \u05E4\u05D5\u05DF '\u05D0\u05E9\u05DC \u05D0\u05D1\u05E8\u05D4\u05DD', '\u05D3\u05E2\u05EA \u05E7\u05D3\u05D5\u05E9\u05D9\u05DD' \u05D0\u05D5\u05DF '\u05D1\u05E8\u05DB\u05EA \u05D0\u05D1\u05E8\u05D4\u05DD', \u05D0\u05D9\u05D9\u05E0\u05E2\u05E8 \u05E4\u05D5\u05DF \u05D3\u05D9 \u05D2\u05E8\u05E2\u05E1\u05D8\u05E2 \u05D2\u05D0\u05D5\u05E0\u05D9\u05DD \u05D0\u05D5\u05DF \u05E6\u05D3\u05D9\u05E7\u05D9\u05DD \u05E4\u05D5\u05DF \u05D2\u05D0\u05DC\u05D9\u05E6\u05D9\u05E2. \u05E4\u05D5\u05DF \u05D0\u05D9\u05DD \u05E6\u05D9\u05E2\u05DF \u05D6\u05D9\u05DA \u05D3\u05D9 \u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2 \u05E7\u05D9\u05D9\u05D8\u05DF \u05E6\u05D5 \u2605 \u05D3\u05E2\u05DD \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05E0\u05E2\u05E8 \u05E8\u05D1\u05D9, \u2605 \u05D3\u05E2\u05DD \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3, \u2605 \u05D9\u05D5\u05E9\u05E8 \u05D3\u05D1\u05E8\u05D9 \u05D0\u05DE\u05EA, \u2605 \u05EA\u05D5\u05E1\u05E4\u05D5\u05EA \u05D9\u05D5\u05DD \u05D8\u05D5\u05D1, \u2605 \u05E9"\u05DA, \u2605 \u05E0\u05D5\u05D3\u05E2 \u05D1\u05D9\u05D4\u05D5\u05D3\u05D4, \u2605 \u05E1\u05DE"\u05E7 \u05D0\u05D5\u05DF \u2605 \u05E8' \u05D9\u05D4\u05D5\u05D3\u05D4 \u05D4\u05D7\u05E1\u05D9\u05D3!`,
-        en: "Author of Eshel Avraham and Da'as Kedoshim, one of the greatest tzadikim and gaonim of Galicia. His lineage leads to \u2605 the Premishlaner, \u2605 Zlotchover Maggid, \u2605 Yosher Divrei Emes, \u2605 Tosafos Yom Tov, \u2605 Shach, \u2605 Noda BiYehuda, \u2605 Semak, and \u2605 R' Yehuda HeChasid!"
+        yi: `מחבר פון 'אשל אברהם', 'דעת קדושים' און 'ברכת אברהם', איינער פון די גרעסטע גאונים און צדיקים פון גאליציע. פון אים ציען זיך די גאלדענע קייטן צו ★ דעם פרעמישלאנער רבי, ★ דעם זלאטשאווער מגיד, ★ יושר דברי אמת, ★ תוספות יום טוב, ★ ש"ך, ★ נודע ביהודה, ★ סמ"ק און ★ ר' יהודה החסיד!`,
+        en: "Author of Eshel Avraham and Da'as Kedoshim, one of the greatest tzadikim and gaonim of Galicia. His lineage leads to ★ the Premishlaner, ★ Zlotchover Maggid, ★ Yosher Divrei Emes, ★ Tosafos Yom Tov, ★ Shach, ★ Noda BiYehuda, ★ Semak, and ★ R' Yehuda HeChasid!"
       }
     },
     {
@@ -1017,84 +1035,85 @@
       gen: 6,
       name: { yi: "ר' אברהם יודא און רחל (טעללער) וועבער", en: "R' Avraham Yuda & Ruchel (Teller) Weber" },
       role: { yi: "עלטער-עלטער-זיידע און באבע (וועבער / פאפא)", en: "2x Great-grandparents (Weber / Pupa)" },
-      towns: { yi: "\u05E4\u05D0\u05E4\u05D0 (\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF) \u2192 \u05E7\u05E8\u05D0\u05E7\u05D0 \u2192 \u05E4\u05E8\u05D0\u05D2 \u2192 \u05D8\u05E8\u05D5\u05D9\u05E2\u05E1", en: "Pupa (Hungary) \u2192 Krak\xF3w \u2192 Prague \u2192 Troyes" },
+      dates: { yi: "רחל (טעללער): געבוירן 1925 אין נאפקאר, אונגארן · נפ' תמוז תשע\"ח (יולי 2018) אין ברוקלין", en: "Ruchel (Teller): born 1925 in Napkor, Hungary · passed away July 2018 in Brooklyn" },
+      towns: { yi: "פאפא (אונגארן) → קראקא → פראג → טרויעס", en: "Pupa (Hungary) → Krak\xF3w → Prague → Troyes" },
       tzadik: true,
       story: {
-        yi: `\u05D3\u05D5\u05E8\u05DA \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 (\u05DE\u05D1\u05D5\u05E0\u05D9 \u05E7\u05D4\u05D9\u05DC\u05EA \u05E4\u05D0\u05E4\u05D0) \u05D0\u05D5\u05DF \u05D8\u05E2\u05DC\u05DC\u05E2\u05E8-\u05DE\u05D9\u05D9\u05D6\u05E2\u05DC\u05E1: \u2605 \u05E8' \u05E4\u05E0\u05D7\u05E1 \u05E1\u05D0\u05DE\u05D0\u05D8\u05D0\u05E8\u05E2\u05E8 (\u05E0\u05E4' 1843), \u2605 \u05E8' \u05E9\u05DE\u05D5\u05D0\u05DC \u05E6\u05D9\u05DC\u05E5 (1802-1859), \u2605 \u05D3\u05E2\u05E8 \u05E9"\u05DA, \u2605 \u05D3\u05E2\u05E8 \u05E8\u05DE"\u05D0, \u2605 \u05D3\u05E2\u05E8 \u05DE\u05D4\u05E8"\u05DC \u05DE\u05E4\u05E8\u05D0\u05D2, \u2605 \u05DE\u05D4\u05E8"\u05DD \u05E4\u05D0\u05D3\u05D5\u05D0, \u2605 \u05E8\u05E9"\u05D9 \u05D4\u05E7\u05D3\u05D5\u05E9 \u05D1\u05D9\u05D6 \u2605 \u05D3\u05D5\u05D3 \u05D4\u05DE\u05DC\u05DA!`,
-        en: "Through R' Avraham Yuda Weber (one of Pupa's builders) and the Teller/Meisels lines: \u2605 R' Pinchas Samatarer (d. 1843), \u2605 R' Shmuel Tziltz (1802-1859), \u2605 Shach, \u2605 Rema, \u2605 Maharal of Prague, \u2605 Maharam Padua, \u2605 Rashi, all the way to \u2605 King David!"
+        yi: `דורך ר' אברהם יודא וועבער (מבוני קהילת פאפא) און טעללער-מייזעלס: ★ ר' פנחס סאמאטארער (נפ' 1843), ★ ר' שמואל צילץ (1802-1859), ★ דער ש"ך, ★ דער רמ"א, ★ דער מהר"ל מפראג, ★ מהר"ם פאדוא, ★ רש"י הקדוש ביז ★ דוד המלך! ר' אברהם יודא איז געבוירן געווארן אין בעקעס-טשאבע, אונגארן. רחל איז געבוירן געווארן אין 1925 אין נאפקאר, אונגארן, און איז נפטר געווארן אין יולי 2018 אין ברוקלין. פון אירע געשוויסטער האט איר ברודער ר' משה דוד טעללער איבערגעלעבט און געוואוינט אין תל אביב, און זעקס פון אירע געשוויסטער זענען אומגעקומען אין אוישוויץ.`,
+        en: "Through R' Avraham Yuda Weber (one of Pupa's builders) and the Teller/Meisels lines: ★ R' Pinchas Samatarer (d. 1843), ★ R' Shmuel Tziltz (1802-1859), ★ Shach, ★ Rema, ★ Maharal of Prague, ★ Maharam Padua, ★ Rashi, all the way to ★ King David! R' Avraham Yuda was born in Bekescsaba, Hungary. Ruchel was born in 1925 in Napkor, Hungary, and passed away in July 2018 in Brooklyn. Of her siblings, her brother Moshe David Teller survived and lived in Tel Aviv, while six of her siblings perished in Auschwitz."
       }
     }
   ];
   var NAMESAKES = [
     {
-      child: { yi: `\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 (\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D9' \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9\u05E2"\u05D7)`, en: "Avrum Yitzchok (Born 10 Elul 5778)" },
-      after: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC`, en: `R' Avraham Yitzchak Eisdorfer z"l` },
+      child: { yi: `אברהם יצחק (געבוירן י' אלול תשע"ח)`, en: "Avrum Yitzchok (Born 10 Elul 5778)" },
+      after: { yi: `ר' אברהם יצחק אייזדארפער ז"ל`, en: `R' Avraham Yitzchak Eisdorfer z"l` },
       branch: "eisdorfer",
-      note: { yi: "\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF (1946), \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05E2", en: "Born in Debrecen (1946), our grandfather" }
+      note: { yi: "געבוירן אין דעברעצין (1946), אונזער זיידע", en: "Born in Debrecen (1946), our grandfather" }
     },
     {
-      child: { yi: '\u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 (\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E4"\u05D6)', en: "Shloma Zev (Born 15 Kislev 5787)" },
-      after: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC`, en: 'Reb Shlomo Zev Breier z"l' },
+      child: { yi: 'שלמה זאב (געבוירן ט"ו כסלו תשפ"ז)', en: "Shloma Zev (Born 15 Kislev 5787)" },
+      after: { yi: `ר' שלמה זאב ברייער ז"ל`, en: 'Reb Shlomo Zev Breier z"l' },
       branch: "breuer",
-      note: { yi: "\u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u2192 \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7", en: "Hungary \u2192 Montreal \u2192 Boro Park" }
+      note: { yi: "פון אונגארן → מאנטרעאל → בארא פארק", en: "Hungary → Montreal → Boro Park" }
     },
     {
-      child: { yi: "\u05D6\u05D9\u05D9\u05D3\u05E2 \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Zeide R' Yaakov Zalman Hollender" },
-      after: { yi: "\u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8\u05D0\u05D7\u05D0\u05D5\u05D5", en: "R' Yaakov Zalman Hollender of Rahov" },
+      child: { yi: "זיידע ר' יעקב זלמן האללענדער", en: "Zeide R' Yaakov Zalman Hollender" },
+      after: { yi: "ר' יעקב זלמן האללענדער פון ראחאוו", en: "R' Yaakov Zalman Hollender of Rahov" },
       branch: "hollender",
-      note: { yi: `\u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D6\u05D9\u05D9\u05DF \u05D6\u05D9\u05D9\u05D3\u05DF (\u05D8\u05D0\u05D8\u05E2 \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D4\u05D9\"\u05D3)`, en: `Named after his grandfather (father of R' Yisrael Moshe \u05D4\u05D9\"\u05D3)` }
+      note: { yi: `הייסט נאך זיין זיידן (טאטע פון ר' ישראל משה הי\"ד)`, en: `Named after his grandfather (father of R' Yisrael Moshe הי\"ד)` }
     },
     {
-      child: { yi: "\u05D1\u05D0\u05D1\u05E2 \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Bubby Chana Faiga Hollender" },
-      after: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05DE\u05D0\u05DE\u05E2 \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8)", en: "Chana Feiga (mother of Baba Chaya Sarah Zafir)" },
+      child: { yi: "באבע חנה פייגא האללענדער", en: "Bubby Chana Faiga Hollender" },
+      after: { yi: "חנה פייגא (מאמע פון באבע חיה שרה זאפיר)", en: "Chana Feiga (mother of Baba Chaya Sarah Zafir)" },
       branch: "zafir",
-      note: { yi: "\u05D8\u05E8\u05D0\u05D2\u05D8 \u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D0\u05D9\u05E8 \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2'\u05E1 \u05E0\u05D0\u05DE\u05E2\u05DF", en: "Carries her great-grandmother's name" }
+      note: { yi: "טראגט ווייטער איר עלטער-באבע'ס נאמען", en: "Carries her great-grandmother's name" }
     }
   ];
   // === 4. ROOTS MAP TOWNS ===
   var TOWNS = [
-    { id: "rahov", lat: 48.05, lng: 24.2, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 (Rahov)", en: "Rahov (Rakhiv)" }, detail: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\u05D9\u05DD-\u05E9\u05D8\u05E2\u05D8\u05DC \u05D0\u05D9\u05DF \u05DE\u05D0\u05E8\u05D0\u05DE\u05D0\u05E8\u05D0\u05E9", en: "Hollender hometown in Maramure\u0219" }, people: { yi: `\u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF, \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D4\u05D9\"\u05D3, \u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8`, en: `R' Yaakov Zalman, R' Yisrael Moshe \u05D4\u05D9\"\u05D3, R' Getzil Hollender` }, note: { yi: "\u05D0\u05E0\u05D8\u05E4\u05DC\u05E2\u05E7\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8'\u05E1 \u05DE\u05E6\u05D1\u05D4 \u05D0\u05D9\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1732).", en: "Found on R' Getzil Hollender's Kiryas Yoel matzeiva (#1732)." } },
+    { id: "rahov", lat: 48.05, lng: 24.2, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "ראחאוו (Rahov)", en: "Rahov (Rakhiv)" }, detail: { yi: "האללענדער היים-שטעטל אין מאראמאראש", en: "Hollender hometown in Maramureș" }, people: { yi: `ר' יעקב זלמן, ר' ישראל משה הי\"ד, ר' געציל האללענדער`, en: `R' Yaakov Zalman, R' Yisrael Moshe הי\"ד, R' Getzil Hollender` }, note: { yi: "אנטפלעקט אויף ר' געציל האללענדער'ס מצבה אין קרית יואל (#1732).", en: "Found on R' Getzil Hollender's Kiryas Yoel matzeiva (#1732)." } },
     { id: "sighet", lat: 47.93, lng: 23.89, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "סיגעט (Sighet)", en: "Sighet, Maramureș" }, detail: { yi: "וואלדמאן: יהודית (דייטש) איז דא געבוירן געווארן (1912), און דא האבן ר' חיים און יהודית חתונה געהאט, ארום 1938", en: "Waldman: Yides (Deutsch) was born here (1912), and R' Chaim & Yides married here, circa 1938" }, people: { yi: "ר' חיים און יהודית (דייטש) וואלדמאן. ר' חיים איז געבוירן געווארן אין מיהאפאלווא, רומעניע.", en: "R' Chaim & Yides (Deutsch) Waldman. R' Chaim was born in Mihafolvo, Romania." } },
-    { id: "chust", lat: 48.18, lng: 23.29, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05D7\u05D5\u05E1\u05D8 (Chust)", en: "Chust" }, detail: { yi: "\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u05D0\u05D5\u05DF \u05DC\u05D0\u05E7\u05E1", en: "Lebovits & Laks" }, people: { yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D4\u05DC\u05D5\u05D9 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9, \u05DC\u05D0\u05D4 \u05DC\u05D0\u05E7\u05E1, \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Yitzchak HaLevi Lebovits, Leah Laks, Bubby Rachel Eisdorfer" }, note: { yi: "\u05E4\u05D5\u05DF \u05D3\u05D0 \u05E7\u05D5\u05DE\u05D8 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D5\u05D5\u05E2\u05DC\u05DB\u05E2 \u05D4\u05D0\u05D8 \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05DC\u05E2\u05D1\u05D8 \u05D3\u05D9 \u05DE\u05DC\u05D7\u05DE\u05D4 \u05D0\u05D9\u05DF \u05D0 \u05D4\u05D9\u05D9\u05DC.", en: "Home of Bubby Rachel's family before WWII." } },
-    { id: "ungvar", lat: 48.62, lng: 22.29, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8 (Ungv\xE1r)", en: "Ungv\xE1r (Uzhhorod)" }, detail: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D5\u05D5\u05D0\u05E8\u05E6\u05DC\u05E2\u05DF", en: "Eisdorfer roots" }, people: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E4\u05E0\u05D7\u05E1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `R' Avraham Pinchas Eisdorfer, R' Dov Eisdorfer \u05D4\u05D9\"\u05D3` }, note: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8 \u05D0\u05D5\u05DF \u05D9\u05D0\u05E0\u05E7\u05D0\u05D5\u05D5\u05D9\u05E5.", en: "Eisdorfer family origins in Ungv\xE1r & Yankowitz." } },
-    { id: "debrecen", lat: 47.53, lng: 21.62, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF (Debrecen)", en: "Debrecen, Hungary" }, detail: { yi: "32a Simonffy utca, 1946", en: "32a Simonffy utca, 1946" }, people: { yi: "\u05E8' \u05D3\u05D5\u05D1, \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC, \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Dov, Bubby Rachel, & R' Avraham Yitzchak Eisdorfer" }, note: { yi: `\u05D3\u05D0 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC \u05D3\u05E2\u05DD 22\u05E1\u05D8\u05DF \u05D0\u05E4\u05E8\u05D9\u05DC 1946.`, en: `Birthplace of R' Avraham Yitzchak Eisdorfer z"l on Apr 22, 1946.` } },
-    { id: "buczacz", lat: 49.06, lng: 25.39, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u2605 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9 (Buczacz)", en: "\u2605 Buczacz, Galicia" }, detail: { yi: "\u05D2\u05E2\u05DE\u05D9\u05D9\u05E0\u05D6\u05D0\u05DE\u05E2\u05E8 \u05D5\u05D5\u05D0\u05E8\u05E6\u05DC \u05E4\u05D5\u05DF \u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD!", en: "Shared ancestral root of both sides!" }, people: { yi: `\u2605 \u05D3\u05E2\u05E8 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1 (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D5\u05D5\u05D0\u05D4\u05E8\u05DE\u05D0\u05DF \u05D6\u05D9"\u05E2)`, en: "\u2605 The Buczacz Rav (R' Avraham David Wahrmann)" }, note: { yi: "\u05D3\u05D9 \u05E9\u05D8\u05D0\u05D8 \u05D5\u05D5\u05D0\u05D5 \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D9\u05D5\u05D7\u05E1 \u05E7\u05D5\u05DE\u05E2\u05DF \u05D6\u05D9\u05DA \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF.", en: "The town where Shia's and Yides's family trees meet." } },
-    { id: "pupa", lat: 47.33, lng: 17.47, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05E4\u05D0\u05E4\u05D0 (P\xE1pa)", en: "Pupa (P\xE1pa), Hungary" }, detail: { yi: "\u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 \xB7 \u05DE\u05D1\u05D5\u05E0\u05D9 \u05E7\u05D4\u05D9\u05DC\u05EA \u05E4\u05D0\u05E4\u05D0", en: "Weber \xB7 early Pupa builders" }, people: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 \u2190 \u2605 \u05E8\u05DE"\u05D0, \u2605 \u05DE\u05D4\u05E8"\u05DC, \u2605 \u05E9"\u05DA, \u2605 \u05E8\u05E9"\u05D9`, en: "R' Avraham Yuda Weber \u2190 \u2605 Rema, \u2605 Maharal, \u2605 Shach, \u2605 Rashi" }, note: { yi: "\u05D0\u05D9\u05D9\u05E0\u05E2 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF'\u05E1 \u05D1\u05D0\u05E8\u05D9\u05DE\u05D8\u05E1\u05D8\u05E2 \u05E7\u05D4\u05D9\u05DC\u05D5\u05EA.", en: "One of Hungary's most renowned Torah communities." } },
-    { id: "premishlan", lat: 49.67, lng: 24.56, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u2605 \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05DF (Premishlan)", en: "\u2605 Premishlan" }, detail: { yi: "\u05D7\u05E1\u05D9\u05D3\u05D9\u05E9\u05E2\u05E8 \u05D9\u05D7\u05D5\u05E1", en: "Chasidic yichus" }, people: { yi: '\u2605 \u05D3\u05E2\u05E8 \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05E0\u05E2\u05E8 \u05E8\u05D1\u05D9 \u05D6\u05D9"\u05E2', en: "\u2605 The Premishlaner Rebbe" }, note: { yi: "\u05D0 \u05D8\u05D9\u05D9\u05DC \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8-\u05DC\u05D0\u05E7\u05E1 \u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2\u05E8 \u05E7\u05D9\u05D9\u05D8.", en: "Part of the Buczacz-Laks golden chain." } },
-    { id: "zlotchov", lat: 49.81, lng: 24.9, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u2605 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5 (Zlotchov)", en: "\u2605 Zlotchov" }, detail: { yi: "\u05D3\u05E2\u05E8 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3", en: "The Zlotchover Maggid" }, people: { yi: "\u2605 \u05D3\u05E2\u05E8 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3 \u05D0\u05D5\u05DF \u2605 \u05D9\u05D5\u05E9\u05E8 \u05D3\u05D1\u05E8\u05D9 \u05D0\u05DE\u05EA", en: "\u2605 Zlotchover Maggid & \u2605 Yosher Divrei Emes" }, note: { yi: '\u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2 \u05E7\u05D9\u05D9\u05D8 \u05E4\u05D5\u05DF \u05EA\u05DC\u05DE\u05D9\u05D3\u05D9 \u05D4\u05D1\u05E2\u05E9"\u05D8.', en: "Golden chain of early Chasidic masters." } },
-    { id: "bnei-brak", lat: 32.08, lng: 34.83, category: { yi: "\u05D0\u05E8\u05E5 \u05D9\u05E9\u05E8\u05D0\u05DC", en: "Israel" }, name: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 (Bnei Brak)", en: "Bnei Brak, Israel" }, detail: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir & Eimer" }, people: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 (1958 '\u05E9\u05E2\u05E8\u05D9\u05DD'), \u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Chaim Zafir (1958 She'arim), R' Shia & Esther Yenta Eimer" }, note: { yi: "\u05D0\u05D9\u05DF \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 \u05D4\u05D0\u05D1\u05DF \u05D3\u05D9 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D5\u05EA \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05D1\u05D5\u05D9\u05D8 \u05E0\u05D0\u05DA \u05D3\u05E2\u05E8 \u05DE\u05DC\u05D7\u05DE\u05D4.", en: "Postwar rebuilding home of the Zafir and Eimer families." } },
-    { id: "montreal", lat: 45.5, lng: -73.57, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC (Montreal)", en: "Montreal, Canada" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8", en: "Breier brothers" }, people: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1893)`, en: `Reb Shlomo Zev Breier z"l & brother R' Chaim Yosef Breier (#1893)` }, note: { yi: "\u05E2\u05E8\u05E9\u05D8\u05E2 \u05E1\u05D8\u05D0\u05E0\u05E6\u05D9\u05E2 \u05D0\u05D9\u05DF \u05E6\u05E4\u05D5\u05DF-\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05E4\u05D0\u05E8 \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4.", en: "First North American home for the Breier brothers." } },
-    { id: "williamsburg", lat: 40.71, lng: -73.96, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 (Williamsburg)", en: "Williamsburg, Brooklyn" }, detail: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D5\u05DF \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D4\u05D9\u05D9\u05DD, \u05D0\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (1962)", en: "Hollender & Zafir home, and R' Dov Eisdorfer הי\"ד (1962)" }, people: { yi: "\u05E8' \u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05E8' \u05D3\u05D5\u05D3 \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8, \u05D0\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Matisyahu Dov & Chana Faiga Hollender, R' Yaakov Zalman & Frimet Hollender, R' Dovid Dov & Rivkah Zafir, and R' Dov & Bubby Rachel Eisdorfer" }, note: { yi: "\u05D3\u05D0 \u05D5\u05D5\u05D0\u05D5\u05D9\u05E0\u05E2\u05DF \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05D0\u05D5\u05DF \u05D1\u05D9\u05D9\u05D3\u05E2 \u05D6\u05D9\u05D9\u05D3\u05E2\u05E1, \u05D0\u05D5\u05DF \u05D3\u05D0 \u05D4\u05D0\u05D8 \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D2\u05E2\u05D3\u05D9\u05E0\u05D8 \u05D3\u05E2\u05DD \u05DB\u05DC\u05DC \u05DE\u05D9\u05D8 \u05DE\u05E1\u05D9\u05E8\u05D5\u05EA \u05E0\u05E4\u05E9 \u05D1\u05D9\u05D6 \u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB\"\u05D2.", en: "Home today of Shia's parents and both of his grandfathers, and where R' Dov Eisdorfer served the community until he was killed al kiddush Hashem on Oct 18, 1962." } },
-    { id: "boro-park", lat: 40.63, lng: -73.99, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7 (Boro Park)", en: "Boro Park, Brooklyn" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D9\u05D9\u05DD", en: "Breier family home" }, people: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Reb Shlomo Zev & Chasya Freida Tirtza Breier" }, note: { yi: "\u05D4\u05D9\u05D9\u05DD \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E0\u05D0\u05DA \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC.", en: "Home of Reb Shlomo Zev Breier after Montreal." } },
-    { id: "kiryas-yoel", lat: 41.34, lng: -74.17, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (Kiryas Yoel)", en: "Kiryas Yoel, NY" }, detail: { yi: "\u05D3\u05E2\u05E8 \u05D1\u05D9\u05EA \u05E2\u05D5\u05DC\u05DD \u05E4\u05D5\u05DF \u05D0\u05DC\u05E2 4 \u05E6\u05D5\u05D5\u05D9\u05D9\u05D2\u05DF", en: "Resting place across all 4 branches" }, people: { yi: "\u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC \u05D0\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8, \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Hollender, Zafir, Eisdorfer, Laks, and Breier matzeivos" }, note: { yi: "\u05D3\u05D9 \u05DE\u05E6\u05D1\u05D5\u05EA \u05D3\u05D0 \u05D4\u05D0\u05D1\u05DF \u05D2\u05E2\u05D4\u05D0\u05DC\u05E4\u05DF \u05D1\u05D0\u05E9\u05D8\u05E2\u05D8\u05D9\u05D2\u05DF \u05D3\u05E2\u05DD \u05D2\u05D0\u05E0\u05E6\u05DF \u05D9\u05D5\u05D7\u05E1.", en: "The matzeivos here helped confirm the whole family tree." } },
+    { id: "chust", lat: 48.18, lng: 23.29, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "חוסט (Chust)", en: "Chust" }, detail: { yi: "לעבאוויטש און לאקס", en: "Lebovits & Laks" }, people: { yi: "ר' יצחק הלוי לעבאוויטש, לאה לאקס, באבע רחל אייזדארפער", en: "R' Yitzchak HaLevi Lebovits, Leah Laks, Bubby Rachel Eisdorfer" }, note: { yi: "פון דא קומט באבע רחל וועלכע האט איבערגעלעבט די מלחמה אין א הייל.", en: "Home of Bubby Rachel's family before WWII." } },
+    { id: "ungvar", lat: 48.62, lng: 22.29, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "אונגוואר (Ungv\xE1r)", en: "Ungv\xE1r (Uzhhorod)" }, detail: { yi: "אייזדארפער ווארצלען", en: "Eisdorfer roots" }, people: { yi: `ר' אברהם פנחס אייזדארפער, ר' דוב אייזדארפער הי\"ד`, en: `R' Avraham Pinchas Eisdorfer, R' Dov Eisdorfer הי\"ד` }, note: { yi: "אייזדארפער משפחה פון אונגוואר און יאנקאוויץ.", en: "Eisdorfer family origins in Ungv\xE1r & Yankowitz." } },
+    { id: "debrecen", lat: 47.53, lng: 21.62, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "דעברעצין (Debrecen)", en: "Debrecen, Hungary" }, detail: { yi: "32a Simonffy utca, 1946", en: "32a Simonffy utca, 1946" }, people: { yi: "ר' דוב, באבע רחל, און ר' אברהם יצחק אייזדארפער", en: "R' Dov, Bubby Rachel, & R' Avraham Yitzchak Eisdorfer" }, note: { yi: `דא איז געבוירן ר' אברהם יצחק אייזדארפער ז"ל דעם 22סטן אפריל 1946.`, en: `Birthplace of R' Avraham Yitzchak Eisdorfer z"l on Apr 22, 1946.` } },
+    { id: "buczacz", lat: 49.06, lng: 25.39, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ בוטשאטש (Buczacz)", en: "★ Buczacz, Galicia" }, detail: { yi: "געמיינזאמער ווארצל פון ביידע צדדים!", en: "Shared ancestral root of both sides!" }, people: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: "★ The Buczacz Rav (R' Avraham David Wahrmann)" }, note: { yi: "די שטאט וואו יושע'ס און יודת'ס יוחס קומען זיך צוזאמען.", en: "The town where Shia's and Yides's family trees meet." } },
+    { id: "pupa", lat: 47.33, lng: 17.47, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "פאפא (P\xE1pa)", en: "Pupa (P\xE1pa), Hungary" }, detail: { yi: "וועבער \xB7 מבוני קהילת פאפא", en: "Weber \xB7 early Pupa builders" }, people: { yi: `ר' אברהם יודא וועבער ← ★ רמ"א, ★ מהר"ל, ★ ש"ך, ★ רש"י`, en: "R' Avraham Yuda Weber ← ★ Rema, ★ Maharal, ★ Shach, ★ Rashi" }, note: { yi: "איינע פון אונגארן'ס בארימטסטע קהילות.", en: "One of Hungary's most renowned Torah communities." } },
+    { id: "premishlan", lat: 49.67, lng: 24.56, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ פרעמישלאן (Premishlan)", en: "★ Premishlan" }, detail: { yi: "חסידישער יחוס", en: "Chasidic yichus" }, people: { yi: '★ דער פרעמישלאנער רבי זי"ע', en: "★ The Premishlaner Rebbe" }, note: { yi: "א טייל פון דער בוטשאטשער-לאקס גאלדענער קייט.", en: "Part of the Buczacz-Laks golden chain." } },
+    { id: "zlotchov", lat: 49.81, lng: 24.9, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ זלאטשאוו (Zlotchov)", en: "★ Zlotchov" }, detail: { yi: "דער זלאטשאווער מגיד", en: "The Zlotchover Maggid" }, people: { yi: "★ דער זלאטשאווער מגיד און ★ יושר דברי אמת", en: "★ Zlotchover Maggid & ★ Yosher Divrei Emes" }, note: { yi: 'גאלדענע קייט פון תלמידי הבעש"ט.', en: "Golden chain of early Chasidic masters." } },
+    { id: "bnei-brak", lat: 32.08, lng: 34.83, category: { yi: "ארץ ישראל", en: "Israel" }, name: { yi: "בני ברק (Bnei Brak)", en: "Bnei Brak, Israel" }, detail: { yi: "זאפיר און איימער", en: "Zafir & Eimer" }, people: { yi: "ר' חיים זאפיר (1958 'שערים'), ר' יהושע און אסתר יענטא איימער", en: "R' Chaim Zafir (1958 She'arim), R' Shia & Esther Yenta Eimer" }, note: { yi: "אין בני ברק האבן די זאפיר און איימער משפחות איבערגעבויט נאך דער מלחמה.", en: "Postwar rebuilding home of the Zafir and Eimer families." } },
+    { id: "montreal", lat: 45.5, lng: -73.57, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "מאנטרעאל (Montreal)", en: "Montreal, Canada" }, detail: { yi: "ברייער ברידער", en: "Breier brothers" }, people: { yi: `ר' שלמה זאב ברייער ז"ל און זיין ברודער ר' חיים יוסף ברייער (#1893)`, en: `Reb Shlomo Zev Breier z"l & brother R' Chaim Yosef Breier (#1893)` }, note: { yi: "ערשטע סטאנציע אין צפון-אמעריקע פאר דער ברייער משפחה.", en: "First North American home for the Breier brothers." } },
+    { id: "williamsburg", lat: 40.71, lng: -73.96, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "וויליאמסבורג (Williamsburg)", en: "Williamsburg, Brooklyn" }, detail: { yi: "האללענדער און זאפיר היים, און ר' דוב אייזדארפער הי\"ד (1962)", en: "Hollender & Zafir home, and R' Dov Eisdorfer הי\"ד (1962)" }, people: { yi: "ר' מתתיהו דוב און חנה פייגא האללענדער, ר' יעקב זלמן און פרומעט האללענדער, ר' דוד דוב און רבקה זאפיר, און ר' דוב און באבע רחל אייזדארפער", en: "R' Matisyahu Dov & Chana Faiga Hollender, R' Yaakov Zalman & Frimet Hollender, R' Dovid Dov & Rivkah Zafir, and R' Dov & Bubby Rachel Eisdorfer" }, note: { yi: "דא וואוינען יושע'ס עלטערן און ביידע זיידעס, און דא האט ר' דוב אייזדארפער געדינט דעם כלל מיט מסירות נפש ביז כ' תשרי תשכ\"ג.", en: "Home today of Shia's parents and both of his grandfathers, and where R' Dov Eisdorfer served the community until he was killed al kiddush Hashem on Oct 18, 1962." } },
+    { id: "boro-park", lat: 40.63, lng: -73.99, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "בארא פארק (Boro Park)", en: "Boro Park, Brooklyn" }, detail: { yi: "ברייער היים", en: "Breier family home" }, people: { yi: "ר' שלמה זאב און חסיא פריידא תרצה ברייער", en: "Reb Shlomo Zev & Chasya Freida Tirtza Breier" }, note: { yi: "היים פון דער ברייער משפחה נאך מאנטרעאל.", en: "Home of Reb Shlomo Zev Breier after Montreal." } },
+    { id: "kiryas-yoel", lat: 41.34, lng: -74.17, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "קרית יואל (Kiryas Yoel)", en: "Kiryas Yoel, NY" }, detail: { yi: "דער בית עולם פון אלע 4 צווייגן", en: "Resting place across all 4 branches" }, people: { yi: "ר' געציל און שרה האללענדער, ר' חיים און חיה שרה זאפיר, ר' דוב און רחל אייזדארפער, ר' שלמה זאב ברייער", en: "Hollender, Zafir, Eisdorfer, Laks, and Breier matzeivos" }, note: { yi: "די מצבות דא האבן געהאלפן באשטעטיגן דעם גאנצן יוחס.", en: "The matzeivos here helped confirm the whole family tree." } },
     { id: "monsey", lat: 41.1112, lng: -74.0685, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "מאנסי (Monsey, NY)", en: "Monsey, NY" }, detail: { yi: "היינטיגע היים פון יושע, יודת און די קינדער, און פון יודת'ס עלטערן", en: "Home today of Shia, Yides and the children, and of Yides's parents" }, people: { yi: "יושע, יודת, אברהם יצחק און שלמה זאב, ר' משה דוב און אסתר פערל אייזדארפער", en: "Shia, Yides, Avrum Yitzchok & Shloma Zev, R' Moshe Dov & Esther Perl Eisdorfer" }, note: { yi: "דא וואוינען יושע, יודת און די קינדער, און אויך יודת'ס עלטערן.", en: "Home of Shia, Yides and the children, and Yides's parents." } }
   ];
   // === 5. STORIES TIMELINE ===
   var STORIES = [
     {
       year: "1770s-1840",
-      title: { yi: "\u2605 \u05D3\u05E2\u05E8 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1, \u05D5\u05D5\u05D0\u05D5 \u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD \u05D8\u05E8\u05E2\u05E4\u05DF \u05D6\u05D9\u05DA", en: "\u2605 The Buczacz Rav, Where Both Sides Meet" },
+      title: { yi: "★ דער בוטשאטשער רב, וואו ביידע צדדים טרעפן זיך", en: "★ The Buczacz Rav, Where Both Sides Meet" },
       branch: "shared",
       body: {
-        yi: `\u05D3\u05D0\u05E1 \u05E9\u05E2\u05E0\u05E1\u05D8\u05E2 \u05D7\u05D9\u05D3\u05D5\u05E9 \u05D0\u05D9\u05DF \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4-\u05D2\u05E2\u05E9\u05D9\u05DB\u05D8\u05E2: \u05E1\u05D9\u05D9 \u05D8\u05D0\u05D8\u05E2 \u05D9\u05D5\u05E9\u05E2 (\u05D3\u05D5\u05E8\u05DA \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u2190 \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \u2190 \u05D2\u05D9\u05D8\u05DC \u05DC\u05D0\u05E7\u05E1 \u2190 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3) \u05D0\u05D5\u05DF \u05E1\u05D9\u05D9 \u05DE\u05D0\u05DE\u05E2 \u05D9\u05D5\u05D3\u05EA (\u05D3\u05D5\u05E8\u05DA \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u2190 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u2190 \u05DC\u05D0\u05D4 \u05DC\u05D0\u05E7\u05E1 \u2190 \u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1) \u05E7\u05D5\u05DE\u05E2\u05DF \u05E6\u05D5\u05E8\u05D9\u05E7 \u05E6\u05D5 \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1 \u05D0\u05D5\u05DF \u2605 \u05D3\u05E2\u05DD \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1 \u05D6\u05D9"\u05E2, \u05D0\u05D5\u05DF \u05E4\u05D5\u05DF \u05D3\u05D0\u05E8\u05D8 \u05E6\u05D5\u05DD \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05E0\u05E2\u05E8, \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3, \u05E9"\u05DA, \u05EA\u05D5\u05E1\u05E4\u05D5\u05EA \u05D9\u05D5\u05DD \u05D8\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E0\u05D5\u05D3\u05E2 \u05D1\u05D9\u05D4\u05D5\u05D3\u05D4!`,
-        en: `The most special find in our family tree: both Shia (Hollender \u2190 Friedman \u2190 Gittel Laks \u2190 Mekubal R' Avraham David Laks \u05D4\u05D9\"\u05D3) and Yides (Eisdorfer \u2190 Bubby Rachel Lebovits \u2190 Leah Laks \u2190 R' Moshe Laks) meet back at R' Yisrael Dov Laks and \u2605 the Buczacz Rav, and from there the golden chain goes on to the Premishlaner, Zlotchover Maggid, Shach, Tosafos Yom Tov, and Noda BiYehuda.`
+        yi: `דאס שענסטע חידוש אין אונזער משפחה-געשיכטע: סיי טאטע יושע (דורך האללענדער ← פריעדמאן ← גיטל לאקס ← המקובל ר' אברהם דוד לאקס הי\"ד) און סיי מאמע יודת (דורך אייזדארפער ← באבע רחל לעבאוויטש ← לאה לאקס ← ר' משה לאקס) קומען צוריק צו ר' ישראל דוב לאקס און ★ דעם בוטשאטשער רב זי"ע, און פון דארט צום פרעמישלאנער, זלאטשאווער מגיד, ש"ך, תוספות יום טוב און נודע ביהודה!`,
+        en: `The most special find in our family tree: both Shia (Hollender ← Friedman ← Gittel Laks ← Mekubal R' Avraham David Laks הי\"ד) and Yides (Eisdorfer ← Bubby Rachel Lebovits ← Leah Laks ← R' Moshe Laks) meet back at R' Yisrael Dov Laks and ★ the Buczacz Rav, and from there the golden chain goes on to the Premishlaner, Zlotchover Maggid, Shach, Tosafos Yom Tov, and Noda BiYehuda.`
       }
     },
     {
       year: "1944",
-      title: { yi: '\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \u05D0\u05D5\u05DF \u05D3\u05D9 \u05E7\u05D3\u05D5\u05E9\u05D9\u05DD \u05E4\u05D5\u05DF \u05EA\u05E9"\u05D3-\u05EA\u05E9"\u05D4', en: "Rahov & the Martyrs of 1944" },
+      title: { yi: 'ראחאוו און די קדושים פון תש"ד-תש"ה', en: "Rahov & the Martyrs of 1944" },
       branch: "hollender",
       body: {
-        yi: `\u05D0\u05D9\u05DF \u05D0\u05D9\u05D9\u05E8-\u05D0\u05DC\u05D5\u05DC \u05EA\u05E9"\u05D3 \u05D0\u05D5\u05DF \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9"\u05D4 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8\u05E2 \u05D6\u05D9\u05D9\u05D3\u05E2\u05E1 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2\u05E1: \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D0\u05DC\u05D8\u05D0 \u05D2\u05D0\u05DC\u05D3\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8\u05D0\u05D7\u05D0\u05D5\u05D5, \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3, \u05D0\u05D5\u05DF \u05D3\u05D9 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05DE\u05D9\u05D8 \u05D6\u05D9\u05D9\u05E2\u05E8\u05E2 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8. \u05E4\u05D5\u05DF \u05D9\u05E2\u05E0\u05E2 \u05E4\u05D9\u05E0\u05E1\u05D8\u05E2\u05E8\u05E2 \u05D8\u05E2\u05D2 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05E8\u05D5\u05D9\u05E1 \u05D3\u05D9 \u05D2\u05D9\u05D1\u05D5\u05E8\u05D9\u05DD \u05D5\u05D5\u05D0\u05E1 \u05D4\u05D0\u05D1\u05DF \u05D2\u05E2\u05D1\u05D5\u05D9\u05D8 \u05E0\u05D9\u05D9\u05E2 \u05D0\u05D9\u05D3\u05D9\u05E9\u05E2 \u05D4\u05D9\u05D9\u05D6\u05E2\u05E8.`,
-        en: `In 1944, our ancestors R' Yisrael Moshe & Alta Golda Hollender of Rahov, Mekubal R' Avraham David Laks \u05D4\u05D9\"\u05D3, and the Eimer parents with nine children were murdered in the Holocaust. From their memory rose the survivors who rebuilt every branch of our family.`
+        yi: `אין אייר-אלול תש"ד און כסלו תש"ה זענען אומגעקומען ע"ק השם אונזערע זיידעס און באבעס: ר' ישראל משה און אלטא גאלדא האללענדער פון ראחאוו, המקובל ר' אברהם דוד לאקס הי\"ד, און די איימער עלטערן מיט זייערע קינדער. פון יענע פינסטערע טעג זענען ארויס די גיבורים וואס האבן געבויט נייע אידישע הייזער.`,
+        en: `In 1944, our ancestors R' Yisrael Moshe & Alta Golda Hollender of Rahov, Mekubal R' Avraham David Laks הי\"ד, and the Eimer parents with nine children were murdered in the Holocaust. From their memory rose the survivors who rebuilt every branch of our family.`
       }
     },
     {
       year: "1944-1946",
-      title: { yi: "\u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC'\u05E1 \u05E0\u05E1 \u05D0\u05D9\u05DF \u05D3\u05E2\u05E8 \u05D4\u05D9\u05D9\u05DC \u05D0\u05D5\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF", en: "Bubby Rachel's Cave Survival & Debrecen" },
+      title: { yi: "באבע רחל'ס נס אין דער הייל און דעברעצין", en: "Bubby Rachel's Cave Survival & Debrecen" },
       branch: "eisdorfer",
       body: {
-        yi: `\u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC (\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9) \u05E4\u05D5\u05DF \u05D7\u05D5\u05E1\u05D8 \u05D4\u05D0\u05D8 \u05D6\u05D9\u05DA \u05D1\u05D0\u05D4\u05D0\u05DC\u05D8\u05DF \u05D0\u05D9\u05DF \u05D0 \u05D4\u05D9\u05D9\u05DC \u05D1\u05E9\u05E2\u05EA \u05D3\u05E2\u05E8 \u05E6\u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D5\u05D5\u05E2\u05DC\u05D8-\u05DE\u05DC\u05D7\u05DE\u05D4 \u05D0\u05D5\u05DF \u05D6\u05D9\u05DA \u05D2\u05E2\u05E8\u05D0\u05D8\u05E2\u05D5\u05D5\u05E2\u05D8 \u05D1\u05E0\u05E1. \u05D2\u05DC\u05D9\u05D9\u05DA \u05E0\u05D0\u05DA \u05D3\u05E2\u05E8 \u05DE\u05DC\u05D7\u05DE\u05D4, \u05D3\u05E2\u05DD 22\u05E1\u05D8\u05DF \u05D0\u05E4\u05E8\u05D9\u05DC 1946, \u05D4\u05D0\u05D1\u05DF \u05D6\u05D9 \u05D0\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D6\u05D9\u05D9\u05E2\u05E8 \u05D6\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D6"\u05DC \u05D0\u05D5\u05D9\u05E3 32a Simonffy utca \u05D0\u05D9\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF, \u05E0\u05D0\u05DA \u05D5\u05D5\u05E2\u05DE\u05E2\u05DF \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D4\u05D9\u05D9\u05E1\u05D8!`,
+        yi: `באבע רחל (לעבאוויטש) פון חוסט האט זיך באהאלטן אין א הייל בשעת דער צווייטער וועלט-מלחמה און זיך געראטעוועט בנס. גלייך נאך דער מלחמה, דעם 22סטן אפריל 1946, האבן זי און ר' דוב אייזדארפער געבוירן זייער זון ר' אברהם יצחק ז"ל אויף 32a Simonffy utca אין דעברעצין, נאך וועמען אונזער אברהם יצחק הייסט!`,
         en: `Bubby Rachel (Lebovits) of Chust survived WWII by hiding in a cave. Right after the war, on April 22, 1946, she and R' Dov Eisdorfer welcomed their son R' Avraham Yitzchak z"l at 32a Simonffy utca in Debrecen, who our Avrum Yitzchok is named after!`
       }
     },
@@ -1145,20 +1164,20 @@
     },
     {
       year: "1958",
-      title: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8, \u05D0 \u05D1\u05D3\u05D7\u05DF \u05D5\u05D5\u05D0\u05E1 \u05D4\u05D0\u05D8 \u05DE\u05E9\u05DE\u05D7 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D0\u05D9\u05D3\u05DF", en: "R' Chaim Zafir, a Badchan Who Brought Simcha" },
+      title: { yi: "ר' חיים זאפיר, א בדחן וואס האט משמח געווען אידן", en: "R' Chaim Zafir, a Badchan Who Brought Simcha" },
       branch: "zafir",
       body: {
-        yi: "\u05E0\u05D0\u05DB\u05D3\u05E2\u05DD \u05D5\u05D5\u05D0\u05E1 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D4\u05D0\u05D8 \u05E4\u05D0\u05E8\u05DC\u05D5\u05D9\u05E8\u05DF \u05D6\u05D9\u05D9\u05DF \u05E2\u05E8\u05E9\u05D8\u05E2 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05D0\u05D9\u05DF \u05D7\u05D5\u05E8\u05D1\u05DF, \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D7\u05EA\u05D5\u05E0\u05D4 \u05D2\u05E2\u05D4\u05D0\u05D8 \u05DE\u05D9\u05D8 \u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D0\u05D5\u05DF \u05D2\u05E2\u05D1\u05E8\u05E2\u05E0\u05D2\u05D8 \u05E9\u05DE\u05D7\u05D4 \u05E6\u05D5 \u05D8\u05D5\u05D9\u05D6\u05E0\u05D8\u05E2\u05E8 \u05D0\u05D9\u05D3\u05DF \u05D0\u05DC\u05E1 \u05D1\u05D0\u05DC\u05D9\u05D1\u05D8\u05E2\u05E8 \u05D1\u05D3\u05D7\u05DF \u05D0\u05D5\u05DF \u05D6\u05D9\u05E0\u05D2\u05E2\u05E8. \u05D3\u05D9 1958 \u05D1\u05E0\u05D9-\u05D1\u05E8\u05E7 \u05E6\u05D9\u05D9\u05D8\u05D5\u05E0\u05D2 '\u05E9\u05E2\u05E8\u05D9\u05DD' \u05D3\u05E2\u05E8\u05DE\u05D0\u05E0\u05D8 \u05D0\u05D9\u05DD \u05D1\u05E4\u05D9\u05E8\u05D5\u05E9! \u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D6\u05D5\u05DB\u05D4 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05E6\u05D5 \u05DC\u05E2\u05D1\u05DF \u05D1\u05D9\u05D6 90 \u05D9\u05D0\u05E8.",
+        yi: "נאכדעם וואס ר' חיים זאפיר האט פארלוירן זיין ערשטע משפחה אין חורבן, האט ער חתונה געהאט מיט באבע חיה שרה און געברענגט שמחה צו טויזנטער אידן אלס באליבטער בדחן און זינגער. די 1958 בני-ברק צייטונג 'שערים' דערמאנט אים בפירוש! ער האט זוכה געווען צו לעבן ביז 90 יאר.",
         en: "After losing his first family in the Holocaust, R' Chaim Zafir rebuilt with Baba Chaya Sarah and brought simcha to so many as a beloved badchan and wedding singer, even mentioned in the 1958 Bnei Brak newspaper She'arim! He lived to age 90."
       }
     },
     {
       year: "1962",
-      title: { yi: "\u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8'\u05E1 \u05DE\u05E1\u05D9\u05E8\u05D5\u05EA \u05E0\u05E4\u05E9 \u05D0\u05D5\u05DF \u05DE\u05E2\u05D9\u05D0\u05E8 \u05D5\u05D5\u05D0\u05D2\u05E0\u05E2\u05E8'\u05E1 \u05D8\u05E2\u05DC\u05E2\u05D2\u05E8\u05D0\u05DE\u05E2", en: "R' Dov Eisdorfer's Self-Sacrifice & Mayor Wagner's Telegram" },
+      title: { yi: "ר' דוב אייזדארפער'ס מסירות נפש און מעיאר וואגנער'ס טעלעגראמע", en: "R' Dov Eisdorfer's Self-Sacrifice & Mayor Wagner's Telegram" },
       branch: "eisdorfer",
       body: {
-        yi: `\u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB\"\u05D2 (18 \u05D0\u05E7\u05D8\u05D0\u05D1\u05E2\u05E8 1962), \u05D1\u05E9\u05E2\u05EA \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05D8\u05E8\u05D0\u05D2\u05DF \u05D2\u05E2\u05DC\u05D8-\u05E0\u05D3\u05D1\u05D5\u05EA \u05E4\u05D0\u05E8 \u05D0 \u05D9\u05E9\u05D9\u05D1\u05D4 \u05D0\u05D9\u05DF \u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2, \u05D0\u05D9\u05D6 \u05E2\u05E8 \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2\u05DC \u05E7\u05D9\u05D3\u05D5\u05E9 \u05D4\u05E9\u05DD. \u05D3\u05D9 \u05D2\u05D0\u05E0\u05E6\u05E2 \u05E9\u05D8\u05D0\u05D8 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D0\u05D5\u05D9\u05E4\u05D2\u05E2\u05D8\u05E8\u05D9\u05D9\u05E1\u05DC\u05D8, \u05D0\u05D5\u05DF \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7'\u05E1 \u05DE\u05E2\u05D9\u05D0\u05E8 \u05E8\u05D0\u05D1\u05E2\u05E8\u05D8 \u05D5\u05D5\u05D0\u05D2\u05E0\u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05E9\u05D9\u05E7\u05D8 \u05D0 \u05E4\u05E2\u05E8\u05D6\u05E2\u05E0\u05DC\u05D9\u05DB\u05E2 \u05D8\u05E2\u05DC\u05E2\u05D2\u05E8\u05D0\u05DE\u05E2 \u05E6\u05D5 \u05D3\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4.`,
-        en: `On 20 Tishrei 5723 (Oct 18, 1962), R' Dov Eisdorfer \u05D4\u05D9\"\u05D3 was murdered in Williamsburg while carrying yeshiva charity funds. All of New York was shaken, and Mayor Robert F. Wagner sent a personal condolence telegram to the family.`
+        yi: `כ' תשרי תשכ\"ג (18 אקטאבער 1962), בשעת ר' דוב אייזדארפער הי\"ד האט געטראגן געלט-נדבות פאר א ישיבה אין וויליאמסבורג, איז ער אומגעקומען על קידוש השם. די גאנצע שטאט איז געווען אויפגעטרייסלט, און ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א פערזענליכע טעלעגראמע צו דער משפחה.`,
+        en: `On 20 Tishrei 5723 (Oct 18, 1962), R' Dov Eisdorfer הי\"ד was murdered in Williamsburg while carrying yeshiva charity funds. All of New York was shaken, and Mayor Robert F. Wagner sent a personal condolence telegram to the family.`
       }
     },
     {
@@ -1190,39 +1209,39 @@
     },
     {
       year: "1950s-2021",
-      title: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8, \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u2192 \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7", en: "Reb Shlomo Zev Breier, Hungary \u2192 Montreal \u2192 Boro Park" },
+      title: { yi: "ר' שלמה זאב ברייער, אונגארן → מאנטרעאל → בארא פארק", en: "Reb Shlomo Zev Breier, Hungary → Montreal → Boro Park" },
       branch: "breuer",
       body: {
-        yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8. \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05DE\u05D9\u05D8 \u05D6\u05D9\u05D9\u05E0\u05E2 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 (\u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC) \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05E4\u05DC\u05D0\u05E0\u05E6\u05D8 \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05D9\u05E9\u05E2 \u05E2\u05E8\u05DC\u05D9\u05DB\u05E7\u05D9\u05D9\u05D8 \u05D0\u05D9\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2 \u05D0\u05D5\u05DF \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7. \u05D0\u05DC\u05E1 \u05D1\u05D7\u05D5\u05E8 \u05D0\u05D9\u05D6 \u05E2\u05E8 \u05D0\u05E8\u05D5\u05D9\u05E1 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u05D0\u05D5\u05D9\u05E3 \u05D3\u05E2\u05E8 \u05DC\u05E2\u05E6\u05D8\u05E2\u05E8 \u05E9\u05D9\u05E3 \u05E4\u05D0\u05E8 \u05D3\u05D9 \u05DE\u05DC\u05D7\u05DE\u05D4, \u05DE\u05D9\u05D8 \u05D3\u05D9 \u05D1\u05E8\u05DB\u05D4 \u05E4\u05D5\u05E0\u05E2\u05DD \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05DF \u05E8\u05D1\u05D9'\u05DF. \u05D3\u05D0\u05E1 \u05E8\u05D5\u05D1 \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05DC\u05E2\u05D1\u05DF \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D2\u05E2\u05D5\u05D5\u05D0\u05D5\u05D9\u05E0\u05D8 \u05D0\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC, \u05D0\u05D5\u05DF \u05D0\u05E8\u05D5\u05DD 15 \u05D9\u05D0\u05E8 \u05E4\u05D0\u05E8 \u05D6\u05D9\u05D9\u05DF \u05E4\u05D8\u05D9\u05E8\u05D4 \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D6\u05D9\u05DA \u05D0\u05E8\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05E6\u05D5\u05D9\u05D2\u05DF \u05E7\u05D9\u05D9\u05DF \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7, \u05D5\u05D5\u05D0\u05D5 \u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05D6\u05D0\u05D2\u05D8 \u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05D0\u05D9\u05E0\u05E2\u05DD \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05DF \u05D1\u05D9\u05EA \u05D4\u05DE\u05D3\u05E8\u05E9 \u05D0\u05D5\u05DF \u05D2\u05E2\u05D3\u05D0\u05D5\u05D5\u05E2\u05E0\u05D8 \u05D0\u05D9\u05E0\u05E2\u05DD \u05D5\u05D5\u05D0\u05DC\u05E7\u05D0\u05E0\u05E2\u05E8 \u05D1\u05D9\u05EA \u05D4\u05DE\u05D3\u05E8\u05E9 \u05D0\u05D5\u05D9\u05E3 57\u05E1\u05D8\u05E2 \u05D2\u05D0\u05E1. \u05D0\u05D5\u05DF \u05D4\u05D9\u05D9\u05E0\u05D8 \u05D8\u05E8\u05D0\u05D2\u05D8 \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D6\u05D9\u05D9\u05DF \u05E0\u05D0\u05DE\u05E2\u05DF!",
+        yi: "זון פון ר' משה בן ר' חיים אריה און ברכה איידל ברייער. צוזאמען מיט זיינע ברידער ר' חיים יוסף (מאנטרעאל) און ר' אברהם האט ער איבערגעפלאנצט אונגארישע ערליכקייט אין קאנאדע און ניו יארק. אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל, און ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. און היינט טראגט אונזער שלמה זאב זיין נאמען!",
         en: "Son of R' Moshe ben R' Chaim Aryeh & Bracha Eidel Breier. Alongside his brothers R' Chaim Yosef (Montreal) and R' Avraham, he brought Hungarian Yiddishkeit to North America. As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal, and about 15 years before his petirah he moved to Boro Park, where he gave shiurim in the Satmar Beis Medrash and davened at the Volkoner Beis Medrash on 57th Street. Today our Shloma Zev carries his name."
       }
     }
   ];
   // === 6. PICTURES GALLERY ===
   var GALLERY = [
-    { id: "g18", kind: "portraits", src: "./photos/avrum-yitzchok.jpg", ratio: "1600/2400", title: { yi: "\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Avrum Yitzchok Hollender" }, caption: { yi: "\u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D1\u05DB\u05D5\u05E8", en: "Our eldest son" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
-    { id: "g1", kind: "portraits", src: "./photos/chaim-zafir.jpg", ratio: "1100/825", title: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8", en: "R' Chaim & Baba Chaya Sarah Zafir" }, caption: { yi: "\u05E8\u05E2\u05E1\u05D8\u05D0\u05E8\u05D9\u05E8\u05D8 \u05E4\u05D0\u05DE\u05D9\u05DC\u05D9\u05E2-\u05D1\u05D9\u05DC\u05D3", en: "Restored family portrait" }, branch: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" } },
-    { id: "g2", kind: "portraits", src: "./photos/esther-yenta-eimer-portrait.jpg", ratio: "864/887", title: { yi: '\u05DE\u05E8\u05EA \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05E2"\u05D4', en: 'Esther Yenta Eimer a"h' }, caption: { yi: "\u05E8\u05E2\u05E1\u05D8\u05D0\u05E8\u05D9\u05E8\u05D8 \u05E4\u05D0\u05E8\u05D8\u05E8\u05E2\u05D8 (\u05DE\u05D0\u05DE\u05E2 \u05E4\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05D6\u05D0\u05E4\u05D9\u05E8)", en: "Restored portrait (mother of Bubby Zafir)" }, branch: { yi: "\u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Eimer" } },
-    { id: "g3", kind: "portraits", src: "./photos/esther-yenta-eimer-wedding.jpg", ratio: "1100/827", title: { yi: "\u05D7\u05EA\u05D5\u05E0\u05D4 \u05D1\u05D9\u05DC\u05D3 \u05DE\u05D9\u05D8 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Vintage wedding photo with Esther Yenta Eimer" }, caption: { yi: "\u05D0\u05D9\u05DF \u05E6\u05E2\u05E0\u05D8\u05E2\u05E8 \u05DE\u05D9\u05D8 \u05D3\u05E2\u05E8 \u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2\u05E8 \u05E7\u05D9\u05D9\u05D8, \u05E8\u05E2\u05DB\u05D8\u05E1 \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05DB\u05DC\u05D4", en: "Center with gold chain, right of the kallah" }, branch: { yi: "\u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Eimer" } },
-    { id: "g4", kind: "portraits", src: "./photos/havdalah-with-r-dov.jpg", ratio: "1100/1075", title: { yi: "\u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D1\u05D9\u05D9 \u05D4\u05D1\u05D3\u05DC\u05D4", en: "R' Dov Eisdorfer making Havdalah" }, caption: { yi: `\u05D0 \u05D8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D9\u05E1\u05D8\u05D0\u05E8\u05D9\u05E9 \u05D1\u05D9\u05DC\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05D3\u05D5\u05D1 \u05D4\u05D9\"\u05D3`, en: `Historic photo of R' Dov Eisdorfer \u05D4\u05D9\"\u05D3` }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g5", kind: "portraits", src: "./photos/learning-with-r-dov.jpg", ratio: "851/1100", title: { yi: "\u05DC\u05E2\u05E8\u05E0\u05E2\u05DF \u05DE\u05D9\u05D8 \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Learning with R' Dov Eisdorfer" }, caption: { yi: "\u05E8' \u05D3\u05D5\u05D1 \u05DC\u05E2\u05E8\u05E0\u05D8 \u05DE\u05D9\u05D8 \u05D6\u05D9\u05D9\u05DF \u05D6\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7", en: "R' Dov learning with his son Avraham Yitzchak" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g6", kind: "portraits", src: "./photos/avraham-yitzchak-eisdorfer-portrait.jpg", ratio: "816/1100", title: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC`, en: `R' Avraham Yitzchak Eisdorfer z"l` }, caption: { yi: "\u05E0\u05D0\u05DA \u05D5\u05D5\u05E2\u05DE\u05E2\u05DF \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D4\u05D9\u05D9\u05E1\u05D8", en: "Avrum Yitzchok's namesake" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g15", kind: "portraits", src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", title: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Yisroel Yosef Hollender" }, caption: { yi: "\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shia's brother" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
-    { id: "g16", kind: "portraits", src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", title: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Mordechai Hollender" }, caption: { yi: "\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shia's brother" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
-    { id: "g17", kind: "portraits", src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", title: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Esther Yenta Hollender" }, caption: { yi: "\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E9\u05D5\u05D5\u05E2\u05E1\u05D8\u05E2\u05E8", en: "Shia's sister" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
-    { id: "g19", kind: "portraits", src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", title: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yides's brother" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g20", kind: "portraits", src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", title: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shimon Eisdorfer" }, caption: { yi: "\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yides's brother" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g21", kind: "portraits", src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", title: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yides's brother" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g22", kind: "portraits", src: "./photos/chaim-zanvil-hollender.jpg", ratio: "459/1100", title: { yi: "\u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E0\u05D5\u05D5\u05D9\u05DC \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Chaim Zanvil Hollender" }, caption: { yi: "\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shia's brother" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
-    { id: "g23", kind: "portraits", src: "./photos/moshe-hollender.jpg", ratio: "488/1100", title: { yi: "\u05DE\u05E9\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Moshe Hollender" }, caption: { yi: "\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shia's brother" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
-    { id: "g7", kind: "documents", src: "./photos/1946-debrecen-birth-cert.jpg", ratio: "1100/761", title: { yi: "1946 \u05D2\u05E2\u05D1\u05D5\u05E8\u05D8\u05E1-\u05E9\u05D9\u05D9\u05DF \u05E4\u05D5\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF", en: "1946 Debrecen Birth Certificate" }, caption: { yi: "\u05D0\u05E4\u05E8\u05D9\u05DC 22, 1946, \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 (\u05D8\u05D9\u05D1\u05D0\u05E8) \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Apr 22, 1946, Avraham Yitzchak (Tibor) Eisdorfer" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g8", kind: "documents", src: "./photos/1962-wagner-telegram.jpg", ratio: "1100/886", title: { yi: "1962 \u05D8\u05E2\u05DC\u05E2\u05D2\u05E8\u05D0\u05DE\u05E2 \u05E4\u05D5\u05DF \u05DE\u05E2\u05D9\u05D0\u05E8 \u05D5\u05D5\u05D0\u05D2\u05E0\u05E2\u05E8", en: "1962 NYC Mayor Wagner Telegram" }, caption: { yi: `\u05E0\u05D9\u05D7\u05D5\u05DD \u05D0\u05D1\u05DC\u05D9\u05DD \u05E0\u05D0\u05DA \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `Condolence telegram after R' Dov Eisdorfer \u05D4\u05D9\"\u05D3` }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g9", kind: "places", src: "./photos/debrecen-32-simonffy-house.jpg", ratio: "1100/624", title: { yi: "32a Simonffy utca, \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF", en: "32a Simonffy utca, Debrecen" }, caption: { yi: "\u05D3\u05D0\u05E1 \u05D4\u05D5\u05D9\u05D6 \u05D5\u05D5\u05D0\u05D5 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF", en: "The family house in Debrecen, Hungary" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g10", kind: "matzeivos", src: "./photos/matzeiva-r-dov-eisdorfer-10713.jpg", ratio: "825/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `Matzeiva: R' Dov Eisdorfer \u05D4\u05D9\"\u05D3` }, caption: { yi: `\u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB\"\u05D2 (#10713)`, en: "20 Tishrei 5723 (#10713)" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
-    { id: "g11", kind: "matzeivos", src: "./photos/matzeiva-chaim-zafir-184.jpg", ratio: "491/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D6"\u05DC`, en: `Matzeiva: R' Chaim Zafir z"l` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#184), \u05DB"\u05D0 \u05E1\u05D9\u05D5\u05DF \u05EA\u05E9\u05E1"\u05D3', en: "Kiryas Yoel (#184), 21 Sivan 5764" }, branch: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" } },
-    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "\u05DE\u05E6\u05D1\u05D4: \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df)", en: "Matzeiva: Sarah Hollender (Friedman)" }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1211), \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
-    { id: "g13", kind: "matzeivos", src: "./photos/matzeiva-laks-1793.jpg", ratio: "544/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (\u05D4\u05D6\u05DB\u05E8\u05D4 \u05E4\u05D0\u05E8 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D4\u05D9\"\u05D3)`, en: `Matzeiva: R' Yehosef Laks (memorializing R' Avraham David \u05D4\u05D9\"\u05D3)` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1793), \u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9"\u05D3', en: "Kiryas Yoel (#1793), 18 Elul 5704" }, branch: { yi: "\u05DC\u05D0\u05E7\u05E1", en: "Laks" } },
-    { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: '\u05DE\u05E6\u05D1\u05D4: \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103), \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
+    { id: "g18", kind: "portraits", src: "./photos/avrum-yitzchok.jpg", ratio: "1600/2400", title: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }, caption: { yi: "אונזער בכור", en: "Our eldest son" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g1", kind: "portraits", src: "./photos/chaim-zafir.jpg", ratio: "1100/825", title: { yi: "ר' חיים און באבע חיה שרה זאפיר", en: "R' Chaim & Baba Chaya Sarah Zafir" }, caption: { yi: "רעסטארירט פאמיליע-בילד", en: "Restored family portrait" }, branch: { yi: "זאפיר", en: "Zafir" } },
+    { id: "g2", kind: "portraits", src: "./photos/esther-yenta-eimer-portrait.jpg", ratio: "864/887", title: { yi: 'מרת אסתר יענטא איימער ע"ה', en: 'Esther Yenta Eimer a"h' }, caption: { yi: "רעסטארירט פארטרעט (מאמע פון באבע זאפיר)", en: "Restored portrait (mother of Bubby Zafir)" }, branch: { yi: "איימער", en: "Eimer" } },
+    { id: "g3", kind: "portraits", src: "./photos/esther-yenta-eimer-wedding.jpg", ratio: "1100/827", title: { yi: "חתונה בילד מיט אסתר יענטא איימער", en: "Vintage wedding photo with Esther Yenta Eimer" }, caption: { yi: "אין צענטער מיט דער גאלדענער קייט, רעכטס פון דער כלה", en: "Center with gold chain, right of the kallah" }, branch: { yi: "איימער", en: "Eimer" } },
+    { id: "g4", kind: "portraits", src: "./photos/havdalah-with-r-dov.jpg", ratio: "1100/1075", title: { yi: "ר' דוב אייזדארפער ביי הבדלה", en: "R' Dov Eisdorfer making Havdalah" }, caption: { yi: `א טייער היסטאריש בילד פון ר' דוב הי\"ד`, en: `Historic photo of R' Dov Eisdorfer הי\"ד` }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g5", kind: "portraits", src: "./photos/learning-with-r-dov.jpg", ratio: "851/1100", title: { yi: "לערנען מיט ר' דוב אייזדארפער", en: "Learning with R' Dov Eisdorfer" }, caption: { yi: "ר' דוב לערנט מיט זיין זון ר' אברהם יצחק", en: "R' Dov learning with his son Avraham Yitzchak" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g6", kind: "portraits", src: "./photos/avraham-yitzchak-eisdorfer-portrait.jpg", ratio: "816/1100", title: { yi: `ר' אברהם יצחק אייזדארפער ז"ל`, en: `R' Avraham Yitzchak Eisdorfer z"l` }, caption: { yi: "נאך וועמען אונזער אברהם יצחק הייסט", en: "Avrum Yitzchok's namesake" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g15", kind: "portraits", src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", title: { yi: "ישראל יוסף האללענדער", en: "Yisroel Yosef Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g16", kind: "portraits", src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", title: { yi: "מרדכי האללענדער", en: "Mordechai Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g17", kind: "portraits", src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", title: { yi: "אסתר יענטא האללענדער", en: "Esther Yenta Hollender" }, caption: { yi: "יושע'ס שוועסטער", en: "Shia's sister" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g19", kind: "portraits", src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", title: { yi: "שמואל יואל אייזדארפער", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "יודת'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g20", kind: "portraits", src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", title: { yi: "שמעון אייזדארפער", en: "Shimon Eisdorfer" }, caption: { yi: "יודת'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g21", kind: "portraits", src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", title: { yi: "יעקב יוסף אייזדארפער", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "יודת'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g22", kind: "portraits", src: "./photos/chaim-zanvil-hollender.jpg", ratio: "459/1100", title: { yi: "חיים זאנוויל האללענדער", en: "Chaim Zanvil Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g23", kind: "portraits", src: "./photos/moshe-hollender.jpg", ratio: "488/1100", title: { yi: "משה האללענדער", en: "Moshe Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g7", kind: "documents", src: "./photos/1946-debrecen-birth-cert.jpg", ratio: "1100/761", title: { yi: "1946 געבורטס-שיין פון דעברעצין", en: "1946 Debrecen Birth Certificate" }, caption: { yi: "אפריל 22, 1946, אברהם יצחק (טיבאר) אייזדארפער", en: "Apr 22, 1946, Avraham Yitzchak (Tibor) Eisdorfer" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g8", kind: "documents", src: "./photos/1962-wagner-telegram.jpg", ratio: "1100/886", title: { yi: "1962 טעלעגראמע פון מעיאר וואגנער", en: "1962 NYC Mayor Wagner Telegram" }, caption: { yi: `ניחום אבלים נאך ר' דוב אייזדארפער הי\"ד`, en: `Condolence telegram after R' Dov Eisdorfer הי\"ד` }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g9", kind: "places", src: "./photos/debrecen-32-simonffy-house.jpg", ratio: "1100/624", title: { yi: "32a Simonffy utca, דעברעצין", en: "32a Simonffy utca, Debrecen" }, caption: { yi: "דאס הויז וואו ר' אברהם יצחק איז געבוירן", en: "The family house in Debrecen, Hungary" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g10", kind: "matzeivos", src: "./photos/matzeiva-r-dov-eisdorfer-10713.jpg", ratio: "825/1100", title: { yi: `מצבה: ר' דוב אייזדארפער הי\"ד`, en: `Matzeiva: R' Dov Eisdorfer הי\"ד` }, caption: { yi: `כ' תשרי תשכ\"ג (#10713)`, en: "20 Tishrei 5723 (#10713)" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g11", kind: "matzeivos", src: "./photos/matzeiva-chaim-zafir-184.jpg", ratio: "491/1100", title: { yi: `מצבה: ר' חיים זאפיר ז"ל`, en: `Matzeiva: R' Chaim Zafir z"l` }, caption: { yi: 'קרית יואל (#184), כ"א סיון תשס"ד', en: "Kiryas Yoel (#184), 21 Sivan 5764" }, branch: { yi: "זאפיר", en: "Zafir" } },
+    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "מצבה: שרה האללענדער (פריעדמאן)", en: "Matzeiva: Sarah Hollender (Friedman)" }, caption: { yi: 'קרית יואל (#1211), כ"ו ניסן תשע"ה', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g13", kind: "matzeivos", src: "./photos/matzeiva-laks-1793.jpg", ratio: "544/1100", title: { yi: `מצבה: ר' יהוסף לאקס (הזכרה פאר ר' אברהם דוד הי\"ד)`, en: `Matzeiva: R' Yehosef Laks (memorializing R' Avraham David הי\"ד)` }, caption: { yi: 'קרית יואל (#1793), י"ח אלול תש"ד', en: "Kiryas Yoel (#1793), 18 Elul 5704" }, branch: { yi: "לאקס", en: "Laks" } },
+    { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: 'מצבה: באבע רחל אייזדארפער ע"ה', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: 'קרית יואל (#1103), כ"ד ניסן תשע"ג', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     {"id": "g34", "kind": "portraits", "src": "./photos/zalmen-leib-waldman.jpg", "ratio": "1/1", "people": ["zalmen-leib-waldman"], "title": {"yi": "ר' זלמן לייב וואלדמאן הי\"ד", "en": "R' Zalmen Leib Waldman הי\"ד"}, "caption": {"yi": "געבוירן 1888 אין ביסטריץ, רומעניע, אומגעקומען אין אוישוויץ 1944", "en": "Born 1888 in Bistritz, Romania, murdered in Auschwitz 1944"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
     {"id": "g35", "kind": "portraits", "src": "./photos/chaya-perel-waldman.jpg", "ratio": "1/1", "people": ["zalmen-leib-waldman"], "title": {"yi": "חיה פערל וואלדמאן (גרינבוים) הי\"ד", "en": "Chaya Perel Waldman (Greenbaum) הי\"ד"}, "caption": {"yi": "געבוירן 8 אקטאבער 1882 אין האדנאנאש, אונגארן, אומגעקומען אין אוישוויץ 1944", "en": "Born October 8, 1882 in Hajdúnánás, Hungary, murdered in Auschwitz 1944"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
     {"id": "g36", "kind": "portraits", "src": "./photos/yides-deutsch-waldman.jpg", "ratio": "1/1", "people": ["chaim-waldman"], "title": {"yi": "יהודית (דייטש) וואלדמאן", "en": "Yides (Deutsch) Waldman"}, "caption": {"yi": "געבוירן 20 מערץ 1912 אין סיגעט, רומעניע, נפטר געווארן 9 אויגוסט 1991 אין מאנטרעאל", "en": "Born March 20, 1912 in Sighet, Romania, passed away August 9, 1991 in Montreal"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
@@ -2026,8 +2045,8 @@
                     "key": "e_ap",
                     "tzadik": true,
                     "name": {
-                      "yi": "★ ר' אברהם פנחס אייזדארפער זצ\"ל",
-                      "en": "★ R' Avraham Pinchas Eisdorfer zt\"l"
+                      "yi": "★ ר' אברהם פנחס און שבע (ראזענבוים) אייזדארפער",
+                      "en": "★ R' Avraham Pinchas & Sheva (Rosenbaum) Eisdorfer"
                     },
                     "tag": {
                       "yi": "אונגוואר / יענקאוויטץ",
@@ -2043,8 +2062,8 @@
                         "en": "Ungvar (Uzhhorod) & Yankowitz"
                       },
                       "story": {
-                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער זצ\"ל, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ. ער איז געווען אן איידעם ביי ר' ישעיה מנחם ראזענבוים (איידעם פון ר' אברהם אליהו מיולניצא). זיין אייניקל ר' אברהם יצחק טראגט זיין נאמען.",
-                        "en": "R' Avraham Pinchas Eisdorfer zt\"l, Marbitz Torah in Ungvar and earlier shochet in Yankowitz. He was son-in-law of R' Yeshaya Menachem Rosenbaum (son-in-law of R' Avraham Eliyahu of Yulnitza). His grandson R' Avraham Yitzchak was named after him."
+                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער הי\"ד, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ, געבוירן יאנואר 1881 אין אילניצע. זיין ווייב שבע (ראזענבוים) אייזדארפער הי\"ד איז געבוירן געווארן כ' נאוועמבער 1880 (י\"א כסלו תרמ\"א) אין אלשא-האראסטא / אילניצע. זיי האבן חתונה געהאט דעם 17טן פעברואר 1902 (י' אדר א' תרס\"ב) אין אילניצע, און ביידע זענען אומגעקומען צוזאמען דעם 19טן מאי 1944 אין אוישוויץ. זייער אור-אייניקל שבה רבקה חיה ע\"ה הייסט נאך שבע. שבע'ס עלטערן זענען געווען ר' ישעיה מנחם מענדל ראזענבוים (געבוירן ארום 1847, נפטר ו' אייר תרפ\"ד, 10 מאי 1924, אין אילניצע) און דרעזיל (פריעדמאן) (געבוירן ארום 1850, נפטר ה' אדר א' תרפ\"ז, 7 פעברואר 1927, אין דאמאץ), א טאכטער פון ר' אברהם אליהו און איטא. ר' ישעיה מנחם מענדל איז געווען א זון פון ר' שמואל און הני ליבא ראזענבוים. זיין אייניקל ר' אברהם יצחק טראגט זיין נאמען.",
+                        "en": "R' Avraham Pinchas Eisdorfer הי\"ד, Marbitz Torah in Ungvar and earlier shochet in Yankowitz, born January 1881 in Iloncza. His wife Sheva (Rosenbaum) Eisdorfer הי\"ד was born November 20, 1880 (11 Kislev 5641) in Alsó-Harasztó / Iloncza. They married on February 17, 1902 (10 Adar I 5662) in Iloncza, and both were murdered together on May 19, 1944 in Auschwitz. Their great-granddaughter Sheva Rivkah Chaya a\"h is named after Sheva. Sheva's parents were R' Yeshaya Menachem Mendel Rosenbaum (born about 1847, niftar 6 Iyar 5684, May 10, 1924, in Ilnice) and Drezil (Friedman) (born about 1850, niftar 5 Adar I 5687, February 7, 1927, in Damoc), a daughter of R' Avraham Eliyahu and Yitta. R' Yeshaya Menachem Mendel was a son of R' Shmuel and Hani Lieba Rosenbaum. His grandson R' Avraham Yitzchak was named after him."
                       }
                     }
                   },
@@ -2097,8 +2116,8 @@
                         "en": "Yulnitza, Carpathian Ruthenia"
                       },
                       "story": {
-                        "yi": "דריי עלטערע דורות פון דער אייזדארפער משפחה אויף עמוד 1 פונעם זכרון-בוך: ר' אברהם פנחס בן הרה\"ח ר' קלונימוס מאיר ז\"ל מיולניצא, בן הרה\"ח ר' אליהו צבי ז\"ל, בן הרה\"ח ר' נתן אברהם ז\"ל.",
-                        "en": "Three earlier Eisdorfer paternal generations recorded on page 1 of the memorial book: R' Avraham Pinchas, son of R' Kalonymus Meir of Yulnitza, son of R' Eliyahu Tzvi, son of R' Nosson Avraham Eisdorfer."
+                        "yi": "דריי עלטערע דורות פון דער אייזדארפער משפחה אויף עמוד 1 פונעם זכרון-בוך: ר' אברהם פנחס בן הרה\"ח ר' קלונימוס מאיר ז\"ל מיולניצא, בן הרה\"ח ר' אליהו צבי ז\"ל, בן הרה\"ח ר' נתן אברהם ז\"ל. ר' קלונימוס מאיר'ס ווייב איז געווען רבקה (פריעדמאן), די מאמע פון ר' אברהם פנחס.",
+                        "en": "Three earlier Eisdorfer paternal generations recorded on page 1 of the memorial book: R' Avraham Pinchas, son of R' Kalonymus Meir of Yulnitza, son of R' Eliyahu Tzvi, son of R' Nosson Avraham Eisdorfer. R' Kalonymus Meir's wife was Rivka (Friedman), the mother of R' Avraham Pinchas."
                       }
                     }
                   },
@@ -2224,8 +2243,8 @@
                   {
                     "key": "w_ys",
                     "name": {
-                      "yi": "ר' ישראל וועבער (און מרת זאבעל)",
-                      "en": "R' Yisrael Weber (& Mrs. Zabel)"
+                      "yi": "ר' ישראל און גענענדל וועבער",
+                      "en": "R' Yisrael & Genendel Weber"
                     },
                     "tag": {
                       "yi": "בעקעס-טשאבע",
@@ -2241,16 +2260,16 @@
                         "en": "Bekescsaba, Hungary"
                       },
                       "story": {
-                        "yi": "ר' ישראל וועבער, מראשי הקהילה אין בעקעס-טשאבע, איידעם ביי ר' אשר זאבעל (איידעם ביי ר' מרדכי אהרן מענצער, זון פון ר' ישכר דוב מענצער אב\"ד יאקא, זון פונעם מקובל ר' יצחק באנהארד מחבר פון 33 ספרים). ר' אשר זאבעל'ס טאטע ר' ישעיה יחיאל זאבעל איז געווען אן איידעם ביי ר' שמואל צילץ (אב\"ד יאקא און ראב\"ד ניקלסבורג), זון פון ר' משה ליב צילץ (ראב\"ד ניקלסבורג), איידעם פון ר' אברהם אבעלעס מסערדאהעלי ← ר' אלכסנדר מייזליש ← ר' רפאל בעל תוספת שבת ← הב\"ח, הרמ\"א, המשאת בנימין והחלקת מחוקק.",
-                        "en": "R' Yisrael Weber, communal leader of Bekescsaba, son-in-law of R' Asher Zabel. Through the Zabel marriage this line connects to R' Yissachar Dov Mentzer (ABD Jelka) and Kabbalist R' Yitzchak Banhard (33 seforim), and through R' Yeshaya Yechiel Zabel to R' Shmuel & R' Moshe Leib Tziltz (Ra'avad of Nikolsburg), R' Avraham Abeles of Szerdahely, R' Alexander Meisels, and R' Refael Baal Tosafos Shabbos (descendant of the Bach, Rema, Mas'as Binyamin & Chelkas Mechokek)."
+                        "yi": "ר' ישראל וועבער, מראשי הקהילה אין בעקעס-טשאבע, און זיין ווייב גענענדל. ער איז געווען אן איידעם ביי ר' אשר זאבעל (איידעם ביי ר' מרדכי אהרן מענצער, זון פון ר' ישכר דוב מענצער אב\"ד יאקא, זון פונעם מקובל ר' יצחק באנהארד מחבר פון 33 ספרים). ר' אשר זאבעל'ס טאטע ר' ישעיה יחיאל זאבעל איז געווען אן איידעם ביי ר' שמואל צילץ (אב\"ד יאקא און ראב\"ד ניקלסבורג), זון פון ר' משה ליב צילץ (ראב\"ד ניקלסבורג), איידעם פון ר' אברהם אבעלעס מסערדאהעלי ← ר' אלכסנדר מייזליש ← ר' רפאל בעל תוספת שבת ← הב\"ח, הרמ\"א, המשאת בנימין והחלקת מחוקק. זייער זון ר' אברהם יודא וועבער איז געבוירן געווארן אין בעקעס-טשאבע, אונגארן. גענענדל אלטמאן, זייער אייניקל, און גענענדל פישביין, זייער אור-אייניקל, טראגן גענענדל'ס נאמען.",
+                        "en": "R' Yisrael Weber, communal leader of Bekescsaba, and his wife Genendel. He was a son-in-law of R' Asher Zabel. Through the Zabel marriage this line connects to R' Yissachar Dov Mentzer (ABD Jelka) and Kabbalist R' Yitzchak Banhard (33 seforim), and through R' Yeshaya Yechiel Zabel to R' Shmuel & R' Moshe Leib Tziltz (Ra'avad of Nikolsburg), R' Avraham Abeles of Szerdahely, R' Alexander Meisels, and R' Refael Baal Tosafos Shabbos (descendant of the Bach, Rema, Mas'as Binyamin & Chelkas Mechokek). Their son R' Avraham Yuda Weber was born in Bekescsaba, Hungary. Genendel Altman, their granddaughter, and Genendel Fishbein, their great-granddaughter, carry Genendel's name."
                       }
                     }
                   },
                   {
                     "key": "w_ymt",
                     "name": {
-                      "yi": "ר' יחזקאל משולם טעללער (און מרת מאנן)",
-                      "en": "R' Yechezkel Meshulam Teller (& Mrs. Mann)"
+                      "yi": "ר' יחזקאל משולם טעללער און יכט (מאן)",
+                      "en": "R' Yechezkel Meshulam Teller & Yachet (Mann)"
                     },
                     "tag": {
                       "yi": "נירעדהאזע",
@@ -2266,8 +2285,8 @@
                         "en": "Nyiregyhaza & Ujfeherto, Hungary"
                       },
                       "story": {
-                        "yi": "ר' יחזקאל משולם טעללער מנירעדהאזע, שווער פון ר' אברהם יודא וועבער. ער איז געווען אן איידעם ביי ר' מנחם צבי הלוי מאנן (שוחט אין ראצפערט, בן ר' אברהם הלוי בן ר' יעקב דוב בן ר' עקיבא סג\"ל), איידעם ביי ר' משה דוד גוטמאן (בן ר' יושע, איידעם ביי ר' יצחק אייזיק האלפערט).",
-                        "en": "R' Yechezkel Meshulam Teller of Nyiregyhaza, father-in-law of R' Avraham Yuda Weber. He was son-in-law of R' Menachem Tzvi HaLevi Mann (shochet of Ujfeherto, son of R' Avraham -> R' Yaakov Dov -> R' Akiva Segal, and son-in-law of R' Moshe David Gutman -> R' Yitzchak Isaac Halpert)."
+                        "yi": "ר' יחזקאל משולם טעללער מנירעדהאזע, דער שווער פון ר' אברהם יודא וועבער, איז געבוירן געווארן אין 1899 אין נאדיקאלא און איז אומגעקומען דעם 16טן מאי 1944 אין אוישוויץ. זיין ווייב יכט (מאן) הי\"ד איז געבוירן געווארן דעם 24טן אקטאבער 1898 אין געבע (נאדיקאלא), אונגארן, און איז אומגעקומען דעם 25טן מאי 1944 אין אוישוויץ. באבע יכט אייזדארפער הייסט נאך איר. יכט און ר' יחזקאל משולם זענען געווען ערשטע קוזינען. יכט'ס עלטערן זענען געווען ר' מנחם צבי הלוי מאן (געבוירן ארום 1868, שוחט אין ראצפערט, אומגעקומען 1944 אין אוישוויץ) און רבקה (גוטמאן) (געבוירן 1875, אומגעקומען 1944 אין אוישוויץ), א טאכטער פון ר' משה דוד גוטמאן און גאלדא (האלפערט). ר' יחזקאל משולם'ס עלטערן זענען געווען ר' יודא דוב טעללער (געבוירן ארום 1861, נפטר 1926, א זון פון ר' יצחק אהרן און חני) און רחל ראזא (מאן) (1864-1903), א שוועסטער פון ר' מנחם צבי מאן.",
+                        "en": "R' Yechezkel Meshulam Teller of Nyiregyhaza, father-in-law of R' Avraham Yuda Weber, was born in 1899 in Nagykallo and was murdered on May 16, 1944 in Auschwitz. His wife Yachet (Mann) הי\"ד was born on October 24, 1898 in Gebe (Nagykallo), Hungary, and was murdered on May 25, 1944 in Auschwitz. Bubby Yachet Eisdorfer is named after her. Yachet and R' Yechezkel Meshulam were first cousins. Yachet's parents were R' Menachem Tzvi HaLevi Mann (born about 1868, shochet of Ujfeherto, murdered in 1944 in Auschwitz) and Rivka (Guttman) (born 1875, murdered in 1944 in Auschwitz), a daughter of R' Moshe David Guttman and Golda (Halpert). R' Yechezkel Meshulam's parents were R' Yehuda Dov Teller (born about 1861, niftar 1926, a son of R' Yitzchak Aharon and Chani) and Rachel Rosa (Mann) (1864-1903), a sister of R' Menachem Tzvi Mann."
                       }
                     }
                   }
@@ -2321,8 +2340,8 @@
                         "en": "Nyirmada & Komarom"
                       },
                       "story": {
-                        "yi": "ר' יחזקאל משולם טעללער בן ר' יודא דוב בן ר' יצחק אהרן בן הגה\"צ ר' יחזקאל משולם אבדק\"ק נירמאדע (בן הגביר הצדיק ר' אליהו מקאמרן בן הצדיק ר' דוד). דער נירמאדער רב איז געווען אן איידעם ביי ר' פנחס סאמאטארער.",
-                        "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom -> R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer."
+                        "yi": "ר' יחזקאל משולם טעללער בן ר' יודא דוב בן ר' יצחק אהרן בן הגה\"צ ר' יחזקאל משולם אבדק\"ק נירמאדע (בן הגביר הצדיק ר' אליהו מקאמרן בן הצדיק ר' דוד). דער נירמאדער רב איז געווען אן איידעם ביי ר' פנחס סאמאטארער. די מאן משפחה אויף דעם צד: ר' יודא דוב טעללער האט חתונה געהאט מיט רחל ראזא (מאן) (געבוירן 1864 אין קארלאט, נפטר 3 סעפטעמבער 1903 אין נאדיקאלא), א טאכטער פון ר' אברהם (אבריש) מאן (געבוירן ארום 1838 אין אלפאר, נפטר 19 פעברואר 1921 אין נאדיקאלא) און אסתר רבקה (שווארץ) (געבוירן ארום 1839 אין קארלאט, נפטר 14 סעפטעמבער 1897 אין נאדיקאלא), א טאכטער פון ר' דוד. ר' אברהם איז געווען א זון פון ר' יעקב דוב בער מאן (געבוירן ארום 1814 אין פעלשעגאדי, נפטר 12 אקטאבער 1897 אין באלאדאגקאוואראליא) און מלכה מאלי (שווארץ) (געבוירן ארום 1815 אין אלפאר, נפטר 3 דעצעמבער 1893 אין באלאדאגקאוואראליא). ר' יעקב דוב בער איז געווען א זון פון ר' עקיבא מאן.",
+                        "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom -> R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer. The Mann family on this side: R' Yehuda Dov Teller married Rachel Rosa (Mann) (born 1864 in Korlat, niftar September 3, 1903 in Nagykallo), a daughter of R' Avraham (Abrish) Mann (born about 1838 in Alpar, niftar February 19, 1921 in Nagykallo) and Esther Rivka (Schwartz) (born about 1839 in Korlat, niftar September 14, 1897 in Nagykallo), a daughter of David. R' Avraham was a son of R' Yaakov Dov Ber Mann (born about 1814 in Felsogagy, niftar October 12, 1897 in Boldogkovaralja) and Malka Mali (Schwartz) (born about 1815 in Alpar, niftar December 3, 1893 in Boldogkovaralja). R' Yaakov Dov Ber was a son of R' Akiva Mann."
                       }
                     }
                   }

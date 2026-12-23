@@ -1091,7 +1091,7 @@
   // Yiddish spouse label matched to the card's person: a woman's card shows her husband (מאן), a man's card shows his wife (ווייב)
   var FEMALE_IDS = ("sib-yides sib-bracha-eidel sib-esther-yenta sib-sarah gp-h-2 gp-h-3 gp-h-5 gp-z-3 gp-z-6 gp-e-4 gp-e-6 " +
     "gp-b-4 gp-b-5 gp-b-6 gp-b-7 gp-b-8 gp-b-9 leah-klein chana-faiga-hollender frimet-hollender rivkah-zafir yachet-eisdorfer " +
-    "esther-perl-eisdorfer rachel-eisdorfer fraida-breuer sarah-hollender").split(" ");
+    "esther-perl-eisdorfer rachel-eisdorfer fraida-breuer sarah-hollender aye-sib-rivka aye-sib-elisheva aye-sib-leah yw-sib-genendel").split(" ");
   function isFemale(id) { return FEMALE_IDS.indexOf(id) >= 0; }
   function spouseLabelYi(id) { return isFemale(id) ? "מאן" : "ווייב"; }
   // Singular subtitle for one sibling, aunt or uncle instead of the plural group label
@@ -1153,6 +1153,23 @@
   var EXTRA_PEOPLE = {
     "leah-klein": { id: "leah-klein", branch: "eisdorfer", name: { yi: "לאה (קליין)", en: "Leah (Klein)" }, role: { yi: "טאכטער פון שבה רבקה חיה ע\"ה", en: "Daughter of Sheva Rivkah Chaya a\"h" } }
   };
+  // Great-grandparents' own siblings (Eisdorfer / Weber), opened from the Siblings chips in their pop-ups
+  Object.assign(EXTRA_PEOPLE, {
+    "aye-sib-rivka": { id: "aye-sib-rivka", branch: "eisdorfer", name: { yi: "רבקה (פערלשטיין)", en: "Rivka (Perlstein)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, dates: { yi: "געבוירן תש\"ד (1944) אין דעברעצין · חתונה תשכ\"ג (1963) אין ברוקלין", en: "Born 1944 in Debrecen · married 1963 in Brooklyn" }, towns: { yi: "דעברעצין, אונגארן → ברוקלין, ניו יארק", en: "Debrecen, Hungary → Brooklyn, NY" }, story: { yi: "טאכטער פון ר' דוב הי\"ד און באבע רחל (לעבאוויטש) אייזדארפער, געבוירן אין דעברעצין אין 1944.", en: "Daughter of R' Dov הי\"ד and Bubby Rachel (Lebovits) Eisdorfer, born in Debrecen in 1944." } },
+    "aye-sib-elisheva": { id: "aye-sib-elisheva", branch: "eisdorfer", name: { yi: "אלישבע אייזדארפער", en: "Elisheva Eisdorfer" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, towns: { yi: "קווינס, ניו יארק", en: "Queens, NY" }, story: { yi: "טאכטער פון ר' דוב הי\"ד און באבע רחל (לעבאוויטש) אייזדארפער.", en: "Daughter of R' Dov הי\"ד and Bubby Rachel (Lebovits) Eisdorfer." } },
+    "aye-sib-leah": { id: "aye-sib-leah", branch: "eisdorfer", name: { yi: "לאה (שענפעלד)", en: "Leah (Schonfeld)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, dates: { yi: "געבוירן תשי\"ג (1953) אין ברוקלין", en: "Born 1953 in Brooklyn" }, towns: { yi: "ברוקלין, ניו יארק", en: "Brooklyn, NY" }, story: { yi: "טאכטער פון ר' דוב הי\"ד און באבע רחל (לעבאוויטש) אייזדארפער, געבוירן אין ברוקלין אין 1953.", en: "Daughter of R' Dov הי\"ד and Bubby Rachel (Lebovits) Eisdorfer, born in Brooklyn in 1953." } },
+    "yw-sib-yisrael": { id: "yw-sib-yisrael", branch: "eisdorfer", name: { yi: "ישראל וועבער", en: "Yisrael Weber" }, role: { yi: "ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Brother of Bubby Yachet Eisdorfer (Weber)" }, towns: { yi: "ברוקלין, ניו יארק", en: "Brooklyn, NY" }, story: { yi: "זון פון ר' אברהם יודא און רחל (טעללער) וועבער.", en: "Son of R' Avraham Yuda and Ruchel (Teller) Weber." } },
+    "yw-sib-genendel": { id: "yw-sib-genendel", branch: "eisdorfer", name: { yi: "גענענדל (אלטמאן)", en: "Genendel (Altman)" }, role: { yi: "שוועסטער פון באבע יכט אייזדארפער (וועבער)", en: "Sister of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תש\"ל (1970) אין ברוקלין", en: "Married 1970 in Brooklyn" }, namesake: { yi: "הייסט נאך איר באבע גענענדל, די ווייב פון ר' ישראל וועבער", en: "Named after her grandmother Genendel, the wife of R' Yisrael Weber" }, story: { yi: "טאכטער פון ר' אברהם יודא און רחל (טעללער) וועבער.", en: "Daughter of R' Avraham Yuda and Ruchel (Teller) Weber." } },
+    "yw-sib-yechezkel": { id: "yw-sib-yechezkel", branch: "eisdorfer", name: { yi: "יחזקאל משולם וועבער", en: "Yechezkel Meshulam Weber" }, role: { yi: "ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Brother of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תשל\"ח (1978) אין מאנהעטן", en: "Married 1978 in Manhattan" }, story: { yi: "זון פון ר' אברהם יודא און רחל (טעללער) וועבער.", en: "Son of R' Avraham Yuda and Ruchel (Teller) Weber." } }
+  });
+  Object.assign(FAMILIES, {
+    "aye-sib-rivka": { spouse: { yi: "מאיר יחיאל פערלשטיין", en: "Meir Yechiel Perlstein" } },
+    "aye-sib-leah": { spouse: { yi: "שמעון זעליג שענפעלד", en: "Shimon Zelig Schonfeld" } },
+    "yw-sib-yisrael": { spouse: { yi: "אסתר (ווייס)", en: "Esther (Weiss)" } },
+    "yw-sib-genendel": { spouse: { yi: "יצחק אלטמאן", en: "Yitzchak Altman" } },
+    "yw-sib-yechezkel": { spouse: { yi: "מרים (וואלדמאן)", en: "Miriam (Waldman)" } }
+  });
+
   function familyBlock(id) {
     var f = FAMILIES[id]; if (!f) return "";
     function thumb(o) { return o && o.img ? '<img class="fam-thumb" src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async">' : ""; }
@@ -1660,6 +1677,12 @@
     "dovid-dov-zafir": { parents: ["chaim-zafir"], spouse: ["rivkah-zafir"] },
     "rivkah-zafir": { parents: ["yehoshua-esther-eimer"], spouse: ["dovid-dov-zafir"] },
     "leah-klein": { parents: ["gp-e-6"] },
+    "aye-sib-rivka": { parents: ["dov-eisdorfer", "rachel-eisdorfer"] },
+    "aye-sib-elisheva": { parents: ["dov-eisdorfer", "rachel-eisdorfer"] },
+    "aye-sib-leah": { parents: ["dov-eisdorfer", "rachel-eisdorfer"] },
+    "yw-sib-yisrael": { parents: ["weber-yichus"] },
+    "yw-sib-genendel": { parents: ["weber-yichus"] },
+    "yw-sib-yechezkel": { parents: ["weber-yichus"] },
     "avraham-yitzchak-eisdorfer": { parents: ["dov-eisdorfer", "rachel-eisdorfer"], spouse: ["yachet-eisdorfer"] },
     "yachet-eisdorfer": { parents: ["weber-yichus"], spouse: ["avraham-yitzchak-eisdorfer"] },
     "shlomo-zev-breuer": { parents: ["moshe-bracha-breuer"], spouse: ["fraida-breuer"], children: ["esther-perl-eisdorfer"] },
@@ -1763,55 +1786,55 @@
   // (the chip still opens the couple card). Key: "<card being viewed>><linked card>".
   var REL_CHIP = {
     // parents' cards: the Child chip names their own child
-    "h_yz0>yisrael-moshe-hollender": { en: "R' Yisrael Moshe Hollender \u05D4\u05D9\"\u05D3", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
-    "h_am>yisrael-moshe-hollender": { en: "Alta Mentza Golda Hollender \u05D4\u05D9\"\u05D3", yi: "\u05D0\u05DC\u05D8\u05D0 \u05DE\u05E2\u05E0\u05E6\u05D0 \u05D2\u05D0\u05DC\u05D3\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
-    "avraham-david-laks>h4": { en: "Gittel (Laks) Friedman", yi: "\u05D2\u05D9\u05D8\u05DC (\u05DC\u05D0\u05E7\u05E1) \u05E4\u05E8\u05D9\u05E2\u05D3\u05DE\u05D0\u05DF" },
-    "h5b>avraham-david-laks": { en: "Mekubal R' Avraham David Laks \u05D4\u05D9\"\u05D3", yi: "\u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3" },
-    "h4b>mordechai-hersh-weiss": { en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss", yi: "\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9) \u05D4\u05DB\u05D4\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1" },
-    "h4b-g>mordechai-hersh-weiss": { en: "Breindel Leah (Guttman) Weiss", yi: "\u05D1\u05E8\u05D9\u05D9\u05E0\u05D3\u05DC \u05DC\u05D0\u05D4 (\u05D2\u05D5\u05D8\u05DE\u05D0\u05DF) \u05D5\u05D5\u05D9\u05D9\u05E1" },
-    "z4a>chaim-zafir": { en: "R' Chaim Zafir", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8" },
-    "z4b>chaim-zafir": { en: "Baba Chaya Sarah (Gross) Zafir", yi: "\u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 (\u05D2\u05E8\u05D0\u05E1) \u05D6\u05D0\u05E4\u05D9\u05E8" },
-    "z5a>yehoshua-esther-eimer": { en: "R' Shia Eimer", yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8" },
-    "z5b>yehoshua-esther-eimer": { en: "Esther Yenta (Steinberger) Eimer", yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 (\u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8) \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8" },
-    "z6a>z5a": { en: "R' Tzvi Eimer \u05D4\u05D9\"\u05D3", yi: "\u05E8' \u05E6\u05D1\u05D9 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
-    "z6a2>z5a": { en: "Feiga (Gunczler) Eimer \u05D4\u05D9\"\u05D3", yi: "\u05E4\u05D9\u05D9\u05D2\u05D0 (\u05D2\u05D5\u05E0\u05E6\u05DC\u05E2\u05E8) \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
-    "z6b>z5b": { en: "R' Avraham Tzvi Steinberger \u05D4\u05D9\"\u05D3", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
-    "z6b2>z5b": { en: "Rivkah (Schwartz) Steinberger \u05D4\u05D9\"\u05D3", yi: "\u05E8\u05D1\u05E7\u05D4 (\u05E9\u05D5\u05D5\u05D0\u05E8\u05E5) \u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
-    "e5>e4": { en: "Leah (Laks) Lebovits", yi: "\u05DC\u05D0\u05D4 (\u05DC\u05D0\u05E7\u05E1) \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9" },
-    "w_ys>weber-yichus": { en: "R' Avraham Yuda Weber", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8" },
-    "w_ymt>weber-yichus": { en: "Ruchel (Teller) Weber", yi: "\u05E8\u05D7\u05DC (\u05D8\u05E2\u05DC\u05DC\u05E2\u05E8) \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8" },
-    "b4a>moshe-bracha-breuer": { en: "R' Moshe Breier", yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8" },
-    "b4b>moshe-bracha-breuer": { en: "Bracha Eidel (Lichtman) Breier", yi: "\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8" },
-    "b5>b4b": { en: "R' Reuven Eliezer Lipman Lichtman", yi: "\u05E8' \u05E8\u05D0\u05D5\u05D1\u05DF \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05DC\u05D9\u05E4\u05DE\u05D0\u05DF \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF" },
-    "zalmen-leib-waldman>chaim-waldman": { en: "R' Chaim Waldman", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF" },
-    "yosef-greenbaum>zalmen-leib-waldman": { en: "Chaya Perel (Greenbaum) Waldman \u05D4\u05D9\"\u05D3", yi: "\u05D7\u05D9\u05D4 \u05E4\u05E2\u05E8\u05DC (\u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD) \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF \u05D4\u05D9\"\u05D3" },
-    "mordechai-grunbaum>yosef-greenbaum": { en: "R' Yosef Greenbaum", yi: "\u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD" },
+    "h_yz0>yisrael-moshe-hollender": { en: "R' Yisrael Moshe Hollender הי\"ד", yi: "ר' ישראל משה האללענדער הי\"ד" },
+    "h_am>yisrael-moshe-hollender": { en: "Alta Mentza Golda Hollender הי\"ד", yi: "אלטא מענצא גאלדא האללענדער הי\"ד" },
+    "avraham-david-laks>h4": { en: "Gittel (Laks) Friedman", yi: "גיטל (לאקס) פריעדמאן" },
+    "h5b>avraham-david-laks": { en: "Mekubal R' Avraham David Laks הי\"ד", yi: "המקובל ר' אברהם דוד לאקס הי\"ד" },
+    "h4b>mordechai-hersh-weiss": { en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss", yi: "ר' מרדכי צבי (הערש) הכהן ווייס" },
+    "h4b-g>mordechai-hersh-weiss": { en: "Breindel Leah (Guttman) Weiss", yi: "בריינדל לאה (גוטמאן) ווייס" },
+    "z4a>chaim-zafir": { en: "R' Chaim Zafir", yi: "ר' חיים זאפיר" },
+    "z4b>chaim-zafir": { en: "Baba Chaya Sarah (Gross) Zafir", yi: "באבע חיה שרה (גראס) זאפיר" },
+    "z5a>yehoshua-esther-eimer": { en: "R' Shia Eimer", yi: "ר' יהושע איימער" },
+    "z5b>yehoshua-esther-eimer": { en: "Esther Yenta (Steinberger) Eimer", yi: "אסתר יענטא (שטיינבערגער) איימער" },
+    "z6a>z5a": { en: "R' Tzvi Eimer הי\"ד", yi: "ר' צבי איימער הי\"ד" },
+    "z6a2>z5a": { en: "Feiga (Gunczler) Eimer הי\"ד", yi: "פייגא (גונצלער) איימער הי\"ד" },
+    "z6b>z5b": { en: "R' Avraham Tzvi Steinberger הי\"ד", yi: "ר' אברהם צבי שטיינבערגער הי\"ד" },
+    "z6b2>z5b": { en: "Rivkah (Schwartz) Steinberger הי\"ד", yi: "רבקה (שווארץ) שטיינבערגער הי\"ד" },
+    "e5>e4": { en: "Leah (Laks) Lebovits", yi: "לאה (לאקס) לעבאוויטש" },
+    "w_ys>weber-yichus": { en: "R' Avraham Yuda Weber", yi: "ר' אברהם יודא וועבער" },
+    "w_ymt>weber-yichus": { en: "Ruchel (Teller) Weber", yi: "רחל (טעללער) וועבער" },
+    "b4a>moshe-bracha-breuer": { en: "R' Moshe Breier", yi: "ר' משה ברייער" },
+    "b4b>moshe-bracha-breuer": { en: "Bracha Eidel (Lichtman) Breier", yi: "ברכה איידל (ליכטמאן) ברייער" },
+    "b5>b4b": { en: "R' Reuven Eliezer Lipman Lichtman", yi: "ר' ראובן אליעזר ליפמאן ליכטמאן" },
+    "zalmen-leib-waldman>chaim-waldman": { en: "R' Chaim Waldman", yi: "ר' חיים וואלדמאן" },
+    "yosef-greenbaum>zalmen-leib-waldman": { en: "Chaya Perel (Greenbaum) Waldman הי\"ד", yi: "חיה פערל (גרינבוים) וואלדמאן הי\"ד" },
+    "mordechai-grunbaum>yosef-greenbaum": { en: "R' Yosef Greenbaum", yi: "ר' יוסף גרינבוים" },
     // couple cards: each Parents chip says whose parent it is
-    "yisrael-moshe-hollender>h_yz0": { en: "R' Yaakov Zalman Hollender (R' Yisrael Moshe's father)", yi: "\u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "yisrael-moshe-hollender>h_am": { en: "R' Avraham Moshe (Alta Mentza Golda's father)", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05DE\u05E9\u05D4 (\u05D0\u05DC\u05D8\u05D0 \u05DE\u05E2\u05E0\u05E6\u05D0 \u05D2\u05D0\u05DC\u05D3\u05D0\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "getzil-sarah-hollender>yisrael-moshe-hollender": { en: "R' Yisrael Moshe & Alta Golda Hollender \u05D4\u05D9\"\u05D3 (R' Getzil's parents)", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D0\u05DC\u05D8\u05D0 \u05D2\u05D0\u05DC\u05D3\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (\u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "getzil-sarah-hollender>h4": { en: "R' Mordechai Friedman & Gittel (Laks) (Sarah's parents)", yi: "\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E4\u05E8\u05D9\u05E2\u05D3\u05DE\u05D0\u05DF \u05D0\u05D5\u05DF \u05D2\u05D9\u05D8\u05DC (\u05DC\u05D0\u05E7\u05E1) (\u05E9\u05E8\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "h4>avraham-david-laks": { en: "Mekubal R' Avraham David & Chaya Rachel Laks \u05D4\u05D9\"\u05D3 (Gittel's parents)", yi: "\u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E8\u05D7\u05DC \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3 (\u05D2\u05D9\u05D8\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "avraham-david-laks>h5b": { en: "R' Mordechai Tzvi Laks (R' Avraham David's father)", yi: "\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u05DC\u05D0\u05E7\u05E1 (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "mordechai-hersh-weiss>h4b": { en: "R' Yosef Chaim HaKohen Weiss (R' Mordechai Tzvi's father)", yi: "\u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D7\u05D9\u05D9\u05DD \u05D4\u05DB\u05D4\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1 (\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "mordechai-hersh-weiss>h4b-g": { en: "R' Yitzchok & Frimet Guttman (Breindel Leah's parents)", yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D2\u05D5\u05D8\u05DE\u05D0\u05DF (\u05D1\u05E8\u05D9\u05D9\u05E0\u05D3\u05DC \u05DC\u05D0\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "chaim-zafir>z4a": { en: "R' Ephraim Tzvi & Henya Zafir (R' Chaim's parents)", yi: "\u05E8' \u05D0\u05E4\u05E8\u05D9\u05DD \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05D4\u05E2\u05E0\u05D9\u05D0 \u05D6\u05D0\u05E4\u05D9\u05E8 (\u05E8' \u05D7\u05D9\u05D9\u05DD\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "chaim-zafir>z4b": { en: "R' Eliezer Zev (Gross) & Chana Feiga (Pasternak) (Baba Chaya Sarah's parents)", yi: "\u05E8' \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05D6\u05D0\u05D1 (\u05D2\u05E8\u05D0\u05E1) \u05D0\u05D5\u05DF \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05E4\u05D0\u05E1\u05D8\u05E2\u05E8\u05E0\u05D0\u05E7) (\u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "yehoshua-esther-eimer>z5a": { en: "R' Tzvi & Feiga Eimer \u05D4\u05D9\"\u05D3 (R' Shia's parents)", yi: "\u05E8' \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "yehoshua-esther-eimer>z5b": { en: "R' Avraham Tzvi & Rivkah \u05D4\u05D9\"\u05D3 (Esther Yenta's parents)", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D4\u05D9\"\u05D3 (\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "z5a>z6a": { en: "R' Naftali Eimer (R' Tzvi's father)", yi: "\u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 (\u05E8' \u05E6\u05D1\u05D9\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "z5a>z6a2": { en: "R' Yitzchak Isaac (Feiga's father)", yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05E4\u05D9\u05D9\u05D2\u05D0\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "z5b>z6b": { en: "R' Yisrael Moshe (R' Avraham Tzvi's father)", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "z5b>z6b2": { en: "R' Zev Dov (Rivkah's father)", yi: "\u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 (\u05E8\u05D1\u05E7\u05D4\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "e4>e5": { en: "R' Moshe Laks (Leah's father)", yi: "\u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1 (\u05DC\u05D0\u05D4\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
-    "weber-yichus>w_ys": { en: "R' Yisrael Weber (& Mrs. Zabel) (R' Avraham Yuda's parents)", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 (\u05D0\u05D5\u05DF \u05DE\u05E8\u05EA \u05D6\u05D0\u05D1\u05E2\u05DC) (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "weber-yichus>w_ymt": { en: "R' Yechezkel Meshulam Teller (& Mrs. Mann) (Ruchel's parents)", yi: "\u05E8' \u05D9\u05D7\u05D6\u05E7\u05D0\u05DC \u05DE\u05E9\u05D5\u05DC\u05DD \u05D8\u05E2\u05DC\u05DC\u05E2\u05E8 (\u05D0\u05D5\u05DF \u05DE\u05E8\u05EA \u05DE\u05D0\u05E0\u05DF) (\u05E8\u05D7\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "moshe-bracha-breuer>b4a": { en: "R' Chaim Aryeh & Freida Baba (Moskowitz) Breier \u05D4\u05D9\"\u05D3 (R' Moshe's parents)", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05D1\u05D0\u05D1\u05E2 (\u05DE\u05D0\u05E1\u05E7\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (\u05E8' \u05DE\u05E9\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "moshe-bracha-breuer>b4b": { en: "R' Reuven Eliezer Lipman & Feiga (Niederman) Lichtman (Bracha Eidel's parents)", yi: "\u05E8' \u05E8\u05D0\u05D5\u05D1\u05DF \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05DC\u05D9\u05E4\u05DE\u05D0\u05DF \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05E0\u05D9\u05D3\u05E2\u05E8\u05DE\u05D0\u05DF) \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF (\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "b4b>b5": { en: "R' Chaim Yaakov & R' Lipman of Ujhel (Bracha Eidel's grandfather and great-grandfather)", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05E2\u05E7\u05D1 \u05D0\u05D5\u05DF \u05E8' \u05DC\u05D9\u05E4\u05DE\u05D0\u05DF \u05DE\u05D0\u05D9\u05D4\u05E2\u05DC (\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC\u0027\u05E1 \u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05E2)" },
-    "chaim-waldman>zalmen-leib-waldman": { en: "R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman \u05D4\u05D9\"\u05D3 (R' Chaim's parents)", yi: "\u05E8' \u05D6\u05DC\u05DE\u05DF \u05DC\u05D9\u05D9\u05D1 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E4\u05E2\u05E8\u05DC (\u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD) \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF \u05D4\u05D9\"\u05D3 (\u05E8' \u05D7\u05D9\u05D9\u05DD\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "zalmen-leib-waldman>yosef-greenbaum": { en: "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum (Chaya Perel's parents)", yi: "\u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D5\u05DF \u05E8\u05D0\u05D6\u05D0 \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05E8\u05D7\u05DC (\u05D1\u05E8\u05D0\u05D5\u05DF) \u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD (\u05D7\u05D9\u05D4 \u05E4\u05E2\u05E8\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
-    "yosef-greenbaum>mordechai-grunbaum": { en: "Mordechai (Marczell) & Perel (Friedlander) Gr\u00FCnbaum (R' Yosef's parents)", yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 (\u05DE\u05D0\u05E8\u05E6\u05E2\u05DC) \u05D0\u05D5\u05DF \u05E4\u05E2\u05E8\u05DC (\u05E4\u05E8\u05D9\u05D3\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8) \u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD (\u05E8' \u05D9\u05D5\u05E1\u05E3\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" }
+    "yisrael-moshe-hollender>h_yz0": { en: "R' Yaakov Zalman Hollender (R' Yisrael Moshe's father)", yi: "ר' יעקב זלמן האללענדער (ר' ישראל משה'ס טאטע)" },
+    "yisrael-moshe-hollender>h_am": { en: "R' Avraham Moshe (Alta Mentza Golda's father)", yi: "ר' אברהם משה (אלטא מענצא גאלדא'ס טאטע)" },
+    "getzil-sarah-hollender>yisrael-moshe-hollender": { en: "R' Yisrael Moshe & Alta Golda Hollender הי\"ד (R' Getzil's parents)", yi: "ר' ישראל משה און אלטא גאלדא האללענדער הי\"ד (ר' געציל'ס עלטערן)" },
+    "getzil-sarah-hollender>h4": { en: "R' Mordechai Friedman & Gittel (Laks) (Sarah's parents)", yi: "ר' מרדכי פריעדמאן און גיטל (לאקס) (שרה'ס עלטערן)" },
+    "h4>avraham-david-laks": { en: "Mekubal R' Avraham David & Chaya Rachel Laks הי\"ד (Gittel's parents)", yi: "המקובל ר' אברהם דוד און חיה רחל לאקס הי\"ד (גיטל'ס עלטערן)" },
+    "avraham-david-laks>h5b": { en: "R' Mordechai Tzvi Laks (R' Avraham David's father)", yi: "ר' מרדכי צבי לאקס (ר' אברהם דוד'ס טאטע)" },
+    "mordechai-hersh-weiss>h4b": { en: "R' Yosef Chaim HaKohen Weiss (R' Mordechai Tzvi's father)", yi: "ר' יוסף חיים הכהן ווייס (ר' מרדכי צבי'ס טאטע)" },
+    "mordechai-hersh-weiss>h4b-g": { en: "R' Yitzchok & Frimet Guttman (Breindel Leah's parents)", yi: "ר' יצחק און פרומעט גוטמאן (בריינדל לאה'ס עלטערן)" },
+    "chaim-zafir>z4a": { en: "R' Ephraim Tzvi & Henya Zafir (R' Chaim's parents)", yi: "ר' אפרים צבי און העניא זאפיר (ר' חיים'ס עלטערן)" },
+    "chaim-zafir>z4b": { en: "R' Eliezer Zev (Gross) & Chana Feiga (Pasternak) (Baba Chaya Sarah's parents)", yi: "ר' אליעזר זאב (גראס) און חנה פייגא (פאסטערנאק) (באבע חיה שרה'ס עלטערן)" },
+    "yehoshua-esther-eimer>z5a": { en: "R' Tzvi & Feiga Eimer הי\"ד (R' Shia's parents)", yi: "ר' צבי און פייגא איימער הי\"ד (ר' יהושע'ס עלטערן)" },
+    "yehoshua-esther-eimer>z5b": { en: "R' Avraham Tzvi & Rivkah הי\"ד (Esther Yenta's parents)", yi: "ר' אברהם צבי און רבקה הי\"ד (אסתר יענטא'ס עלטערן)" },
+    "z5a>z6a": { en: "R' Naftali Eimer (R' Tzvi's father)", yi: "ר' נפתלי איימער (ר' צבי'ס טאטע)" },
+    "z5a>z6a2": { en: "R' Yitzchak Isaac (Feiga's father)", yi: "ר' יצחק אייזיק (פייגא'ס טאטע)" },
+    "z5b>z6b": { en: "R' Yisrael Moshe (R' Avraham Tzvi's father)", yi: "ר' ישראל משה (ר' אברהם צבי'ס טאטע)" },
+    "z5b>z6b2": { en: "R' Zev Dov (Rivkah's father)", yi: "ר' זאב דוב (רבקה'ס טאטע)" },
+    "e4>e5": { en: "R' Moshe Laks (Leah's father)", yi: "ר' משה לאקס (לאה'ס טאטע)" },
+    "weber-yichus>w_ys": { en: "R' Yisrael & Genendel Weber (R' Avraham Yuda's parents)", yi: "ר' ישראל און גענענדל וועבער (ר' אברהם יודא'ס עלטערן)" },
+    "weber-yichus>w_ymt": { en: "R' Yechezkel Meshulam Teller & Yachet (Mann) (Ruchel's parents)", yi: "ר' יחזקאל משולם טעללער און יכט (מאן) (רחל'ס עלטערן)" },
+    "moshe-bracha-breuer>b4a": { en: "R' Chaim Aryeh & Freida Baba (Moskowitz) Breier הי\"ד (R' Moshe's parents)", yi: "ר' חיים אריה און פריידא באבע (מאסקאוויטש) ברייער הי\"ד (ר' משה'ס עלטערן)" },
+    "moshe-bracha-breuer>b4b": { en: "R' Reuven Eliezer Lipman & Feiga (Niederman) Lichtman (Bracha Eidel's parents)", yi: "ר' ראובן אליעזר ליפמאן און פייגא (נידערמאן) ליכטמאן (ברכה איידל'ס עלטערן)" },
+    "b4b>b5": { en: "R' Chaim Yaakov & R' Lipman of Ujhel (Bracha Eidel's grandfather and great-grandfather)", yi: "ר' חיים יעקב און ר' ליפמאן מאיהעל (ברכה איידל'ס זיידע און עלטער זיידע)" },
+    "chaim-waldman>zalmen-leib-waldman": { en: "R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד (R' Chaim's parents)", yi: "ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד (ר' חיים'ס עלטערן)" },
+    "zalmen-leib-waldman>yosef-greenbaum": { en: "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum (Chaya Perel's parents)", yi: "ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים (חיה פערל'ס עלטערן)" },
+    "yosef-greenbaum>mordechai-grunbaum": { en: "Mordechai (Marczell) & Perel (Friedlander) Grünbaum (R' Yosef's parents)", yi: "מרדכי (מארצעל) און פערל (פרידלענדער) גרינבוים (ר' יוסף'ס עלטערן)" }
   };
   function chipLabel(id) {
     if (id === "w1") return yi() ? "יכט (וועבער)" : "Yachet (Weber)";
@@ -1856,7 +1879,7 @@
   // Quiet subtitle under the name: branch, generation / role, Tzadik, with repeats dropped.
   function heroSub(d, tz) {
     function clean(x) { return String(x || "").replace(/★/g, "").replace(/\s+/g, " ").trim(); }
-    function key(x) { return clean(x).toLowerCase().replace(/^\d+x\s+/, "").replace(/[^0-9a-z\u0590-\u05ff]+/g, " ").trim(); }
+    function key(x) { return clean(x).toLowerCase().replace(/^\d+x\s+/, "").replace(/[^0-9a-z֐-׿]+/g, " ").trim(); }
     function same(a, b) { a = key(a); b = key(b); if (!a || !b) return false; if (a === b) return true; var sa = a.split(" ")[0], sb = b.split(" ")[0]; if (sa.length >= 4 && sa === sb) return true; return (" " + a + " ").indexOf(" " + b + " ") >= 0 || (" " + b + " ").indexOf(" " + a + " ") >= 0; }
     function genLevel(x) { x = clean(x); if (!x) return -1; if (/^(our children|אונזערע קינדער)$/i.test(x)) return 0; if (/^(parents|טאטע און מאמע)$/i.test(x) || /^(parents|טאטע און מאמע) \(/i.test(x)) return 1; if (/grand(parents|father|mother)|^זיידע \(|^באבע \(|^זיידעס און באבעס$/i.test(x)) return 2; var en = /^(\d)x great-grand/i.exec(x); if (en) return 3 + parseInt(en[1], 10); if (/^great-grand/i.test(x) || /^עלטער-זיידע|^עלטער-באבע/.test(x)) return 3; if (/^עלטער-עלטער-/.test(x)) return 4; if (/^אור-עלטער-עלטער-/.test(x)) return 5; if (/^אור-עלטער-זיידע|^אור-עלטער-באבע/.test(x)) return 5; return -1; }
     function isSib(x) { return /siblings?\b|געשוויסטער/i.test(x); }
@@ -1899,7 +1922,7 @@
       // find column branch
       D.COLUMNS.forEach(function (c) { var found = false; (function w(items) { items.forEach(function (it) { if (it.node && it.node.key === n.key) found = true; if (it.pair) it.pair.forEach(function (q) { if (q.key === n.key) found = true; }); if (it.tracks) it.tracks.forEach(w); }); })(c.chain); if (found) d.branch = c.key; });
     } else if (n && n.person) { return openDetail(n.person, true); }
-    else if (EXTRA_PEOPLE[id]) { var ep = EXTRA_PEOPLE[id]; d = { id: ep.id, branch: ep.branch, name: t(ep.name), role: t(ep.role) }; }
+    else if (EXTRA_PEOPLE[id]) { var ep = EXTRA_PEOPLE[id]; d = { id: ep.id, branch: ep.branch, name: t(ep.name), role: t(ep.role), dates: t(ep.dates), towns: t(ep.towns), namesake: t(ep.namesake), story: t(ep.story) }; }
     else return;
     var img = d.image || (d.id ? imageFor(d.id) : null);
     var cp = d.id ? couplePortraits(d.id) : null;
@@ -1924,7 +1947,7 @@
     h += relChips(d.id, (s || EXTRA_PEOPLE[d.id]) ? familyBlock(d.id) : "");
     if (d.siblings && d.siblings.length) {
       h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(yi() ? "געשוויסטער" : "Siblings") + '</div><div class="m-sibs-list">' +
-        d.siblings.map(function (sb) { return '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
+        d.siblings.map(function (sb) { return sb.open ? '<button type="button" class="msib-chip msib-open" data-walk="' + esc(sb.open) + '">' + esc(t(sb)) + '</button>' : '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
         '</div></div>';
     }
     var normSrc = function (u) { return String(u || "").replace(/^\.\//, ""); };
@@ -2170,6 +2193,9 @@
     { type: "yahrzeit", open: "yosef-greenbaum", m: "Tamuz", d: 25, name: { yi: "ר' יוסף גרינבוים", en: "R' Yosef Greenbaum" }, heb: { yi: "כ\"ה תמוז", en: "25 Tamuz" } },
     { type: "birthday", open: "yosef-greenbaum", m: "Iyyar", d: 18, name: { yi: "ראזא פרומעט רחל גרינבוים (בראון)", en: "Roza Frimet Rachel Greenbaum (Braun)" }, heb: { yi: "י\"ח אייר", en: "18 Iyar" }, born: 5613 },
     { type: "yahrzeit", open: "mordechai-grunbaum", m: "Tishrei", d: 16, name: { yi: "מרדכי (מארצעל) גרינבוים", en: "Mordechai (Marczell) Grünbaum" }, heb: { yi: "ט\"ז תשרי", en: "16 Tishrei" } },
+    { type: "birthday", open: "e_ap", m: "Kislev", d: 11, name: { yi: "שבע (ראזענבוים) אייזדארפער הי\"ד", en: "Sheva (Rosenbaum) Eisdorfer הי\"ד" }, heb: { yi: "י\"א כסלו", en: "11 Kislev" }, born: 5641 },
+    { type: "birthday", open: "avraham-yitzchak-eisdorfer", m: "Nisan", d: 21, name: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל", en: "R' Avraham Yitzchak Eisdorfer z\"l" }, heb: { yi: "כ\"א ניסן", en: "21 Nissan" }, born: 5706 },
+    { type: "birthday", open: "dov-eisdorfer", m: "Iyyar", d: 3, name: { yi: "ר' דוב (בערל) אייזדארפער הי\"ד", en: "R' Dov (Berl) Eisdorfer הי\"ד" }, heb: { yi: "ג' אייר", en: "3 Iyar" }, born: 5667 },
     { type: "birthday", open: "chaim-zafir", m: "Elul", d: 15, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "ט\"ו אלול", en: "15 Elul" }, born: 5674 },
     { type: "birthday", open: "chaim-zafir", m: "Av", d: 26, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ו אב", en: "26 Av" }, born: 5682 },
     { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
