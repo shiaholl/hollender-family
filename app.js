@@ -96,6 +96,7 @@
     "chaya-sarah-zafir": pic("av-chaya-sarah-zafir.jpg", "באבע חיה שרה זאפיר ע\"ה", "Baba Chaya Sarah Zafir a\"h"),
     "yaakov-zalman-hollender": pic("yaakov-zalman-hollender.jpg", "זיידע ר' יעקב זלמן האללענדער", "Zeide R' Yaakov Zalman Hollender"),
     "frimet-hollender": pic("frimet-hollender.jpg", "באבע פרומעט האללענדער", "Baba Frimet Hollender"),
+    "w1": pic("yachet-eisdorfer.jpg", "באבע יכט אייזדארפער", "Baba Yachet Eisdorfer"),
     "w2": pic("ruchel-weber.jpg", "רחל וועבער", "Ruchel Weber"),
     "dov-eisdorfer": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "h8e": pic("noda-biyehuda-portrait.jpg", "בעל נודע ביהודה (גראווירונג)", "The Noda BiYehuda (18th-c. engraving)")
@@ -219,6 +220,7 @@
       var split = !!(it.tracks && it.tracks.length > 1);
       var h = "";
       if (i > 0) h += (split && single) ? arrow() : arrow();
+      if (it.sidehead) h += '<div class="sidehead"><span>' + esc(t(it.sidehead)) + "</span></div>";
       if (it.node) h += chainCard(it.node);
       if (it.pair) h += '<div class="pair">' + it.pair.map(chainCard).join("") + "</div>";
       if (it.tracks) {

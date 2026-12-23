@@ -650,3 +650,9 @@ button,.sibrow,.card,[data-open]{touch-action:manipulation}
   .tpz,.tpz-stage{display:block!important;position:static!important;width:auto!important;height:auto!important;min-height:0!important;overflow:visible!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:none!important;touch-action:auto!important}
   .tpz-stage > .treebody.tpz-board{position:static!important;transform:none!important;transition:none!important;padding:0!important;width:1250px!important;max-width:none!important;margin:0 auto!important}
 }
+
+/* ASS26: section divider + header above Yachet's Weber line in the Eisdorfer column */
+.sidehead{display:flex;align-items:center;gap:8px;width:100%;margin:14px 0 12px;pointer-events:none}
+.sidehead::before,.sidehead::after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--b) 50%,transparent)}
+.sidehead span{border:1px solid color-mix(in srgb,var(--b) 55%,transparent);background:color-mix(in srgb,var(--b) 12%,var(--card));color:var(--b);border-radius:999px;padding:2px 12px;font-size:12px;font-weight:700;white-space:nowrap;line-height:1.5}
+@media (max-width:767px){ .tpz-board .sidehead span{font-size:13px;padding:3px 12px} .sidehead span{font-size:14px} }

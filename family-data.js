@@ -1446,6 +1446,10 @@
             ],
             [
                 {
+                    "sidehead": {
+                        "yi": "יכט (וועבער)'ס צד",
+                        "en": "Yachet's Side (Weber)"
+                    },
                     "node": {
                         "key": "w1",
                         "person": "avraham-yitzchak-eisdorfer",
