@@ -2119,7 +2119,7 @@
     if (d.siblings && d.siblings.length) {
       h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(yi() ? "געשוויסטער" : "Siblings") + '</div><div class="m-sibs-list">' +
         d.siblings.map(function (sb) { return '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
-        '</div>' + (d.siblingsPartial ? '<div class="m-sibs-note">' + esc(yi() ? "און נאך געשוויסטער (וועט צוגעלייגט ווערן)" : "Additional siblings to be added") + '</div>' : "") + '</div>';
+        '</div></div>';
     }
     if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
     if (s) h += familyBlock(s.id);

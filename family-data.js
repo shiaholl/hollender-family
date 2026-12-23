@@ -298,7 +298,6 @@
           "en": "Dovid"
         }
       ],
-      "siblingsPartial": true,
       "story": {
         "yi": "זון פון ר' אליקים צבי (געציל) און שרה האללענדער. האט חתונה געהאט מיט פרומעט (ווייס) און אויפגעשטעלט א שיינע משפחה אין וויליאמסבורג.",
         "en": "Son of R' Elyakim Tzvi (Getzil) & Sarah Hollender. Married Frimet (Weiss) and raised a warm family in Williamsburg."
@@ -334,7 +333,6 @@
           "en": "Zisha Weiss"
         }
       ],
-      "siblingsPartial": true,
       "story": {
         "yi": "געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג.",
         "en": "Born Weiss, wife of R' Yaakov Zalman Hollender in Williamsburg."
@@ -362,7 +360,6 @@
           "en": "Yankel"
         }
       ],
-      "siblingsPartial": true,
       "story": {
         "yi": "זון פון ר' חיים און באבע חיה שרה זאפיר. האט חתונה געהאט מיט רבקה (איימער) פון בני ברק.",
         "en": "Son of R' Chaim & Baba Chaya Sarah Zafir. Married Rivkah (Eimer) of Bnei Brak."
@@ -390,7 +387,6 @@
           "en": "Faigy (Miller)"
         }
       ],
-      "siblingsPartial": true,
       "story": {
         "yi": "טאכטער פון ר' יהושע און אסתר יענטא איימער פון בני ברק, ווייב פון ר' דוד דוב זאפיר.",
         "en": "Daughter of R' Shia & Esther Yenta Eimer of Bnei Brak, wife of R' Dovid Dov Zafir."
@@ -497,7 +493,6 @@
           "en": "R' Simcha Waldman z\"l"
         }
       ],
-      "siblingsPartial": true,
       "story": {
         "yi": "טאכטער פון ר' חיים און יהודית וואלדמאן, ווייב פון ר' שלמה זאב ברייער ז\"ל. איר ברודער ר' שמחה וואלדמאן ז\"ל איז נפטר געווארן ט' ניסן תשע\"ו (אפריל 2016) און ליגט אין קרית יואל.",
         "en": "Daughter of R' Chaim & Yides Waldman, wife of R' Shlomo Zev Breier z\"l. Her brother R' Simcha Waldman z\"l was niftar 9 Nissan 5776 (April 2016) and is buried in Kiryas Yoel."
