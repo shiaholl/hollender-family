@@ -651,8 +651,15 @@ button,.sibrow,.card,[data-open]{touch-action:manipulation}
   .tpz-stage > .treebody.tpz-board{position:static!important;transform:none!important;transition:none!important;padding:0!important;width:1250px!important;max-width:none!important;margin:0 auto!important}
 }
 
-/* ASS26: section divider + header above Yachet's Weber line in the Eisdorfer column */
-.sidehead{display:flex;align-items:center;gap:8px;width:100%;margin:14px 0 12px;pointer-events:none}
-.sidehead::before,.sidehead::after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--b) 50%,transparent)}
-.sidehead span{border:1px solid color-mix(in srgb,var(--b) 55%,transparent);background:color-mix(in srgb,var(--b) 12%,var(--card));color:var(--b);border-radius:999px;padding:2px 12px;font-size:12px;font-weight:700;white-space:nowrap;line-height:1.5}
-@media (max-width:767px){ .tpz-board .sidehead span{font-size:13px;padding:3px 12px} .sidehead span{font-size:14px} }
+/* ASS27: Eisdorfer splits right under the couple card into R' Dov's side (right) and Yachet's Weber side (left) */
+.tracks.beside{gap:6px}
+.tracks.beside > .track{min-width:0}
+.tracks.beside .card{padding-inline:4px}
+.tracks.beside .card .nm{font-size:13.5px}
+.tracks.beside .card .tg{font-size:11px}
+.tracks.beside .av-lg{width:40px;height:40px}
+.tracks.beside .bridge{font-size:10px;padding:2px 6px}
+/* Inside each Eisdorfer half, the two ancestral lines are stacked (each card full half-width, readable) */
+.tracks.beside .pair{grid-template-columns:1fr;gap:0}
+.tracks.beside .pair > .cc + .cc{margin-top:22px;position:relative}
+.tracks.beside .pair > .cc + .cc::before{content:"";position:absolute;top:-22px;left:0;right:0;border-top:1px dashed color-mix(in srgb,var(--b) 45%,transparent)}

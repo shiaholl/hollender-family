@@ -1252,24 +1252,14 @@
         "tracks": [
             [
                 {
-                    "pair": [
-                        {
-                            "key": "e3a",
-                            "person": "dov-eisdorfer",
-                            "name": {
-                                "yi": "ר' דוב הי\"ד",
-                                "en": "R' Dov הי\"ד"
-                            }
-                        },
-                        {
-                            "key": "e3b",
-                            "person": "rachel-eisdorfer",
-                            "name": {
-                                "yi": "רחל (לעבאוויטש)",
-                                "en": "Rachel (Lebovits)"
-                            }
+                    "node": {
+                        "key": "e3a",
+                        "person": "dov-eisdorfer",
+                        "name": {
+                            "yi": "ר' דוב הי\"ד און רחל (לעבאוויטש)",
+                            "en": "R' Dov Hy\"d & Rachel (Lebovits)"
                         }
-                    ]
+                    }
                 },
                 {
                     "pair": [
@@ -1445,30 +1435,6 @@
                 }
             ],
             [
-                {
-                    "sidehead": {
-                        "yi": "יכט (וועבער)'ס צד",
-                        "en": "Yachet's Side (Weber)"
-                    },
-                    "node": {
-                        "key": "w1",
-                        "person": "avraham-yitzchak-eisdorfer",
-                        "name": {
-                            "yi": "יכט (וועבער)",
-                            "en": "Yachet (Weber)"
-                        },
-                        "detail": {
-                            "role": {
-                                "yi": "ווייב פון ר' אברהם יצחק אייזדארפער ז\"ל",
-                                "en": "Wife of R' Avraham Yitzchak Eisdorfer z\"l"
-                            },
-                            "story": {
-                                "yi": "באבע יכט געבוירן וועבער, טאכטער פון ר' אברהם יודא און רחל וועבער (פאפא גרינדער), מיט א רייכע יחוס-קייט ביזן רמ\"א, מהר\"ל, ש\"ך, סמיכת חכמים, רש\"י און דוד המלך.",
-                                "en": "Baba Yachet née Weber, daughter of R' Avraham Yuda & Ruchel Weber (Pupa founder), carrying a documented lineage to the Rema, Maharal, Shach, Semichas Chachamim, Rashi, and King David."
-                            }
-                        }
-                    }
-                },
                 {
                     "node": {
                         "key": "w2",
@@ -1793,7 +1759,37 @@
                     }
                 }
             ]
-        ]
+        ],
+        "beside": true
+    }
+];
+  // Cards kept for lookups (Circle view, relation chips, search) but not drawn in the Tree.
+  CHAIN_EISDORFER.hidden = [
+    {
+        "key": "w1",
+        "person": "avraham-yitzchak-eisdorfer",
+        "name": {
+            "yi": "יכט (וועבער)",
+            "en": "Yachet (Weber)"
+        },
+        "detail": {
+            "role": {
+                "yi": "ווייב פון ר' אברהם יצחק אייזדארפער ז\"ל",
+                "en": "Wife of R' Avraham Yitzchak Eisdorfer z\"l"
+            },
+            "story": {
+                "yi": "באבע יכט געבוירן וועבער, טאכטער פון ר' אברהם יודא און רחל וועבער (פאפא גרינדער), מיט א רייכע יחוס-קייט ביזן רמ\"א, מהר\"ל, ש\"ך, סמיכת חכמים, רש\"י און דוד המלך.",
+                "en": "Baba Yachet née Weber, daughter of R' Avraham Yuda & Ruchel Weber (Pupa founder), carrying a documented lineage to the Rema, Maharal, Shach, Semichas Chachamim, Rashi, and King David."
+            }
+        }
+    },
+    {
+        "key": "e3b",
+        "person": "rachel-eisdorfer",
+        "name": {
+            "yi": "רחל (לעבאוויטש)",
+            "en": "Rachel (Lebovits)"
+        }
     }
 ];
   var CHAIN_BREUER = [

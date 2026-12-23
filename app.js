@@ -55,7 +55,7 @@
   var chainNodes = {};
   (function walkAll() {
     function walk(items) { items.forEach(function (it) { if (it.node) chainNodes[it.node.key] = it.node; if (it.pair) it.pair.forEach(function (p) { chainNodes[p.key] = p; }); if (it.tracks) it.tracks.forEach(walk); }); }
-    D.COLUMNS.forEach(function (c) { walk(c.chain); });
+    D.COLUMNS.forEach(function (c) { walk(c.chain); if (c.chain.hidden) c.chain.hidden.forEach(function (n) { chainNodes[n.key] = n; }); });
   })();
   function person(id) { return D.PEOPLE.find(function (p) { return p.id === id; }); }
   function sibling(id) { return D.ALL_SIBLINGS.find(function (p) { return p.id === id; }); }
@@ -98,6 +98,7 @@
     "frimet-hollender": pic("frimet-hollender.jpg", "באבע פרומעט האללענדער", "Baba Frimet Hollender"),
     "w1": pic("yachet-eisdorfer.jpg", "באבע יכט אייזדארפער", "Baba Yachet Eisdorfer"),
     "w2": pic("ruchel-weber.jpg", "רחל וועבער", "Ruchel Weber"),
+    "e3a": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "dov-eisdorfer": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "h8e": pic("noda-biyehuda-portrait.jpg", "בעל נודע ביהודה (גראווירונג)", "The Noda BiYehuda (18th-c. engraving)")
   };
@@ -219,13 +220,12 @@
     return items.map(function (it, i) {
       var split = !!(it.tracks && it.tracks.length > 1);
       var h = "";
-      if (i > 0) h += (split && single) ? arrow() : arrow();
-      if (it.sidehead) h += '<div class="sidehead"><span>' + esc(t(it.sidehead)) + "</span></div>";
+      if (i > 0) h += arrow();
       if (it.node) h += chainCard(it.node);
       if (it.pair) h += '<div class="pair">' + it.pair.map(chainCard).join("") + "</div>";
       if (it.tracks) {
-        var two = split && single;
-        h += '<div class="tracks' + (two ? " two" : "") + '" ' + (two ? 'style="display:grid;grid-template-columns:1fr 1fr;align-items:start"' : "") + ">" + it.tracks.map(function (tr) {
+        var two = split && (single || it.beside);
+        h += '<div class="tracks' + (two ? " two" : "") + (it.beside ? " beside" : "") + '" ' + (two ? 'style="display:grid;grid-template-columns:1fr 1fr;align-items:start"' : "") + ">" + it.tracks.map(function (tr) {
           return '<div class="track' + (split ? " split" : "") + '">' + chainItems(tr, single) + "</div>";
         }).join("") + "</div>";
       }
@@ -1521,7 +1521,7 @@
   var NODE_COL = {}, NODE_TRACK = {};
   (function () {
     function w(items, col, tr) { items.forEach(function (it) { if (it.node) { NODE_COL[it.node.key] = col; NODE_TRACK[it.node.key] = tr; } if (it.pair) it.pair.forEach(function (q) { NODE_COL[q.key] = col; NODE_TRACK[q.key] = tr; }); if (it.tracks) it.tracks.forEach(function (x, i) { w(x, col, i); }); }); }
-    D.COLUMNS.forEach(function (c) { w(c.chain, c.key, null); });
+    D.COLUMNS.forEach(function (c) { w(c.chain, c.key, null); if (c.chain.hidden) c.chain.hidden.forEach(function (n) { NODE_COL[n.key] = c.key; }); });
   })();
   var PERSON_COL = { "avrum-yitzchok": "shared", "zev": "shared", "shia-yides": "shared", "sib-shia": "shared", "sib-yides": "shared" };
   Object.keys(NODE_COL).forEach(function (k) { var n = chainNodes[k]; if (n.person && !n.detail && !PERSON_COL[n.person]) PERSON_COL[n.person] = NODE_COL[k]; });
