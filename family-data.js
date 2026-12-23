@@ -97,7 +97,7 @@
     { id: "gp-z-4", side: "zafir", name: { yi: "\u05DE\u05E9\u05D4", en: "Moshe" } },
     { id: "gp-z-5", side: "zafir", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } },
     { id: "gp-z-6", side: "zafir", name: { yi: "אסתר יענטא (גליק)", en: "Esther Yenta (Glick)" } },
-    { id: "gp-z-7", side: "zafir", name: { yi: "\u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7", en: "Yitzchak Isaac" } },
+    { id: "gp-z-7", side: "zafir", name: { yi: "יצחק אייזיק (ייצי)", en: "Yitzchak Isaac (Itzy)" } },
     { id: "gp-z-8", side: "zafir", name: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05DE\u05E2\u05E0\u05D3\u05DC", en: "Mordechai Mendel" } },
     { id: "gp-z-9", side: "zafir", name: { yi: "\u05D9\u05D5\u05E9\u05E2", en: "Shia" } },
     { id: "gp-e-1", side: "eisdorfer", name: { yi: "\u05DE\u05E9\u05D4 \u05D3\u05D5\u05D1", en: "Moshe Dov" }, parent: true },
