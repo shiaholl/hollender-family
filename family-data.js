@@ -231,7 +231,7 @@
       id: "chana-faiga-hollender",
       branch: "zafir",
       gen: 2,
-      name: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05D6\u05D0\u05E4\u05D9\u05E8)", en: "Chana Faiga Hollender (n\xE9e Zafir)" },
+      name: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05D6\u05D0\u05E4\u05D9\u05E8)", en: "Chana Faiga Hollender (Zafir)" },
       role: { yi: "\u05D1\u05D0\u05D1\u05E2 (\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05DE\u05D0\u05DE\u05E2)", en: "Grandmother (Shia's mother)" },
       towns: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Williamsburg, NY" },
       namesake: {
@@ -259,7 +259,7 @@
       id: "esther-perl-eisdorfer",
       branch: "breuer",
       gen: 2,
-      name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05E4\u05E2\u05E8\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8)", en: "Esther Perl Eisdorfer (n\xE9e Breier)" },
+      name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05E4\u05E2\u05E8\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8)", en: "Esther Perl Eisdorfer (Breier)" },
       role: { yi: "\u05D1\u05D0\u05D1\u05E2 (\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05DE\u05D0\u05DE\u05E2)", en: "Grandmother (Yides's mother)" },
       towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
       story: {
@@ -308,12 +308,12 @@
       "branch": "hollender",
       "gen": 3,
       "name": {
-        "yi": "פרומעט האללענדער (געב' ווייס)",
-        "en": "Frimet Hollender (née Weiss)"
+        "yi": "פרומעט האללענדער (ווייס)",
+        "en": "Frimet Hollender (Weiss)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן ווייס)",
-        "en": "Great-grandmother (née Weiss)"
+        "en": "Great-grandmother (Weiss)"
       },
       "towns": {
         "yi": "וויליאמסבורג, ניו יארק",
@@ -370,12 +370,12 @@
       "branch": "zafir",
       "gen": 3,
       "name": {
-        "yi": "רבקה זאפיר (געב' איימער)",
-        "en": "Rivkah Zafir (née Eimer)"
+        "yi": "רבקה זאפיר (איימער)",
+        "en": "Rivkah Zafir (Eimer)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן איימער)",
-        "en": "Great-grandmother (née Eimer)"
+        "en": "Great-grandmother (Eimer)"
       },
       "towns": {
         "yi": "בני ברק → וויליאמסבורג, ניו יארק",
@@ -426,12 +426,12 @@
       "branch": "eisdorfer",
       "gen": 3,
       "name": {
-        "yi": "יכט אייזדארפער (געב' וועבער)",
-        "en": "Yachet Eisdorfer (née Weber)"
+        "yi": "יכט אייזדארפער (וועבער)",
+        "en": "Yachet Eisdorfer (Weber)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן וועבער)",
-        "en": "Great-grandmother (née Weber)"
+        "en": "Great-grandmother (Weber)"
       },
       "towns": {
         "yi": "ניו יארק",
@@ -476,12 +476,12 @@
       "branch": "breuer",
       "gen": 3,
       "name": {
-        "yi": "חסיה פריידא תרצה ברייער (געב' וואלדמאן)",
-        "en": "Chasya Freida Tirtza Breier (née Waldman)"
+        "yi": "חסיה פריידא תרצה ברייער (וואלדמאן)",
+        "en": "Chasya Freida Tirtza Breier (Waldman)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן וואלדמאן)",
-        "en": "Great-grandmother (née Waldman)"
+        "en": "Great-grandmother (Waldman)"
       },
       "towns": {
         "yi": "מאנטרעאל → בארא פארק",
@@ -521,8 +521,8 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "ר' אליקים צבי (געציל) און שרה (געב' פרידמאן) האללענדער",
-        "en": "R' Elyakim Tzvi (Getzil) & Sarah (née Friedman) Hollender"
+        "yi": "ר' אליקים צבי (געציל) און שרה (פרידמאן) האללענדער",
+        "en": "R' Elyakim Tzvi (Getzil) & Sarah (Friedman) Hollender"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און עלטער-עלטער-באבע",
@@ -561,7 +561,7 @@
       id: "sarah-hollender",
       branch: "hollender",
       gen: 4,
-      name: { yi: "\u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Sarah Hollender (n\xE9e Friedman)" },
+      name: { yi: "\u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Sarah Hollender (Friedman)" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandmother" },
       dates: { yi: `\u05E0\u05E4' \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4 / 15 \u05D0\u05E4\u05E8\u05D9\u05DC 2015`, en: "d. 26 Nissan 5775 / Apr 15, 2015" },
       yahrzeit: { yi: '\u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF', en: "26 Nissan" },
@@ -641,7 +641,7 @@
       id: "rachel-eisdorfer",
       branch: "eisdorfer",
       gen: 4,
-      name: { yi: "\u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC (\u05E8\u05D0\u05D6\u05D0) \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9)", en: "Bubby Rachel (R\xF3za) Eisdorfer (n\xE9e Lebovits)" },
+      name: { yi: "\u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC (\u05E8\u05D0\u05D6\u05D0) \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9)", en: "Bubby Rachel (R\xF3za) Eisdorfer (Lebovits)" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandmother" },
       dates: { yi: '~1921 - \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2 (4 \u05D0\u05E4\u05E8\u05D9\u05DC 2013, \u05E2\u05DC\u05D8\u05E2\u05E8 91)', en: "~1921 - 24 Nissan 5773 (Apr 4, 2013, age 91)" },
       yahrzeit: { yi: '\u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF', en: "24 Nissan" },
@@ -661,9 +661,9 @@
       id: "moshe-bracha-breuer",
       branch: "breuer",
       gen: 4,
-      name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05D2\u05E2\u05D1' \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel (n\xE9e Lichtman) Breier" },
+      name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel (Lichtman) Breier" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Breier)" },
-      dates: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4: 1901-1973 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10099) \xB7 \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF): \u05D2\u05E2\u05D1' 1903, \u05E0\u05E4' \u05D8' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE\"\u05D8 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10464), 86 \u05D9\u05D0\u05E8", en: "R' Moshe ben R' Chaim Aryeh: 1901-1973 (NJ, #10099) · Bracha Eidel (née Lichtman): b. 1903, d. 9 Nissan 5749 (NJ, #10464), age 86" },
+      dates: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4: 1901-1973 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10099) \xB7 \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF): \u05D2\u05E2\u05D1' 1903, \u05E0\u05E4' \u05D8' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE\"\u05D8 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10464), 86 \u05D9\u05D0\u05E8", en: "R' Moshe ben R' Chaim Aryeh: 1901-1973 (NJ, #10099) · Bracha Eidel (Lichtman): b. 1903, d. 9 Nissan 5749 (NJ, #10464), age 86" },
       towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9 \xB7 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05D0\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u05D0\u05D5\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Hungary \u2192 New Jersey \xB7 sons in Montreal & Kiryas Yoel" },
       namesake: {
         yi: "'\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC' \u05D0\u05D9\u05D6 \u05D0 \u05D1\u05D0\u05DC\u05D9\u05D1\u05D8\u05E2\u05E8 \u05E4\u05D0\u05DE\u05D9\u05DC\u05D9\u05E2-\u05E0\u05D0\u05DE\u05E2\u05DF \u05D5\u05D5\u05D0\u05E1 \u05D2\u05D9\u05D9\u05D8 \u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D0\u05D9\u05DF \u05D3\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4!",
@@ -945,7 +945,7 @@
     { id: "g9", kind: "places", src: "./photos/debrecen-32-simonffy-house.jpg", ratio: "1100/624", title: { yi: "32a Simonffy utca, \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF", en: "32a Simonffy utca, Debrecen" }, caption: { yi: "\u05D3\u05D0\u05E1 \u05D4\u05D5\u05D9\u05D6 \u05D5\u05D5\u05D0\u05D5 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF", en: "The family house in Debrecen, Hungary" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
     { id: "g10", kind: "matzeivos", src: "./photos/matzeiva-r-dov-eisdorfer-10713.jpg", ratio: "825/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `Matzeiva: R' Dov Eisdorfer \u05D4\u05D9\"\u05D3` }, caption: { yi: `\u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB\"\u05D2 (#10713)`, en: "20 Tishrei 5723 (#10713)" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
     { id: "g11", kind: "matzeivos", src: "./photos/matzeiva-chaim-zafir-184.jpg", ratio: "491/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D6"\u05DC`, en: `Matzeiva: R' Chaim Zafir z"l` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#184), \u05DB"\u05D0 \u05E1\u05D9\u05D5\u05DF \u05EA\u05E9\u05E1"\u05D3', en: "Kiryas Yoel (#184), 21 Sivan 5764" }, branch: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" } },
-    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "\u05DE\u05E6\u05D1\u05D4: \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Matzeiva: Sarah Hollender (n\xE9e Friedman)" }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1211), \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
+    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "\u05DE\u05E6\u05D1\u05D4: \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Matzeiva: Sarah Hollender (Friedman)" }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1211), \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
     { id: "g13", kind: "matzeivos", src: "./photos/matzeiva-laks-1793.jpg", ratio: "544/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (\u05D4\u05D6\u05DB\u05E8\u05D4 \u05E4\u05D0\u05E8 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D4\u05D9\"\u05D3)`, en: `Matzeiva: R' Yehosef Laks (memorializing R' Avraham David \u05D4\u05D9\"\u05D3)` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1793), \u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9"\u05D3', en: "Kiryas Yoel (#1793), 18 Elul 5704" }, branch: { yi: "\u05DC\u05D0\u05E7\u05E1", en: "Laks" } },
     { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: '\u05DE\u05E6\u05D1\u05D4: \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103), \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
     {"id": "g32", "kind": "matzeivos", "src": "./photos/matzeiva-simcha-waldman-2339.jpg", "ratio": "1300/2600", "people": ["fraida-breuer", "chaim-waldman"], "title": {"yi": "מצבה: ר' שמחה וואלדמאן ז\"ל", "en": "Matzeiva: R' Simcha Waldman z\"l"}, "caption": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן הרה\"ח ר' חיים וואלדמאן ז\"ל, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, son of R' Chaim Waldman z\"l, mother's name Yides"}, "branch": {"yi": "ברייער", "en": "Breier"}},
@@ -1862,8 +1862,8 @@
                     },
                     "detail": {
                       "role": {
-                        "yi": "טאטע פון רחל וועבער (געב' טעללער)",
-                        "en": "Father of Ruchel Weber (née Teller)"
+                        "yi": "טאטע פון רחל וועבער (טעללער)",
+                        "en": "Father of Ruchel Weber (Teller)"
                       },
                       "town": {
                         "yi": "נירעדהאזע און ראצפערט, אונגארן",
