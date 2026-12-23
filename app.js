@@ -901,15 +901,15 @@
   var MAP_BRANCHES = {
     rahov: ["hollender"], chust: ["eisdorfer"], ungvar: ["eisdorfer"], debrecen: ["eisdorfer"],
     buczacz: ["hollender", "eisdorfer"], pupa: ["eisdorfer"], premishlan: ["hollender"], zlotchov: ["hollender"],
-    "bnei-brak": ["zafir"], montreal: ["breuer"], williamsburg: ["eisdorfer"], "boro-park": ["breuer"],
-    "kiryas-yoel": ["hollender", "zafir", "eisdorfer", "breuer"], suffern: ["hollender", "zafir", "eisdorfer", "breuer"]
+    "bnei-brak": ["zafir"], montreal: ["breuer"], williamsburg: ["eisdorfer", "hollender", "zafir"], "boro-park": ["breuer"],
+    "kiryas-yoel": ["hollender", "zafir", "eisdorfer", "breuer"], monsey: ["hollender", "zafir", "eisdorfer", "breuer"]
   };
   var MAP_REGION = { rahov: "europe", chust: "europe", ungvar: "europe", debrecen: "europe", buczacz: "europe", pupa: "europe", premishlan: "europe", zlotchov: "europe",
-    "bnei-brak": "israel", montreal: "america", williamsburg: "america", "boro-park": "america", "kiryas-yoel": "america", suffern: "america" };
+    "bnei-brak": "israel", montreal: "america", williamsburg: "america", "boro-park": "america", "kiryas-yoel": "america", monsey: "america" };
   var MAP_JOURNEY = {
-    hollender: ["rahov", "kiryas-yoel", "suffern"],
-    zafir: ["bnei-brak", "kiryas-yoel", "suffern"],
-    eisdorfer: ["ungvar", "debrecen", "williamsburg", "kiryas-yoel", "suffern"],
+    hollender: ["rahov", "kiryas-yoel", "monsey"],
+    zafir: ["bnei-brak", "kiryas-yoel", "monsey"],
+    eisdorfer: ["ungvar", "debrecen", "williamsburg", "kiryas-yoel", "monsey"],
     breuer: ["montreal", "boro-park", "kiryas-yoel"]
   };
   var MAP_SHORT = {
@@ -917,7 +917,7 @@
     debrecen: { yi: "דעברעצין", en: "Debrecen" }, buczacz: { yi: "★ בוטשאטש", en: "★ Buczacz" }, pupa: { yi: "פאפא", en: "Pupa" },
     premishlan: { yi: "★ פרעמישלאן", en: "★ Premishlan" }, zlotchov: { yi: "★ זלאטשאוו", en: "★ Zlotchov" },
     "bnei-brak": { yi: "בני ברק", en: "Bnei Brak" }, montreal: { yi: "מאנטרעאל", en: "Montreal" }, williamsburg: { yi: "וויליאמסבורג", en: "Williamsburg" },
-    "boro-park": { yi: "בארא פארק", en: "Boro Park" }, "kiryas-yoel": { yi: "קרית יואל", en: "Kiryas Yoel" }, suffern: { yi: "סאפערן", en: "Suffern" }
+    "boro-park": { yi: "בארא פארק", en: "Boro Park" }, "kiryas-yoel": { yi: "קרית יואל", en: "Kiryas Yoel" }, monsey: { yi: "מאנסי", en: "Monsey" }
   };
   var MAP_LINE = {
     rahov: { yi: "האללענדער היים שטעטל אין מאראמאראש", en: "Hollender hometown in Maramures" },
@@ -930,10 +930,10 @@
     zlotchov: { yi: "דער זלאטשאווער מגיד, אויף דער לאקס קייט", en: "The Zlotchover Maggid, on the Laks chain" },
     "bnei-brak": { yi: "זאפיר און איימער האבן דא איבערגעבויט נאך דער מלחמה", en: "Zafir and Eimer rebuilt here after the war" },
     montreal: { yi: "ערשטע סטאנציע פון די ברייער ברידער אין קאנאדע", en: "First stop of the Breier brothers in Canada" },
-    williamsburg: { yi: "ר' דוב און באבע רחל אייזדארפער", en: "R' Dov and Bubby Rachel Eisdorfer" },
+    williamsburg: { yi: "היים פון יושע'ס עלטערן און ביידע זיידעס, און ר' דוב אייזדארפער", en: "Home of Shia's parents and both grandfathers, and R' Dov Eisdorfer" },
     "boro-park": { yi: "היים פון ר' שלמה זאב ברייער נאך מאנטרעאל", en: "Home of R' Shlomo Zev Breier after Montreal" },
     "kiryas-yoel": { yi: "דער בית עולם פון אלע 4 צווייגן", en: "Resting place across all 4 branches" },
-    suffern: { yi: "היינטיגע היים פון יושע, יודת און די קינדער", en: "Home today of Shia, Yides and the children" }
+    monsey: { yi: "היינטיגע היים פון יושע, יודת, די קינדער, און יודת'ס עלטערן און ברידער", en: "Home today of Shia, Yides, the children, and Yides's parents and brothers" }
   };
   var MAP_PEOPLE = {
     rahov: ["h_yz0", "yisrael-moshe-hollender", "getzil-hollender"],
@@ -946,10 +946,10 @@
     zlotchov: ["h8c"],
     "bnei-brak": ["chaim-zafir", "yehoshua-esther-eimer"],
     montreal: ["shlomo-zev-breuer"],
-    williamsburg: ["dov-eisdorfer", "rachel-eisdorfer"],
+    williamsburg: ["matisyahu-hollender", "chana-faiga-hollender", "yaakov-zalman-hollender", "dovid-dov-zafir", "dov-eisdorfer", "rachel-eisdorfer"],
     "boro-park": ["shlomo-zev-breuer"],
     "kiryas-yoel": ["getzil-hollender", "sarah-hollender", "chaim-zafir", "rachel-eisdorfer", "shlomo-zev-breuer"],
-    suffern: ["sib-shia", "sib-yides", "avrum-yitzchok", "zev"]
+    monsey: ["sib-shia", "sib-yides", "avrum-yitzchok", "zev", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "sib-shmuel-yoel", "sib-yaakov-yosef", "sib-chanani", "sib-shimon"]
   };
   var MAP_CHIP = {
     "h_yz0": { yi: "ר' יעקב זלמן (ראחאוו)", en: "R' Yaakov Zalman (Rahov)" },
@@ -968,6 +968,10 @@
     "yehoshua-esther-eimer": { yi: "ר' יהושע און אסתר יענטא איימער", en: "R' Yehoshua & Esther Yenta Eimer" },
     "shlomo-zev-breuer": { yi: "ר' שלמה זאב ברייער", en: "R' Shlomo Zev Breier" },
     "sarah-hollender": { yi: "שרה (פרידמאן)", en: "Sarah (Friedman)" },
+    "matisyahu-hollender": { yi: "ר' מתתיהו דוב", en: "R' Matisyahu Dov" }, "chana-faiga-hollender": { yi: "חנה פייגא", en: "Chana Faiga" },
+    "yaakov-zalman-hollender": { yi: "ר' יעקב זלמן און פרומעט", en: "R' Yaakov Zalman & Frimet" }, "dovid-dov-zafir": { yi: "ר' דוד דוב און רבקה", en: "R' Dovid Dov & Rivkah" },
+    "moshe-dov-eisdorfer": { yi: "ר' משה דוב", en: "R' Moshe Dov" }, "esther-perl-eisdorfer": { yi: "אסתר פרל", en: "Esther Perl" },
+    "sib-shmuel-yoel": { yi: "שמואל יואל", en: "Yoely" }, "sib-yaakov-yosef": { yi: "יעקב יוסף", en: "Yanky" }, "sib-chanani": { yi: "חנני יום טוב ליפא", en: "Lippy" }, "sib-shimon": { yi: "שמעון", en: "Shimmy" },
     "sib-shia": { yi: "יושע", en: "Shia" }, "sib-yides": { yi: "יודת", en: "Yides" },
     "avrum-yitzchok": { yi: "אברהם יצחק", en: "Avrum Yitzchok" }, "zev": { yi: "שלמה זאב", en: "Shloma Zev" }
   };
@@ -1055,8 +1059,8 @@
   function rootsViewH() { return rootsNarrowView() ? ROOTS_VIEW_H_NARROW : ROOTS_GEO.h; }
   function rootsUsBox() { return rootsNarrowView() ? ROOTS_US_BOX_NARROW : ROOTS_US_BOX; }
   // Small clean offsets (insetting px) so the four New York area pins don't sit on top of each other.
-  var ROOTS_US_NUDGE_NARROW = { montreal: [0, 0], "kiryas-yoel": [-16, -50], suffern: [16, -17], williamsburg: [-16, 17], "boro-park": [16, 62] };
-  var ROOTS_US_NUDGE = { montreal: [0, 0], "kiryas-yoel": [-6, -26], suffern: [6, -9], williamsburg: [-6, 9], "boro-park": [6, 26] };
+  var ROOTS_US_NUDGE_NARROW = { montreal: [0, 0], "kiryas-yoel": [-16, -50], monsey: [16, -17], williamsburg: [-16, 17], "boro-park": [16, 62] };
+  var ROOTS_US_NUDGE = { montreal: [0, 0], "kiryas-yoel": [-6, -26], monsey: [6, -9], williamsburg: [-6, 9], "boro-park": [6, 26] };
   var ROOTS_PREF = {
     zlotchov: [300, 270, 330, 0, 240],
     premishlan: [180, 210, 150, 240, 120],
@@ -1228,7 +1232,7 @@
   }
   function rootsAwayHtml(towns) {
     var groups = [
-      { k: "america", yi: "ניו יארק און מאנטרעאל", en: "New York & Montreal", order: ["montreal", "kiryas-yoel", "suffern", "williamsburg", "boro-park"] }
+      { k: "america", yi: "ניו יארק און מאנטרעאל", en: "New York & Montreal", order: ["montreal", "kiryas-yoel", "monsey", "williamsburg", "boro-park"] }
     ];
     var h = groups.map(function (g) {
       var list = towns.filter(function (tw) { return MAP_REGION[tw.id] === g.k; });
@@ -1249,7 +1253,7 @@
   var ROOTS_US_PREF = {
     montreal: [180, 0, 150, 210],
     "kiryas-yoel": [180, 150, 210, 120],
-    suffern: [0, 30, 330, 60],
+    monsey: [0, 30, 330, 60],
     williamsburg: [180, 210, 150, 240],
     "boro-park": [0, 330, 30, 300]
   };
@@ -1316,7 +1320,7 @@
       var side = (id === "montreal" || id === "kiryas-yoel" || (id === "williamsburg" && narrowV)) ? -1 : 1;
       // label center y: nudge toward the pin row, but keep the four NY labels in separate rows
       var x0 = side < 0 ? pin[0] - gap - lw : pin[0] + gap;
-      var dy = { desktop: { williamsburg: -3, "boro-park": 3 }, narrow: { montreal: 3, suffern: -3 } }[narrowV ? "narrow" : "desktop"][id] || 0;
+      var dy = { desktop: { williamsburg: -3, "boro-park": 3 }, narrow: { montreal: 3, monsey: -3 } }[narrowV ? "narrow" : "desktop"][id] || 0;
       var y0 = pin[1] - lh / 2 + dy;
       x0 = Math.max(usBox.x0 + 5, Math.min(x0, usBox.x1 - 5 - lw));
       y0 = Math.max(usBox.y0 + 5, Math.min(y0, usBox.y1 - 5 - lh));
