@@ -1,7 +1,7 @@
 
 (function () {
   var D = window.FD;
-  var state = { lang: "yi", tab: "tree", view: "tree", fanZoom: 1, fanX: 0, fanY: 0, branch: "all", sibs: {}, town: "buczacz", gfilter: "all", lb: -1 };
+  var state = { lang: "yi", tab: "tree", view: "tree", fanZoom: 1, fanX: 0, fanY: 0, branch: "all", sibs: {}, town: "buczacz", gfilter: "all", dfilter: "all", lb: -1 };
   try { var sl = localStorage.getItem("fh-lang"); if (sl === "en" || sl === "yi") state.lang = sl; } catch (e) {}
 
   function yi() { return state.lang === "yi"; }
@@ -174,7 +174,8 @@
     { key: "tree", yi: "יוחס", en: "Family Tree" },
     { key: "map", yi: "מאפע", en: "Roots Map" },
     { key: "stories", yi: "מעשיות", en: "Stories" },
-    { key: "photos", yi: "בילדער", en: "Photos" }
+    { key: "photos", yi: "בילדער", en: "Photos" },
+    { key: "dates", yi: "לוח", en: "Dates" }
   ];
   function renderHeader() {
     document.documentElement.lang = yi() ? "yi" : "en";
@@ -677,7 +678,6 @@
   function tpzBar() {
     var resetLbl = yi() ? "צוריקשטעלן" : "Reset";
     return '<div class="tpz-bar noprint">' +
-      '<span class="tpz-hint">' + (yi() ? "שלעפט צו רוקן · צוויי פינגער צו פארגרעסערן" : "Drag to move · Pinch to zoom") + "</span>" +
       '<div class="fan-ctrls" dir="ltr">' +
         '<button type="button" class="fbtn" data-tpz="out" aria-label="' + (yi() ? "פארקלענערן" : "Zoom out") + '">−</button>' +
         '<button type="button" class="fbtn fbtn-reset" data-tpz="reset" aria-label="' + resetLbl + '" title="' + resetLbl + '"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4.5v4.6h4.6"/></svg></button>' +
@@ -2240,7 +2240,7 @@
   function renderAll() {
     renderHeader();
     TABS.forEach(function (tb) { document.getElementById("panel-" + tb.key).hidden = state.tab !== tb.key; });
-    renderTree(); renderStories(); renderGallery(); if (state.tab === "map") renderMap();
+    renderTree(); renderStories(); renderGallery(); renderDates(); if (state.tab === "map") renderMap();
   }
 
   // On touch screens the tap areas around pins and labels are enlarged, so crowded towns can overlap.
@@ -2320,6 +2320,7 @@
     if (b.dataset.open) { if (e.sibRowHandled) return; navStack = []; openDetail(b.dataset.open); return; }
     if (b.dataset.town) { selectTown(b.dataset.town); return; }
     if (b.dataset.gf) { state.gfilter = b.dataset.gf; renderGallery(); return; }
+    if (b.dataset.df) { state.dfilter = b.dataset.df; renderDates(); return; }
     if (b.dataset.lb != null) {
       var list = visibleGallery().map(function (g) { return { src: g.src, cap: t(g.title) + ", " + t(g.caption) }; });
       var ppl = visibleGallery().map(galleryPeople);
@@ -2361,5 +2362,112 @@
     if (!lb.hidden && e.key === "ArrowRight") stepLb(1);
   });
   window.addEventListener("beforeprint", function () { if (state.view === "fan") { state.fanZoom = 1; state.fanX = 0; state.fanY = 0; updateFanTransform(); } });
+
+  // ---------- ASS43: Dates tab (upcoming yahrzeits and birthdays, by the Hebrew calendar) ----------
+  var DATE_EVENTS = [
+    { type: "birthday", open: "avrum-yitzchok", m: "Elul", d: 10, name: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }, heb: { yi: "י' אלול", en: "10 Elul" }, born: 5778 },
+    { type: "birthday", open: "zev", m: "Kislev", d: 15, name: { yi: "שלמה זאב האללענדער", en: "Shloma Zev Hollender" }, heb: { yi: "ט\"ו כסלו", en: "15 Kislev" }, born: 5787 },
+    { type: "yahrzeit", open: "sarah-hollender", m: "Nisan", d: 26, name: { yi: "שרה האללענדער (פרידמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "כ\"ו ניסן", en: "26 Nissan" } },
+    { type: "yahrzeit", open: "getzil-hollender", m: "Kislev", d: 21, name: { yi: "ר' אליקים צבי (געציל) האללענדער ז\"ל", en: "R' Elyakim Tzvi (Getzil) Hollender z\"l" }, heb: { yi: "כ\"א כסלו", en: "21 Kislev" } },
+    { type: "yahrzeit", open: "chaim-zafir", m: "Sivan", d: 21, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "כ\"א סיון", en: "21 Sivan" } },
+    { type: "yahrzeit", open: "chaim-zafir", m: "Kislev", d: 28, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ח כסלו", en: "28 Kislev" } },
+    { type: "yahrzeit", open: "yehoshua-esther-eimer", m: "Nisan", d: 10, name: { yi: "אסתר יענטא איימער ע\"ה", en: "Esther Yenta Eimer a\"h" }, heb: { yi: "י' ניסן", en: "10 Nissan" } },
+    { type: "yahrzeit", open: "dov-eisdorfer", m: "Tishrei", d: 20, name: { yi: "ר' דוב (בערל) אייזדארפער הי\"ד", en: "R' Dov (Berl) Eisdorfer הי\"ד" }, heb: { yi: "כ' תשרי", en: "20 Tishrei" } },
+    { type: "yahrzeit", open: "rachel-eisdorfer", m: "Nisan", d: 24, name: { yi: "באבע רחל אייזדארפער (לעבאוויטש) ע\"ה", en: "Bubby Rachel Eisdorfer (Lebovits) a\"h" }, heb: { yi: "כ\"ד ניסן", en: "24 Nissan" } },
+    { type: "yahrzeit", open: "avraham-yitzchak-eisdorfer", m: "Adar1", d: 22, name: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל", en: "R' Avraham Yitzchak Eisdorfer z\"l" }, heb: { yi: "כ\"ב אדר א'", en: "22 Adar I" } },
+    { type: "yahrzeit", open: "moshe-bracha-breuer", m: "Av", d: 20, name: { yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breier z\"l" }, heb: { yi: "כ' אב", en: "20 Av" } },
+    { type: "yahrzeit", open: "moshe-bracha-breuer", m: "Nisan", d: 9, name: { yi: "ברכה איידל ברייער (ליכטמאן) ע\"ה", en: "Bracha Eidel Breier (Lichtman) a\"h" }, heb: { yi: "ט' ניסן", en: "9 Nissan" } },
+    { type: "yahrzeit", open: "yisrael-moshe-hollender", m: "Kislev", d: 20, name: { yi: "ר' ישראל משה האללענדער הי\"ד", en: "R' Yisrael Moshe Hollender הי\"ד" }, heb: { yi: "כ' כסלו", en: "20 Kislev" } },
+    { type: "yahrzeit", open: "yisrael-moshe-hollender", m: "Iyyar", d: 25, name: { yi: "אלטא גאלדא האללענדער הי\"ד", en: "Alta Golda Hollender הי\"ד" }, heb: { yi: "כ\"ה אייר", en: "25 Iyar" } },
+    { type: "yahrzeit", open: "avraham-david-laks", m: "Elul", d: 18, name: { yi: "המקובל ר' אברהם דוד לאקס הי\"ד", en: "Mekubal R' Avraham David Laks הי\"ד" }, heb: { yi: "י\"ח אלול", en: "18 Elul" } },
+    { type: "yahrzeit", open: "avraham-david-laks", m: "Kislev", d: 14, name: { yi: "חיה רחל לאקס ע\"ה", en: "Chaya Rachel Laks a\"h" }, heb: { yi: "י\"ד כסלו", en: "14 Kislev" } },
+    { type: "yahrzeit", open: "fraida-breuer", m: "Nisan", d: 9, name: { yi: "ר' שמחה וואלדמאן ז\"ל", en: "R' Simcha Waldman z\"l" }, heb: { yi: "ט' ניסן", en: "9 Nissan" }, note: { yi: "ברודער פון באבע פריידא", en: "Brother of Baba Fraida" } }
+  ];
+  var hebFmt = null;
+  function hebParts(dt) {
+    if (!hebFmt) hebFmt = new Intl.DateTimeFormat("en-u-ca-hebrew", { year: "numeric", month: "long", day: "numeric" });
+    var o = {};
+    hebFmt.formatToParts(dt).forEach(function (p) { o[p.type] = p.value; });
+    return { y: parseInt(o.year, 10), m: o.month, d: parseInt(o.day, 10) };
+  }
+  function hebLeap(y) { return (7 * y + 1) % 19 < 7; }
+  function hebMonthMatches(want, got, year) {
+    if (want === "Adar1") return got === "Adar I" || got === "Adar";
+    if (want === "Adar") return got === "Adar" || got === "Adar II";
+    if (want === "Tishrei") return got === "Tishri" || got === "Tishrei";
+    if (want === "Iyyar") return got === "Iyar" || got === "Iyyar";
+    return want === got;
+  }
+  function nextOccurrence(ev, today) {
+    for (var i = 0; i < 800; i++) {
+      var dt = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12);
+      var h = hebParts(dt);
+      if (h.d === ev.d && hebMonthMatches(ev.m, h.m, h.y)) return { date: dt, days: i, hy: h.y };
+      // a 30th that falls in a short month is kept on the 29th
+      if (ev.d === 30 && h.d === 29 && i > 0) {
+        var nx = hebParts(new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + 1, 12));
+        if (nx.d === 1 && hebMonthMatches(ev.m, h.m, h.y)) return { date: dt, days: i, hy: h.y };
+      }
+    }
+    return null;
+  }
+  function countdown(days) {
+    if (days === 0) return yi() ? "היינט" : "Today";
+    if (days === 1) return yi() ? "מארגן" : "Tomorrow";
+    return yi() ? "אין " + days + " טעג" : "In " + days + " days";
+  }
+  var YI_MON_SHORT = ["יאנואר", "פעברואר", "מערץ", "אפריל", "מאי", "יוני", "יולי", "אויגוסט", "סעפטעמבער", "אקטאבער", "נאוועמבער", "דעצעמבער"];
+  var YI_DAYS_SHORT = ["זונטאג", "מאנטאג", "דינסטאג", "מיטוואך", "דאנערשטאג", "פרייטאג", "שבת"];
+  function fmtGreg(dt, monthOnly) {
+    if (!yi()) return dt.toLocaleDateString("en-US", monthOnly ? { month: "long", year: "numeric" } : { weekday: "short", month: "short", day: "numeric" });
+    if (monthOnly) return YI_MON_SHORT[dt.getMonth()] + " " + dt.getFullYear();
+    return YI_DAYS_SHORT[dt.getDay()] + ", " + dt.getDate() + " " + YI_MON_SHORT[dt.getMonth()];
+  }
+  function renderDates() {
+    var host = document.getElementById("dates"); if (!host) return;
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12);
+    var list = DATE_EVENTS.filter(function (ev) { return state.dfilter === "all" || (state.dfilter === "yahrzeit" ? ev.type === "yahrzeit" : ev.type === "birthday"); })
+      .map(function (ev) { var n = nextOccurrence(ev, today); return n ? { ev: ev, n: n } : null; }).filter(Boolean)
+      .sort(function (a, b) { return a.n.days - b.n.days; });
+    var pills = [
+      { k: "all", yi: "אלע", en: "All" },
+      { k: "yahrzeit", yi: "יארצייטן", en: "Yahrzeits" },
+      { k: "birthday", yi: "געבורטסטעג", en: "Birthdays" }
+    ];
+    var h = printTitle("dates") + '<div class="dates-wrap"><div class="pills noprint dates-pills">' + pills.map(function (x) {
+      return '<button class="pill" data-df="' + x.k + '" aria-pressed="' + (state.dfilter === x.k) + '" style="--b:var(--shared)">' + esc(yi() ? x.yi : x.en) + "</button>";
+    }).join("") + "</div><ol class=\"dates-list\">";
+    var lastMonth = "";
+    list.forEach(function (it) {
+      var ev = it.ev, dt = it.n.date;
+      var mk = dt.getFullYear() + "-" + dt.getMonth();
+      if (mk !== lastMonth) {
+        lastMonth = mk;
+        h += '<li class="dates-month">' + esc(fmtGreg(dt, true)) + "</li>";
+      }
+      var g = fmtGreg(dt, false);
+      var heb = t(ev.heb);
+      if (ev.type === "birthday") heb += " " + hebYear(it.n.hy) + (yi() ? " (ווערט " : " (turns ") + (it.n.hy - ev.born) + ")";
+      else heb += " " + hebYear(it.n.hy);
+      var kind = ev.type === "birthday" ? (yi() ? "געבורטסטאג" : "Birthday") : (yi() ? "יארצייט" : "Yahrzeit");
+      var col = PERSON_COL[ev.open] || "shared";
+      h += '<li><button type="button" class="date-item" data-open="' + esc(ev.open) + '" style="--b:' + (COLORS[col] || COLORS.shared) + '">' +
+        '<span class="date-main"><span class="date-name">' + esc(t(ev.name)) + (ev.note ? ' <span class="date-note">(' + esc(t(ev.note)) + ")</span>" : "") + "</span>" +
+        '<span class="date-sub"><span class="date-kind date-kind-' + ev.type + '">' + esc(kind) + "</span> · " + esc(heb) + " · " + esc(g) + "</span></span>" +
+        '<span class="date-badge' + (it.n.days === 0 ? " is-today" : "") + '">' + esc(countdown(it.n.days)) + "</span></button></li>";
+    });
+    h += "</ol></div>";
+    host.innerHTML = h;
+  }
+  var HEB_ONES = ["", "א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט"], HEB_TENS = ["", "י", "כ", "ל", "מ", "נ", "ס", "ע", "פ", "צ"], HEB_HUND = ["", "ק", "ר", "ש", "ת"];
+  function hebYear(y) {
+    if (!yi()) return String(y);
+    var n = y % 1000, s = "";
+    while (n >= 400) { s += "ת"; n -= 400; }
+    s += HEB_HUND[Math.floor(n / 100)]; n %= 100;
+    if (n === 15) s += "טו"; else if (n === 16) s += "טז"; else { s += HEB_TENS[Math.floor(n / 10)]; s += HEB_ONES[n % 10]; }
+    return s.length > 1 ? s.slice(0, -1) + '"' + s.slice(-1) : s + "'";
+  }
   renderAll();
 })();

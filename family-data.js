@@ -32,7 +32,7 @@
     "shlomo-zev-breuer": { yi: "מאנטרעאל · בארא פארק", en: "Montreal · Boro Park" },
     "fraida-breuer": { yi: "וואלדמאן", en: "Waldman" },
     "chaim-waldman": { yi: "מיהאפאלווא · סיגעט", en: "Mihafolvo · Sighet" },
-    "zalmen-leib-waldman": { yi: "1888-1944 · הי\"ד", en: "1888-1944 · הי\"ד" },
+    "zalmen-leib-waldman": { yi: "תרמ\"ח-תש\"ד · הי\"ד", en: "1888-1944 · הי\"ד" },
     "getzil-sarah-hollender": { yi: "ראחאוו · פרידמאן", en: "Rahov · Friedman" },
     "getzil-hollender": { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \xB7 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Rahov \xB7 Kiryas Yoel" },
     "sarah-hollender": { yi: "\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \xB7 \u05DC\u05D0\u05E7\u05E1", en: "Friedman \xB7 Laks" },
@@ -78,7 +78,7 @@
     { id: "sib-shmuel-yoel", side: "yides", name: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
     { id: "sib-yaakov-yosef", side: "yides", name: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3", en: "Yaakov Yosef" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", alt: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
     { id: "sib-chanani", side: "yides", name: { yi: "\u05D7\u05E0\u05E0\u05D9 \u05D9\u05D5\u05DD \u05D8\u05D5\u05D1 \u05DC\u05D9\u05E4\u05D0", en: "Chananya Yom Tov Lipa" } },
-    { id: "sib-yides", side: "yides", name: { yi: "\u05D9\u05D5\u05D3\u05EA", en: "Yides" }, parent: true },
+    { id: "sib-yides", side: "yides", name: { yi: "\u05D9\u05D5\u05D3\u05EA", en: "Yides" }, parent: true, namesake: { yi: "הייסט נאך איר עלטער-באבע יודת וואלדמאן (דייטש) ע\"ה (1912-1991)", en: "Named after her maternal great-grandmother Yides Waldman (Deutsch) (1912-1991)" } },
     { id: "sib-shimon", side: "yides", name: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF", en: "Shimon" }, image: { src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shimon Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shimon Eisdorfer, Yides's brother" } } }
   ];
   var GRAND_SIBLINGS = [
@@ -212,8 +212,8 @@
       role: { yi: "\u05D8\u05D0\u05D8\u05E2 \u05D0\u05D5\u05DF \u05DE\u05D0\u05DE\u05E2", en: "Parents (Hollender & n\xE9e Eisdorfer)" },
       towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
       story: {
-        yi: "\u05D3\u05D0 \u05E7\u05D5\u05DE\u05E2\u05DF \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05D0\u05DC\u05E2 \u05E4\u05D9\u05E8 \u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2 \u05E6\u05D5\u05D5\u05D9\u05D9\u05D2\u05DF: \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8-\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF-\u05DC\u05D0\u05E7\u05E1, \u05D6\u05D0\u05E4\u05D9\u05E8-\u05D0\u05D9\u05D9\u05DE\u05E2\u05E8, \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8-\u05D5\u05D5\u05E2\u05D1\u05E2\u05E8, \u05D0\u05D5\u05DF \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8-\u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF. \u05D0\u05D5\u05DF \u05D5\u05D5\u05D0\u05E1 \u05D0\u05D9\u05D6 \u05D0\u05D6\u05D5\u05D9 \u05D5\u05D5\u05D0\u05D5\u05E0\u05D3\u05E2\u05E8\u05DC\u05D9\u05DA: \u05D9\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA \u05D8\u05E8\u05E2\u05E4\u05DF \u05D6\u05D9\u05DA \u05E6\u05D5\u05E8\u05D9\u05E7 \u05D1\u05D9\u05D9\u05DD \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1!",
-        en: "Here all four branches come together. And amazingly, both Shia's and Yides's trees meet back at R' Yisrael Dov Laks and the Buczacz Rav!"
+        yi: "דא קומען צוזאמען אלע פיר גאלדענע צווייגן: האללענדער-פרידמאן-לאקס, זאפיר-איימער, אייזדארפער-וועבער, און ברייער-וואלדמאן. און וואס איז אזוי וואונדערליך: יושע און יודת טרעפן זיך צוריק ביים בוטשאטשער רב! יודת הייסט נאך איר עלטער-באבע יודת וואלדמאן (דייטש) ע\"ה (1912-1991).",
+        en: "Here all four branches come together. And amazingly, both Shia's and Yides's trees meet back at R' Yisrael Dov Laks and the Buczacz Rav! Yides is named after her maternal great-grandmother Yides Waldman (Deutsch) (1912-1991)."
       }
     },
     // Generation 2: Grandparents
@@ -407,9 +407,10 @@
         "en": "Great-grandfather (Eisdorfer)"
       },
       "dates": {
-        "yi": "געבוירן 22 אפריל 1946 דעברעצין, נפ' כ\"ב אדר א' תשע\"א (26 פעברואר 2011)",
+        "yi": "געבוירן כ\"א ניסן תש\"ו / 22 אפריל 1946 דעברעצין, נפ' כ\"ב אדר א' תשע\"א (26 פעברואר 2011)",
         "en": "Born Apr 22, 1946 Debrecen, d. 22 Adar I 5771 (Feb 26, 2011)"
       },
+      yahrzeit: { yi: "כ\"ב אדר א'", en: "22 Adar I" },
       "towns": {
         "yi": "דעברעצין (32a Simonffy utca) → ניו יארק",
         "en": "Debrecen (32a Simonffy utca) → New York"
@@ -457,7 +458,7 @@
         "en": "Great-grandfather (Breier)"
       },
       "dates": {
-        "yi": "ארום 1928 אונגארן, נפ' אקטאבער 2021 (באערדיגט קרית יואל)",
+        "yi": "ארום תרפ\"ח (1928) אונגארן, נפ' אקטאבער 2021 (תשפ\"ב), באערדיגט קרית יואל",
         "en": "~1928 Hungary, d. Oct 2021 (buried Kiryas Yoel)"
       },
       "towns": {
@@ -513,7 +514,7 @@
         "en": "2x Great-grandparents (Waldman)"
       },
       "dates": {
-        "yi": "ר' חיים: געב' 31 דעצעמבער 1913 · יהודית (דייטש): 1912-1991 · חתונה: ארום 1938",
+        "yi": "ר' חיים: געב' ב' טבת תרע\"ד (31 דעצעמבער 1913) · יהודית (דייטש): תרע\"ב-תשנ\"א (1912-1991) · חתונה: ארום 1938",
         "en": "R' Chaim: b. Dec 31, 1913 · Yides (Deutsch): 1912-1991 · married circa 1938"
       },
       "towns": {
@@ -527,8 +528,8 @@
         }
       ],
       "story": {
-        "yi": "עלטערן פון חסיה פריידא תרצה (וואלדמאן) ברייער און פון ר' שמחה וואלדמאן ז\"ל. ר' חיים וואלדמאן איז געבוירן געווארן דעם 31סטן דעצעמבער 1913 אין מיהאפאלווא, רומעניע. ער האט חתונה געהאט מיט יהודית (דייטש) ארום 1938 אין סיגעט, רומעניע. זיינע עלטערן זענען געווען ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד.",
-        "en": "Parents of Chasya Freida Tirtza (Waldman) Breier and of R' Simcha Waldman z\"l. R' Chaim Waldman was born December 31, 1913 in Mihafolvo, Romania. He married Yides (Deutsch) around 1938 in Sighet, Romania. His parents were R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד."
+        "yi": "עלטערן פון חסיה פריידא תרצה (וואלדמאן) ברייער און פון ר' שמחה וואלדמאן ז\"ל. ר' חיים וואלדמאן איז געבוירן געווארן דעם 31סטן דעצעמבער 1913 אין מיהאפאלווא, רומעניע. ער האט חתונה געהאט מיט יהודית (דייטש) ארום 1938 אין סיגעט, רומעניע. זיינע עלטערן זענען געווען ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד. זייער אור-אייניקל יודת האללענדער הייסט נאך יהודית (דייטש) וואלדמאן.",
+        "en": "Parents of Chasya Freida Tirtza (Waldman) Breier and of R' Simcha Waldman z\"l. R' Chaim Waldman was born December 31, 1913 in Mihafolvo, Romania. He married Yides (Deutsch) around 1938 in Sighet, Romania. His parents were R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד. Their great-granddaughter Yides Hollender is named after Yides (Deutsch) Waldman."
       }
     },
     {
@@ -544,7 +545,7 @@
         "en": "3x Great-grandparents (Waldman)"
       },
       "dates": {
-        "yi": "ר' זלמן לייב: 1888-1944 · חיה פערל (גרינבוים): 1882-1944",
+        "yi": "ר' זלמן לייב: תרמ\"ח-תש\"ד (1888-1944) · חיה פערל (גרינבוים): געב' כ\"ה תשרי תרמ\"ג (8 אקטאבער 1882), נפ' תש\"ד (1944)",
         "en": "R' Zalmen Leib: 1888-1944 · Chaya Perel (Greenbaum): 1882-1944"
       },
       "towns": {
@@ -568,7 +569,7 @@
         "en": "Parents of Chaya Perel (Greenbaum) Waldman הי\"ד"
       },
       "dates": {
-        "yi": "ר' יוסף: 1854-1915 · ראזא פרומעט רחל (בראון): געב' 1853",
+        "yi": "ר' יוסף: תרי\"ד-תרע\"ה (1854-1915) · ראזא פרומעט רחל (בראון): געב' תרי\"ג (1853)",
         "en": "R' Yosef: 1854-1915 · Roza Frimet Rachel (Braun): b. 1853"
       },
       "story": {
@@ -590,12 +591,12 @@
         "en": "2x Great-grandparents (Hollender / Friedman)"
       },
       "dates": {
-        "yi": "שרה: נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
-        "en": "Sarah: d. 26 Nissan 5775 (Apr 15, 2015)"
+        "yi": "ר' געציל: נפ' כ\"א כסלו תשנ\"ז · שרה: נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
+        "en": "R' Getzil: d. 21 Kislev 5757 · Sarah: d. 26 Nissan 5775 (Apr 15, 2015)"
       },
       "yahrzeit": {
-        "yi": "שרה: כ\"ו ניסן",
-        "en": "Sarah: 26 Nissan"
+        "yi": "ר' געציל: כ\"א כסלו · שרה: כ\"ו ניסן",
+        "en": "R' Getzil: 21 Kislev · Sarah: 26 Nissan"
       },
       "towns": {
         "yi": "ראחאוו (מאראמאראש) → קרית יואל (#1732, #1211)",
@@ -612,6 +613,8 @@
       gen: 4,
       name: { yi: "\u05E8' \u05D0\u05DC\u05D9\u05E7\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D2\u05E2\u05E6\u05D9\u05DC) \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "R' Elyakim Tzvi (Getzil) Hollender" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 (\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5)", en: "2x Great-grandfather (from Rahov)" },
+      dates: { yi: "נפ' כ\"א כסלו תשנ\"ז", en: "d. 21 Kislev 5757" },
+      yahrzeit: { yi: "כ\"א כסלו", en: "21 Kislev" },
       towns: { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 (\u05DE\u05D0\u05E8\u05D0\u05DE\u05D0\u05E8\u05D0\u05E9) \u2192 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1732)", en: "Rahov (Maramure\u0219) \u2192 Kiryas Yoel (#1732)" },
       story: {
         yi: "\u05D3\u05D9 \u05DE\u05E6\u05D1\u05D4 \u05D0\u05D9\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1732) \u05D4\u05D0\u05D8 \u05D0\u05E0\u05D8\u05E4\u05DC\u05E2\u05E7\u05D8 \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8-\u05E9\u05D8\u05E2\u05D8\u05DC \u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \u05D0\u05D5\u05DF \u05E6\u05D5\u05D5\u05D9\u05D9 \u05E4\u05E8\u05D9\u05E2\u05E8\u05D3\u05D9\u05D2\u05E2 \u05D3\u05D5\u05E8\u05D5\u05EA \u05D1\u05D9\u05D6 \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8!",
@@ -644,7 +647,7 @@
       gen: 4,
       name: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8", en: "R' Chaim & Baba Chaya Sarah Zafir" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Zafir)" },
-      dates: { yi: `\u05E8' \u05D7\u05D9\u05D9\u05DD: ~1914-\u05DB"\u05D0 \u05E1\u05D9\u05D5\u05DF \u05EA\u05E9\u05E1"\u05D3 (90) \xB7 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4: ~1921-\u05DB"\u05D7 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E1"\u05D1 (80)`, en: "R' Chaim: ~1914-21 Sivan 5764 (90) \xB7 Chaya Sarah: ~1921-28 Kislev 5762 (80)" },
+      dates: { yi: "ר' חיים: ארום תרע\"ד (~1914) - כ\"א סיון תשס\"ד (90) · חיה שרה: ארום תרפ\"א (~1921) - כ\"ח כסלו תשס\"ב (80)", en: "R' Chaim: ~1914-21 Sivan 5764 (90) \xB7 Chaya Sarah: ~1921-28 Kislev 5762 (80)" },
       yahrzeit: { yi: `\u05E8' \u05D7\u05D9\u05D9\u05DD: \u05DB"\u05D0 \u05E1\u05D9\u05D5\u05DF \xB7 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4: \u05DB"\u05D7 \u05DB\u05E1\u05DC\u05D5`, en: "R' Chaim: 21 Sivan \xB7 Chaya Sarah: 28 Kislev" },
       towns: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 \u2192 \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7 \u2192 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#184, #784)", en: "Bnei Brak \u2192 New York \u2192 Kiryas Yoel (#184, #784)" },
       story: {
@@ -684,7 +687,7 @@
       gen: 4,
       name: { yi: `\u05E8' \u05D3\u05D5\u05D1 (\u05D1\u05E2\u05E8\u05DC) \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `R' Dov (Berl/Bernard) Eisdorfer \u05D4\u05D9\"\u05D3` },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2", en: "2x Great-grandfather" },
-      dates: { yi: `~1907 - \u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB\"\u05D2 (18 \u05D0\u05E7\u05D8\u05D0\u05D1\u05E2\u05E8 1962)`, en: "~1907 - 20 Tishrei 5723 (Oct 18, 1962)" },
+      dates: { yi: "ארום תרס\"ז (~1907) - כ' תשרי תשכ\"ג (18 אקטאבער 1962)", en: "~1907 - 20 Tishrei 5723 (Oct 18, 1962)" },
       yahrzeit: { yi: "\u05DB' \u05EA\u05E9\u05E8\u05D9 (\u05D7\u05D5\u05DC \u05D4\u05DE\u05D5\u05E2\u05D3 \u05E1\u05D5\u05DB\u05D5\u05EA)", en: "20 Tishrei" },
       towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8 \u2192 \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u2192 \u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 (#10713)", en: "Ungv\xE1r \u2192 Debrecen \u2192 Williamsburg (#10713)" },
       story: {
@@ -704,7 +707,7 @@
       gen: 4,
       name: { yi: "\u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC (\u05E8\u05D0\u05D6\u05D0) \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9)", en: "Bubby Rachel (R\xF3za) Eisdorfer (Lebovits)" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandmother" },
-      dates: { yi: '~1921 - \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2 (4 \u05D0\u05E4\u05E8\u05D9\u05DC 2013, \u05E2\u05DC\u05D8\u05E2\u05E8 91)', en: "~1921 - 24 Nissan 5773 (Apr 4, 2013, age 91)" },
+      dates: { yi: "ארום תרפ\"א (~1921) - כ\"ד ניסן תשע\"ג (4 אפריל 2013, עלטער 91)", en: "~1921 - 24 Nissan 5773 (Apr 4, 2013, age 91)" },
       yahrzeit: { yi: '\u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF', en: "24 Nissan" },
       towns: { yi: "\u05D7\u05D5\u05E1\u05D8 \u2192 \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u2192 \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7 \u2192 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103)", en: "Chust \u2192 Debrecen \u2192 New York \u2192 Kiryas Yoel (#1103)" },
       story: {
@@ -724,7 +727,8 @@
       gen: 4,
       name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel (Lichtman) Breier" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Breier)" },
-      dates: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4: 1901-1973 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10099) \xB7 \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF): \u05D2\u05E2\u05D1' 1903, \u05E0\u05E4' \u05D8' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE\"\u05D8 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10464), 86 \u05D9\u05D0\u05E8", en: "R' Moshe ben R' Chaim Aryeh: 1901-1973 (NJ, #10099) · Bracha Eidel (Lichtman): b. 1903, d. 9 Nissan 5749 (NJ, #10464), age 86" },
+      dates: { yi: "ר' משה בן ר' חיים אריה: תרס\"א-כ' אב תשל\"ג (1901-1973, ניו דזשערזי, #10099) · ברכה איידל (ליכטמאן): געב' תרס\"ג (1903), נפ' ט' ניסן תשמ\"ט (ניו דזשערזי, #10464), 86 יאר", en: "R' Moshe ben R' Chaim Aryeh: 1901-1973 (NJ, #10099) · Bracha Eidel (Lichtman): b. 1903, d. 9 Nissan 5749 (NJ, #10464), age 86" },
+      yahrzeit: { yi: "ר' משה: כ' אב · ברכה איידל: ט' ניסן", en: "R' Moshe: 20 Av · Bracha Eidel: 9 Nissan" },
       towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9 \xB7 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05D0\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u05D0\u05D5\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Hungary \u2192 New Jersey \xB7 sons in Montreal & Kiryas Yoel" },
       namesake: {
         yi: "'\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC' \u05D0\u05D9\u05D6 \u05D0 \u05D1\u05D0\u05DC\u05D9\u05D1\u05D8\u05E2\u05E8 \u05E4\u05D0\u05DE\u05D9\u05DC\u05D9\u05E2-\u05E0\u05D0\u05DE\u05E2\u05DF \u05D5\u05D5\u05D0\u05E1 \u05D2\u05D9\u05D9\u05D8 \u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D0\u05D9\u05DF \u05D3\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4!",
