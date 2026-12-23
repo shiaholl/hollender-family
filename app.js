@@ -1069,8 +1069,8 @@
       { yi: "מרים", en: "Miriam" }, { yi: "רחל", en: "Ruchel" }, { yi: "יודת", en: "Yides" } ] },
     "sib-yaakov-yosef": { single: true, children: [{ yi: "אברהם יצחק", en: "Avrum Yitzchok", img: "./photos/av-avrum-yitzchok-eisdorfer.jpg", full: "./photos/avrum-yitzchok-eisdorfer.jpg", cap: { yi: "אברהם יצחק אייזדארפער, זון פון יעקב יוסף (יאנקי) אייזדארפער", en: "Avrum Yitzchok Eisdorfer, Yanky's son" } }] },
     "sib-shmuel-yoel": { spouse: { yi: "ביילא אייזדארפער (ווירצבערגער)", en: "Beilu Eisdorfer (Wurtzberger)", img: "./photos/beilu-eisdorfer.jpg" }, children: [
-      { yi: "מרדכי", en: "Mordechai", img: "./photos/mordechai-yoely-eisdorfer.jpg" }, { yi: "יטי", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg" }, { yi: "ישעיה", en: "Shaya", img: "./photos/shaya-yoely-eisdorfer.jpg" },
-      { yi: "רחל", en: "Ruchel", img: "./photos/ruchel-yoely-eisdorfer.jpg" }, { yi: "אייגי", en: "Aigy", img: "./photos/aigy-yoely-eisdorfer.jpg" } ] },
+      { yi: "מרדכי", en: "Mordechai", img: "./photos/mordechai-yoely-eisdorfer.jpg?v=2" }, { yi: "יטי", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg?v=2" }, { yi: "ישעיה", en: "Shaya", img: "./photos/shaya-yoely-eisdorfer.jpg?v=2" },
+      { yi: "רחל", en: "Ruchel", img: "./photos/ruchel-yoely-eisdorfer.jpg?v=2" }, { yi: "אייגי", en: "Aigy", img: "./photos/aigy-yoely-eisdorfer.jpg?v=2" } ] },
     "sib-shimon": { spouse: { yi: "גאלדי אייזדארפער (שפיצער)", en: "Goldy Eisdorfer (Spitzer)", img: "./photos/goldy-eisdorfer.jpg" }, children: [{ yi: "אלי", en: "Eli", img: "./photos/eli-eisdorfer.jpg" }] },
     "gp-z-1": { spouse: { yi: "חיה (סאמעט)", en: "Chaya (Samet)" } },
     "gp-z-2": { spouse: { yi: "טאמי", en: "Tamee" } },
