@@ -500,7 +500,7 @@
     williamsburg: { yi: "היים פון יושע'ס עלטערן און ביידע זיידעס, און ר' דוב אייזדארפער", en: "Home of Shia's parents and both grandfathers, and R' Dov Eisdorfer" },
     "boro-park": { yi: "היים פון ר' שלמה זאב ברייער נאך מאנטרעאל", en: "Home of R' Shlomo Zev Breier after Montreal" },
     "kiryas-yoel": { yi: "דער בית עולם פון אלע 4 צווייגן", en: "Resting place across all 4 branches" },
-    monsey: { yi: "היינטיגע היים פון יושע, יודת, די קינדער, און יודת'ס עלטערן", en: "Home today of Shia, Yides, the children, and Yides's parents" }
+    monsey: { yi: "היינטיגע היים פון יושע, יודת, און יודת'ס עלטערן", en: "Home today of Shia, Yides, and Yides's parents" }
   };
   var MAP_PEOPLE = {
     rahov: ["h_yz0", "yisrael-moshe-hollender", "getzil-hollender"],
@@ -517,7 +517,7 @@
     williamsburg: ["matisyahu-hollender", "chana-faiga-hollender", "yaakov-zalman-hollender", "frimet-hollender", "dovid-dov-zafir", "rivkah-zafir", "dov-eisdorfer", "rachel-eisdorfer"],
     "boro-park": ["shlomo-zev-breuer", "fraida-breuer"],
     "kiryas-yoel": ["getzil-hollender", "sarah-hollender", "chaim-zafir", "rachel-eisdorfer", "shlomo-zev-breuer"],
-    monsey: ["sib-shia", "sib-yides", "avrum-yitzchok", "zev", "moshe-dov-eisdorfer", "esther-perl-eisdorfer"]
+    monsey: ["sib-shia", "sib-yides", "moshe-dov-eisdorfer", "esther-perl-eisdorfer"]
   };
   var MAP_CHIP = {
     "h_yz0": { yi: "ר' יעקב זלמן (ראחאוו)", en: "R' Yaakov Zalman (Rahov)" },
