@@ -179,7 +179,7 @@
   function renderHeader() {
     document.documentElement.lang = yi() ? "yi" : "en";
     document.documentElement.dir = yi() ? "rtl" : "ltr";
-    document.getElementById("title").textContent = yi() ? "אונזער משפחה-יוחס, אברהם יצחק און שלמה זאב" : "Our Family Lineage, Avrum Yitzchok & Shloma Zev";
+    document.getElementById("title").textContent = yi() ? "אונזער משפחה-יוחס" : "Our Family Lineage";
     document.getElementById("langBtn").textContent = yi() ? "English" : "אידיש";
     var pb = document.getElementById("printBtn");
     var pl = yi() ? "דרוקן / PDF" : "Print / PDF";
