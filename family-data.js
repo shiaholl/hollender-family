@@ -181,7 +181,7 @@
       branch: "shared",
       gen: 0,
       name: { yi: "\u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Shloma Zev Hollender" },
-      role: { yi: "\u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D9\u05D5\u05E0\u05D2\u05E1\u05D8\u05E2\u05E8", en: "Younger son" },
+      role: { yi: "\u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05E6\u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8", en: "Our second" },
       dates: { yi: '\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E4"\u05D6 / 24 \u05E0\u05D0\u05D5\u05D5\u05E2\u05DE\u05D1\u05E2\u05E8 2026', en: "Born 15 Kislev 5787 / November 24, 2026" },
       towns: { yi: "\u05E1\u05D0\u05E4\u05E2\u05E8\u05DF, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Suffern, NY" },
       namesake: {
