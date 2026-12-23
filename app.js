@@ -1,7 +1,7 @@
 
 (function () {
   var D = window.FD;
-  var state = { lang: "yi", tab: "tree", view: "tree", fanZoom: 1, fanX: 0, fanY: 0, branch: "all", sibs: {}, town: "buczacz", gfilter: "all", dfilter: "all", lb: -1 };
+  var state = { lang: "yi", tab: "tree", branch: "all", sibs: {}, town: "buczacz", gfilter: "all", dfilter: "all", lb: -1 };
   try { var sl = localStorage.getItem("fh-lang"); if (sl === "en" || sl === "yi") state.lang = sl; } catch (e) {}
 
   function yi() { return state.lang === "yi"; }
@@ -250,447 +250,15 @@
     return '<div class="pcol" style="--b:' + COLORS[SIDE_BRANCH[side]] + '"><button class="pcard" data-open="shia-yides" data-pid="' + (side === "shia" ? "sib-shia" : "sib-yides") + '">' + avatar(side === "shia" ? "sib-shia" : "sib-yides", "av-lg") + '<div class="nm">' + esc(name) + '</div><div class="sub">' + esc(surname) + "</div></button>" + sibToggle(side) + sibList(side) + "</div>";
   }
 
-  // ---------- radial circle (fan) view: one person per wedge ----------
-  // Pedigree slots. Each node: parents [father, mother]; onlyF / onlyM: the one known parent.
-  function P(id, br, yi, en, o) { var x = { id: id, br: br, yi: yi, en: en }; if (o) for (var k in o) x[k] = o[k]; return x; }
-  var PED = {
-    hollender: P("matisyahu-hollender", "hollender", "ר' מתתיהו דוב", "R' Matisyahu Dov", { parents: [
-      P("yaakov-zalman-hollender", "hollender", "ר' יעקב זלמן", "R' Yaakov Zalman", { parents: [
-        P("getzil-hollender", "hollender", "ר' געציל האללענדער", "R' Getzil Hollender", { parents: [
-          P("yisrael-moshe-hollender", "hollender", "ר' ישראל משה", "R' Yisrael Moshe", { onlyF: P("h_yz0", "hollender", "ר' יעקב זלמן (ראחאוו)", "R' Yaakov Zalman (Rahov)") }),
-          P("yisrael-moshe-hollender", "hollender", "אלטא גאלדא", "Alta Golda", { onlyF: P("h_yz0", "hollender", "ר' אברהם משה", "R' Avraham Moshe") })
-        ] }),
-        P("sarah-hollender", "hollender", "שרה (פרידמאן)", "Sarah (Friedman)", { parents: [
-          P("h4", "hollender", "ר' מרדכי פרידמאן", "R' Mordechai Friedman"),
-          P("h4", "hollender", "גיטל (לאקס)", "Gittel (Laks)", { onlyF: P("h5", "hollender", "★ ר' אברהם דוד לאקס", "★ R' Avraham David Laks", { tz: true, kids: [
-            P("h5b", "hollender", "ר' מרדכי צבי לאקס", "R' Mordechai Tzvi Laks"),
-            P("h6", "hollender", "ר' ישראל דוב לאקס", "R' Yisrael Dov Laks"),
-            P("h6b", "hollender", "★ ר' אברהם דוד וואהרמאן", "★ R' Avraham David Wahrmann", { tz: true }),
-            P("h6c", "hollender", "★ ר' ישראל ליב וואהרמאן", "★ R' Yisrael Leib Wahrmann", { tz: true }),
-            P("h7", "hollender", "★ בוטשאטשער רב", "★ Buczacz Rav", { tz: true, gold: true })
-          ] }) })
-        ] })
-      ] }),
-      P("frimet-hollender", "hollender", "פרומעט (ווייס)", "Frimet (Weiss)", { parents: [
-        P("mordechai-hersh-weiss", "hollender", "ר' מרדכי הערש ווייס", "R' Mordechai Hersh Weiss", { onlyF: P("h4b", "hollender", "ר' יוסף חיים ווייס", "R' Yosef Chaim Weiss") }),
-        P("mordechai-hersh-weiss", "hollender", "ברענדל לאה (פריעדמאן)", "Brandel Leah (Friedman)", { onlyF: P("h4b", "hollender", "ר' יצחק פריעדמאן", "R' Yitzchok Friedman") })
-      ] })
-    ] }),
-    zafir: P("chana-faiga-hollender", "zafir", "חנה פייגא", "Chana Faiga", { parents: [
-      P("dovid-dov-zafir", "zafir", "ר' דוד דוב", "R' Dovid Dov", { parents: [
-        P("chaim-zafir", "zafir", "ר' חיים זאפיר", "R' Chaim Zafir", { parents: [
-          P("z4a", "zafir", "ר' אפרים צבי זאפיר", "R' Ephraim Tzvi Zafir"),
-          P("z4a", "zafir", "העניא", "Henya")
-        ] }),
-        P("chaim-zafir", "zafir", "חיה שרה", "Chaya Sarah", { parents: [
-          P("z4b", "zafir", "ר' אליעזר זאב", "R' Eliezer Zev"),
-          P("z4b", "zafir", "חנה פייגא", "Chana Feiga")
-        ] })
-      ] }),
-      P("rivkah-zafir", "zafir", "רבקה (איימער)", "Rivkah (Eimer)", { parents: [
-        P("yehoshua-esther-eimer", "zafir", "ר' יהושע איימער", "R' Shia Eimer", { parents: [
-          P("z5a", "zafir", "ר' צבי איימער הי\"ד", "R' Tzvi Eimer", { onlyF: P("z6a", "zafir", "ר' נפתלי איימער", "R' Naftali Eimer") }),
-          P("z5a", "zafir", "פייגא הי\"ד", "Feiga", { onlyF: P("z6a", "zafir", "ר' יצחק אייזיק", "R' Yitzchak Isaac") })
-        ] }),
-        P("yehoshua-esther-eimer", "zafir", "אסתר יענטא", "Esther Yenta", { parents: [
-          P("z5b", "zafir", "ר' אברהם צבי הי\"ד", "R' Avraham Tzvi", { onlyF: P("z6b", "zafir", "ר' ישראל משה", "R' Yisrael Moshe") }),
-          P("z5b", "zafir", "רבקה הי\"ד", "Rivkah", { onlyF: P("z6b", "zafir", "ר' זאב דוב", "R' Zev Dov") })
-        ] })
-      ] })
-    ] }),
-    eisdorfer: P("moshe-dov-eisdorfer", "eisdorfer", "ר' משה דוב", "R' Moshe Dov", { parents: [
-      P("avraham-yitzchak-eisdorfer", "eisdorfer", "ר' אברהם יצחק", "R' Avraham Yitzchak", { parents: [
-        P("dov-eisdorfer", "eisdorfer", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer", { onlyF: P("e_ap", "eisdorfer", "★ ר' אברהם פנחס", "★ R' Avraham Pinchas", { tz: true, onlyF:
-          P("e_km", "eisdorfer", "ר' קלונימוס מאיר", "R' Kalonymus Meir", { kids: [
-            P("e_km", "eisdorfer", "ר' אליהו צבי", "R' Eliyahu Tzvi"),
-            P("e_km", "eisdorfer", "ר' נתן אברהם", "R' Nosson Avraham")
-          ] }) }) }),
-        P("rachel-eisdorfer", "eisdorfer", "רחל (לעבאוויטש)", "Rachel (Lebovits)", { parents: [
-          P("e4", "eisdorfer", "ר' יצחק לעבאוויטש", "R' Yitzchak Lebovits"),
-          P("e4", "eisdorfer", "לאה (לאקס)", "Leah (Laks)", { onlyF: P("e5", "eisdorfer", "ר' משה לאקס", "R' Moshe Laks", { onlyF:
-            P("e6", "eisdorfer", "ר' ישראל דוב לאקס", "R' Yisrael Dov Laks", { kids: [
-              P("e6b", "eisdorfer", "★ ר' אברהם דוד וואהרמאן", "★ R' Avraham David Wahrmann", { tz: true }),
-              P("e7", "eisdorfer", "★ בוטשאטשער רב", "★ Buczacz Rav", { tz: true, gold: true })
-            ] }) }) })
-        ] })
-      ] }),
-      P("yachet-eisdorfer", "eisdorfer", "יכט (וועבער)", "Yachet (Weber)", { parents: [
-        P("w2", "eisdorfer", "★ ר' אברהם יודא וועבער", "★ R' Avraham Yuda Weber", { tz: true, onlyF: P("w_ys", "eisdorfer", "ר' ישראל וועבער", "R' Yisrael Weber", { kids: [
-          P("w_yos", "eisdorfer", "ר' יוסף וועבער", "R' Yosef Weber"),
-          P("w_yos", "eisdorfer", "ר' שמואל וועבער", "R' Shmuel Weber"),
-          P("w_yos", "eisdorfer", "ר' אפרים וועבער", "R' Ephraim Weber")
-        ] }) }),
-        P("w2", "eisdorfer", "רחל (טעללער)", "Ruchel (Teller)", { onlyF: P("w_ymt", "eisdorfer", "ר' יחזקאל טעללער", "R' Yechezkel Teller", { kids: [
-          P("w_tel2", "eisdorfer", "ר' יודא דוב טעללער", "R' Yuda Dov Teller"),
-          P("w_tel2", "eisdorfer", "ר' יצחק אהרן", "R' Yitzchak Aharon"),
-          P("w_sc", "eisdorfer", "★ סמיכת חכמים", "★ Semichas Chachamim", { tz: true, gold: true }),
-          P("w_mah", "eisdorfer", "★ מהר\"ל מפראג", "★ Maharal of Prague", { tz: true, gold: true })
-        ] }) })
-      ] })
-    ] }),
-    breuer: P("esther-perl-eisdorfer", "breuer", "אסתר פערל", "Esther Perl", { parents: [
-      P("shlomo-zev-breuer", "breuer", "ר' שלמה זאב", "R' Shlomo Zev", { parents: [
-        P("b3", "breuer", "ר' משה ברייער", "R' Moshe Breier", { onlyF: P("b4a", "breuer", "ר' חיים אריה ברייער", "R' Chaim Aryeh Breier") }),
-        P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליכטמאן", "R' Reuven E. Lichtman", { onlyF: P("b5", "breuer", "ר' חיים יעקב", "R' Chaim Yaakov", { onlyF: P("b5", "breuer", "ר' ליפמאן מאיהעל", "R' Lipman of Ujhel") }) }) })
-      ] }),
-      P("fraida-breuer", "breuer", "פריידא (וואלדמאן)", "Freida (Waldman)", { parents: [
-        P("chaim-waldman", "breuer", "ר' חיים וואלדמאן", "R' Chaim Waldman", { parents: [
-          P("zalmen-leib-waldman", "breuer", "ר' זלמן לייב וואלדמאן הי\"ד", "R' Zalmen Leib Waldman הי\"ד"),
-          P("zalmen-leib-waldman", "breuer", "חיה פערל (גרינבוים) הי\"ד", "Chaya Perel (Greenbaum) הי\"ד", { parents: [
-            P("yosef-greenbaum", "breuer", "ר' יוסף גרינבוים", "R' Yosef Greenbaum", { parents: [
-              P("mordechai-grunbaum", "breuer", "מרדכי (מארצעל) גרינבוים", "Mordechai (Marczell) Grünbaum"),
-              P("mordechai-grunbaum", "breuer", "פערל (פרידלענדער)", "Perel (Friedlander)")
-            ] }),
-            P("yosef-greenbaum", "breuer", "ראזא פרומעט רחל (בראון)", "Roza Frimet Rachel (Braun)")
-          ] })
-        ] }),
-        P("chaim-waldman", "breuer", "יהודית (דייטש)", "Yides (Deutsch)", { parents: [
-            P("chaim-waldman", "breuer", "יעקב דייטש", "Yakov Deutsch"),
-            P("chaim-waldman", "breuer", "מינדל (באש)", "Mindel (Basch)")
-          ] })
-      ] })
-    ] })
-  };
-
-  function polar(r, deg) {
-    var rad = (deg - 90) * Math.PI / 180;
-    return [r * Math.cos(rad), r * Math.sin(rad)];
-  }
-  function arcPath(r0, r1, a0, a1) {
-    var p0 = polar(r1, a0), p1 = polar(r1, a1), p2 = polar(r0, a1), p3 = polar(r0, a0);
-    var large = (a1 - a0) > 180 ? 1 : 0;
-    return "M" + p0[0].toFixed(1) + " " + p0[1].toFixed(1) +
-      " A" + r1 + " " + r1 + " 0 " + large + " 1 " + p1[0].toFixed(1) + " " + p1[1].toFixed(1) +
-      " L" + p2[0].toFixed(1) + " " + p2[1].toFixed(1) +
-      " A" + r0 + " " + r0 + " 0 " + large + " 0 " + p3[0].toFixed(1) + " " + p3[1].toFixed(1) + " Z";
-  }
-  // rings: [r0, r1]
-  var FAN_RADII = [[66, 124], [126, 192], [194, 262], [264, 332], [334, 404], [406, 462], [464, 520], [522, 578], [580, 636], [638, 694], [696, 752]];
-  function buildFanWedges() {
-    var out = [];
-    function add(node, ring, a0, a1) {
-      out.push({ node: node, ring: ring, a0: a0, a1: a1 });
-      var next = ring + 1;
-      if (node.kids && node.kids.length) {
-        // a straight line of earlier generations: one band per generation, full width of this line
-        var groups = node.kids.map(function (k) { return [k]; });
-        groups.forEach(function (g, gi) {
-          var rr = next + gi, w = (a1 - a0) / g.length;
-          g.forEach(function (k, j) { out.push({ node: k, ring: rr, a0: a0 + j * w, a1: a0 + (j + 1) * w }); });
-        });
-        return;
-      }
-      if (next >= FAN_RADII.length) return;
-      var mid = (a0 + a1) / 2;
-      if (node.parents) {
-        add(node.parents[0], next, a0, mid);
-        add(node.parents[1], next, mid, a1);
-      } else if (node.onlyF) {
-        add(node.onlyF, next, a0, mid);
-        out.push({ empty: true, br: node.br, ring: next, a0: mid, a1: a1 });
-      } else if (node.onlyM) {
-        out.push({ empty: true, br: node.br, ring: next, a0: a0, a1: mid });
-        add(node.onlyM, next, mid, a1);
-      }
-    }
-    add(P("sib-shia", "hollender", "יושע", "Shia", { parents: [PED.hollender, PED.zafir] }), 0, -90, 90);
-    add(P("sib-yides", "eisdorfer", "יודת", "Yides", { parents: [PED.eisdorfer, PED.breuer] }), 0, 90, 270);
-    // ring 1 branches: Shia's wedge is hollender color? keep parents colored by their side
-    return out;
-  }
-  function fanTextWidth(s, fs) {
-    var w = 0;
-    for (var i = 0; i < s.length; i++) {
-      var c = s.charCodeAt(i), ch = s[i];
-      if (/[\u0590-\u05FF]/.test(ch)) w += /[\u05B0-\u05C7]/.test(ch) ? 0 : (/[ויזןןגי]/.test(ch) ? 0.36 : 0.58);
-      else if (ch === " ") w += 0.3;
-      else if (/[iljtfrI.,'"!]/.test(ch)) w += 0.34;
-      else if (/[mwMW]/.test(ch)) w += 0.85;
-      else if (/[A-Z]/.test(ch)) w += 0.7;
-      else if (/[★"()]/.test(ch)) w += 0.5;
-      else w += 0.56;
-    }
-    return w * fs * 1.04;
-  }
-  function fanSplit(label) {
-    var words = label.split(" "), best = null;
-    for (var i = 1; i < words.length; i++) {
-      var a = words.slice(0, i).join(" "), b = words.slice(i).join(" ");
-      var m = Math.max(a.length, b.length);
-      if (!best || m < best.m) best = { m: m, lines: [a, b] };
-    }
-    return best ? best.lines : [label];
-  }
-  function fanFitLabel(label, span, r0, r1) {
-    var depth = r1 - r0, midR = (r0 + r1) / 2;
-    var arcLen = span * Math.PI / 180 * midR;
-    var innerArc = span * Math.PI / 180 * (r0 + 6);
-    var cands = [];
-    // tangential (curved along the ring)
-    [false, true].forEach(function (two) {
-      var lines = two ? fanSplit(label) : [label];
-      if (two && lines.length < 2) return;
-      var maxFs = two ? Math.min(13, (depth - 8) / 2.5) : Math.min(15, depth * 0.42);
-      var fs = maxFs;
-      while (fs > 6.2) {
-        var ok = lines.every(function (l) { return fanTextWidth(l, fs) <= arcLen - 7; });
-        if (two && lines.some(function (l) { return fanTextWidth(l, fs) > span * Math.PI / 180 * (r0 + 5) - 5; })) ok = false;
-        if (ok) break;
-        fs -= 0.25;
-      }
-      if (fs > 6.2) cands.push({ mode: "tan", lines: lines, fs: fs, score: fs + (two ? -0.3 : 0) });
-    });
-    // radial (along the radius)
-    [false, true].forEach(function (two) {
-      var lines = two ? fanSplit(label) : [label];
-      if (two && lines.length < 2) return;
-      var fs = Math.min(13, (innerArc - 4) / (two ? 2.35 : 1.2));
-      fs = Math.min(fs, 13);
-      while (fs > 6.2) {
-        if (lines.every(function (l) { return fanTextWidth(l, fs) <= depth - 9; })) break;
-        fs -= 0.25;
-      }
-      if (fs > 6.2) cands.push({ mode: "rad", lines: lines, fs: fs, score: fs - 0.4 });
-    });
-    if (!cands.length) {
-      // last resort: smallest radial font, clipped by the wedge clipPath
-      return { mode: "rad", lines: [label], fs: 6.2 };
-    }
-    cands.sort(function (a, b) { return b.score - a.score; });
-    return cands[0];
-  }
-  // Measure real rendered text widths (canvas, with the page fonts) and fit each label inside its wedge.
-  var fanMeasureCtx = null, fanWidthCache = {};
-  function fanRealWidth(str, fs) {
-    if (!fanMeasureCtx) fanMeasureCtx = document.createElement("canvas").getContext("2d");
-    var key = str + "|" + fs.toFixed(2);
-    if (fanWidthCache[key] != null) return fanWidthCache[key];
-    var fam = getComputedStyle(document.body).getPropertyValue("--sans") || "Assistant, sans-serif";
-    fanMeasureCtx.font = "600 " + fs.toFixed(2) + "px " + fam;
-    var wpx = fanMeasureCtx.measureText(str).width;
-    fanWidthCache[key] = wpx;
-    return wpx;
-  }
-  function fanFit(label, span, r0, r1, ring) {
-    var depth = r1 - r0, midR = (r0 + r1) / 2, rad = span * Math.PI / 180;
-    var pad = 6, accent = ring >= 1 ? 4 : 0;
-    var cands = [];
-    function linesOf(two) { return two ? fanSplit(label) : [label]; }
-    [false, true].forEach(function (two) {
-      var lines = linesOf(two);
-      if (two && lines.length < 2) return;
-      // tangential: straight upright rotated <text> (no <textPath>, fixing iOS Safari RTL bugs)
-      var maxFs = two ? Math.min(14, (depth - accent - 6) / 2.45) : Math.min(16, (depth - accent) * 0.42);
-      var chordAngle = Math.min(span, 110) * Math.PI / 180;
-      for (var fs = maxFs; fs > 5.5; fs -= 0.25) {
-        var lh = fs * 1.14, ok = true;
-        for (var li = 0; li < lines.length; li++) {
-          var off = Math.abs(li - (lines.length - 1) / 2) * lh;
-          var rr = midR - off;
-          var avail = 2 * (rr - fs * 0.5) * Math.sin(chordAngle / 2) - pad;
-          if (fanRealWidth(lines[li], fs) > avail) { ok = false; break; }
-        }
-        if (ok && two && (lines.length * lh + accent) > depth - 4) ok = false;
-        if (ok) { cands.push({ mode: "tan", lines: lines, fs: fs, score: fs + (two ? -0.2 : 0) }); break; }
-      }
-      // radial: text runs along the radius, lines stacked across the arc
-      var innerArc = rad * (r0 + accent + 3);
-      for (var fs2 = 14; fs2 > 5.5; fs2 -= 0.25) {
-        var need = two ? fs2 * 2.3 : fs2 * 1.15;
-        if (need > innerArc - 3) continue;
-        if (lines.every(function (l) { return fanRealWidth(l, fs2) <= depth - accent - 9; })) { cands.push({ mode: "rad", lines: lines, fs: fs2, score: fs2 - 0.6 }); break; }
-      }
-    });
-    if (!cands.length) return { mode: "rad", lines: [label], fs: 5.5 };
-    cands.sort(function (a, b) { return b.score - a.score; });
-    return cands[0];
-  }
-  var fanClipSeq = 0;
-  // After drawing: measure each label for real and shrink it until it sits fully inside its wedge.
-  function fanLabelInside(g, path) {
-    var pm = path.getCTM();
-    var svg = path.ownerSVGElement;
-    var ok = true;
-    g.querySelectorAll("text").forEach(function (tx) {
-      if (!ok) return;
-      var m = tx.getCTM();
-      var fs = parseFloat(tx.getAttribute("font-size")) || 10;
-      var pts = [];
-      var tp = tx.querySelector("textPath");
-      if (tp) {
-        var pathEl = svg.querySelector("#" + (tp.getAttribute("href") || "").slice(1));
-        if (!pathEl) return;
-        var L = tp.getComputedTextLength(), total = pathEl.getTotalLength(), c = total / 2;
-        var n = 10;
-        for (var i = 0; i <= n; i++) {
-          var p = pathEl.getPointAtLength(Math.max(0, Math.min(total, c - L / 2 + L * i / n)));
-          var q1 = pathEl.getPointAtLength(Math.max(0, Math.min(total, c - L / 2 + L * i / n - 0.5)));
-          var q2 = pathEl.getPointAtLength(Math.max(0, Math.min(total, c - L / 2 + L * i / n + 0.5)));
-          var dx = q2.x - q1.x, dy = q2.y - q1.y, dl = Math.hypot(dx, dy) || 1;
-          var nx = -dy / dl, ny = dx / dl;
-          [-0.5, 0.42].forEach(function (o) { pts.push([p.x + nx * o * fs, p.y + ny * o * fs]); });
-        }
-        var tm = tp.getCTM();
-        m = tm;
-      } else {
-        var bb = tx.getBBox();
-        for (var k = 0; k <= 10; k++) {
-          var fx = k / 10;
-          [-0.02, 0.5, 1.02].forEach(function (fy) { pts.push([bb.x + fx * bb.width, bb.y + fy * bb.height]); });
-        }
-        pts.push([bb.x, bb.y - bb.height * 0.02], [bb.x + bb.width, bb.y + bb.height * 1.02]);
-      }
-      for (var j = 0; j < pts.length; j++) {
-        var sp = svg.createSVGPoint(); sp.x = pts[j][0]; sp.y = pts[j][1];
-        var lp = sp.matrixTransform(m).matrixTransform(pm.inverse());
-        if (!path.isPointInFill(lp)) { ok = false; break; }
-      }
-    });
-    return ok;
-  }
-  function fanFitPass() {
-    var svg = document.getElementById("fanSvg");
-    if (!svg) return;
-    svg.querySelectorAll(".fan-wedge[data-fan-open]").forEach(function (g) {
-      var path = g.querySelector("path");
-      if (!path || !path.isPointInFill) return;
-      var guard = 0;
-      while (guard++ < 24 && !fanLabelInside(g, path)) {
-        var texts = g.querySelectorAll("text");
-        var fs = parseFloat(texts[0].getAttribute("font-size")) || 10;
-        if (fs <= 4.5) break;
-        var nf = fs - 0.4;
-        texts.forEach(function (tx) { tx.setAttribute("font-size", nf.toFixed(2)); });
-        // keep two radial/tangential lines spaced for the new size
-        if (texts.length === 2 && !texts[0].querySelector("textPath")) {
-          texts[0].setAttribute("y", (-nf * 0.56).toFixed(2));
-          texts[1].setAttribute("y", (nf * 0.56).toFixed(2));
-        }
-      }
-    });
-  }
-  function renderFan() {
-    var wedges = buildFanWedges();
-    var clips = "";
-    var svg = '<g id="fanGroup" transform="translate(' + state.fanX.toFixed(1) + ' ' + state.fanY.toFixed(1) + ') scale(' + state.fanZoom.toFixed(2) + ')">';
-    wedges.forEach(function (w) {
-      var ring = FAN_RADII[w.ring], r0 = ring[0], r1 = ring[1];
-      var gap = Math.min(0.5, (w.a1 - w.a0) * 0.04);
-      var d = arcPath(r0, r1, w.a0 + gap, w.a1 - gap);
-      var dim = "";
-      if (w.empty) {
-        svg += '<path class="fan-empty" d="' + d + '" fill="#FBF8F2" stroke="#E3D9C8" stroke-width="0.8" stroke-dasharray="3 3"/>';
-        return;
-      }
-      var it = w.node;
-      dim = state.branch !== "all" && state.branch !== it.br ? " fan-dim" : "";
-      var fill = it.gold ? "#FBF1D4" : (w.ring === 0 ? "#FFFDF9" : (w.ring % 2 === 0 ? "#FFFDF9" : "#F6EFE2"));
-      var stroke = it.gold ? "#C2962E" : COLORS[it.br];
-      var cid = "fc" + (fanClipSeq++);
-      clips += '<clipPath id="' + cid + '"><path d="' + arcPath(r0 + 0.6, r1 - 0.6, w.a0 + gap + 0.15, w.a1 - gap - 0.15) + '"/></clipPath>';
-      var label = yi() ? it.yi : it.en;
-      var span = w.a1 - w.a0;
-      var fit = fanFit(label, span, r0, r1, w.ring);
-      var midA = (w.a0 + w.a1) / 2;
-      function bidiTxt(s) { return yi() ? "\u2067" + s + "\u2069" : s; }
-      svg += '<g class="fan-wedge' + (it.gold ? " fan-gold" : "") + dim + '" data-fan-open="' + esc(it.id) + '" role="button" tabindex="0" aria-label="' + esc(label) + '">';
-      svg += '<path d="' + d + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (it.gold ? "2" : "1.15") + '" stroke-opacity="' + (it.gold ? "0.9" : "0.45") + '"/>';
-      if (!it.gold && w.ring >= 1) {
-        svg += '<path d="' + arcPath(r0, r0 + 4.5, w.a0 + gap + 0.2, w.a1 - gap - 0.2) + '" fill="' + COLORS[it.br] + '" fill-opacity="0.78" pointer-events="none"/>';
-      }
-      svg += '<g clip-path="url(#' + cid + ')">';
-      var n = fit.lines.length, lh = fit.fs * 1.12;
-      var rMid = (r0 + r1) / 2 + (w.ring >= 1 ? 2 : 0);
-      var pos = polar(rMid, midA);
-      var rot = fit.mode === "tan" ? midA : (midA - 90);
-      rot = ((rot % 360) + 360) % 360;
-      if (rot > 90 && rot < 270) rot -= 180;
-      for (var li = 0; li < n; li++) {
-        var o2 = (li - (n - 1) / 2) * lh;
-        svg += '<text class="fan-txt' + (it.gold ? " fan-txt-gold" : "") + '" x="0" y="' + o2.toFixed(2) + '" font-size="' + fit.fs.toFixed(2) + '" text-anchor="middle" dominant-baseline="central" transform="translate(' + pos[0].toFixed(2) + ' ' + pos[1].toFixed(2) + ') rotate(' + rot.toFixed(2) + ')">' + esc(bidiTxt(fit.lines[li])) + '</text>';
-      }
-      svg += '</g></g>';
-    });
-    // branch names outside the rings
-    var qLabels = [
-      { br: "hollender", a: -45, yi: "האללענדער", en: "Hollender" },
-      { br: "zafir", a: 45, yi: "זאפיר", en: "Zafir" },
-      { br: "eisdorfer", a: 135, yi: "אייזדארפער", en: "Eisdorfer" },
-      { br: "breuer", a: 225, yi: "ברייער", en: "Breier" }
-    ];
-    qLabels.forEach(function (q) {
-      var pt = polar(778, q.a);
-      var dim = state.branch !== "all" && state.branch !== q.br ? " fan-dim" : "";
-      svg += '<text class="fan-qlabel' + dim + '" x="' + pt[0].toFixed(1) + '" y="' + pt[1].toFixed(1) + '" fill="' + COLORS[q.br] + '" text-anchor="middle" dominant-baseline="middle">' + esc(yi() ? "\u2067" + q.yi + "\u2069" : q.en) + '</text>';
-    });
-    // Center medallion: Avrum Yitzchok (left) & Shloma Zev (right)
-    clips += '<clipPath id="fcCenterL"><path d="M0 -62 A62 62 0 0 0 0 62 Z"/></clipPath><clipPath id="fcCenterR"><path d="M0 -62 A62 62 0 0 1 0 62 Z"/></clipPath>';
-    svg += '<circle cx="0" cy="0" r="758" fill="none" stroke="#D8C9AE" stroke-width="1.2" stroke-dasharray="3 5" pointer-events="none"/><circle cx="0" cy="0" r="64" fill="none" stroke="#C2962E" stroke-width="1" stroke-opacity="0.55" pointer-events="none"/><g class="fan-center">';
-    svg += '<g class="fan-wedge" data-fan-open="avrum-yitzchok" role="button" tabindex="0" aria-label="' + esc(yi() ? "אברהם יצחק" : "Avrum Yitzchok") + '"><path d="M0 -62 A62 62 0 0 0 0 62 Z" fill="#FFF8EB" stroke="#9A6B16" stroke-width="2"/><g clip-path="url(#fcCenterL)"><text class="fan-center-txt" x="-30" y="-4" text-anchor="middle">' + (yi() ? "אברהם" : "Avrum") + '</text><text class="fan-center-txt" x="-30" y="13" text-anchor="middle">' + (yi() ? "יצחק" : "Yitzchok") + '</text></g></g>';
-    svg += '<g class="fan-wedge" data-fan-open="zev" role="button" tabindex="0" aria-label="' + esc(yi() ? "שלמה זאב" : "Shloma Zev") + '"><path d="M0 -62 A62 62 0 0 1 0 62 Z" fill="#FFF8EB" stroke="#9A6B16" stroke-width="2"/><g clip-path="url(#fcCenterR)"><text class="fan-center-txt" x="30" y="-4" text-anchor="middle">' + (yi() ? "שלמה" : "Shloma") + '</text><text class="fan-center-txt" x="30" y="13" text-anchor="middle">' + (yi() ? "זאב" : "Zev") + '</text></g></g>';
-    svg += '</g></g>';
-    fanClipSeq = 0;
-    var resetLbl = yi() ? "צוריקשטעלן" : "Reset";
-    return '<div class="fan-wrap">' +
-      '<div class="fan-bar noprint">' +
-        '<span class="fan-hint">' + (yi() ? "דריקט אויף יעדן נאמען צו עפענען · שלעפט צו רירן" : "Tap any name to open · Drag to move when zoomed") + '</span>' +
-        '<div class="fan-ctrls" dir="ltr">' +
-          '<button type="button" class="fbtn" data-fanzoom="out" aria-label="' + (yi() ? "פארקלענערן" : "Zoom out") + '">−</button>' +
-          '<button type="button" class="fbtn fbtn-reset" data-fanzoom="reset" aria-label="' + resetLbl + '" title="' + resetLbl + '"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4.5v4.6h4.6"/></svg></button>' +
-          '<button type="button" class="fbtn" data-fanzoom="in" aria-label="' + (yi() ? "פארגרעסערן" : "Zoom in") + '">+</button>' +
-        '</div>' +
-      '</div>' +
-      '<div class="fan-stage" id="fanStage"><svg id="fanSvg" class="fan-svg" dir="ltr" style="direction:ltr" viewBox="-800 -800 1600 1600" role="img" aria-label="' + esc(yi() ? "משפחה יוחס רינג" : "Family lineage circle") + '"><defs>' + clips + '</defs>' + svg + '</svg></div>' +
-      '<div class="fan-legend">' +
-        '<span class="fleg"><i style="background:' + COLORS.hollender + '"></i>' + (yi() ? "האללענדער" : "Hollender") + '</span>' +
-        '<span class="fleg"><i style="background:' + COLORS.zafir + '"></i>' + (yi() ? "זאפיר" : "Zafir") + '</span>' +
-        '<span class="fleg"><i style="background:' + COLORS.eisdorfer + '"></i>' + (yi() ? "אייזדארפער" : "Eisdorfer") + '</span>' +
-        '<span class="fleg"><i style="background:' + COLORS.breuer + '"></i>' + (yi() ? "ברייער" : "Breier") + '</span>' +
-        '<span class="fleg"><i style="background:#C2962E"></i>' + (yi() ? "★ צדיקים" : "★ Tzadikim") + '</span>' +
-      '</div></div>';
-  }
-
-  function updateFanTransform() {
-    var g = document.getElementById("fanGroup");
-    if (g) g.setAttribute("transform", "translate(" + state.fanX.toFixed(1) + " " + state.fanY.toFixed(1) + ") scale(" + state.fanZoom.toFixed(2) + ")");
-  }
-  var fanDragged = false;
-  function initFanPan() {
-    var stage = document.getElementById("fanStage");
-    if (!stage) return;
-    var down = false, sx = 0, sy = 0, ox = 0, oy = 0;
-    function pt(e) { return e.touches ? e.touches[0] : e; }
-    stage.addEventListener("pointerdown", function (e) {
-      if (state.fanZoom <= 1.01) return;
-      down = true; fanDragged = false; sx = e.clientX; sy = e.clientY; ox = state.fanX; oy = state.fanY;
-      stage.setPointerCapture && stage.setPointerCapture(e.pointerId);
-    });
-    stage.addEventListener("pointermove", function (e) {
-      if (!down) return;
-      var dx = e.clientX - sx, dy = e.clientY - sy;
-      if (Math.abs(dx) > 5 || Math.abs(dy) > 5) fanDragged = true;
-      var r = stage.getBoundingClientRect();
-      var scale = 1050 / Math.max(200, r.width);
-      var lim = 420 * (state.fanZoom - 1);
-      state.fanX = Math.max(-lim, Math.min(lim, ox + dx * scale));
-      state.fanY = Math.max(-lim, Math.min(lim, oy + dy * scale));
-      updateFanTransform();
-    });
-    function up() { down = false; setTimeout(function () { fanDragged = false; }, 30); }
-    stage.addEventListener("pointerup", up);
-    stage.addEventListener("pointercancel", up);
-  }
-
-
   // ---------- ASS25: mobile Tree view = desktop 4-branch board inside a pan and zoom stage ----------
-  function tpzMobile() { return state.view !== "fan" && window.innerWidth <= 767; }
+  function tpzMobile() { return window.innerWidth <= 767; }
   var tpz = { s: 1, x: 0, y: 0, fit: 1, key: null, bw: 1252, bh: 0, sw: 0, sh: 0 };
   var TPZ_BW = 1252;
   var tpzSuppressClick = false;
   function tpzBar() {
     var resetLbl = yi() ? "צוריקשטעלן" : "Reset";
     return '<div class="tpz-bar noprint">' +
-      '<div class="fan-ctrls" dir="ltr">' +
+      '<div class="zoom-ctrls" dir="ltr">' +
         '<button type="button" class="fbtn" data-tpz="out" aria-label="' + (yi() ? "פארקלענערן" : "Zoom out") + '">−</button>' +
         '<button type="button" class="fbtn fbtn-reset" data-tpz="reset" aria-label="' + resetLbl + '" title="' + resetLbl + '"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4.5v4.6h4.6"/></svg></button>' +
         '<button type="button" class="fbtn" data-tpz="in" aria-label="' + (yi() ? "פארגרעסערן" : "Zoom in") + '">+</button>' +
@@ -847,14 +415,6 @@
     var h = treeTools();
     var tpzWrap = tpzMobile();
     if (tpzWrap) h += '<div class="tpz" id="tpz">' + tpzBar() + '<div class="tpz-stage" id="tpzStage">';
-    if (state.view === "fan") {
-      h += '<div class="treebody fan-mode" id="treebody">' + renderFan() + "</div>";
-      document.getElementById("tree").innerHTML = printTitle("tree") + h;
-      initFanPan();
-      fanFitPass();
-      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fanFitPass);
-      return;
-    }
     h += '<div class="treebody" id="treebody"><div class="col" style="--b:' + COLORS.shared + '">';
     h += '<div class="children">' + ["avrum-yitzchok", "zev"].map(function (cid) {
       var tag = D.TAGS[cid];
@@ -1898,16 +1458,12 @@
   function treeTools() {
     var pills = [{ key: "all", label: yi() ? "אלע" : "All" }].concat(D.COLUMNS.map(function (c) { return { key: c.key, label: t(c.title) }; }));
     var ph = yi() ? "זוכט א נאמען, משפחה אדער שטאט…" : "Find a name, family or town…";
-    var treeLbl = yi() ? "בוים" : "Tree", circLbl = yi() ? "רינג" : "Circle";
-    var vt = '<div class="view-toggle" role="group" aria-label="' + esc(yi() ? "אויסזען" : "View") + '">' +
-      '<button type="button" class="vbtn vbtn-ico" data-view="tree" aria-pressed="' + (state.view === "tree") + '" aria-label="' + treeLbl + '" title="' + treeLbl + '"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="5" rx="1.4"/><rect x="2.5" y="16.5" width="6" height="5" rx="1.4"/><rect x="15.5" y="16.5" width="6" height="5" rx="1.4"/><path d="M12 7.5v4.5M5.5 16.5V12h13v4.5"/></svg></button>' +
-      '<button type="button" class="vbtn vbtn-ico" data-view="fan" aria-pressed="' + (state.view === "fan") + '" aria-label="' + circLbl + '" title="' + circLbl + '"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="12" r="6.1"/><circle cx="12" cy="12" r="9.5"/><path d="M12 2.5v19M2.5 12h19" stroke-opacity=".55"/></svg></button></div>';
     return '<div class="tree-tools noprint">' +
       '<div class="tools-top">' +
       '<div class="psearch-wrap"><span class="psearch-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>' +
       '<input id="psearch" class="psearch" type="search" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" placeholder="' + esc(ph) + '" aria-label="' + esc(yi() ? "זוכן א מענטש" : "Search for a person") + '">' +
       '<button type="button" class="psearch-clear" id="psearchClear" hidden aria-label="' + esc(yi() ? "אויסמעקן" : "Clear") + '">×</button>' +
-      '<div class="sugg" id="sugg" role="listbox" hidden></div></div>' + vt + '</div>' +
+      '<div class="sugg" id="sugg" role="listbox" hidden></div></div></div>' +
       '<div class="pills branch-pills" role="group" aria-label="' + esc(yi() ? "צווייגן" : "Branches") + '">' + pills.map(function (p) { return '<button class="pill" data-branch="' + p.key + '" aria-pressed="' + (state.branch === p.key) + '" style="--b:' + COLORS[p.key === "all" ? "shared" : p.key] + '">' + (p.key !== "all" ? '<span class="pdot" aria-hidden="true"></span>' : "") + esc(p.label) + "</button>"; }).join("") + "</div></div>";
   }
   var SEARCH_INDEX = null;
@@ -2303,8 +1859,6 @@
       if (!ov0.hidden && currentDetail) walkTo(pl.dataset.open); else openDetail(pl.dataset.open);
       return;
     }
-    var fw = e.target.closest("[data-fan-open]");
-    if (fw && !fanDragged) { navStack = []; openDetail(fw.getAttribute("data-fan-open")); return; }
     var pc = e.target.closest("[data-place]");
     if (pc && !e.target.closest("[data-open]")) {
       if (pc.closest(".roots-eu") && (pc.classList.contains("rp-town") || pc.classList.contains("rp-label"))) {
@@ -2323,18 +1877,11 @@
     }
     if (!b) return;
     if (b.dataset.tab) { state.tab = b.dataset.tab; renderAll(); window.scrollTo({ top: 0 }); return; }
-    if (b.dataset.view) { state.view = b.dataset.view; state.fanZoom = 1; state.fanX = 0; state.fanY = 0; renderTree(); return; }
     if (b.dataset.tpz) {
       if (b.dataset.tpz === "in") tpzZoomBy(1.4, null, null, true);
       else if (b.dataset.tpz === "out") tpzZoomBy(1 / 1.4, null, null, true);
       else tpzFit(true);
       return;
-    }
-    if (b.dataset.fanzoom) {
-      if (b.dataset.fanzoom === "in") state.fanZoom = Math.min(2.8, +(state.fanZoom + 0.4).toFixed(2));
-      else if (b.dataset.fanzoom === "out") { state.fanZoom = Math.max(1, +(state.fanZoom - 0.4).toFixed(2)); if (state.fanZoom === 1) { state.fanX = 0; state.fanY = 0; } }
-      else { state.fanZoom = 1; state.fanX = 0; state.fanY = 0; }
-      updateFanTransform(); return;
     }
     if (b.dataset.branch) { state.branch = b.dataset.branch; tpz.key = null; renderTree(); return; }
     if (b.dataset.mapbranch) { state.mapBranch = b.dataset.mapbranch; state.town = null; renderMap(); return; }
@@ -2383,7 +1930,6 @@
     if (!lb.hidden && e.key === "ArrowLeft") stepLb(-1);
     if (!lb.hidden && e.key === "ArrowRight") stepLb(1);
   });
-  window.addEventListener("beforeprint", function () { if (state.view === "fan") { state.fanZoom = 1; state.fanX = 0; state.fanY = 0; updateFanTransform(); } });
 
   // ---------- ASS43: Dates tab (yahrzeits and birthdays, by the Hebrew calendar) ----------
   var DATE_EVENTS = [
