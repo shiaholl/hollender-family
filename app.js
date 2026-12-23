@@ -93,6 +93,8 @@
     "shlomo-zev-breuer": pic("shlomo-zev-breuer.jpg", "ר' שלמה זאב ברייער ז\"ל", "R' Shloma Zev Breier z\"l"),
     "fraida-breuer": pic("fraida-breuer.jpg", "באבע פריידא ברייער", "Baba Fraida Breier"),
     "chaim-waldman": pic("chaim-waldman.jpg", "ר' חיים וואלדמאן", "R' Chaim Waldman"),
+    "chaim-waldman-w": pic("yides-deutsch-waldman.jpg", "יהודית (דייטש) וואלדמאן", "Yides (Deutsch) Waldman"),
+    "mordechai-grunbaum": pic("mordechai-grunbaum.jpg", "מרדכי (מארצעל) גרינבוים", "Mordechai (Marczell) Grünbaum"),
     "zalmen-leib-waldman-h": pic("zalmen-leib-waldman.jpg", "ר' זלמן לייב וואלדמאן הי\"ד", "R' Zalmen Leib Waldman הי\"ד"),
     "zalmen-leib-waldman-w": pic("chaya-perel-waldman.jpg", "חיה פערל וואלדמאן (גרינבוים) הי\"ד", "Chaya Perel Waldman (Greenbaum) הי\"ד"),
     "avraham-yitzchak-eisdorfer": pic("av-avraham-yitzchak-eisdorfer.jpg", "ר' אברהם יצחק אייזדארפער ז\"ל", "R' Avraham Yitzchak Eisdorfer z\"l"),
@@ -141,7 +143,8 @@
   var COUPLES = {
     "shia-yides": ["sib-shia", "sib-yides"],
     "chaim-zafir": ["chaim-zafir", "chaya-sarah-zafir"],
-    "zalmen-leib-waldman": ["zalmen-leib-waldman-h", "zalmen-leib-waldman-w"]
+    "zalmen-leib-waldman": ["zalmen-leib-waldman-h", "zalmen-leib-waldman-w"],
+    "chaim-waldman": ["chaim-waldman", "chaim-waldman-w"]
   };
   function coupleKey(id) {
     if (COUPLES[id]) return id;
@@ -331,11 +334,17 @@
         P("chaim-waldman", "breuer", "ר' חיים וואלדמאן", "R' Chaim Waldman", { parents: [
           P("zalmen-leib-waldman", "breuer", "ר' זלמן לייב וואלדמאן הי\"ד", "R' Zalmen Leib Waldman הי\"ד"),
           P("zalmen-leib-waldman", "breuer", "חיה פערל (גרינבוים) הי\"ד", "Chaya Perel (Greenbaum) הי\"ד", { parents: [
-            P("yosef-greenbaum", "breuer", "ר' יוסף גרינבוים", "R' Yosef Greenbaum"),
+            P("yosef-greenbaum", "breuer", "ר' יוסף גרינבוים", "R' Yosef Greenbaum", { parents: [
+              P("mordechai-grunbaum", "breuer", "מרדכי (מארצעל) גרינבוים", "Mordechai (Marczell) Grünbaum"),
+              P("mordechai-grunbaum", "breuer", "פערל (פרידלענדער)", "Perel (Friedlander)")
+            ] }),
             P("yosef-greenbaum", "breuer", "ראזא פרומעט רחל (בראון)", "Roza Frimet Rachel (Braun)")
           ] })
         ] }),
-        P("chaim-waldman", "breuer", "יהודית (דייטש)", "Yides (Deutsch)")
+        P("chaim-waldman", "breuer", "יהודית (דייטש)", "Yides (Deutsch)", { parents: [
+            P("chaim-waldman", "breuer", "יעקב דייטש", "Yakov Deutsch"),
+            P("chaim-waldman", "breuer", "מינדל (באש)", "Mindel (Basch)")
+          ] })
       ] })
     ] })
   };
@@ -1529,7 +1538,11 @@
     ],
     "chaim-waldman": [
       {"src": "./photos/chaim-waldman.jpg", "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "sub": {"yi": "געבוירן 31 דעצעמבער 1913 אין מיהאפאלווא, רומעניע", "en": "Born December 31, 1913 in Mihafolvo, Romania"}},
-      {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, זייער זון", "en": "Matzeiva of R' Simcha Waldman z\"l, their son"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}}
+      {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, זייער זון", "en": "Matzeiva of R' Simcha Waldman z\"l, their son"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}},
+      {"src": "./photos/yides-deutsch-waldman.jpg", "title": {"yi": "יהודית (דייטש) וואלדמאן", "en": "Yides (Deutsch) Waldman"}, "sub": {"yi": "געבוירן 20 מערץ 1912 אין סיגעט, רומעניע, נפטר געווארן 9 אויגוסט 1991 אין מאנטרעאל", "en": "Born March 20, 1912 in Sighet, Romania, passed away August 9, 1991 in Montreal"}}
+    ],
+    "mordechai-grunbaum": [
+      {"src": "./photos/mordechai-grunbaum.jpg", "title": {"yi": "מרדכי (מארצעל) גרינבוים", "en": "Mordechai (Marczell) Grünbaum"}, "sub": {"yi": "געבוירן 1824 אין טעגלאש, אונגארן, נפטר געווארן 1 אקטאבער 1909, באערדיגט אין האדנאנאש", "en": "Born 1824 in Téglás, Hungary, passed away October 1, 1909, buried in Hajdúnánás"}}
     ],
     "sib-yides": [
       { src: "./photos/yides-at-dov-eisdorfer-matzeiva.jpg", title: { yi: "יודת ביי די מצבה פון ר' דוב אייזדארפער הי\"ד", en: "Yides at the matzeiva of R' Dov Eisdorfer Hy\"d" } },
@@ -1703,6 +1716,7 @@
     ["fraida-breuer", ["חסיה פריידא תרצה (וואלדמאן)", "פריידא (וואלדמאן)", "באבע פריידא ברייער", "Chasya Freida Tirtza (Waldman)", "Freida (Waldman)", "Baba Fraida Breier"]],
     ["chaim-waldman", ["ר' חיים און יהודית (דייטש) וואלדמאן", "ר' חיים און יהודית וואלדמאן", "ר' חיים וואלדמאן", "יהודית (דייטש)", "R' Chaim & Yides (Deutsch) Waldman", "R' Chaim & Yides Waldman", "R' Chaim Waldman", "Yides (Deutsch)"]],
     ["yosef-greenbaum", ["ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים", "ר' יוסף גרינבוים", "ראזא פרומעט רחל (בראון)", "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum", "R' Yosef Greenbaum", "Roza Frimet Rachel (Braun)"]],
+    ["mordechai-grunbaum", ["מרדכי (מארצעל) און פערל (פרידלענדער) גרינבוים", "מרדכי (מארצעל) גרינבוים", "Mordechai (Marczell) & Perel (Friedlander) Grünbaum", "Mordechai (Marczell) Grünbaum"]],
     ["zalmen-leib-waldman", ["ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן", "ר' זלמן לייב וואלדמאן", "חיה פערל (גרינבוים)", "R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman", "R' Zalmen Leib Waldman", "Chaya Perel (Greenbaum)"]],
     ["moshe-bracha-breuer", ["ר' משה און ברכה איידל ברייער", "ר' משה & ברכה איידל ברייער", "ברכה איידל ברייער", "R' Moshe & Bracha Eidel Breier", "R' Moshe ben R' Chaim Aryeh & Bracha Eidel Breier", "Bracha Eidel Breier"]],
     ["w2", ["ר' אברהם יודא וועבער", "R' Avraham Yuda Weber"]],
@@ -1992,7 +2006,8 @@
     "fraida-breuer": { parents: ["chaim-waldman"], spouse: ["shlomo-zev-breuer"], children: ["esther-perl-eisdorfer"] },
     "chaim-waldman": { parents: ["zalmen-leib-waldman"], children: ["fraida-breuer"] },
     "zalmen-leib-waldman": { parents: ["yosef-greenbaum"], children: ["chaim-waldman"] },
-    "yosef-greenbaum": { children: ["zalmen-leib-waldman"] },
+    "yosef-greenbaum": { parents: ["mordechai-grunbaum"], children: ["zalmen-leib-waldman"] },
+    "mordechai-grunbaum": { children: ["yosef-greenbaum"] },
     "getzil-sarah-hollender": { parents: ["yisrael-moshe-hollender", "h4"], children: ["yaakov-zalman-hollender"] },
     "getzil-hollender": { parents: ["yisrael-moshe-hollender"], spouse: ["sarah-hollender"], children: ["yaakov-zalman-hollender"] },
     "yisrael-moshe-hollender": { parents: ["h_yz0"], children: ["getzil-hollender"] },
@@ -2381,6 +2396,18 @@
     { type: "yahrzeit", open: "yisrael-moshe-hollender", m: "Iyyar", d: 25, name: { yi: "אלטא גאלדא האללענדער הי\"ד", en: "Alta Golda Hollender הי\"ד" }, heb: { yi: "כ\"ה אייר", en: "25 Iyar" } },
     { type: "yahrzeit", open: "avraham-david-laks", m: "Elul", d: 18, name: { yi: "המקובל ר' אברהם דוד לאקס הי\"ד", en: "Mekubal R' Avraham David Laks הי\"ד" }, heb: { yi: "י\"ח אלול", en: "18 Elul" } },
     { type: "yahrzeit", open: "avraham-david-laks", m: "Kislev", d: 14, name: { yi: "חיה רחל לאקס ע\"ה", en: "Chaya Rachel Laks a\"h" }, heb: { yi: "י\"ד כסלו", en: "14 Kislev" } },
+    { type: "birthday", open: "chaim-waldman", m: "Nisan", d: 2, name: { yi: "יהודית (דייטש) וואלדמאן ע\"ה", en: "Yides (Deutsch) Waldman a\"h" }, heb: { yi: "ב' ניסן", en: "2 Nissan" }, born: 5672 },
+    { type: "yahrzeit", open: "chaim-waldman", m: "Av", d: 29, name: { yi: "יהודית (דייטש) וואלדמאן ע\"ה", en: "Yides (Deutsch) Waldman a\"h" }, heb: { yi: "כ\"ט אב", en: "29 Av" } },
+    { type: "birthday", open: "chaim-waldman", m: "Av", d: 17, name: { yi: "יעקב (יאקאב) דייטש", en: "Yakov (Jakob) Deutsch" }, heb: { yi: "י\"ז אב", en: "17 Av" }, born: 5645, note: { yi: "טאטע פון יהודית (דייטש) וואלדמאן", en: "Father of Yides (Deutsch) Waldman" } },
+    { type: "yahrzeit", open: "chaim-waldman", m: "Iyyar", d: 27, name: { yi: "יעקב (יאקאב) דייטש", en: "Yakov (Jakob) Deutsch" }, heb: { yi: "כ\"ז אייר", en: "27 Iyar" }, note: { yi: "טאטע פון יהודית (דייטש) וואלדמאן", en: "Father of Yides (Deutsch) Waldman" } },
+    { type: "birthday", open: "chaim-waldman", m: "Iyyar", d: 17, name: { yi: "מינדל דייטש (באש)", en: "Mindel Deutsch (Basch)" }, heb: { yi: "י\"ז אייר", en: "17 Iyar" }, born: 5651, note: { yi: "מאמע פון יהודית (דייטש) וואלדמאן", en: "Mother of Yides (Deutsch) Waldman" } },
+    { type: "birthday", open: "yosef-greenbaum", m: "Tishrei", d: 11, name: { yi: "ר' יוסף גרינבוים", en: "R' Yosef Greenbaum" }, heb: { yi: "י\"א תשרי", en: "11 Tishrei" }, born: 5615 },
+    { type: "yahrzeit", open: "yosef-greenbaum", m: "Tamuz", d: 25, name: { yi: "ר' יוסף גרינבוים", en: "R' Yosef Greenbaum" }, heb: { yi: "כ\"ה תמוז", en: "25 Tamuz" } },
+    { type: "birthday", open: "yosef-greenbaum", m: "Iyyar", d: 18, name: { yi: "ראזא פרומעט רחל גרינבוים (בראון)", en: "Roza Frimet Rachel Greenbaum (Braun)" }, heb: { yi: "י\"ח אייר", en: "18 Iyar" }, born: 5613 },
+    { type: "yahrzeit", open: "mordechai-grunbaum", m: "Tishrei", d: 16, name: { yi: "מרדכי (מארצעל) גרינבוים", en: "Mordechai (Marczell) Grünbaum" }, heb: { yi: "ט\"ז תשרי", en: "16 Tishrei" } },
+    { type: "birthday", open: "chaim-zafir", m: "Elul", d: 15, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "ט\"ו אלול", en: "15 Elul" }, born: 5674 },
+    { type: "birthday", open: "chaim-zafir", m: "Av", d: 26, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ו אב", en: "26 Av" }, born: 5682 },
+    { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פרידמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
     { type: "yahrzeit", open: "fraida-breuer", m: "Nisan", d: 9, name: { yi: "ר' שמחה וואלדמאן ז\"ל", en: "R' Simcha Waldman z\"l" }, heb: { yi: "ט' ניסן", en: "9 Nissan" }, note: { yi: "ברודער פון באבע פריידא", en: "Brother of Baba Fraida" } }
   ];
   var hebFmt = null;
