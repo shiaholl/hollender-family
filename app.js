@@ -38,8 +38,8 @@
     { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breier ben R' Chaim Aryeh" }, caption: { yi: "סאטמארער בית החיים, ניו דזשערזי (#10099), כ' אב תשל\"ג", en: "Satmar cemetery, New Jersey (#10099), 20 Av 5733" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x25", kind: "matzeivos", src: "./photos/matzeiva-getzil-hollender.jpg", ratio: "1206/2580", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, caption: { yi: 'קרית יואל (#1732), כ"א כסלו תשנ"ז', en: "Kiryas Yoel (#1732), 21 Kislev 5757" }, branch: { yi: "האללענדער", en: "Hollender" } },
     {"id": "x26", "kind": "matzeivos", "src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "people": ["moshe-bracha-breuer", "b4b", "b5"], "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breier a\"h"}, "caption": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט, מיט איר יחוס צום ישמח משה און בני יששכר", "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749, with her Yismach Moshe and Bnei Yissaschar lineage"}, "branch": {"yi": "ברייער", "en": "Breier"}},
-    {"id": "x27", "kind": "matzeivos", "src": "./photos/eimer-yehoshua-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5a", "z6a"], "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "caption": {"yi": "בני ברק, מיט זיין טאטע ר' צבי בן ר' נפתלי איימער", "en": "Bnei Brak, naming his father R' Tzvi ben R' Naftali Eimer"}, "branch": {"yi": "איימער", "en": "Eimer"}},
-    {"id": "x28", "kind": "matzeivos", "src": "./photos/eimer-esther-yenta-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5b", "z6b"], "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "caption": {"yi": "בני ברק, מיט אירע עלטערן ר' אברהם צבי און רבקה הי\"ד", "en": "Bnei Brak, naming her parents R' Avraham Tzvi & Rivkah הי\"ד"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x27", "kind": "matzeivos", "src": "./photos/eimer-yehoshua-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5a", "z6a", "z6a2"], "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "caption": {"yi": "בני ברק, מיט זיין טאטע ר' צבי בן ר' נפתלי איימער", "en": "Bnei Brak, naming his father R' Tzvi ben R' Naftali Eimer"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x28", "kind": "matzeivos", "src": "./photos/eimer-esther-yenta-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5b", "z6b", "z6b2"], "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "caption": {"yi": "בני ברק, מיט אירע עלטערן ר' אברהם צבי און רבקה הי\"ד", "en": "Bnei Brak, naming her parents R' Avraham Tzvi & Rivkah הי\"ד"}, "branch": {"yi": "איימער", "en": "Eimer"}},
     {"id": "x29", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "caption": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999", "en": "Submitted by Shmuel Berenblut Kehati, 1999"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x30", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-2.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: פנחס אברהם אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: Pinkas Abraham Eisdorfer הי\"ד"}, "caption": {"yi": "געב' 1881 אילניצע, געוואוינט אין אוזשהאראד", "en": "b. 1881 Ilnice, lived in Uzhorod"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x31", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "caption": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן 2016", "en": "Lived in Debrecen, submitted 2016"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
@@ -536,7 +536,7 @@
     "chaim-zafir": { yi: "ר' חיים און חיה שרה זאפיר", en: "R' Chaim & Chaya Sarah Zafir" },
     "yehoshua-esther-eimer": { yi: "ר' יהושע און אסתר יענטא איימער", en: "R' Shia & Esther Yenta Eimer" },
     "shlomo-zev-breuer": { yi: "ר' שלמה זאב ברייער", en: "R' Shlomo Zev Breier" },
-    "sarah-hollender": { yi: "שרה (פרידמאן)", en: "Sarah (Friedman)" },
+    "sarah-hollender": { yi: "שרה (פריעדמאן)", en: "Sarah (Friedman)" },
     "matisyahu-hollender": { yi: "ר' מתתיהו דוב", en: "R' Matisyahu Dov" }, "chana-faiga-hollender": { yi: "חנה פייגא", en: "Chana Faiga" },
     "yaakov-zalman-hollender": { yi: "ר' יעקב זלמן", en: "R' Yaakov Zalman" }, "frimet-hollender": { yi: "פרומעט (ווייס)", en: "Frimet (Weiss)" },
     "dovid-dov-zafir": { yi: "ר' דוד דוב", en: "R' Dovid Dov" }, "rivkah-zafir": { yi: "רבקה (איימער)", en: "Rivkah (Eimer)" },
@@ -1011,7 +1011,7 @@
   // ---------- stories ----------
   function renderStories() {
     var h = "";
-    var shia = yi() ? ["יושע", "האללענדער", "פרידמאן", "גיטל (לאקס)", "★ המקובל ר' אברהם דוד לאקס הי\"ד", "ר' ישראל דוב לאקס"] : ["Shia", "Hollender", "Friedman", "Gittel (Laks)", "★ Mekubal R' Avraham David Laks הי\"ד", "R' Yisrael Dov Laks"];
+    var shia = yi() ? ["יושע", "האללענדער", "פריעדמאן", "גיטל (לאקס)", "★ המקובל ר' אברהם דוד לאקס הי\"ד", "ר' ישראל דוב לאקס"] : ["Shia", "Hollender", "Friedman", "Gittel (Laks)", "★ Mekubal R' Avraham David Laks הי\"ד", "R' Yisrael Dov Laks"];
     var yides = yi() ? ["יודת", "אייזדארפער", "באבע רחל (לעבאוויטש)", "לאה (לאקס)", "ר' משה לאקס", "ר' ישראל דוב לאקס"] : ["Yides", "Eisdorfer", "Bubby Rachel (Lebovits)", "Leah (Laks)", "R' Moshe Laks", "R' Yisrael Dov Laks"];
     var meetDetails = '<details class="meet-details"><summary>' + (yi() ? "זע ביידע ליניעס" : "See both lines") + '</summary><div class="conv">' +
       '<div class="sidebox" style="--b:' + COLORS.hollender + '"><b>' + (yi() ? "יושע'ס זייט" : "Shia's Side") + '</b><div class="steps">' + steps(shia) + "</div></div>" +
@@ -1128,7 +1128,7 @@
     ],
     "getzil-sarah-hollender": [
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" } },
-      { src: "./photos/matzeiva-sarah-hollender-1211.jpg", title: { yi: "מצבה: שרה האללענדער (פרידמאן)", en: "Matzeiva: Sarah Hollender (Friedman)" } }
+      { src: "./photos/matzeiva-sarah-hollender-1211.jpg", title: { yi: "מצבה: שרה האללענדער (פריעדמאן)", en: "Matzeiva: Sarah Hollender (Friedman)" } }
     ],
     "getzil-hollender": [
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, sub: { yi: "קרית יואל (#1732), כ\"א כסלו תשנ\"ז", en: "Kiryas Yoel (#1732), 21 Kislev 5757" } }
@@ -1213,6 +1213,9 @@
     "h_yz0": [
       {"src": "./photos/matzeiva-getzil-hollender.jpg", "title": {"yi": "מצבה: ר' אליקים צבי (געציל) האללענדער", "en": "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender"}, "sub": {"yi": "קרית יואל (#1732), כ\"א כסלו תשנ\"ז, מיט די הזכרה פאר די עלטערן און זיידעס אונטן", "en": "Kiryas Yoel (#1732), 21 Kislev 5757, with the memorial for his parents and grandparents at the bottom"}}
     ],
+    "h_am": [
+      {"src": "./photos/matzeiva-getzil-hollender.jpg", "title": {"yi": "מצבה: ר' אליקים צבי (געציל) האללענדער", "en": "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender"}, "sub": {"yi": "קרית יואל (#1732), כ\"א כסלו תשנ\"ז, מיט די הזכרה פאר די עלטערן און זיידעס אונטן", "en": "Kiryas Yoel (#1732), 21 Kislev 5757, with the memorial for his parents and grandparents at the bottom"}}
+    ],
     "z4a": [
       {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}}
     ],
@@ -1230,7 +1233,14 @@
       {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
       {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
     ],
+    "z6a2": [
+      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+    ],
     "z6b": [
+      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+    ],
+    "z6b2": [
       {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
     ],
     "yehoshua-esther-eimer": [
@@ -1258,13 +1268,14 @@
     ["yaakov-zalman-hollender", ["זיידע ר' יעקב זלמן האללענדער", "ר' יעקב זלמן האללענדער", "ר' יעקב זלמן", "Zeide R' Yaakov Zalman Hollender", "R' Yaakov Zalman Hollender", "R' Yaakov Zalman"]],
     ["frimet-hollender", ["פרומעט (ווייס)", "פרומעט האללענדער", "פרומעט", "Frimet (Weiss)", "Frimet Hollender", "Frimet"]],
     ["mordechai-hersh-weiss", ["ר' מרדכי צבי הכהן ווייס", "ר' מרדכי הערש ווייס", "ר' מרדכי הערש", "בריינדל לאה ווייס (גוטמאן)", "בריינדל לאה (גוטמאן)", "ברענדל לאה ווייס (גוטמאן)", "ברענדל לאה (גוטמאן)", "ברענדל לאה", "R' Mordechai Tzvi (Hersh) Weiss", "R' Mordechai Hersh Weiss", "Breindel Leah Weiss (Guttman)", "Brandel Leah Weiss (Guttman)", "Brandel Leah (Guttman)", "Brandel Leah"]],
-    ["h4b", ["ר' יוסף חיים ווייס", "ר' יצחק גוטמאן", "פרומט גוטמאן", "R' Yosef Chaim Weiss", "R' Yitzchok Guttman", "Frimet Guttman"]],
+    ["h4b", ["ר' יוסף חיים ווייס", "ר' יוסף חיים הכהן ווייס", "R' Yosef Chaim Weiss", "R' Yosef Chaim HaKohen Weiss"]],
+    ["h4b-g", ["ר' יצחק גוטמאן", "פרומט גוטמאן", "R' Yitzchok Guttman", "Frimet Guttman"]],
     ["chana-faiga-hollender", ["באבע חנה פייגא האללענדער", "חנה פייגא האללענדער", "חנה פייגא", "חנה פיגא", "Bubby Chana Faiga Hollender", "Chana Faiga Hollender", "Chana Faiga", "Chana Feiga"]],
     ["matisyahu-hollender", ["ר' מתתיהו דוב האללענדער", "מתתיהו דוב", "R' Matisyahu Dov Hollender", "Matisyahu Dov"]],
     ["getzil-hollender", ["ר' אליקים צבי (געציל)", "ר' געציל האללענדער", "ר' געציל", "געציל", "R' Elyakim Tzvi (Getzil)", "R' Getzil Hollender", "R' Getzil", "Getzil"]],
-    ["sarah-hollender", ["שרה האללענדער", "שרה (פרידמאן)", "Sarah Hollender", "Sarah (Friedman)"]],
+    ["sarah-hollender", ["שרה האללענדער", "שרה (פריעדמאן)", "Sarah Hollender", "Sarah (Friedman)"]],
     ["yisrael-moshe-hollender", ["ר' ישראל משה און אלטא גאלדא האללענדער", "ר' ישראל משה ואלטא גאלדא האללענדער", "ר' ישראל משה האללענדער", "ר' ישראל משה", "R' Yisrael Moshe & Alta Golda Hollender", "R' Yisrael Moshe Hollender", "R' Yisrael Moshe", "Alta Golda"]],
-    ["h4", ["ר' מרדכי פרידמאן", "גיטל (לאקס)", "גיטל לאקס", "R' Mordechai Friedman", "Gittel (Laks)", "Gittel Laks"]],
+    ["h4", ["ר' מרדכי פריעדמאן", "גיטל (לאקס)", "גיטל לאקס", "R' Mordechai Friedman", "Gittel (Laks)", "Gittel Laks"]],
     ["avraham-david-laks", ["המקובל ר' אברהם דוד לאקס", "ר' אברהם דוד לאקס", "Mekubal R' Avraham David Laks", "R' Avraham David Laks"]],
     ["yisrael-dov-laks", ["ר' ישראל דוב לאקס", "R' Yisrael Dov Laks"]],
     ["buczacz-rav", ["דעם בוטשאטשער רב", "דער בוטשאטשער רב", "בוטשאטשער רב", "the Buczacz Rav", "The Buczacz Rav", "Buczacz Rav"]],
@@ -1344,7 +1355,7 @@
     "matzeiva-1893.jpg": ["shlomo-zev-breuer"],
     "matzeiva-1468.jpg": ["moshe-bracha-breuer"],
     "matzeiva-10099.jpg": ["moshe-bracha-breuer", "b4a"],
-    "matzeiva-getzil-hollender.jpg": ["getzil-hollender", "yisrael-moshe-hollender", "h_yz0"],
+    "matzeiva-getzil-hollender.jpg": ["getzil-hollender", "yisrael-moshe-hollender", "h_yz0", "h_am"],
     "matzeiva-r-dov-eisdorfer-10713.jpg": ["dov-eisdorfer"],
     "matzeiva-chaim-zafir-184.jpg": ["chaim-zafir", "z4a"],
     "matzeiva-simcha-waldman-2339.jpg": ["fraida-breuer", "chaim-waldman"],
@@ -1563,8 +1574,9 @@
     "esther-perl-eisdorfer": { parents: ["shlomo-zev-breuer", "fraida-breuer"], spouse: ["moshe-dov-eisdorfer"], children: ["sib-yides"] },
     "yaakov-zalman-hollender": { parents: ["getzil-hollender", "sarah-hollender"], spouse: ["frimet-hollender"] },
     "frimet-hollender": { parents: ["mordechai-hersh-weiss"], spouse: ["yaakov-zalman-hollender"] },
-    "mordechai-hersh-weiss": { parents: ["h4b"], children: ["frimet-hollender"] },
+    "mordechai-hersh-weiss": { parents: ["h4b", "h4b-g"], children: ["frimet-hollender"] },
     "h4b": { children: ["mordechai-hersh-weiss"] },
+    "h4b-g": { children: ["mordechai-hersh-weiss"] },
     "dovid-dov-zafir": { parents: ["chaim-zafir"], spouse: ["rivkah-zafir"] },
     "rivkah-zafir": { parents: ["yehoshua-esther-eimer"], spouse: ["dovid-dov-zafir"] },
     "avraham-yitzchak-eisdorfer": { parents: ["dov-eisdorfer", "rachel-eisdorfer"], spouse: ["yachet-eisdorfer"] },
@@ -1577,8 +1589,9 @@
     "mordechai-grunbaum": { children: ["yosef-greenbaum"] },
     "getzil-sarah-hollender": { parents: ["yisrael-moshe-hollender", "h4"], children: ["yaakov-zalman-hollender"] },
     "getzil-hollender": { parents: ["yisrael-moshe-hollender"], spouse: ["sarah-hollender"], children: ["yaakov-zalman-hollender"] },
-    "yisrael-moshe-hollender": { parents: ["h_yz0"], children: ["getzil-hollender"] },
+    "yisrael-moshe-hollender": { parents: ["h_yz0", "h_am"], children: ["getzil-hollender"] },
     "h_yz0": { children: ["yisrael-moshe-hollender"] },
+    "h_am": { children: ["yisrael-moshe-hollender"] },
     "sarah-hollender": { parents: ["h4"], spouse: ["getzil-hollender"], children: ["yaakov-zalman-hollender"] },
     "h4": { parents: ["avraham-david-laks"], children: ["sarah-hollender"] },
     "avraham-david-laks": { parents: ["h5b"], children: ["h4"] },
@@ -1596,9 +1609,9 @@
     "chaim-zafir": { parents: ["z4a", "z4b"], children: ["dovid-dov-zafir"] },
     "yehoshua-esther-eimer": { parents: ["z5a", "z5b"], children: ["rivkah-zafir"] },
     "z4a": { children: ["chaim-zafir"] }, "z4b": { children: ["chaim-zafir"] },
-    "z5a": { parents: ["z6a"], children: ["yehoshua-esther-eimer"] },
-    "z5b": { parents: ["z6b"], children: ["yehoshua-esther-eimer"] },
-    "z6a": { children: ["z5a"] }, "z6b": { children: ["z5b"] },
+    "z5a": { parents: ["z6a", "z6a2"], children: ["yehoshua-esther-eimer"] },
+    "z5b": { parents: ["z6b", "z6b2"], children: ["yehoshua-esther-eimer"] },
+    "z6a": { children: ["z5a"] }, "z6a2": { children: ["z5a"] }, "z6b": { children: ["z5b"] }, "z6b2": { children: ["z5b"] },
     "dov-eisdorfer": { parents: ["e_ap"], spouse: ["rachel-eisdorfer"], children: ["avraham-yitzchak-eisdorfer"] },
     "e_ap": { parents: ["e_km"], children: ["dov-eisdorfer"] },
     "e_km": { children: ["e_ap"] },
@@ -1940,7 +1953,7 @@
   var DATE_EVENTS = [
     { type: "birthday", open: "avrum-yitzchok", m: "Elul", d: 10, name: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }, heb: { yi: "י' אלול", en: "10 Elul" }, born: 5778 },
     { type: "birthday", open: "zev", m: "Kislev", d: 15, name: { yi: "שלמה זאב האללענדער", en: "Shloma Zev Hollender" }, heb: { yi: "ט\"ו כסלו", en: "15 Kislev" }, born: 5787 },
-    { type: "yahrzeit", open: "sarah-hollender", m: "Nisan", d: 26, name: { yi: "שרה האללענדער (פרידמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "כ\"ו ניסן", en: "26 Nissan" } },
+    { type: "yahrzeit", open: "sarah-hollender", m: "Nisan", d: 26, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "כ\"ו ניסן", en: "26 Nissan" } },
     { type: "yahrzeit", open: "getzil-hollender", m: "Kislev", d: 21, name: { yi: "ר' אליקים צבי (געציל) האללענדער ז\"ל", en: "R' Elyakim Tzvi (Getzil) Hollender z\"l" }, heb: { yi: "כ\"א כסלו", en: "21 Kislev" } },
     { type: "yahrzeit", open: "chaim-zafir", m: "Sivan", d: 21, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "כ\"א סיון", en: "21 Sivan" } },
     { type: "yahrzeit", open: "chaim-zafir", m: "Kislev", d: 28, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ח כסלו", en: "28 Kislev" } },
@@ -1965,7 +1978,7 @@
     { type: "yahrzeit", open: "mordechai-grunbaum", m: "Tishrei", d: 16, name: { yi: "מרדכי (מארצעל) גרינבוים", en: "Mordechai (Marczell) Grünbaum" }, heb: { yi: "ט\"ז תשרי", en: "16 Tishrei" } },
     { type: "birthday", open: "chaim-zafir", m: "Elul", d: 15, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "ט\"ו אלול", en: "15 Elul" }, born: 5674 },
     { type: "birthday", open: "chaim-zafir", m: "Av", d: 26, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ו אב", en: "26 Av" }, born: 5682 },
-    { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פרידמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
+    { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
     { type: "yahrzeit", open: "fraida-breuer", m: "Nisan", d: 9, name: { yi: "ר' שמחה וואלדמאן ז\"ל", en: "R' Simcha Waldman z\"l" }, heb: { yi: "ט' ניסן", en: "9 Nissan" }, note: { yi: "ברודער פון באבע פריידא", en: "Brother of Baba Fraida" } },
     {"type": "yahrzeit", "open": "mordechai-hersh-weiss", "m": "Tishrei", "d": 11, "name": {"yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "heb": {"yi": "י\"א תשרי", "en": "11 Tishrei"}, "note": {"yi": "טאטע פון באבע פרומעט (ווייס)", "en": "Father of Baba Frimet (Weiss)"}},
     {"type": "yahrzeit", "open": "mordechai-hersh-weiss", "m": "Sivan", "d": 11, "name": {"yi": "בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "heb": {"yi": "י\"א סיון", "en": "11 Sivan"}, "note": {"yi": "מאמע פון באבע פרומעט (ווייס)", "en": "Mother of Baba Frimet (Weiss)"}},

@@ -620,10 +620,11 @@ button,.sibrow,.card,[data-open]{touch-action:manipulation}
 .tracks.beside .card .tg{font-size:11px}
 .tracks.beside .av-lg{width:40px;height:40px}
 .tracks.beside .bridge{font-size:10px;padding:2px 6px}
-/* Inside each Eisdorfer half, the two ancestral lines are stacked (each card full half-width, readable) */
-.tracks.beside .pair{grid-template-columns:1fr;gap:0}
-.tracks.beside .pair > .cc + .cc{margin-top:22px;position:relative}
-.tracks.beside .pair > .cc + .cc::before{content:"";position:absolute;top:-22px;left:0;right:0;border-top:1px dashed color-mix(in srgb,var(--b) 45%,transparent)}
+/* ASS50: each pair box is one person or one married couple, shown side by side (two families next to each other) */
+.tracks.beside .pair{grid-template-columns:1fr 1fr;gap:6px}
+.tracks.beside .pair .card{padding-inline:3px}
+.tracks.beside .pair .card .nm{font-size:12px;overflow-wrap:break-word}
+.tracks.beside .pair .card .tg{font-size:10px}
 
 /* Custom static Roots Map (replaces the Leaflet street map) */
 .roots-eu{position:relative;width:100%;aspect-ratio:1033.7/710;direction:ltr;border-radius:16px;overflow:hidden;border:1px solid #D9CBB2;

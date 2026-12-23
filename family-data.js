@@ -8,7 +8,7 @@
     shared: "#8A6A3B"
   };
   var BRANCH_LABELS = {
-    hollender: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \xB7 \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \xB7 \u05DC\u05D0\u05E7\u05E1 \xB7 \u05D5\u05D5\u05D9\u05D9\u05E1", en: "Hollender \xB7 Friedman \xB7 Laks \xB7 Weiss" },
+    hollender: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \xB7 \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \xB7 \u05DC\u05D0\u05E7\u05E1 \xB7 \u05D5\u05D5\u05D9\u05D9\u05E1", en: "Hollender \xB7 Friedman \xB7 Laks \xB7 Weiss" },
     zafir: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \xB7 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir \xB7 Eimer" },
     eisdorfer: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \xB7 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8", en: "Eisdorfer \xB7 Weber" },
     breuer: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \xB7 \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF", en: "Breier \xB7 Waldman" },
@@ -33,9 +33,9 @@
     "fraida-breuer": { yi: "וואלדמאן", en: "Waldman" },
     "chaim-waldman": { yi: "מיהאפאלווא · סיגעט", en: "Mihafolvo · Sighet" },
     "zalmen-leib-waldman": { yi: "תרמ\"ח-תש\"ד · הי\"ד", en: "1888-1944 · הי\"ד" },
-    "getzil-sarah-hollender": { yi: "ראחאוו · פרידמאן", en: "Rahov · Friedman" },
+    "getzil-sarah-hollender": { yi: "ראחאוו · פריעדמאן", en: "Rahov · Friedman" },
     "getzil-hollender": { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \xB7 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Rahov \xB7 Kiryas Yoel" },
-    "sarah-hollender": { yi: "\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \xB7 \u05DC\u05D0\u05E7\u05E1", en: "Friedman \xB7 Laks" },
+    "sarah-hollender": { yi: "\u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \xB7 \u05DC\u05D0\u05E7\u05E1", en: "Friedman \xB7 Laks" },
     "chaim-zafir": { yi: "\u05D1\u05D3\u05D7\u05DF \xB7 \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Badchan \xB7 Bnei Brak" },
     "yehoshua-esther-eimer": { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Bnei Brak" },
     "dov-eisdorfer": { yi: '\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 \u05EA\u05E9\u05DB\"\u05D2', en: "Williamsburg 1962" },
@@ -51,7 +51,7 @@
   var SIBLINGS = [
     { id: "sib-shia", side: "shia", name: { yi: "\u05D9\u05D5\u05E9\u05E2", en: "Shia" }, parent: true },
     { id: "sib-elyakim", side: "shia", name: { yi: "\u05D0\u05DC\u05D9\u05E7\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9\u05D9)", en: "Elyakim Tzvi (Hershy)" }, namesake: {"yi": "הייסט נאך זיין עלטער-זיידן ר' אליקים צבי (געציל) האללענדער ז\"ל", "en": "Named after his great-grandfather R' Elyakim Tzvi (Getzil) Hollender z\"l"} },
-    { id: "sib-mordechai", side: "shia", name: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9", en: "Mordechai" }, namesake: {"yi": "הייסט נאך ר' מרדכי פרידמאן, דער שוחט, דער טאטע פון באבע שרה האללענדער", "en": "Named after R' Mordechai Friedman, the shochet, father of Bubby Sarah Hollender"}, image: { src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Mordechai Hollender" }, caption: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Mordechai Hollender, Shia's brother" } } },
+    { id: "sib-mordechai", side: "shia", name: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9", en: "Mordechai" }, namesake: {"yi": "הייסט נאך ר' מרדכי פריעדמאן, דער שוחט, דער טאטע פון באבע שרה האללענדער", "en": "Named after R' Mordechai Friedman, the shochet, father of Bubby Sarah Hollender"}, image: { src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Mordechai Hollender" }, caption: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Mordechai Hollender, Shia's brother" } } },
     { id: "sib-yisrael-yosef", side: "shia", name: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3", en: "Yisrael Yosef" }, image: { src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Yisroel Yosef Hollender" }, caption: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yisroel Yosef Hollender, Shia's brother" } } },
     { id: "sib-esther-yenta", side: "shia", name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0", en: "Esther Yenta" }, namesake: {"yi": "הייסט נאך איר עלטער-באבע אסתר יענטא איימער ע\"ה", "en": "Named after her great-grandmother Esther Yenta Eimer a\"h"}, image: { src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Esther Yenta Hollender" }, caption: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E9\u05D5\u05D5\u05E2\u05E1\u05D8\u05E2\u05E8", en: "Esther Yenta Hollender, Shia's sister" } } },
     {
@@ -68,7 +68,7 @@
       namesake: { yi: '\u05E0\u05D0\u05DA \u05D1\u05E8\u05DA \u05DE\u05E9\u05D4, \u05D3\u05E2\u05E8 \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05E2\u05E8 \u05E8\u05D1\u05D9, \u05D3\u05E2\u05E8 \u05D1\u05E8\u05DA \u05DE\u05E9\u05D4 \u05D6\u05E6"\u05DC', en: 'Named after the Satmar Rebbe, the Beirach Moshe zt"l' },
       image: { src: "./photos/moshe-hollender.jpg", ratio: "488/1100", alt: { yi: "\u05DE\u05E9\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Moshe Hollender" }, caption: { yi: "\u05DE\u05E9\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Moshe Hollender, Shia's brother" } }
     },
-    { id: "sib-sarah", side: "shia", name: { yi: "\u05E9\u05E8\u05D4", en: "Sarah" } },
+    { id: "sib-sarah", side: "shia", name: { yi: "\u05E9\u05E8\u05D4", en: "Sarah" }, namesake: {"yi": "הייסט נאך איר עלטער-באבע שרה האללענדער ע\"ה", "en": "Named after her great-grandmother Sarah Hollender a\"h"} },
     {
       id: "sib-bracha-eidel",
       side: "yides",
@@ -78,7 +78,7 @@
     { id: "sib-shmuel-yoel", side: "yides", name: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
     { id: "sib-yaakov-yosef", side: "yides", name: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3", en: "Yaakov Yosef" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", alt: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
     { id: "sib-chanani", side: "yides", name: { yi: "\u05D7\u05E0\u05E0\u05D9 \u05D9\u05D5\u05DD \u05D8\u05D5\u05D1 \u05DC\u05D9\u05E4\u05D0", en: "Chananya Yom Tov Lipa" } },
-    { id: "sib-yides", side: "yides", name: { yi: "\u05D9\u05D5\u05D3\u05EA", en: "Yides" }, parent: true, namesake: { yi: "הייסט נאך איר עלטער-באבע יודת וואלדמאן (דייטש) ע\"ה (1912-1991)", en: "Named after her maternal great-grandmother Yides Waldman (Deutsch) (1912-1991)" } },
+    { id: "sib-yides", side: "yides", name: { yi: "\u05D9\u05D5\u05D3\u05EA", en: "Yides" }, parent: true, namesake: { yi: "הייסט נאך איר עלטער-באבע יודת וואלדמאן ע\"ה (1912-1991)", en: "Named after her maternal great-grandmother Yides Waldman (1912-1991)" } },
     { id: "sib-shimon", side: "yides", name: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF", en: "Shimon" }, image: { src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shimon Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05E2\u05D5\u05DF \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shimon Eisdorfer, Yides's brother" } } }
   ];
   var GRAND_SIBLINGS = [
@@ -172,8 +172,8 @@
       dates: { yi: `\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D9' \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9\u05E2"\u05D7 / 21 \u05D0\u05D5\u05D9\u05D2\u05D5\u05E1\u05D8 2018`, en: "Born 10 Elul 5778 / August 21, 2018" },
       towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
       namesake: {
-        yi: `\u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC`,
-        en: `Named after Yides's grandfather R' Avraham Yitzchak Eisdorfer z"l`
+        yi: `\u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC`,
+        en: `Named after our grandfather R' Avraham Yitzchak Eisdorfer z"l`
       },
       story: {
         yi: `\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D8\u05E8\u05D0\u05D2\u05D8 \u05D3\u05E2\u05DD \u05E0\u05D0\u05DE\u05E2\u05DF \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC, \u05D5\u05D5\u05E2\u05DC\u05DB\u05E2\u05E8 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF \u05E0\u05D0\u05DA \u05D3\u05E2\u05E8 \u05DE\u05DC\u05D7\u05DE\u05D4 \u05D0\u05D5\u05DF \u05D0\u05D5\u05D9\u05E4\u05D2\u05E2\u05D5\u05D5\u05D0\u05E7\u05E1\u05DF \u05E6\u05D5 \u05D6\u05D9\u05D9\u05DF \u05D0 \u05E9\u05D8\u05D0\u05DC\u05E6\u05E2\u05E8 \u05D0\u05D9\u05D3.`,
@@ -212,8 +212,8 @@
       role: { yi: "\u05D8\u05D0\u05D8\u05E2 \u05D0\u05D5\u05DF \u05DE\u05D0\u05DE\u05E2", en: "Parents (Hollender & Eisdorfer)" },
       towns: { yi: "\u05DE\u05D0\u05E0\u05E1\u05D9, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Monsey, NY" },
       story: {
-        yi: "דא קומען צוזאמען אלע פיר גאלדענע צווייגן: האללענדער-פרידמאן-לאקס, זאפיר-איימער, אייזדארפער-וועבער, און ברייער-וואלדמאן. און וואס איז אזוי וואונדערליך: יושע און יודת טרעפן זיך צוריק ביים בוטשאטשער רב! יודת הייסט נאך איר עלטער-באבע יודת וואלדמאן (דייטש) ע\"ה (1912-1991).",
-        en: "Here all four branches come together. And amazingly, both Shia's and Yides's trees meet back at R' Yisrael Dov Laks and the Buczacz Rav! Yides is named after her maternal great-grandmother Yides Waldman (Deutsch) (1912-1991)."
+        yi: "דא קומען צוזאמען אלע פיר גאלדענע צווייגן: האללענדער-פריעדמאן-לאקס, זאפיר-איימער, אייזדארפער-וועבער, און ברייער-וואלדמאן. און וואס איז אזוי וואונדערליך: יושע און יודת טרעפן זיך צוריק ביים בוטשאטשער רב! יודת הייסט נאך איר עלטער-באבע יודת וואלדמאן ע\"ה (1912-1991).",
+        en: "Here all four branches come together. And amazingly, both Shia's and Yides's trees meet back at R' Yisrael Dov Laks and the Buczacz Rav! Yides is named after her maternal great-grandmother Yides Waldman (1912-1991)."
       }
     },
     // Generation 2: Grandparents
@@ -225,11 +225,11 @@
       role: { yi: "\u05D6\u05D9\u05D9\u05D3\u05E2 (\u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D8\u05D0\u05D8\u05E2)", en: "Grandfather (Shia's father)" },
       towns: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Williamsburg, NY" },
       namesake: {
-        yi: "גערופן נאך זיין באבע סורה (פריעדמאן)'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג",
-        en: "Named after his paternal grandmother Sarah Hollender (Friedman)'s brother, who was killed in the Holocaust הי\"ד"
+        yi: "גערופן נאך זיין באבע שרה האללענדער'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג",
+        en: "Named after his paternal grandmother Sarah Hollender's brother, who was killed in the Holocaust הי\"ד"
       },
       story: {
-        yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1. \u05E4\u05D9\u05E8\u05D8 \u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D3\u05D9 \u05DE\u05E1\u05D5\u05E8\u05D4 \u05E4\u05D5\u05DF \u05E8\u05D0\u05D7\u05D0\u05D5\u05D5, \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \u05D0\u05D5\u05DF \u05DC\u05D0\u05E7\u05E1.",
+        yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1. \u05E4\u05D9\u05E8\u05D8 \u05D5\u05D5\u05D9\u05D9\u05D8\u05E2\u05E8 \u05D3\u05D9 \u05DE\u05e1\u05d5\u05e8\u05d4 \u05E4\u05D5\u05DF \u05E8\u05D0\u05D7\u05D0\u05D5\u05D5, \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \u05D0\u05D5\u05DF \u05DC\u05D0\u05E7\u05E1.",
         en: "Son of R' Yaakov Zalman Hollender & Frimet (Weiss), and carries on the Rahov Hollender, Friedman, and Laks family."
       }
     },
@@ -577,8 +577,8 @@
         }
       ],
       "story": {
-        "yi": "עלטערן פון חסיה פריידא תרצה (וואלדמאן) ברייער און פון ר' שמחה וואלדמאן ז\"ל. ר' חיים וואלדמאן איז געבוירן געווארן דעם 31סטן דעצעמבער 1913 אין מיהאפאלווא, רומעניע. ער האט חתונה געהאט מיט יהודית (דייטש) ארום 1938 אין סיגעט, רומעניע. זיינע עלטערן זענען געווען ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד. זייער אור-אייניקל יודת האללענדער הייסט נאך יהודית (דייטש) וואלדמאן. יהודית (דייטש) וואלדמאן איז געבוירן געווארן ב' ניסן תרע\"ב (20 מערץ 1912) אין סיגעט, רומעניע. זי איז נפטר געווארן כ\"ט אב תשנ\"א (9 אויגוסט 1991) אין מאנטרעאל, קוויבעק, און ליגט אין סעינט סאפי, קוויבעק. אירע עלטערן: יעקב (יאקאב) דייטש איז געבוירן געווארן י\"ז אב תרמ\"ה (29 יולי 1885) אין סיגעט, און איז געווען א בעל מלאכה. ער האט חתונה געהאט מיט מינדל (באש) דעם 16טן יוני 1910 אין סיגעט, און איז נפטר געווארן כ\"ז אייר תש\"ד (20 מאי 1944) אין סיגעט. מינדל (באש) איז געבוירן געווארן י\"ז אייר תרנ\"א (25 מאי 1891) אין סיגעט, און איז נפטר געווארן אין סיגעט.",
-        "en": "Parents of Chasya Freida Tirtza (Waldman) Breier and of R' Simcha Waldman z\"l. R' Chaim Waldman was born December 31, 1913 in Mihafolvo, Romania. He married Yides (Deutsch) around 1938 in Sighet, Romania. His parents were R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד. Their great-granddaughter Yides Hollender is named after Yides (Deutsch) Waldman. Yides (Deutsch) Waldman was born March 20, 1912 in Sighet, Romania. She passed away August 9, 1991 in Montreal, Quebec, and is buried in Sainte-Sophie, Quebec. Her parents: Yakov (Jakob) Deutsch was born July 29, 1885 in Sighet, and was a tradesman. He married Mindel (Basch) on June 16, 1910 in Sighet, and passed away May 20, 1944 in Sighet. Mindel (Basch) was born May 25, 1891 in Sighet, and passed away in Sighet."
+        "yi": "עלטערן פון חסיה פריידא תרצה (וואלדמאן) ברייער און פון ר' שמחה וואלדמאן ז\"ל. ר' חיים וואלדמאן איז געבוירן געווארן דעם 31סטן דעצעמבער 1913 אין מיהאפאלווא, רומעניע. ער האט חתונה געהאט מיט יהודית (דייטש) ארום 1938 אין סיגעט, רומעניע. זיינע עלטערן זענען געווען ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד. זייער אור-אייניקל יודת האללענדער הייסט נאך יהודית וואלדמאן. יהודית (דייטש) וואלדמאן איז געבוירן געווארן ב' ניסן תרע\"ב (20 מערץ 1912) אין סיגעט, רומעניע. זי איז נפטר געווארן כ\"ט אב תשנ\"א (9 אויגוסט 1991) אין מאנטרעאל, קוויבעק, און ליגט אין סעינט סאפי, קוויבעק. אירע עלטערן: יעקב (יאקאב) דייטש איז געבוירן געווארן י\"ז אב תרמ\"ה (29 יולי 1885) אין סיגעט, און איז געווען א בעל מלאכה. ער האט חתונה געהאט מיט מינדל (באש) דעם 16טן יוני 1910 אין סיגעט, און איז נפטר געווארן כ\"ז אייר תש\"ד (20 מאי 1944) אין סיגעט. מינדל (באש) איז געבוירן געווארן י\"ז אייר תרנ\"א (25 מאי 1891) אין סיגעט, און איז נפטר געווארן אין סיגעט.",
+        "en": "Parents of Chasya Freida Tirtza (Waldman) Breier and of R' Simcha Waldman z\"l. R' Chaim Waldman was born December 31, 1913 in Mihafolvo, Romania. He married Yides (Deutsch) around 1938 in Sighet, Romania. His parents were R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד. Their great-granddaughter Yides Hollender is named after Yides Waldman. Yides (Deutsch) Waldman was born March 20, 1912 in Sighet, Romania. She passed away August 9, 1991 in Montreal, Quebec, and is buried in Sainte-Sophie, Quebec. Her parents: Yakov (Jakob) Deutsch was born July 29, 1885 in Sighet, and was a tradesman. He married Mindel (Basch) on June 16, 1910 in Sighet, and passed away May 20, 1944 in Sighet. Mindel (Basch) was born May 25, 1891 in Sighet, and passed away in Sighet."
       }
     },
     {
@@ -668,7 +668,7 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "ר' אליקים צבי (געציל) און שרה (פרידמאן) האללענדער",
+        "yi": "ר' אליקים צבי (געציל) און שרה (פריעדמאן) האללענדער",
         "en": "R' Elyakim Tzvi (Getzil) & Sarah (Friedman) Hollender"
       },
       "role": {
@@ -688,8 +688,8 @@
         "en": "Rahov (Maramures) → Kiryas Yoel (#1732, #1211)"
       },
       "story": {
-        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו (זון פון ר' ישראל משה און אלטא גאלדא הי\"ד) און שרה געבוירן פרידמאן (טאכטער פון ר' מרדכי פרידמאן און גיטל לאקס). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! זייער אייניקל ר' מתתיהו דוב האללענדער הייסט נאך באבע שרה'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
-        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Golda Hy\"d) and Sarah (Friedman) (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav! Their grandson R' Matisyahu Dov Hollender is named after Bubby Sarah's brother, who was killed in the Holocaust הי\"ד."
+        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו (זון פון ר' ישראל משה און אלטא גאלדא הי\"ד) און שרה געבוירן פריעדמאן (טאכטער פון ר' מרדכי פריעדמאן און גיטל לאקס). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! זייער אייניקל ר' מתתיהו דוב האללענדער הייסט נאך באבע שרה'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג. זייער אור-אייניקל שרה האללענדער, טאכטער פון ר' מתתיהו דוב, הייסט נאך באבע שרה.",
+        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Golda Hy\"d) and Sarah (Friedman) (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav! Their grandson R' Matisyahu Dov Hollender is named after Bubby Sarah's brother, who was killed in the Holocaust הי\"ד. Their great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after Bubby Sarah."
       }
     },
     {
@@ -730,7 +730,7 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "שרה האללענדער (פרידמאן)",
+        "yi": "שרה האללענדער (פריעדמאן)",
         "en": "Sarah Hollender (Friedman)"
       },
       "role": {
@@ -749,8 +749,12 @@
         "yi": "קרית יואל (#1211)",
         "en": "Kiryas Yoel (#1211)"
       },
+      "namesake": {
+        "yi": "איר אור-אייניקל שרה האללענדער, טאכטער פון ר' מתתיהו דוב, הייסט נאך איר",
+        "en": "Her great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after her"
+      },
       "story": {
-        "yi": "טאכטער פון ר' מרדכי פרידמאן (שוחט) און גיטל געבוירן לאקס. דורך איר קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! איר אייניקל ר' מתתיהו דוב האללענדער הייסט נאך איר ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
+        "yi": "טאכטער פון ר' מרדכי פריעדמאן (שוחט) און גיטל געבוירן לאקס. דורך איר קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! איר אייניקל ר' מתתיהו דוב האללענדער הייסט נאך איר ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
         "en": "Daughter of R' Mordechai Friedman (shochet) & Gittel (Laks). Through her, the Hollender family goes back to R' Avraham David Laks הי\"ד and the Buczacz Rav! Her grandson R' Matisyahu Dov Hollender is named after her brother, who was killed in the Holocaust הי\"ד."
       },
       "image": {
@@ -761,7 +765,7 @@
           "en": "Matzeiva of Sarah Hollender a\"h"
         },
         "caption": {
-          "yi": "מצבה אין קרית יואל (#1211), מרת שרה בת ר' מרדכי פרידמאן",
+          "yi": "מצבה אין קרית יואל (#1211), מרת שרה בת ר' מרדכי פריעדמאן",
           "en": "Kiryas Yoel matzeiva (#1211), Sarah bas R' Mordechai Friedman"
         }
       }
@@ -948,7 +952,7 @@
       yahrzeit: { yi: '\u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \xB7 \u05D9"\u05D3 \u05DB\u05E1\u05DC\u05D5', en: "18 Elul \xB7 14 Kislev" },
       tzadik: true,
       story: {
-        yi: `\u05D4\u05E8\u05D1 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D1\u05DF \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E8\u05D7\u05DC \u05D1\u05EA \u05E8' \u05D3\u05D5\u05D1 \u05E2"\u05D4. \u05D6\u05D9\u05D9\u05E2\u05E8 \u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05D2\u05D9\u05D8\u05DC \u05D4\u05D0\u05D8 \u05D7\u05EA\u05D5\u05E0\u05D4 \u05D2\u05E2\u05D4\u05D0\u05D8 \u05DE\u05D9\u05D8 \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF (\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8). \u05D3\u05E2\u05E8\u05DE\u05D0\u05E0\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05D3\u05E2\u05E8 \u05DE\u05E6\u05D1\u05D4 \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D6\u05D5\u05DF \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (#1793).`,
+        yi: `\u05D4\u05E8\u05D1 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D1\u05DF \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E8\u05D7\u05DC \u05D1\u05EA \u05E8' \u05D3\u05D5\u05D1 \u05E2"\u05D4. \u05D6\u05D9\u05D9\u05E2\u05E8 \u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05D2\u05D9\u05D8\u05DC \u05D4\u05D0\u05D8 \u05D7\u05EA\u05D5\u05E0\u05D4 \u05D2\u05E2\u05D4\u05D0\u05D8 \u05DE\u05D9\u05D8 \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df (\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8). \u05D3\u05E2\u05E8\u05DE\u05D0\u05E0\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05D3\u05E2\u05E8 \u05DE\u05E6\u05D1\u05D4 \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D6\u05D5\u05DF \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (#1793).`,
         en: `Kabbalist R' Avraham David ben R' Mordechai Tzvi Laks \u05D4\u05D9\"\u05D3 & Chaya Rachel bas R' Dov a"h; their daughter Gittel married R' Mordechai Friedman (parents of Sarah Hollender). Memorialized on son R' Yehosef Laks's stone (#1793).`
       },
       image: {
@@ -968,7 +972,7 @@
       tzadik: true,
       sharedRoot: true,
       story: {
-        yi: "\u05D3\u05D0 \u05E7\u05D5\u05DE\u05E2\u05DF \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05D1\u05D9\u05D9\u05D3\u05E2 \u05D9\u05D5\u05D7\u05E1: \u05D9\u05D5\u05E9\u05E2 \u05E7\u05D5\u05DE\u05D8 \u05D0\u05E8\u05D0\u05E4 \u05D3\u05D5\u05E8\u05DA \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u2192 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u2192 \u05D2\u05D9\u05D8\u05DC \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \u2192 \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8; \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA \u05E7\u05D5\u05DE\u05D8 \u05D0\u05E8\u05D0\u05E4 \u05D3\u05D5\u05E8\u05DA \u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1 \u2192 \u05DC\u05D0\u05D4 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u2192 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8!",
+        yi: "\u05D3\u05D0 \u05E7\u05D5\u05DE\u05E2\u05DF \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05D1\u05D9\u05D9\u05D3\u05E2 \u05D9\u05D5\u05D7\u05E1: \u05D9\u05D5\u05E9\u05E2 \u05E7\u05D5\u05DE\u05D8 \u05D0\u05E8\u05D0\u05E4 \u05D3\u05D5\u05E8\u05DA \u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u2192 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u2192 \u05D2\u05D9\u05D8\u05DC \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \u2192 \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8; \u05D0\u05D5\u05DF \u05D9\u05D5\u05D3\u05EA \u05E7\u05D5\u05DE\u05D8 \u05D0\u05E8\u05D0\u05E4 \u05D3\u05D5\u05E8\u05DA \u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1 \u2192 \u05DC\u05D0\u05D4 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u2192 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8!",
         en: "Here both family trees meet: Shia descends via R' Mordechai Tzvi \u2192 R' Avraham David Laks \u2192 Gittel Friedman \u2192 Sarah Hollender; Yides descends via R' Moshe Laks \u2192 Leah Lebovits \u2192 Bubby Rachel Eisdorfer!"
       }
     },
@@ -1005,7 +1009,7 @@
       child: { yi: `\u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 (\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D9' \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9\u05E2"\u05D7)`, en: "Avrum Yitzchok (Born 10 Elul 5778)" },
       after: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC`, en: `R' Avraham Yitzchak Eisdorfer z"l` },
       branch: "eisdorfer",
-      note: { yi: "\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF (1946), \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D6\u05D9\u05D9\u05D3\u05E2", en: "Born in Debrecen (1946), Yides's grandfather" }
+      note: { yi: "\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF (1946), \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05E2", en: "Born in Debrecen (1946), our grandfather" }
     },
     {
       child: { yi: '\u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 (\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E4"\u05D6)', en: "Shloma Zev (Born 15 Kislev 5787)" },
@@ -1051,7 +1055,7 @@
       title: { yi: "\u2605 \u05D3\u05E2\u05E8 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1, \u05D5\u05D5\u05D0\u05D5 \u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD \u05D8\u05E8\u05E2\u05E4\u05DF \u05D6\u05D9\u05DA", en: "\u2605 The Buczacz Rav, Where Both Sides Meet" },
       branch: "shared",
       body: {
-        yi: `\u05D3\u05D0\u05E1 \u05E9\u05E2\u05E0\u05E1\u05D8\u05E2 \u05D7\u05D9\u05D3\u05D5\u05E9 \u05D0\u05D9\u05DF \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4-\u05D2\u05E2\u05E9\u05D9\u05DB\u05D8\u05E2: \u05E1\u05D9\u05D9 \u05D8\u05D0\u05D8\u05E2 \u05D9\u05D5\u05E9\u05E2 (\u05D3\u05D5\u05E8\u05DA \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u2190 \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \u2190 \u05D2\u05D9\u05D8\u05DC \u05DC\u05D0\u05E7\u05E1 \u2190 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3) \u05D0\u05D5\u05DF \u05E1\u05D9\u05D9 \u05DE\u05D0\u05DE\u05E2 \u05D9\u05D5\u05D3\u05EA (\u05D3\u05D5\u05E8\u05DA \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u2190 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u2190 \u05DC\u05D0\u05D4 \u05DC\u05D0\u05E7\u05E1 \u2190 \u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1) \u05E7\u05D5\u05DE\u05E2\u05DF \u05E6\u05D5\u05E8\u05D9\u05E7 \u05E6\u05D5 \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1 \u05D0\u05D5\u05DF \u2605 \u05D3\u05E2\u05DD \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1 \u05D6\u05D9"\u05E2, \u05D0\u05D5\u05DF \u05E4\u05D5\u05DF \u05D3\u05D0\u05E8\u05D8 \u05E6\u05D5\u05DD \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05E0\u05E2\u05E8, \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3, \u05E9"\u05DA, \u05EA\u05D5\u05E1\u05E4\u05D5\u05EA \u05D9\u05D5\u05DD \u05D8\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E0\u05D5\u05D3\u05E2 \u05D1\u05D9\u05D4\u05D5\u05D3\u05D4!`,
+        yi: `\u05D3\u05D0\u05E1 \u05E9\u05E2\u05E0\u05E1\u05D8\u05E2 \u05D7\u05D9\u05D3\u05D5\u05E9 \u05D0\u05D9\u05DF \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4-\u05D2\u05E2\u05E9\u05D9\u05DB\u05D8\u05E2: \u05E1\u05D9\u05D9 \u05D8\u05D0\u05D8\u05E2 \u05D9\u05D5\u05E9\u05E2 (\u05D3\u05D5\u05E8\u05DA \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u2190 \u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df \u2190 \u05D2\u05D9\u05D8\u05DC \u05DC\u05D0\u05E7\u05E1 \u2190 \u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3) \u05D0\u05D5\u05DF \u05E1\u05D9\u05D9 \u05DE\u05D0\u05DE\u05E2 \u05D9\u05D5\u05D3\u05EA (\u05D3\u05D5\u05E8\u05DA \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u2190 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u2190 \u05DC\u05D0\u05D4 \u05DC\u05D0\u05E7\u05E1 \u2190 \u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1) \u05E7\u05D5\u05DE\u05E2\u05DF \u05E6\u05D5\u05E8\u05D9\u05E7 \u05E6\u05D5 \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D3\u05D5\u05D1 \u05DC\u05D0\u05E7\u05E1 \u05D0\u05D5\u05DF \u2605 \u05D3\u05E2\u05DD \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8 \u05E8\u05D1 \u05D6\u05D9"\u05E2, \u05D0\u05D5\u05DF \u05E4\u05D5\u05DF \u05D3\u05D0\u05E8\u05D8 \u05E6\u05D5\u05DD \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05E0\u05E2\u05E8, \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3, \u05E9"\u05DA, \u05EA\u05D5\u05E1\u05E4\u05D5\u05EA \u05D9\u05D5\u05DD \u05D8\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E0\u05D5\u05D3\u05E2 \u05D1\u05D9\u05D4\u05D5\u05D3\u05D4!`,
         en: `The most special find in our family tree: both Shia (Hollender \u2190 Friedman \u2190 Gittel Laks \u2190 Mekubal R' Avraham David Laks \u05D4\u05D9\"\u05D3) and Yides (Eisdorfer \u2190 Bubby Rachel Lebovits \u2190 Leah Laks \u2190 R' Moshe Laks) meet back at R' Yisrael Dov Laks and \u2605 the Buczacz Rav, and from there the golden chain goes on to the Premishlaner, Zlotchover Maggid, Shach, Tosafos Yom Tov, and Noda BiYehuda.`
       }
     },
@@ -1195,7 +1199,7 @@
     { id: "g9", kind: "places", src: "./photos/debrecen-32-simonffy-house.jpg", ratio: "1100/624", title: { yi: "32a Simonffy utca, \u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF", en: "32a Simonffy utca, Debrecen" }, caption: { yi: "\u05D3\u05D0\u05E1 \u05D4\u05D5\u05D9\u05D6 \u05D5\u05D5\u05D0\u05D5 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF", en: "The family house in Debrecen, Hungary" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
     { id: "g10", kind: "matzeivos", src: "./photos/matzeiva-r-dov-eisdorfer-10713.jpg", ratio: "825/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `Matzeiva: R' Dov Eisdorfer \u05D4\u05D9\"\u05D3` }, caption: { yi: `\u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB\"\u05D2 (#10713)`, en: "20 Tishrei 5723 (#10713)" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
     { id: "g11", kind: "matzeivos", src: "./photos/matzeiva-chaim-zafir-184.jpg", ratio: "491/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D6"\u05DC`, en: `Matzeiva: R' Chaim Zafir z"l` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#184), \u05DB"\u05D0 \u05E1\u05D9\u05D5\u05DF \u05EA\u05E9\u05E1"\u05D3', en: "Kiryas Yoel (#184), 21 Sivan 5764" }, branch: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" } },
-    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "\u05DE\u05E6\u05D1\u05D4: \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Matzeiva: Sarah Hollender (Friedman)" }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1211), \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
+    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "\u05DE\u05E6\u05D1\u05D4: \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05e4\u05e8\u05d9\u05e2\u05d3\u05de\u05d0\u05df)", en: "Matzeiva: Sarah Hollender (Friedman)" }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1211), \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
     { id: "g13", kind: "matzeivos", src: "./photos/matzeiva-laks-1793.jpg", ratio: "544/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (\u05D4\u05D6\u05DB\u05E8\u05D4 \u05E4\u05D0\u05E8 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D4\u05D9\"\u05D3)`, en: `Matzeiva: R' Yehosef Laks (memorializing R' Avraham David \u05D4\u05D9\"\u05D3)` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1793), \u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9"\u05D3', en: "Kiryas Yoel (#1793), 18 Elul 5704" }, branch: { yi: "\u05DC\u05D0\u05E7\u05E1", en: "Laks" } },
     { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: '\u05DE\u05E6\u05D1\u05D4: \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103), \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
     {"id": "g34", "kind": "portraits", "src": "./photos/zalmen-leib-waldman.jpg", "ratio": "1/1", "people": ["zalmen-leib-waldman"], "title": {"yi": "ר' זלמן לייב וואלדמאן הי\"ד", "en": "R' Zalmen Leib Waldman הי\"ד"}, "caption": {"yi": "געבוירן 1888 אין ביסטריץ, רומעניע, אומגעקומען אין אוישוויץ 1944", "en": "Born 1888 in Bistritz, Romania, murdered in Auschwitz 1944"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
@@ -1260,11 +1264,11 @@
                   "key": "h3",
                   "person": "getzil-sarah-hollender",
                   "name": {
-                    "yi": "ר' אליקים צבי (געציל) און שרה (פרידמאן) האללענדער",
+                    "yi": "ר' אליקים צבי (געציל) און שרה (פריעדמאן) האללענדער",
                     "en": "R' Elyakim Tzvi (Getzil) & Sarah (Friedman) Hollender"
                   },
                   "tag": {
-                    "yi": "ראחאוו · פרידמאן",
+                    "yi": "ראחאוו · פריעדמאן",
                     "en": "Rahov · Friedman"
                   }
                 }
@@ -1287,31 +1291,54 @@
                       }
                     },
                     {
-                      "node": {
-                        "key": "h_yz0",
-                        "name": {
-                          "yi": "ר' יעקב זלמן האללענדער און ר' אברהם משה",
-                          "en": "R' Yaakov Zalman Hollender & R' Avraham Moshe"
-                        },
-                        "tag": {
-                          "yi": "ראחאוו · דור 6",
-                          "en": "Rahov · Gen 6"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "עלטערן פון ר' ישראל משה און אלטא גאלדא האללענדער",
-                            "en": "Parents of R' Yisrael Moshe & Alta Golda Hollender"
+                      "pair": [
+                        {
+                          "key": "h_yz0",
+                          "name": {
+                            "yi": "ר' יעקב זלמן האללענדער",
+                            "en": "R' Yaakov Zalman Hollender"
                           },
-                          "town": {
-                            "yi": "ראחאוו, מאראמאראש",
-                            "en": "Rahov (Rakhiv), Maramures"
+                          "tag": {
+                            "yi": "ראחאוו · דור 6",
+                            "en": "Rahov · Gen 6"
                           },
-                          "story": {
-                            "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט בפירוש: אביו ר' ישראל משה בן ר' יעקב זלמן, און אמו אלטא גאלדא בת ר' אברהם משה. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, און ר' יעקב זלמן איז פארשריבן אלס יעקב זלמן פריד. ר' אברהם משה איז געווען א שפינדל, און זיין ווייב האט געהייסן חיה דבורה.",
-                            "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman, and his mother was Alta Golda bas R' Avraham Moshe. The name Yaakov Zalman goes back two generations earlier in Rahov. Family records list R' Yisrael Moshe as born Fried, with R' Yaakov Zalman recorded as Jacob Zalman Fried. R' Avraham Moshe was a Schpindel, and his wife was Chaya Devorah."
+                          "detail": {
+                            "role": {
+                              "yi": "טאטע פון ר' ישראל משה האללענדער הי\"ד",
+                              "en": "Father of R' Yisrael Moshe Hollender הי\"ד"
+                            },
+                            "town": {
+                              "yi": "ראחאוו, מאראמאראש",
+                              "en": "Rahov (Rakhiv), Maramures"
+                            },
+                            "story": {
+                              "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט בפירוש: אביו ר' ישראל משה בן ר' יעקב זלמן. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, און ר' יעקב זלמן איז פארשריבן אלס יעקב זלמן פריד.",
+                              "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman. The name Yaakov Zalman goes back two generations earlier in Rahov. Family records list R' Yisrael Moshe as born Fried, with R' Yaakov Zalman recorded as Jacob Zalman Fried."
+                            }
+                          }
+                        },
+                        {
+                          "key": "h_am",
+                          "name": {
+                            "yi": "ר' אברהם משה",
+                            "en": "R' Avraham Moshe"
+                          },
+                          "tag": {
+                            "yi": "דור 6",
+                            "en": "Gen 6"
+                          },
+                          "detail": {
+                            "role": {
+                              "yi": "טאטע פון אלטא גאלדא האללענדער הי\"ד",
+                              "en": "Father of Alta Golda Hollender הי\"ד"
+                            },
+                            "story": {
+                              "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט בפירוש: אמו אלטא גאלדא בת ר' אברהם משה. לויט די משפחה רעקארדס איז ר' אברהם משה געווען א שפינדל, און זיין ווייב האט געהייסן חיה דבורה.",
+                              "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his mother was Alta Golda bas R' Avraham Moshe. Family records list R' Avraham Moshe as a Schpindel, and his wife was Chaya Devorah."
+                            }
                           }
                         }
-                      }
+                      ]
                     }
                   ],
                   [
@@ -1319,7 +1346,7 @@
                       "node": {
                         "key": "h4",
                         "name": {
-                          "yi": "ר' מרדכי פרידמאן און גיטל (לאקס)",
+                          "yi": "ר' מרדכי פריעדמאן און גיטל (לאקס)",
                           "en": "R' Mordechai Friedman & Gittel (Laks)"
                         },
                         "tag": {
@@ -1332,7 +1359,7 @@
                             "en": "Parents of Sarah Hollender"
                           },
                           "story": {
-                            "yi": "ר' מרדכי פרידמאן, דער שוחט, און זיין ווייב גיטל געבוירן לאקס, די עלטערן פון שרה האללענדער. זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פרידמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
+                            "yi": "ר' מרדכי פריעדמאן, דער שוחט, און זיין ווייב גיטל געבוירן לאקס, די עלטערן פון שרה האללענדער. זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פריעדמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
                             "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks), parents of Sarah Hollender. His great-great-grandson Mordechai Hollender, son of R' Matisyahu Dov, is named after him. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav. R' Mordechai Friedman lived from about 1902 to 2002 in New York. Gittel (also recorded as Gitty, Laks) was a daughter of R' Avraham Dovid Wahrman-Lax הי\"ד and Chaya Ruchel (Kirshenbaum)."
                           }
                         }
@@ -1626,23 +1653,42 @@
                 }
               },
               {
-                "node": {
-                  "key": "h4b",
-                  "name": {
-                    "yi": "ר' יוסף חיים הכהן ווייס, און ר' יצחק און פרומט גוטמאן",
-                    "en": "R' Yosef Chaim HaKohen Weiss, and R' Yitzchok & Frimet Guttman"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "אור-עלטער-עלטער-זיידעס און באבע (ווייס און גוטמאן)",
-                      "en": "3x Great-grandparents (Weiss & Guttman)"
+                "pair": [
+                  {
+                    "key": "h4b",
+                    "name": {
+                      "yi": "ר' יוסף חיים הכהן ווייס",
+                      "en": "R' Yosef Chaim HaKohen Weiss"
                     },
-                    "story": {
-                      "yi": "ר' יוסף חיים הכהן ווייס, טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס, און ר' יצחק גוטמאן מיט זיין ווייב פרומט גוטמאן, די עלטערן פון בריינדל לאה ווייס (גוטמאן). זיי זענען די זיידעס און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומט גוטמאן.",
-                      "en": "R' Yosef Chaim HaKohen Weiss, father of R' Mordechai Tzvi (Hersh) HaKohen Weiss, and R' Yitzchok Guttman with his wife Frimet Guttman, the parents of Breindel Leah Weiss (Guttman). They are the grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
+                    "detail": {
+                      "role": {
+                        "yi": "אור-עלטער-עלטער-זיידע (ווייס)",
+                        "en": "3x Great-grandfather (Weiss)"
+                      },
+                      "story": {
+                        "yi": "ר' יוסף חיים הכהן ווייס, טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס, און זיידע פון פרומעט האללענדער (ווייס).",
+                        "en": "R' Yosef Chaim HaKohen Weiss, father of R' Mordechai Tzvi (Hersh) HaKohen Weiss, and grandfather of Frimet Hollender (Weiss)."
+                      }
+                    }
+                  },
+                  {
+                    "key": "h4b-g",
+                    "name": {
+                      "yi": "ר' יצחק און פרומט גוטמאן",
+                      "en": "R' Yitzchok & Frimet Guttman"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "אור-עלטער-עלטער-זיידע און באבע (גוטמאן)",
+                        "en": "3x Great-grandparents (Guttman)"
+                      },
+                      "story": {
+                        "yi": "ר' יצחק גוטמאן און זיין ווייב פרומט גוטמאן, די עלטערן פון בריינדל לאה ווייס (גוטמאן), און זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומט גוטמאן.",
+                        "en": "R' Yitzchok Guttman and his wife Frimet Guttman, the parents of Breindel Leah Weiss (Guttman), and grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
+                      }
                     }
                   }
-                }
+                ]
               }
             ]
           ]
@@ -1816,8 +1862,8 @@
                   {
                     "key": "z6a",
                     "name": {
-                      "yi": "ר' נפתלי איימער און ר' יצחק אייזיק",
-                      "en": "R' Naftali Eimer & R' Yitzchak Isaac"
+                      "yi": "ר' נפתלי איימער",
+                      "en": "R' Naftali Eimer"
                     },
                     "tag": {
                       "yi": "דור 6 · בני ברק מצבה",
@@ -1825,20 +1871,41 @@
                     },
                     "detail": {
                       "role": {
-                        "yi": "עלטערן פון ר' צבי און פייגא איימער הי\"ד",
-                        "en": "Fathers of R' Tzvi & Feiga Eimer הי\"ד"
+                        "yi": "טאטע פון ר' צבי איימער הי\"ד",
+                        "en": "Father of R' Tzvi Eimer הי\"ד"
                       },
                       "story": {
-                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער, און פייגא בת ר' יצחק אייזיק. באבע רבקה זאפיר'ס זין נפתלי און יצחק אייזיק טראגן זייערע נעמען.",
-                        "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer, and Feiga bas R' Yitzchak Isaac. Bubby Rivkah's sons Naftali and Yitzchak Isaac carry their names."
+                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער. באבע רבקה זאפיר'ס זון נפתלי טראגט זיין נאמען.",
+                        "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer. Bubby Rivkah's son Naftali carries his name."
+                      }
+                    }
+                  },
+                  {
+                    "key": "z6a2",
+                    "name": {
+                      "yi": "ר' יצחק אייזיק",
+                      "en": "R' Yitzchak Isaac"
+                    },
+                    "tag": {
+                      "yi": "דור 6 · בני ברק מצבה",
+                      "en": "Gen 6 · Bnei Brak stone"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון פייגא איימער הי\"ד",
+                        "en": "Father of Feiga Eimer הי\"ד"
+                      },
+                      "story": {
+                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: פייגא בת ר' יצחק אייזיק. באבע רבקה זאפיר'ס זון יצחק אייזיק טראגט זיין נאמען.",
+                        "en": "Recorded on the Bnei Brak Eimer matzeivos: Feiga bas R' Yitzchak Isaac. Bubby Rivkah's son Yitzchak Isaac carries his name."
                       }
                     }
                   },
                   {
                     "key": "z6b",
                     "name": {
-                      "yi": "ר' ישראל משה און ר' זאב דוב",
-                      "en": "R' Yisrael Moshe & R' Zev Dov"
+                      "yi": "ר' ישראל משה",
+                      "en": "R' Yisrael Moshe"
                     },
                     "tag": {
                       "yi": "דור 6 · בני ברק מצבה",
@@ -1846,12 +1913,33 @@
                     },
                     "detail": {
                       "role": {
-                        "yi": "עלטערן פון ר' אברהם צבי און רבקה הי\"ד",
-                        "en": "Fathers of R' Avraham Tzvi & Rivkah הי\"ד"
+                        "yi": "טאטע פון ר' אברהם צבי הי\"ד",
+                        "en": "Father of R' Avraham Tzvi הי\"ד"
                       },
                       "story": {
-                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה, און רבקה בת ר' זאב דוב.",
-                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe, and Rivkah bas R' Zev Dov."
+                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה.",
+                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe."
+                      }
+                    }
+                  },
+                  {
+                    "key": "z6b2",
+                    "name": {
+                      "yi": "ר' זאב דוב",
+                      "en": "R' Zev Dov"
+                    },
+                    "tag": {
+                      "yi": "דור 6 · בני ברק מצבה",
+                      "en": "Gen 6 · Bnei Brak stone"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון רבקה הי\"ד",
+                        "en": "Father of Rivkah הי\"ד"
+                      },
+                      "story": {
+                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: רבקה בת ר' זאב דוב.",
+                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: Rivkah bas R' Zev Dov."
                       }
                     }
                   }
