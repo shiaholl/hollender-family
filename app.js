@@ -221,7 +221,7 @@
     if (!yi()) { var en1 = enName(n.key) || ((!n.detail && n.person) ? enName(n.person) : null); if (en1) name = en1; }
     var id = n.detail ? n.key : (n.person || n.key);
     var avId = (n.detail || AVATARS[n.key] || COUPLES[n.key]) ? n.key : (n.person || n.key);
-    var inner = (n.tzadik ? '<span class="seal">★</span>' : "") + avatarGroup(avId, "av-lg") + '<div class="nm">' + esc(name) + "</div>" + (n.tag ? '<div class="tg">' + esc(t(n.tag)) + "</div>" : "");
+    var inner = (n.tzadik ? '<span class="seal">★</span>' : "") + avatarGroup(avId, "av-lg") + '<div class="nm">' + esc(name) + "</div>";
     var btn = clickable ? '<button class="card' + (n.gold ? " gold" : "") + '" data-open="' + id + '" data-pid="' + esc(id) + '">' + inner + "</button>" : '<div class="card' + (n.gold ? " gold" : "") + '" data-pid="' + esc(id) + '">' + inner + "</div>";
     return '<div class="cc">' + btn + (n.sibs ? sibToggle(n.sibs) + sibList(n.sibs) : "") + "</div>";
   }
@@ -247,7 +247,7 @@
     return '<div class="col" style="--b:' + COLORS[k] + '">' + arrow(20) + '<div class="coltitle">' + esc(t(col.title)) + "</div>" + chainItems(col.chain, single) + "</div>";
   }
   function parentCol(side, name, surname) {
-    return '<div class="pcol" style="--b:' + COLORS[SIDE_BRANCH[side]] + '"><button class="pcard" data-open="shia-yides" data-pid="' + (side === "shia" ? "sib-shia" : "sib-yides") + '">' + avatar(side === "shia" ? "sib-shia" : "sib-yides", "av-lg") + '<div class="nm">' + esc(name) + '</div><div class="sub">' + esc(surname) + "</div></button>" + sibToggle(side) + sibList(side) + "</div>";
+    return '<div class="pcol" style="--b:' + COLORS[SIDE_BRANCH[side]] + '"><button class="pcard" data-open="shia-yides" data-pid="' + (side === "shia" ? "sib-shia" : "sib-yides") + '">' + avatar(side === "shia" ? "sib-shia" : "sib-yides", "av-lg") + '<div class="nm">' + esc(name) + "</div></button>" + sibToggle(side) + sibList(side) + "</div>";
   }
 
   // ---------- ASS25: mobile Tree view = desktop 4-branch board inside a pan and zoom stage ----------
