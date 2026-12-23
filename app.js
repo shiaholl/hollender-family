@@ -92,6 +92,9 @@
     "esther-perl-eisdorfer": pic("esther-perl-eisdorfer.jpg", "אסתר פערל אייזדארפער", "Esther Perl Eisdorfer"),
     "shlomo-zev-breuer": pic("shlomo-zev-breuer.jpg", "ר' שלמה זאב ברייער ז\"ל", "R' Shloma Zev Breier z\"l"),
     "fraida-breuer": pic("fraida-breuer.jpg", "באבע פריידא ברייער", "Baba Fraida Breier"),
+    "chaim-waldman": pic("chaim-waldman.jpg", "ר' חיים וואלדמאן", "R' Chaim Waldman"),
+    "zalmen-leib-waldman-h": pic("zalmen-leib-waldman.jpg", "ר' זלמן לייב וואלדמאן הי\"ד", "R' Zalmen Leib Waldman הי\"ד"),
+    "zalmen-leib-waldman-w": pic("chaya-perel-waldman.jpg", "חיה פערל וואלדמאן (גרינבוים) הי\"ד", "Chaya Perel Waldman (Greenbaum) הי\"ד"),
     "avraham-yitzchak-eisdorfer": pic("av-avraham-yitzchak-eisdorfer.jpg", "ר' אברהם יצחק אייזדארפער ז\"ל", "R' Avraham Yitzchak Eisdorfer z\"l"),
     "yachet-eisdorfer": pic("yachet-eisdorfer.jpg", "באבע יכט אייזדארפער", "Baba Yachet Eisdorfer"),
     "chaim-zafir": pic("av-chaim-zafir.jpg", "ר' חיים זאפיר", "R' Chaim Zafir"),
@@ -137,7 +140,8 @@
   // Combined couple cards: portrait of each spouse (only those who have a real portrait).
   var COUPLES = {
     "shia-yides": ["sib-shia", "sib-yides"],
-    "chaim-zafir": ["chaim-zafir", "chaya-sarah-zafir"]
+    "chaim-zafir": ["chaim-zafir", "chaya-sarah-zafir"],
+    "zalmen-leib-waldman": ["zalmen-leib-waldman-h", "zalmen-leib-waldman-w"]
   };
   function coupleKey(id) {
     if (COUPLES[id]) return id;
@@ -323,8 +327,14 @@
         P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליכטמאן", "R' Reuven E. Lichtman", { onlyF: P("b5", "breuer", "ר' חיים יעקב", "R' Chaim Yaakov", { onlyF: P("b5", "breuer", "ר' ליפמאן מאיהעל", "R' Lipman of Ujhel") }) }) })
       ] }),
       P("fraida-breuer", "breuer", "פריידא (וואלדמאן)", "Freida (Waldman)", { parents: [
-        P("chaim-waldman", "breuer", "ר' חיים וואלדמאן", "R' Chaim Waldman"),
-        P("chaim-waldman", "breuer", "יהודית", "Yides")
+        P("chaim-waldman", "breuer", "ר' חיים וואלדמאן", "R' Chaim Waldman", { parents: [
+          P("zalmen-leib-waldman", "breuer", "ר' זלמן לייב וואלדמאן הי\"ד", "R' Zalmen Leib Waldman הי\"ד"),
+          P("zalmen-leib-waldman", "breuer", "חיה פערל (גרינבוים) הי\"ד", "Chaya Perel (Greenbaum) הי\"ד", { parents: [
+            P("yosef-greenbaum", "breuer", "ר' יוסף גרינבוים", "R' Yosef Greenbaum"),
+            P("yosef-greenbaum", "breuer", "ראזא פרומעט רחל (בראון)", "Roza Frimet Rachel (Braun)")
+          ] })
+        ] }),
+        P("chaim-waldman", "breuer", "יהודית (דייטש)", "Yides (Deutsch)")
       ] })
     ] })
   };
@@ -884,12 +894,12 @@
     rivers: ["M239 393.9L257.1 411.2L267.4 419L275.8 423L301.2 423.7L341.5 421.2L344.2 419.1L357.8 418.1L362.5 419.3L364.7 422.1L366 429.1L361.8 451.9L359.8 458.7L355.1 463.5L351.7 474L350.1 484.9L353.1 491.7L354.2 519.6L356.7 526L355.6 531.5L350.8 536.2L349.4 541.4L351.5 547.2L352.4 557.7L352.3 572.9L348.5 584.9L341.1 593.7L339.7 598.6L341.9 606.5L350.8 623.3L354.3 634.4L352.4 639.9L354.7 644.2L361.5 647.3L362.1 648.5L360 649.8L358.3 653.4L358.1 660L364 666.3L375.9 672.2L389.3 675.7L404.1 676.7L412.7 675.9L415 673.1L417.9 674.1L421.4 678.7L427 681.4L434.9 682.1L440.9 685L444.9 690.1L446.5 696.2L445.6 703.1L447.5 708.9L452 713.6L457.2 715.7L463.2 715.3L466.2 717.2L466.1 721.4L468.2 725.9L472.5 730.7L484.6 729.2L514.2 717.3L525 721L529.9 724.5L532.5 729L539.4 731.9L550.6 733.4L558.4 738L562.8 745.8L569.9 743.9L579.8 732.4L589.6 729.4L599.1 734.9L604.4 739.4L605.3 743L603 744.4L597.7 743.8L593.3 746L589.9 751L589.4 756.5L591.8 762.2L595.2 766.2L599.5 768.4L601.9 771.4L602.2 775.2L608 780.5L619.2 787.3L624.8 792.2L624.5 795.3L621.9 798.3L617 801.3L614.1 805.2L613.3 810.1", "M817.2 812.9L835.9 799.3L854.1 791.6L877.8 785.4L893.7 783.3L905.6 786.2L915.2 786.2L927.3 782.1L944.9 773.7L955.6 765.7L959.5 758.1L959.7 752.4L956.3 748.7L955 744.2L955.8 738.9L953.7 733.6L948 728.1L942.9 720.4L943 717L945.1 713.5L947.2 703.2L951.8 673.1L954.9 664.2L959.4 658.6L968.3 655L975.2 665.3L984.1 670.8L1004.6 676.6", "M239 393.9L236.3 388.3L232.6 385.4L227.2 383.3L217.2 382.8L202.7 383.9L191.3 378.7L182.9 367.3L172.9 362L161.3 363.1L149.8 362.1L130.7 357.6L126.1 358.3L121.3 362.9L116.6 371.4L110.3 377.1L102.5 380.2L95.1 380.2L88.3 377.3L81.4 377.3L74.6 380.3L65.2 378.1L53 370.8L42.6 367.2L34 367.1L28.9 364.8L27.3 360.1L18 353.8L-7.5 341.8L-18.8 339.8L-26.5 336.4L-34.4 330.9L-39.4 325.2L-41.6 319.4L-45.8 316.4L-51.9 316.4L-59.4 314L-72.5 306.9", "M435.9 573.9L428.5 586.2L429.3 592.4L428.1 597.1L432.3 607.8L432.1 611L430.6 612.7L431 616.6L433.4 622.2L433.1 625.8L429.7 631.1L428.7 636.8L431 643.7L436.5 651.7L438.8 656.9L437.9 659.3L443.3 674.4L444.5 680.8L442.8 687.4", "M513.3 397.4L502.4 399.4L497.2 405.6L494.1 416.5L481.8 431L460.2 449L450.6 461.8L452.8 469.4L452.3 473L449 472.8L444.4 475.8L438.2 482.2L435.7 488.1L436.6 493.4L438.5 496.2L434.3 502L432.3 508.8L428.5 512.6L429.4 518.9L435.1 527.6L436.8 534.7L434.5 540.2L434.9 550L437.8 564L438.5 571.7L435.9 573.9", "M706.1 367.8L711.5 370.6L711.2 376.6L704.7 391.7L700.4 404.5L689.2 406.4L669.8 401.7L654.5 395.1L643.2 386.4L632.5 384.5L622.6 389.4L615.3 390.9L610.6 388.9L603.1 389.3L592.7 392.2L584.4 390.5L578.1 384.1L574.9 375.6L574.7 365L573.4 359.3L571.1 358.5L547.9 377.8L540 381.4L532.5 383L525.4 382.5L521.2 385.4L519.7 391.8L517.4 395.5L512.8 397.4"]
   };
   var MAP_BRANCHES = {
-    rahov: ["hollender"], chust: ["eisdorfer"], ungvar: ["eisdorfer"], debrecen: ["eisdorfer"],
+    rahov: ["hollender"], chust: ["eisdorfer"], sighet: ["breuer"], ungvar: ["eisdorfer"], debrecen: ["eisdorfer"],
     buczacz: ["hollender", "eisdorfer"], pupa: ["eisdorfer"], premishlan: ["hollender"], zlotchov: ["hollender"],
     "bnei-brak": ["zafir"], montreal: ["breuer"], williamsburg: ["eisdorfer", "hollender", "zafir"], "boro-park": ["breuer"],
     "kiryas-yoel": ["hollender", "zafir", "eisdorfer", "breuer"], monsey: ["hollender", "zafir", "eisdorfer", "breuer"]
   };
-  var MAP_REGION = { rahov: "europe", chust: "europe", ungvar: "europe", debrecen: "europe", buczacz: "europe", pupa: "europe", premishlan: "europe", zlotchov: "europe",
+  var MAP_REGION = { rahov: "europe", chust: "europe", sighet: "europe", ungvar: "europe", debrecen: "europe", buczacz: "europe", pupa: "europe", premishlan: "europe", zlotchov: "europe",
     "bnei-brak": "israel", montreal: "america", williamsburg: "america", "boro-park": "america", "kiryas-yoel": "america", monsey: "america" };
   var MAP_JOURNEY = {
     hollender: ["rahov", "kiryas-yoel", "monsey"],
@@ -898,7 +908,7 @@
     breuer: ["montreal", "boro-park", "kiryas-yoel"]
   };
   var MAP_SHORT = {
-    rahov: { yi: "ראחאוו", en: "Rahov" }, chust: { yi: "חוסט", en: "Chust" }, ungvar: { yi: "אונגוואר", en: "Ungvar" },
+    rahov: { yi: "ראחאוו", en: "Rahov" }, sighet: { yi: "סיגעט", en: "Sighet" }, chust: { yi: "חוסט", en: "Chust" }, ungvar: { yi: "אונגוואר", en: "Ungvar" },
     debrecen: { yi: "דעברעצין", en: "Debrecen" }, buczacz: { yi: "★ בוטשאטש", en: "★ Buczacz" }, pupa: { yi: "פאפא", en: "Pupa" },
     premishlan: { yi: "★ פרעמישלאן", en: "★ Premishlan" }, zlotchov: { yi: "★ זלאטשאוו", en: "★ Zlotchov" },
     "bnei-brak": { yi: "בני ברק", en: "Bnei Brak" }, montreal: { yi: "מאנטרעאל", en: "Montreal" }, williamsburg: { yi: "וויליאמסבורג", en: "Williamsburg" },
@@ -906,6 +916,7 @@
   };
   var MAP_LINE = {
     rahov: { yi: "האללענדער היים שטעטל אין מאראמאראש", en: "Hollender hometown in Maramures" },
+    sighet: { yi: "דא האבן ר' חיים און יהודית (דייטש) וואלדמאן חתונה געהאט, ארום 1938", en: "Where R' Chaim & Yides (Deutsch) Waldman married, circa 1938" },
     chust: { yi: "פון דא קומט באבע רחל (לעבאוויטש)", en: "Home of Bubby Rachel's Lebovits family" },
     ungvar: { yi: "אייזדארפער ווארצלען, ר' אברהם פנחס און ר' דוב", en: "Eisdorfer roots, R' Avraham Pinchas and R' Dov" },
     debrecen: { yi: "דא איז געבוירן ר' אברהם יצחק אייזדארפער, 1946", en: "Birthplace of R' Avraham Yitzchak Eisdorfer, 1946" },
@@ -925,6 +936,7 @@
     chust: ["e4", "rachel-eisdorfer"],
     ungvar: ["e_ap", "dov-eisdorfer"],
     debrecen: ["dov-eisdorfer", "rachel-eisdorfer", "avraham-yitzchak-eisdorfer"],
+    sighet: ["chaim-waldman"],
     buczacz: ["buczacz-rav"],
     pupa: ["weber-yichus"],
     premishlan: ["h8d"],
@@ -957,6 +969,7 @@
     "yaakov-zalman-hollender": { yi: "ר' יעקב זלמן", en: "R' Yaakov Zalman" }, "frimet-hollender": { yi: "פרומעט (ווייס)", en: "Frimet (Weiss)" },
     "dovid-dov-zafir": { yi: "ר' דוד דוב", en: "R' Dovid Dov" }, "rivkah-zafir": { yi: "רבקה (איימער)", en: "Rivkah (Eimer)" },
     "fraida-breuer": { yi: "פריידא (וואלדמאן)", en: "Freida (Waldman)" },
+    "chaim-waldman": { yi: "ר' חיים און יהודית (דייטש) וואלדמאן", en: "R' Chaim & Yides (Deutsch) Waldman" },
     "moshe-dov-eisdorfer": { yi: "ר' משה דוב", en: "R' Moshe Dov" }, "esther-perl-eisdorfer": { yi: "אסתר פרל", en: "Esther Perl" },
     "sib-shia": { yi: "יושע", en: "Shia" }, "sib-yides": { yi: "יודת", en: "Yides" },
     "avrum-yitzchok": { yi: "אברהם יצחק", en: "Avrum Yitzchok" }, "zev": { yi: "שלמה זאב", en: "Shloma Zev" }
@@ -1510,7 +1523,12 @@
     "fraida-breuer": [
       {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, ברודער פון באבע פריידא", "en": "Matzeiva of R' Simcha Waldman z\"l, brother of Baba Fraida"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}}
     ],
+    "zalmen-leib-waldman": [
+      {"src": "./photos/zalmen-leib-waldman.jpg", "title": {"yi": "ר' זלמן לייב וואלדמאן הי\"ד", "en": "R' Zalmen Leib Waldman הי\"ד"}, "sub": {"yi": "געבוירן 1888 אין ביסטריץ, רומעניע", "en": "Born 1888 in Bistritz, Romania"}},
+      {"src": "./photos/chaya-perel-waldman.jpg", "title": {"yi": "חיה פערל וואלדמאן (גרינבוים) הי\"ד", "en": "Chaya Perel Waldman (Greenbaum) הי\"ד"}, "sub": {"yi": "געבוירן 8 אקטאבער 1882 אין האדנאנאש, אונגארן", "en": "Born October 8, 1882 in Hajdúnánás, Hungary"}}
+    ],
     "chaim-waldman": [
+      {"src": "./photos/chaim-waldman.jpg", "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "sub": {"yi": "געבוירן 31 דעצעמבער 1913 אין מיהאפאלווא, רומעניע", "en": "Born December 31, 1913 in Mihafolvo, Romania"}},
       {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, זייער זון", "en": "Matzeiva of R' Simcha Waldman z\"l, their son"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}}
     ],
     "sib-yides": [
@@ -1683,6 +1701,9 @@
     ["e5", ["ר' משה לאקס", "R' Moshe Laks"]],
     ["shlomo-zev-breuer", ["ר' שלמה זאב ברייער", "ר' שלמה זאב", "Reb Shlomo Zev Breier", "R' Shlomo Zev Breier", "Reb Shlomo Zev", "R' Shlomo Zev"]],
     ["fraida-breuer", ["חסיה פריידא תרצה (וואלדמאן)", "פריידא (וואלדמאן)", "באבע פריידא ברייער", "Chasya Freida Tirtza (Waldman)", "Freida (Waldman)", "Baba Fraida Breier"]],
+    ["chaim-waldman", ["ר' חיים און יהודית (דייטש) וואלדמאן", "ר' חיים און יהודית וואלדמאן", "ר' חיים וואלדמאן", "יהודית (דייטש)", "R' Chaim & Yides (Deutsch) Waldman", "R' Chaim & Yides Waldman", "R' Chaim Waldman", "Yides (Deutsch)"]],
+    ["yosef-greenbaum", ["ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים", "ר' יוסף גרינבוים", "ראזא פרומעט רחל (בראון)", "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum", "R' Yosef Greenbaum", "Roza Frimet Rachel (Braun)"]],
+    ["zalmen-leib-waldman", ["ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן", "ר' זלמן לייב וואלדמאן", "חיה פערל (גרינבוים)", "R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman", "R' Zalmen Leib Waldman", "Chaya Perel (Greenbaum)"]],
     ["moshe-bracha-breuer", ["ר' משה און ברכה איידל ברייער", "ר' משה & ברכה איידל ברייער", "ברכה איידל ברייער", "R' Moshe & Bracha Eidel Breier", "R' Moshe ben R' Chaim Aryeh & Bracha Eidel Breier", "Bracha Eidel Breier"]],
     ["w2", ["ר' אברהם יודא וועבער", "R' Avraham Yuda Weber"]],
     ["sib-bracha-eidel", ["ברכה איידל אייזדארפער", "Bracha Eidel Eisdorfer"]]
@@ -1969,7 +1990,9 @@
     "yachet-eisdorfer": { parents: ["weber-yichus"], spouse: ["avraham-yitzchak-eisdorfer"] },
     "shlomo-zev-breuer": { parents: ["moshe-bracha-breuer"], spouse: ["fraida-breuer"], children: ["esther-perl-eisdorfer"] },
     "fraida-breuer": { parents: ["chaim-waldman"], spouse: ["shlomo-zev-breuer"], children: ["esther-perl-eisdorfer"] },
-    "chaim-waldman": { children: ["fraida-breuer"] },
+    "chaim-waldman": { parents: ["zalmen-leib-waldman"], children: ["fraida-breuer"] },
+    "zalmen-leib-waldman": { parents: ["yosef-greenbaum"], children: ["chaim-waldman"] },
+    "yosef-greenbaum": { children: ["zalmen-leib-waldman"] },
     "getzil-sarah-hollender": { parents: ["yisrael-moshe-hollender", "h4"], children: ["yaakov-zalman-hollender"] },
     "getzil-hollender": { parents: ["yisrael-moshe-hollender"], spouse: ["sarah-hollender"], children: ["yaakov-zalman-hollender"] },
     "yisrael-moshe-hollender": { parents: ["h_yz0"], children: ["getzil-hollender"] },

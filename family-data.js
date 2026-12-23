@@ -31,6 +31,8 @@
     "yachet-eisdorfer": { yi: "וועבער · פאפא", en: "Weber · Pupa" },
     "shlomo-zev-breuer": { yi: "מאנטרעאל · בארא פארק", en: "Montreal · Boro Park" },
     "fraida-breuer": { yi: "וואלדמאן", en: "Waldman" },
+    "chaim-waldman": { yi: "מיהאפאלווא · סיגעט", en: "Mihafolvo · Sighet" },
+    "zalmen-leib-waldman": { yi: "1888-1944 · הי\"ד", en: "1888-1944 · הי\"ד" },
     "getzil-sarah-hollender": { yi: "ראחאוו · פרידמאן", en: "Rahov · Friedman" },
     "getzil-hollender": { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \xB7 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Rahov \xB7 Kiryas Yoel" },
     "sarah-hollender": { yi: "\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \xB7 \u05DC\u05D0\u05E7\u05E1", en: "Friedman \xB7 Laks" },
@@ -503,16 +505,75 @@
       "branch": "breuer",
       "gen": 4,
       "name": {
-        "yi": "ר' חיים און יהודית וואלדמאן",
-        "en": "R' Chaim & Yides Waldman"
+        "yi": "ר' חיים און יהודית (דייטש) וואלדמאן",
+        "en": "R' Chaim & Yides (Deutsch) Waldman"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און באבע (וואלדמאן)",
         "en": "2x Great-grandparents (Waldman)"
       },
+      "dates": {
+        "yi": "ר' חיים: געב' 31 דעצעמבער 1913 · יהודית (דייטש): 1912-1991 · חתונה: ארום 1938",
+        "en": "R' Chaim: b. Dec 31, 1913 · Yides (Deutsch): 1912-1991 · married circa 1938"
+      },
+      "towns": {
+        "yi": "מיהאפאלווא, רומעניע (געבורט) · סיגעט, רומעניע (חתונה)",
+        "en": "Mihafolvo, Romania (birth) · Sighet, Romania (marriage)"
+      },
+      "siblings": [
+        {
+          "yi": "מרדכי וואלדמאן (געב' 1910)",
+          "en": "Mordche Waldman (b. 1910)"
+        }
+      ],
       "story": {
-        "yi": "עלטערן פון חסיה פריידא תרצה (וואלדמאן) ברייער און פון ר' שמחה וואלדמאן ז\"ל.",
-        "en": "Parents of Chasya Freida Tirtza (Waldman) Breier and of R' Simcha Waldman z\"l."
+        "yi": "עלטערן פון חסיה פריידא תרצה (וואלדמאן) ברייער און פון ר' שמחה וואלדמאן ז\"ל. ר' חיים וואלדמאן איז געבוירן געווארן דעם 31סטן דעצעמבער 1913 אין מיהאפאלווא, רומעניע. ער האט חתונה געהאט מיט יהודית (דייטש) ארום 1938 אין סיגעט, רומעניע. זיינע עלטערן זענען געווען ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד.",
+        "en": "Parents of Chasya Freida Tirtza (Waldman) Breier and of R' Simcha Waldman z\"l. R' Chaim Waldman was born December 31, 1913 in Mihafolvo, Romania. He married Yides (Deutsch) around 1938 in Sighet, Romania. His parents were R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד."
+      }
+    },
+    {
+      "id": "zalmen-leib-waldman",
+      "branch": "breuer",
+      "gen": 5,
+      "name": {
+        "yi": "ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד",
+        "en": "R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד"
+      },
+      "role": {
+        "yi": "אור-עלטער-עלטער-זיידע און באבע (וואלדמאן)",
+        "en": "3x Great-grandparents (Waldman)"
+      },
+      "dates": {
+        "yi": "ר' זלמן לייב: 1888-1944 · חיה פערל (גרינבוים): 1882-1944",
+        "en": "R' Zalmen Leib: 1888-1944 · Chaya Perel (Greenbaum): 1882-1944"
+      },
+      "towns": {
+        "yi": "ר' זלמן לייב: ביסטריץ, רומעניע (געבורט) · חיה פערל: האדנאנאש, אונגארן (געבורט)",
+        "en": "R' Zalmen Leib: Bistritz (Bistrița), Romania (birth) · Chaya Perel: Hajdúnánás, Hungary (birth)"
+      },
+      "story": {
+        "yi": "עלטערן פון ר' חיים וואלדמאן (געבוירן 1913 אין מיהאפאלווא, רומעניע) און פון זיין ברודער מרדכי וואלדמאן (געבוירן 1910). ר' זלמן לייב וואלדמאן איז געבוירן געווארן אין 1888 אין ביסטריץ, רומעניע, און איז געווען א סוחר. חיה פערל (גרינבוים) איז געבוירן געווארן דעם 8טן אקטאבער 1882 אין האדנאנאש, אונגארן, א טאכטער פון ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים. ביידע זענען אומגעקומען על קידוש השם אין אוישוויץ אין 1944. ר' זלמן לייב איז איבערגעגעבן געווארן צו יד ושם דורך זיין שוואגער ברוך גרינבוים.",
+        "en": "Parents of R' Chaim Waldman (born 1913 in Mihafolvo, Romania) and of his brother Mordche Waldman (born 1910). R' Zalmen Leib Waldman was born in 1888 in Bistritz (Bistrița), Romania, and was a merchant. Chaya Perel (Greenbaum) was born October 8, 1882 in Hajdúnánás, Hungary, a daughter of R' Yosef & Roza Frimet Rachel (Braun) Greenbaum. Both were murdered in Auschwitz in 1944. R' Zalmen Leib was reported to Yad Vashem by his brother-in-law Baruch Grinbaum."
+      }
+    },
+    {
+      "id": "yosef-greenbaum",
+      "branch": "breuer",
+      "name": {
+        "yi": "ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים",
+        "en": "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum"
+      },
+      "role": {
+        "yi": "עלטערן פון חיה פערל (גרינבוים) וואלדמאן הי\"ד",
+        "en": "Parents of Chaya Perel (Greenbaum) Waldman הי\"ד"
+      },
+      "dates": {
+        "yi": "ר' יוסף: 1854-1915 · ראזא פרומעט רחל (בראון): געב' 1853",
+        "en": "R' Yosef: 1854-1915 · Roza Frimet Rachel (Braun): b. 1853"
+      },
+      "story": {
+        "yi": "עלטערן פון חיה פערל (גרינבוים) וואלדמאן הי\"ד, וואס איז געבוירן געווארן דעם 8טן אקטאבער 1882 אין האדנאנאש, אונגארן.",
+        "en": "Parents of Chaya Perel (Greenbaum) Waldman הי\"ד, who was born October 8, 1882 in Hajdúnánás, Hungary."
       }
     },
     // Generation 4: 2x Great-Grandparents
@@ -542,7 +603,7 @@
       },
       "story": {
         "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו (זון פון ר' ישראל משה און אלטא גאלדא הי\"ד) און שרה געבוירן פרידמאן (טאכטער פון ר' מרדכי פרידמאן און גיטל לאקס). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב!",
-        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Golda Hy\"d) and Sarah née Friedman (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav!"
+        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Golda Hy\"d) and Sarah (Friedman) (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav!"
       }
     },
     {
@@ -671,7 +732,7 @@
       },
       story: {
         yi: `\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05E0\u05E2 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1893, \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC) \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1468). \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 (\u05E0\u05E4\u05D8\u05E8 \u05DB"\u05D7 \u05D0\u05D1 \u05EA\u05E9\u05E0"\u05D7) \u05D4\u05D0\u05D8, \u05D5\u05D5\u05D9 \u05D6\u05D9\u05D9\u05DF \u05DE\u05E6\u05D1\u05D4 \u05D3\u05E2\u05E8\u05E6\u05D9\u05D9\u05DC\u05D8, \u05D0\u05D5\u05D5\u05E2\u05E7\u05D2\u05E2\u05D2\u05E2\u05D1\u05DF \u05D6\u05D9\u05D9\u05DF \u05DC\u05E2\u05D1\u05DF \u05E6\u05D5 \u05DC\u05E2\u05E8\u05E0\u05E2\u05DF \u05EA\u05D5\u05E8\u05D4 \u05DE\u05D9\u05D8 \u05D0\u05D9\u05D3\u05D9\u05E9\u05E2 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D9\u05DF \u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2, \u05D5\u05D5\u05E2\u05DF \u05D3\u05D9 \u05D5\u05D5\u05E2\u05D2\u05DF \u05E4\u05D5\u05DF \u05D0\u05D9\u05D3\u05D9\u05E9\u05E7\u05D9\u05D9\u05D8 \u05D3\u05D0\u05E8\u05D8 \u05D6\u05E2\u05E0\u05E2\u05DF \u05E0\u05D0\u05DA \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D5\u05D5\u05D9\u05E1\u05D8. \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD (\u05E0\u05E4\u05D8\u05E8 \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E2"\u05D1, 77 \u05D9\u05D0\u05E8 \u05D0\u05DC\u05D8) \u05D5\u05D5\u05E2\u05E8\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05D6\u05D9\u05D9\u05DF \u05DE\u05E6\u05D1\u05D4 \u05D0\u05E0\u05D2\u05E2\u05E8\u05D5\u05E4\u05DF "\u05D0\u05D1\u05D9\u05E0\u05D5 \u05E8\u05D5\u05E2\u05D9\u05E0\u05D5, \u05E8\u05D0\u05E9 \u05DE\u05E9\u05E4\u05D7\u05EA\u05D9\u05E0\u05D5". \u05E2\u05E8 \u05D0\u05D9\u05D6 \u05D0\u05D5\u05D9\u05E4\u05D2\u05E2\u05D5\u05D5\u05D0\u05E7\u05E1\u05DF \u05D0\u05D9\u05DF \u05D0 \u05E6\u05D9\u05D9\u05D8 \u05D5\u05D5\u05E2\u05DF \u05D9\u05E8\u05D0\u05D9 \u05D4' \u05D6\u05E2\u05E0\u05E2\u05DF \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D5\u05D5\u05D9\u05D9\u05E0\u05D9\u05D2, \u05D4\u05D0\u05D8 \u05DE\u05D7\u05E0\u05DA \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D6\u05D9\u05D9\u05E0\u05E2 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05E6\u05D5 \u05EA\u05D5\u05E8\u05D4 \u05D0\u05D5\u05DF \u05DE\u05E6\u05D5\u05D5\u05EA, \u05D0\u05D5\u05DF \u05D4\u05D0\u05D8 \u05D2\u05E2\u05E9\u05D8\u05D9\u05E6\u05D8 \u05EA\u05D5\u05E8\u05D4 \u05D0\u05D5\u05DF \u05D2\u05DE\u05D9\u05DC\u05D5\u05EA \u05D7\u05E1\u05D3\u05D9\u05DD. \u05E8' \u05DE\u05E9\u05D4 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05DC\u05E2\u05D1\u05D8 \u05E4\u05D5\u05DF 1901 \u05D1\u05D9\u05D6 1973. \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC, \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF, \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D2\u05E2\u05D5\u05D5\u05D0\u05E8\u05DF \u05D0\u05D9\u05DF 1903 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D6 \u05E0\u05E4\u05D8\u05E8 \u05D2\u05E2\u05D5\u05D5\u05D0\u05E8\u05DF \u05D8' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE\"\u05D8, 86 \u05D9\u05D0\u05E8 \u05D0\u05DC\u05D8. \u05D0\u05D9\u05E8 \u05D8\u05D0\u05D8\u05E2 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05E8' \u05E8\u05D0\u05D5\u05D1\u05DF \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF \u05D4\u05DC\u05D5\u05D9. \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D2\u05E2\u05D5\u05D5\u05D0\u05E8\u05DF \u05D0\u05D9\u05DF 1930 \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D0\u05D9\u05DF 1934 \u05D0\u05D9\u05DF \u05D8\u05E9\u05E2\u05DB\u05D0\u05E1\u05DC\u05D0\u05D5\u05D5\u05D0\u05E7\u05D9\u05D9, \u05D0\u05D5\u05DF \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05DE\u05D9\u05D8 \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D6\u05D9\u05D9 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05E4\u05D5\u05DF \u05D0 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E4\u05D5\u05DF 6 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8.`,
-        en: `Parents of Reb Shlomo Zev Breier z"l and his brothers R' Chaim Yosef Breier (#1893, Montreal) and R' Avraham Breier (#1468). R' Chaim Yosef (niftar 28 Av 5758), as his matzeiva tells, devoted his life to teaching Torah to Jewish children in America, when the ways of Yiddishkeit there were still bare. R' Avraham (niftar 15 Kislev 5772, at 77) is called on his matzeiva "אבינו רועינו, ראש משפחתינו", our father, our shepherd, the head of our family. He grew up in a time when God-fearing people were few, raised his children to Torah and mitzvos, and supported Torah and gemilus chesed. R' Moshe Breier lived from 1901 to 1973. Bracha Eidel, née Lichtman, was born in 1903 and was niftar on 9 Nissan 5749, at 86. Her father was R' Reuven Eliezer Lichtman HaLevi. R' Chaim Yosef was born in 1930 and R' Avraham in 1934 in Czechoslovakia, and together with R' Shlomo Zev they were part of a family of 6 children.`
+        en: `Parents of Reb Shlomo Zev Breier z"l and his brothers R' Chaim Yosef Breier (#1893, Montreal) and R' Avraham Breier (#1468). R' Chaim Yosef (niftar 28 Av 5758), as his matzeiva tells, devoted his life to teaching Torah to Jewish children in America, when the ways of Yiddishkeit there were still bare. R' Avraham (niftar 15 Kislev 5772, at 77) is called on his matzeiva "אבינו רועינו, ראש משפחתינו", our father, our shepherd, the head of our family. He grew up in a time when God-fearing people were few, raised his children to Torah and mitzvos, and supported Torah and gemilus chesed. R' Moshe Breier lived from 1901 to 1973. Bracha Eidel (Lichtman) was born in 1903 and was niftar on 9 Nissan 5749, at 86. Her father was R' Reuven Eliezer Lichtman HaLevi. R' Chaim Yosef was born in 1930 and R' Avraham in 1934 in Czechoslovakia, and together with R' Shlomo Zev they were part of a family of 6 children.`
       }
     },
     // Generation 5: 3x Great-Grandparents & Martyrs
@@ -780,6 +841,7 @@
   // === 4. ROOTS MAP TOWNS ===
   var TOWNS = [
     { id: "rahov", lat: 48.05, lng: 24.2, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 (Rahov)", en: "Rahov (Rakhiv)" }, detail: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\u05D9\u05DD-\u05E9\u05D8\u05E2\u05D8\u05DC \u05D0\u05D9\u05DF \u05DE\u05D0\u05E8\u05D0\u05DE\u05D0\u05E8\u05D0\u05E9", en: "Hollender hometown in Maramure\u0219" }, people: { yi: `\u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF, \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D4\u05D9\"\u05D3, \u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8`, en: `R' Yaakov Zalman, R' Yisrael Moshe \u05D4\u05D9\"\u05D3, R' Getzil Hollender` }, note: { yi: "\u05D0\u05E0\u05D8\u05E4\u05DC\u05E2\u05E7\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8'\u05E1 \u05DE\u05E6\u05D1\u05D4 \u05D0\u05D9\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1732).", en: "Found on R' Getzil Hollender's Kiryas Yoel matzeiva (#1732)." } },
+    { id: "sighet", lat: 47.93, lng: 23.89, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "סיגעט (Sighet)", en: "Sighet, Maramureș" }, detail: { yi: "וואלדמאן: חתונה פון ר' חיים און יהודית (דייטש), ארום 1938", en: "Waldman: marriage of R' Chaim & Yides (Deutsch), circa 1938" }, people: { yi: "ר' חיים און יהודית (דייטש) וואלדמאן. ר' חיים איז געבוירן געווארן אין מיהאפאלווא, רומעניע.", en: "R' Chaim & Yides (Deutsch) Waldman. R' Chaim was born in Mihafolvo, Romania." } },
     { id: "chust", lat: 48.18, lng: 23.29, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05D7\u05D5\u05E1\u05D8 (Chust)", en: "Chust" }, detail: { yi: "\u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9 \u05D0\u05D5\u05DF \u05DC\u05D0\u05E7\u05E1", en: "Lebovits & Laks" }, people: { yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D4\u05DC\u05D5\u05D9 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9, \u05DC\u05D0\u05D4 \u05DC\u05D0\u05E7\u05E1, \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Yitzchak HaLevi Lebovits, Leah Laks, Bubby Rachel Eisdorfer" }, note: { yi: "\u05E4\u05D5\u05DF \u05D3\u05D0 \u05E7\u05D5\u05DE\u05D8 \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D5\u05D5\u05E2\u05DC\u05DB\u05E2 \u05D4\u05D0\u05D8 \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05DC\u05E2\u05D1\u05D8 \u05D3\u05D9 \u05DE\u05DC\u05D7\u05DE\u05D4 \u05D0\u05D9\u05DF \u05D0 \u05D4\u05D9\u05D9\u05DC.", en: "Home of Bubby Rachel's family before WWII." } },
     { id: "ungvar", lat: 48.62, lng: 22.29, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8 (Ungv\xE1r)", en: "Ungv\xE1r (Uzhhorod)" }, detail: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D5\u05D5\u05D0\u05E8\u05E6\u05DC\u05E2\u05DF", en: "Eisdorfer roots" }, people: { yi: `\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E4\u05E0\u05D7\u05E1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9\"\u05D3`, en: `R' Avraham Pinchas Eisdorfer, R' Dov Eisdorfer \u05D4\u05D9\"\u05D3` }, note: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D5\u05D5\u05D0\u05E8 \u05D0\u05D5\u05DF \u05D9\u05D0\u05E0\u05E7\u05D0\u05D5\u05D5\u05D9\u05E5.", en: "Eisdorfer family origins in Ungv\xE1r & Yankowitz." } },
     { id: "debrecen", lat: 47.53, lng: 21.62, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF (Debrecen)", en: "Debrecen, Hungary" }, detail: { yi: "32a Simonffy utca, 1946", en: "32a Simonffy utca, 1946" }, people: { yi: "\u05E8' \u05D3\u05D5\u05D1, \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC, \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Dov, Bubby Rachel, & R' Avraham Yitzchak Eisdorfer" }, note: { yi: `\u05D3\u05D0 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D6"\u05DC \u05D3\u05E2\u05DD 22\u05E1\u05D8\u05DF \u05D0\u05E4\u05E8\u05D9\u05DC 1946.`, en: `Birthplace of R' Avraham Yitzchak Eisdorfer z"l on Apr 22, 1946.` } },
@@ -948,6 +1010,9 @@
     { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "\u05DE\u05E6\u05D1\u05D4: \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF)", en: "Matzeiva: Sarah Hollender (Friedman)" }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1211), \u05DB"\u05D5 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D4', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" } },
     { id: "g13", kind: "matzeivos", src: "./photos/matzeiva-laks-1793.jpg", ratio: "544/1100", title: { yi: `\u05DE\u05E6\u05D1\u05D4: \u05E8' \u05D9\u05D4\u05D5\u05E1\u05E3 \u05DC\u05D0\u05E7\u05E1 (\u05D4\u05D6\u05DB\u05E8\u05D4 \u05E4\u05D0\u05E8 \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D4\u05D9\"\u05D3)`, en: `Matzeiva: R' Yehosef Laks (memorializing R' Avraham David \u05D4\u05D9\"\u05D3)` }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1793), \u05D9"\u05D7 \u05D0\u05DC\u05D5\u05DC \u05EA\u05E9"\u05D3', en: "Kiryas Yoel (#1793), 18 Elul 5704" }, branch: { yi: "\u05DC\u05D0\u05E7\u05E1", en: "Laks" } },
     { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: '\u05DE\u05E6\u05D1\u05D4: \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05E2"\u05D4', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: '\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (#1103), \u05DB"\u05D3 \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05E2"\u05D2', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" } },
+    {"id": "g34", "kind": "portraits", "src": "./photos/zalmen-leib-waldman.jpg", "ratio": "1/1", "people": ["zalmen-leib-waldman"], "title": {"yi": "ר' זלמן לייב וואלדמאן הי\"ד", "en": "R' Zalmen Leib Waldman הי\"ד"}, "caption": {"yi": "געבוירן 1888 אין ביסטריץ, רומעניע, אומגעקומען אין אוישוויץ 1944", "en": "Born 1888 in Bistritz, Romania, murdered in Auschwitz 1944"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
+    {"id": "g35", "kind": "portraits", "src": "./photos/chaya-perel-waldman.jpg", "ratio": "1/1", "people": ["zalmen-leib-waldman"], "title": {"yi": "חיה פערל וואלדמאן (גרינבוים) הי\"ד", "en": "Chaya Perel Waldman (Greenbaum) הי\"ד"}, "caption": {"yi": "געבוירן 8 אקטאבער 1882 אין האדנאנאש, אונגארן, אומגעקומען אין אוישוויץ 1944", "en": "Born October 8, 1882 in Hajdúnánás, Hungary, murdered in Auschwitz 1944"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
+    {"id": "g33", "kind": "portraits", "src": "./photos/chaim-waldman.jpg", "ratio": "1/1", "people": ["chaim-waldman"], "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "caption": {"yi": "געבוירן 31 דעצעמבער 1913 אין מיהאפאלווא, רומעניע", "en": "Born December 31, 1913 in Mihafolvo, Romania"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
     {"id": "g32", "kind": "matzeivos", "src": "./photos/matzeiva-simcha-waldman-2339.jpg", "ratio": "1300/2600", "people": ["fraida-breuer", "chaim-waldman"], "title": {"yi": "מצבה: ר' שמחה וואלדמאן ז\"ל", "en": "Matzeiva: R' Simcha Waldman z\"l"}, "caption": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן הרה\"ח ר' חיים וואלדמאן ז\"ל, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, son of R' Chaim Waldman z\"l, mother's name Yides"}, "branch": {"yi": "ברייער", "en": "Breier"}},
     {"id":"g24","kind":"portraits","src":"./photos/noda-biyehuda-portrait.jpg","ratio":"190/210","people":["h8e"],"title":{"yi":"הגה\"ק בעל נודע ביהודה (ר' יחזקאל לנדא זצ\"ל)","en":"The Noda BiYehuda (R' Yechezkel Landau zt\"l)"},"caption":{"yi":"היסטארישע גראווירונג פון 18טן יארהונדערט (וויקימעדיא, רשות הרבים)","en":"Authentic 18th-century historical engraving (Wikimedia Commons, Public Domain)"},"branch":{"yi":"לאקס / צדיקים","en":"Laks / Tzadikim"}},
     {"id":"g25","kind":"places","src":"./photos/buczacz-great-synagogue.jpg","ratio":"960/1299","people":["buczacz-rav"],"title":{"yi":"די גרויסע שול אין בוטשאטש (פאר דער מלחמה)","en":"The Great Synagogue of Buczacz (pre-war)"},"caption":{"yi":"וואו דער בוטשאטשער רב זי\"ע האט געדינט אלס רב (וויקימעדיא, רשות הרבים)","en":"Where the Buczacz Rav zt\"l served as Rav (Wikimedia Commons, Public Domain)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
@@ -1076,7 +1141,7 @@
                           },
                           "story": {
                             "yi": "ר' מרדכי פרידמאן, דער שוחט, און זיין ווייב גיטל געבוירן לאקס, די עלטערן פון שרה האללענדער. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב.",
-                            "en": "R' Mordechai Friedman, the shochet, and his wife Gittel née Laks, parents of Sarah Hollender. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav."
+                            "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks), parents of Sarah Hollender. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav."
                           }
                         }
                       }
@@ -1673,7 +1738,7 @@
                       },
                       "story": {
                         "yi": "ר' יצחק הלוי לעבאוויטש מחוסט (זון פון ר' יחיאל מיכל הלוי לעבאוויטש) און לאה געבוירן לאקס, די עלטערן פון באבע רחל. לאה איז געווען א טאכטער פון ר' משה לאקס, און אזוי קומט יודת'ס צד צו ר' ישראל דוב לאקס און צום בוטשאטשער רב.",
-                        "en": "R' Yitzchak HaLevi Lebovits of Chust (son of R' Yechiel Michel HaLevi Lebovits) & Leah née Laks, parents of Bubby Rachel. Leah was a daughter of R' Moshe Laks, connecting Yides's side to R' Yisrael Dov Laks and the Buczacz Rav."
+                        "en": "R' Yitzchak HaLevi Lebovits of Chust (son of R' Yechiel Michel HaLevi Lebovits) & Leah (Laks), parents of Bubby Rachel. Leah was a daughter of R' Moshe Laks, connecting Yides's side to R' Yisrael Dov Laks and the Buczacz Rav."
                       }
                     }
                   }
@@ -2272,8 +2337,36 @@
                   "key": "b3b",
                   "person": "chaim-waldman",
                   "name": {
-                    "yi": "ר' חיים און יהודית וואלדמאן",
-                    "en": "R' Chaim & Yides Waldman"
+                    "yi": "ר' חיים און יהודית (דייטש) וואלדמאן",
+                    "en": "R' Chaim & Yides (Deutsch) Waldman"
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "b4c",
+                  "person": "zalmen-leib-waldman",
+                  "name": {
+                    "yi": "ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן הי\"ד",
+                    "en": "R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman הי\"ד"
+                  },
+                  "tag": {
+                    "yi": "1888-1944 · הי\"ד",
+                    "en": "1888-1944 · הי\"ד"
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "b5c",
+                  "person": "yosef-greenbaum",
+                  "name": {
+                    "yi": "ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים",
+                    "en": "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum"
+                  },
+                  "tag": {
+                    "yi": "עלטערן פון חיה פערל (גרינבוים)",
+                    "en": "Parents of Chaya Perel (Greenbaum)"
                   }
                 }
               }
