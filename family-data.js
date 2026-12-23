@@ -84,7 +84,7 @@
   var GRAND_SIBLINGS = [
     { id: "gp-h-1", side: "hollender", name: { yi: "\u05D9\u05D5\u05E1\u05E3 \u05D7\u05D9\u05D9\u05DD \u05DE\u05E9\u05D4", en: "Yosef Chaim Moshe" } },
     { id: "gp-h-2", side: "hollender", name: { yi: "\u05DE\u05E8\u05D9\u05DD \u05D2\u05D9\u05D8\u05DC (\u05DC\u05D9\u05DB\u05D8\u05E2\u05E0\u05E9\u05D8\u05D9\u05D9\u05DF)", en: "Miriam Gittel (Lichtenstein)" } },
-    { id: "gp-h-3", side: "hollender", name: { yi: "\u05E4\u05D9\u05D2\u05D0 \u05E4\u05E8\u05D0\u05D3\u05E2\u05DC (\u05D0\u05D9\u05E0\u05D3\u05D9\u05D2)", en: "Feiga Fradel (Indig)" } },
+    { id: "gp-h-3", side: "hollender", name: { yi: "\u05E4\u05D9\u05D9\u05D2\u05D0 \u05E4\u05E8\u05D0\u05D3\u05E2\u05DC (\u05D0\u05D9\u05E0\u05D3\u05D9\u05D2)", en: "Feiga Fradel (Indig)" } },
     { id: "gp-h-4", side: "hollender", name: { yi: "\u05DE\u05EA\u05EA\u05D9\u05D4\u05D5 \u05D3\u05D5\u05D1", en: "Matisyahu Dov" }, parent: true },
     { id: "gp-h-5", side: "hollender", name: { yi: "\u05E9\u05D9\u05D9\u05E0\u05D3\u05E2\u05DC (\u05E8\u05D5\u05D1\u05D9\u05E0\u05E4\u05E2\u05DC\u05D3)", en: "Sheindel (Rubinfeld)" } },
     { id: "gp-h-6", side: "hollender", name: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D0\u05E8\u05D9\u05D4", en: "Yisrael Aryeh" } },
@@ -93,7 +93,7 @@
     { id: "gp-h-9", side: "hollender", name: { yi: "\u05D0\u05D4\u05E8\u05DF", en: "Aharon" } },
     { id: "gp-z-1", side: "zafir", name: { yi: "\u05D0\u05E4\u05E8\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9\u05D9)", en: "Efraim Tzvi (Hershy)" } },
     { id: "gp-z-2", side: "zafir", name: { yi: "\u05E0\u05E4\u05EA\u05DC\u05D9", en: "Naftali" } },
-    { id: "gp-z-3", side: "zafir", name: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D2\u05D0 (\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8)", en: "Chana Feiga (Hollender)" }, parent: true },
+    { id: "gp-z-3", side: "zafir", name: { yi: "\u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8)", en: "Chana Faiga (Hollender)" }, parent: true },
     { id: "gp-z-4", side: "zafir", name: { yi: "\u05DE\u05E9\u05D4", en: "Moshe" } },
     { id: "gp-z-5", side: "zafir", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } },
     { id: "gp-z-6", side: "zafir", name: { yi: "אסתר יענטא (גליק)", en: "Esther Yenta (Glick)" } },
@@ -139,7 +139,7 @@
       accent: "#8B3A3A",
       strip: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D8\u05D0\u05D8\u05E2'\u05E1 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Hollender, Shia's father's siblings" },
       label: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D2\u05E2\u05E9\u05D5\u05D5\u05D9\u05E1\u05D8\u05E2\u05E8", en: "Hollender siblings" },
-      parents: { yi: "\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D0\u05D5\u05DF \u05E4\u05E8\u05D9\u05DE\u05E2\u05D8 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Child of R' Yaakov Zalman & Frimet Hollender" },
+      parents: { yi: "\u05E7\u05D9\u05E0\u05D3 \u05E4\u05D5\u05DF \u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Child of R' Yaakov Zalman & Frimet Hollender" },
       surname: { yi: "", en: "" },
       highlight: { yi: " \xB7 \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D8\u05D0\u05D8\u05E2", en: " \xB7 Shia's father" }
     },
@@ -369,11 +369,11 @@
         }
       ],
       "namesake": {
-        "yi": "הייסט נאך איר באבע פרומט גוטמאן, די מאמע פון איר מאמע בריינדל לאה",
+        "yi": "הייסט נאך איר באבע פרומעט גוטמאן, די מאמע פון איר מאמע בריינדל לאה",
         "en": "Named after her maternal grandmother Frimet Guttman, her mother Breindel Leah's mother"
       },
       "story": {
-        "yi": "טאכטער פון ר' מרדכי צבי (הערש) הכהן ווייס (זון פון ר' יוסף חיים הכהן ווייס) און בריינדל לאה ווייס (גוטמאן) (טאכטער פון ר' יצחק גוטמאן און פרומט גוטמאן). געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג. באבע פרומעט הייסט נאך איר באבע פרומט גוטמאן, די מאמע פון איר מאמע בריינדל לאה.",
+        "yi": "טאכטער פון ר' מרדכי צבי (הערש) הכהן ווייס (זון פון ר' יוסף חיים הכהן ווייס) און בריינדל לאה ווייס (גוטמאן) (טאכטער פון ר' יצחק גוטמאן און פרומעט גוטמאן). געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג. באבע פרומעט הייסט נאך איר באבע פרומעט גוטמאן, די מאמע פון איר מאמע בריינדל לאה.",
         "en": "Daughter of R' Mordechai Tzvi (Hersh) HaKohen Weiss (son of R' Yosef Chaim HaKohen Weiss) & Breindel (Brandel) Leah Weiss (Guttman) (daughter of R' Yitzchok & Frimet Guttman). Born Weiss, wife of R' Yaakov Zalman Hollender in Williamsburg. Baba Frimet is named after her maternal grandmother Frimet Guttman, her mother Breindel Leah's mother."
       }
     },
@@ -402,7 +402,7 @@
         "en": "Satmar → Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
       },
       "story": {
-        "yi": "עלטערן פון פרומעט האללענדער (ווייס). ר' מרדכי צבי (הערש) הכהן ווייס איז געווען א כהן, פון סאטמאר, א זון פון ר' יוסף חיים הכהן ווייס. ער איז נפטר געווארן י\"א תשרי תשנ\"ו (5 אקטאבער 1995) און ליגט אין קרית יואל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. בריינדל (ברענדל) לאה ווייס (גוטמאן) איז געווען א טאכטער פון ר' יצחק גוטמאן און פרומט גוטמאן. זי איז געבוירן געווארן ארום 1916-1917, נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998) צו 81 יאר, און ליגט אין קרית יואל. זייער טאכטער פרומעט הייסט נאך איר באבע פרומט גוטמאן.",
+        "yi": "עלטערן פון פרומעט האללענדער (ווייס). ר' מרדכי צבי (הערש) הכהן ווייס איז געווען א כהן, פון סאטמאר, א זון פון ר' יוסף חיים הכהן ווייס. ער איז נפטר געווארן י\"א תשרי תשנ\"ו (5 אקטאבער 1995) און ליגט אין קרית יואל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. בריינדל (ברענדל) לאה ווייס (גוטמאן) איז געווען א טאכטער פון ר' יצחק גוטמאן און פרומעט גוטמאן. זי איז געבוירן געווארן ארום 1916-1917, נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998) צו 81 יאר, און ליגט אין קרית יואל. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
         "en": "Parents of Frimet Hollender (Weiss). R' Mordechai Tzvi (Hersh) HaKohen Weiss was a Kohen from Satmar, a son of R' Yosef Chaim HaKohen Weiss. He was niftar 11 Tishrei 5756 (Oct 5, 1995) and is buried in Kiryas Yoel (section ב, row 12, grave 41). The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Breindel (Brandel) Leah Weiss (Guttman) was a daughter of R' Yitzchok Guttman and Frimet Guttman. She was born around 1916-1917, was niftar 11 Sivan 5758 (June 5, 1998) at age 81, and is buried in Kiryas Yoel (section א, row 30, grave 40). Their daughter Frimet is named after her grandmother Frimet Guttman."
       }
     },
@@ -1230,7 +1230,7 @@
     {"id": "g33", "kind": "portraits", "src": "./photos/chaim-waldman.jpg", "ratio": "1/1", "people": ["chaim-waldman"], "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "caption": {"yi": "געבוירן 31 דעצעמבער 1913 אין מיהאפאלווא, רומעניע", "en": "Born December 31, 1913 in Mihafolvo, Romania"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
     {"id": "g32", "kind": "matzeivos", "src": "./photos/matzeiva-simcha-waldman-2339.jpg", "ratio": "1300/2600", "people": ["fraida-breuer", "chaim-waldman"], "title": {"yi": "מצבה: ר' שמחה וואלדמאן ז\"ל", "en": "Matzeiva: R' Simcha Waldman z\"l"}, "caption": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן הרה\"ח ר' חיים וואלדמאן ז\"ל, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, son of R' Chaim Waldman z\"l, mother's name Yides"}, "branch": {"yi": "ברייער", "en": "Breier"}},
     {"id": "g38", "kind": "matzeivos", "src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "ratio": "2014/4650", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss"}, "caption": {"yi": "קרית יואל (ב 12 - 41), י\"א תשרי תשנ\"ו, בן הרה\"ח ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
-    {"id": "g39", "kind": "matzeivos", "src": "./photos/matzeiva-breindel-leah-weiss.jpg", "ratio": "2507/4873", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "caption": {"yi": "קרית יואל (א 30 - 40), י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומט", "en": "Kiryas Yoel (א 30 - 40), 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
+    {"id": "g39", "kind": "matzeivos", "src": "./photos/matzeiva-breindel-leah-weiss.jpg", "ratio": "2507/4873", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "caption": {"yi": "קרית יואל (א 30 - 40), י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומעט", "en": "Kiryas Yoel (א 30 - 40), 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
     {"id":"g24","kind":"portraits","src":"./photos/noda-biyehuda-portrait.jpg","ratio":"190/210","people":["h8e"],"title":{"yi":"הגה\"ק בעל נודע ביהודה (ר' יחזקאל לנדא זצ\"ל)","en":"The Noda BiYehuda (R' Yechezkel Landau zt\"l)"},"caption":{"yi":"היסטארישע גראווירונג פון 18טן יארהונדערט (וויקימעדיא, רשות הרבים)","en":"Authentic 18th-century historical engraving (Wikimedia Commons, Public Domain)"},"branch":{"yi":"לאקס / צדיקים","en":"Laks / Tzadikim"}},
     {"id":"g25","kind":"places","src":"./photos/buczacz-great-synagogue.jpg","ratio":"960/1299","people":["buczacz-rav"],"title":{"yi":"די גרויסע שול אין בוטשאטש (פאר דער מלחמה)","en":"The Great Synagogue of Buczacz (pre-war)"},"caption":{"yi":"וואו דער בוטשאטשער רב זי\"ע האט געדינט אלס רב (וויקימעדיא, רשות הרבים)","en":"Where the Buczacz Rav zt\"l served as Rav (Wikimedia Commons, Public Domain)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
     {"id":"g26","kind":"documents","src":"./photos/eshel-avraham-1906-title.jpg","ratio":"469/664","people":["buczacz-rav"],"title":{"yi":"שער-בלאט פון ספר אשל אברהם (בוטשאטש, תרס\"ו / 1906)","en":"Title page of Eshel Avraham (Buczacz, 1906)"},"caption":{"yi":"פונעם בוטשאטשער רב זי\"ע, געדרוקט אין בוטשאטש (HebrewBooks #14125)","en":"By the Buczacz Rav zt\"l, printed in Buczacz (HebrewBooks #14125)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
@@ -1695,7 +1695,7 @@
                   {
                     "key": "h4b-g",
                     "name": {
-                      "yi": "ר' יצחק און פרומט גוטמאן",
+                      "yi": "ר' יצחק און פרומעט גוטמאן",
                       "en": "R' Yitzchok & Frimet Guttman"
                     },
                     "detail": {
@@ -1704,7 +1704,7 @@
                         "en": "3x Great-grandparents (Guttman)"
                       },
                       "story": {
-                        "yi": "ר' יצחק גוטמאן און זיין ווייב פרומט גוטמאן, די עלטערן פון בריינדל לאה ווייס (גוטמאן), און זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומט גוטמאן.",
+                        "yi": "ר' יצחק גוטמאן און זיין ווייב פרומעט גוטמאן, די עלטערן פון בריינדל לאה ווייס (גוטמאן), און זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
                         "en": "R' Yitzchok Guttman and his wife Frimet Guttman, the parents of Breindel Leah Weiss (Guttman), and grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
                       }
                     }

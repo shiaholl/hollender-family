@@ -73,8 +73,8 @@
     "zev": pic("shloma-zev-hollender.jpg", "שלמה זאב האללענדער", "Shloma Zev Hollender"),
     "matisyahu-hollender": pic("matisyahu-dov-hollender.jpg", "ר' מתתיהו דוב האללענדער", "R' Matisyahu Dov Hollender"),
     "gp-h-4": pic("matisyahu-dov-hollender.jpg", "ר' מתתיהו דוב האללענדער", "R' Matisyahu Dov Hollender"),
-    "chana-faiga-hollender": pic("chana-faiga-hollender.jpg", "חנה פיגא האללענדער", "Chana Faiga Hollender"),
-    "gp-z-3": pic("chana-faiga-hollender.jpg", "חנה פיגא האללענדער", "Chana Faiga Hollender"),
+    "chana-faiga-hollender": pic("chana-faiga-hollender.jpg", "חנה פייגא האללענדער", "Chana Faiga Hollender"),
+    "gp-z-3": pic("chana-faiga-hollender.jpg", "חנה פייגא האללענדער", "Chana Faiga Hollender"),
     "sib-elyakim": pic("elyakim-tzvi-hollender.jpg", "אליקים צבי (הערשי) האללענדער", "Elyakim Tzvi (Hershy) Hollender"),
     "sib-mordechai": pic("av-mordechai-hollender.jpg", "מרדכי האללענדער", "Mordechai Hollender"),
     "sib-yisrael-yosef": pic("av-yisroel-yosef-hollender.jpg", "ישראל יוסף האללענדער", "Yisrael Yosef Hollender"),
@@ -1126,7 +1126,7 @@
   var POPUP_PHOTOS = { /* ASS21 */
     "mordechai-hersh-weiss": [
       {"src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss"}, "sub": {"yi": "קרית יואל (ב 12 - 41), נפטר י\"א תשרי תשנ\"ו, בן ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), niftar 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}},
-      {"src": "./photos/matzeiva-breindel-leah-weiss.jpg", "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "sub": {"yi": "קרית יואל (א 30 - 40), נפטר י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומט", "en": "Kiryas Yoel (א 30 - 40), niftar 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}}
+      {"src": "./photos/matzeiva-breindel-leah-weiss.jpg", "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "sub": {"yi": "קרית יואל (א 30 - 40), נפטר י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומעט", "en": "Kiryas Yoel (א 30 - 40), niftar 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}}
     ],
     "fraida-breuer": [
       {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, ברודער פון באבע פריידא", "en": "Matzeiva of R' Simcha Waldman z\"l, brother of Baba Fraida"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}}
@@ -1297,7 +1297,7 @@
     ["frimet-hollender", ["פרומעט (ווייס)", "פרומעט האללענדער", "פרומעט", "Frimet (Weiss)", "Frimet Hollender", "Frimet"]],
     ["mordechai-hersh-weiss", ["ר' מרדכי צבי הכהן ווייס", "ר' מרדכי הערש ווייס", "ר' מרדכי הערש", "בריינדל לאה ווייס (גוטמאן)", "בריינדל לאה (גוטמאן)", "ברענדל לאה ווייס (גוטמאן)", "ברענדל לאה (גוטמאן)", "ברענדל לאה", "R' Mordechai Tzvi (Hersh) Weiss", "R' Mordechai Hersh Weiss", "Breindel Leah Weiss (Guttman)", "Brandel Leah Weiss (Guttman)", "Brandel Leah (Guttman)", "Brandel Leah"]],
     ["h4b", ["ר' יוסף חיים ווייס", "ר' יוסף חיים הכהן ווייס", "R' Yosef Chaim Weiss", "R' Yosef Chaim HaKohen Weiss"]],
-    ["h4b-g", ["ר' יצחק גוטמאן", "פרומט גוטמאן", "R' Yitzchok Guttman", "Frimet Guttman"]],
+    ["h4b-g", ["ר' יצחק גוטמאן", "פרומעט גוטמאן", "פרומט גוטמאן", "R' Yitzchok Guttman", "Frimet Guttman"]],
     ["chana-faiga-hollender", ["באבע חנה פייגא האללענדער", "חנה פייגא האללענדער", "חנה פייגא", "חנה פיגא", "Bubby Chana Faiga Hollender", "Chana Faiga Hollender", "Chana Faiga", "Chana Feiga"]],
     ["matisyahu-hollender", ["ר' מתתיהו דוב האללענדער", "מתתיהו דוב", "R' Matisyahu Dov Hollender", "Matisyahu Dov"]],
     ["getzil-hollender", ["ר' אליקים צבי (געציל)", "ר' געציל האללענדער", "ר' געציל", "געציל", "R' Elyakim Tzvi (Getzil)", "R' Getzil Hollender", "R' Getzil", "Getzil"]],
