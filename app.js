@@ -1702,9 +1702,40 @@
       }).join("") + "</div></div>";
     });
     if (!rows.length) return "";
-    return '<div class="rels"><div class="rels-title">' + (yi() ? "משפחה" : "Family") + '<span class="rels-hint">' + (yi() ? "דרוקט אויף א נאמען צו זען זיין פראפיל" : "Tap a name to open their profile") + "</span></div>" + rows.join("") + "</div>";
+    return '<div class="rels"><div class="rels-title">' + (yi() ? "משפחה" : "Family") + "</div>" + rows.join("") + "</div>";
   }
   function noStars(x) { return String(x || "").replace(/★\s*/g, "").replace(/\s{2,}/g, " ").trim(); }
+
+  // Quiet subtitle under the name: branch, generation / role, Tzadik, with repeats dropped.
+  function heroSub(d, tz) {
+    function clean(x) { return String(x || "").replace(/★/g, "").replace(/\s+/g, " ").trim(); }
+    function key(x) { return clean(x).toLowerCase().replace(/^\d+x\s+/, "").replace(/[^0-9a-z\u0590-\u05ff]+/g, " ").trim(); }
+    function same(a, b) { a = key(a); b = key(b); if (!a || !b) return false; if (a === b) return true; var sa = a.split(" ")[0], sb = b.split(" ")[0]; if (sa.length >= 4 && sa === sb) return true; return (" " + a + " ").indexOf(" " + b + " ") >= 0 || (" " + b + " ").indexOf(" " + a + " ") >= 0; }
+    function genLevel(x) { x = clean(x); if (!x) return -1; if (/^(our children|אונזערע קינדער)$/i.test(x)) return 0; if (/^(parents|טאטע און מאמע)$/i.test(x) || /^(parents|טאטע און מאמע) \(/i.test(x)) return 1; if (/grand(parents|father|mother)|^זיידע \(|^באבע \(|^זיידעס און באבעס$/i.test(x)) return 2; var en = /^(\d)x great-grand/i.exec(x); if (en) return 3 + parseInt(en[1], 10); if (/^great-grand/i.test(x) || /^עלטער-זיידע|^עלטער-באבע/.test(x)) return 3; if (/^עלטער-עלטער-/.test(x)) return 4; if (/^אור-עלטער-עלטער-/.test(x)) return 5; if (/^אור-עלטער-זיידע|^אור-עלטער-באבע/.test(x)) return 5; return -1; }
+    function isSib(x) { return /siblings?\b|געשוויסטער/i.test(x); }
+    var branch = clean(branchName(d.branch));
+    var badge = clean(d.badge);
+    var roleParts = clean(d.role).split(/\s*·\s*/).map(clean).filter(Boolean);
+    var out = [];
+    // branch first (the generic "Family" label only when nothing else describes the person)
+    if (d.branch && d.branch !== "shared") out.push(branch); else if (!badge && !roleParts.length && branch) out.push(branch);
+    var keepBadge = !!badge;
+    if (badge && roleParts.length) {
+      if (roleParts.some(function (r) { return same(r, badge); })) keepBadge = false;
+      var bg = genLevel(badge);
+      if (bg >= 1 && roleParts.some(function (r) { return genLevel(r) === bg; })) keepBadge = false;
+      if (isSib(badge) && roleParts.some(isSib)) { keepBadge = false; var si = roleParts.findIndex(isSib); if (badge.length > roleParts[si].length) roleParts[si] = badge; }
+    }
+    if (keepBadge && badge) {
+      // a sibling-group badge like "Hollender, Shia's father's siblings" carries more than the generic "Hollender siblings" role
+      out.push(badge);
+    }
+    roleParts.forEach(function (r) { if (out.indexOf(r) < 0) out.push(r); });
+    // drop the branch name when the next part already starts with it ("Hollender · Hollender siblings")
+    if (out.length > 1 && out[0] === branch && key(out[1]).indexOf(key(branch)) === 0) out.shift();
+    if (tz && !out.some(function (o) { return /tzadik|צדיק/i.test(o); })) out.push(yi() ? "צדיק" : "Tzadik");
+    return out;
+  }
   // ---------- detail modal ----------
   var navStack = [], currentDetail = null;
   function openDetail(id, keepStack) {
@@ -1731,22 +1762,23 @@
     if (cp && cp.length > 1) av = '<span class="avpair">' + cp.map(function (a) { return hav(a, avCap(a, t(a.caption) || t(a.alt))); }).join("") + "</span>";
     else if (cp && cp.length === 1) av = hav(cp[0], t(cp[0].caption) || t(cp[0].alt) || d.name);
     var tz = /★/.test(d.name) || /★/.test(d.role || "") || (d.id && chainIsTzadik(d.id));
+    var sub = heroSub(d, tz);
     var h = '<div class="m-hero' + (av ? "" : " no-av") + '">' + (av ? '<div class="m-portrait">' + av + "</div>" : "") +
-      '<div class="m-badges"><span class="bbadge"><span class="pdot" aria-hidden="true"></span>' + esc(branchName(d.branch)) + "</span>" + (d.badge ? '<span class="badge">' + esc(d.badge) + "</span>" : "") + (tz ? '<span class="tzbadge" title="' + esc(yi() ? "צדיק" : "Tzadik") + '">★</span>' : "") + "</div>" +
-      '<div class="m-name">' + esc(noStars(d.name)) + "</div>" + (d.role ? '<div class="m-role">' + esc(d.role) + "</div>" : "") + "</div>";
+      '<div class="m-name">' + esc(noStars(d.name)) + "</div>" +
+      (sub.length ? '<div class="m-sub">' + sub.map(function (x, i) { return (i ? '<span class="m-sub-dot" aria-hidden="true">·</span>' : "") + (/^(Tzadik|צדיק)$/.test(x) ? '<span class="m-sub-tz"><span aria-hidden="true">★</span> ' + esc(x) + "</span>" : esc(x)); }).join("") + "</div>" : "") + "</div>";
     var facts = "";
     if (d.dates) facts += '<div class="m-line m-dates">' + esc(d.dates) + "</div>";
     if (d.yahrzeit) facts += '<div class="m-line"><b>' + (yi() ? "יארצייט: " : "Yahrzeit: ") + "</b>" + esc(d.yahrzeit) + "</div>";
     if (d.towns) facts += '<div class="m-line"><b>' + (yi() ? "ערטער: " : "Places: ") + "</b>" + esc(d.towns) + "</div>";
     if (d.namesake) facts += '<div class="m-line"><b>' + (yi() ? "נאמען: " : "Namesake: ") + "</b>" + esc(d.namesake) + "</div>";
     if (facts) h += '<div class="m-facts">' + facts + "</div>";
+    if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
     h += relChips(d.id);
     if (d.siblings && d.siblings.length) {
       h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(yi() ? "געשוויסטער" : "Siblings") + '</div><div class="m-sibs-list">' +
         d.siblings.map(function (sb) { return '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
         '</div></div>';
     }
-    if (d.story) h += '<div class="m-story">' + esc(d.story) + "</div>";
     if (s) h += familyBlock(s.id);
     var px = POPUP_PHOTOS[d.id];
     if (px) h += '<div class="m-strip-title">' + (yi() ? "בילדער" : "Photos") + '</div><div class="m-photos m-strip">' + px.map(function (a) { return '<figure><img loading="lazy" decoding="async" src="' + esc(a.src) + '" alt="' + esc(t(a.title)) + '" data-zoom="' + esc(a.src) + '" data-cap="' + esc(t(a.title)) + (a.sub ? ", " + esc(t(a.sub)) : "") + '"><figcaption>' + esc(t(a.title)) + (a.sub ? '<div class="arch-note">' + esc(t(a.sub)) + '</div>' : "") + (a.url ? '<a class="srclink" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + (yi() ? "מקור: Library of Congress ↗" : "Source: Library of Congress ↗") + '</a>' : "") + '</figcaption></figure>'; }).join("") + "</div>";
@@ -1760,6 +1792,7 @@
     h += sourcesBlock(d.id);
     var m = document.getElementById("modal");
     m.classList.remove("town-sheet");
+    m.classList.add("person-sheet");
     currentTownSheet = null;
     m.style.setProperty("--b", COLORS[d.branch] || COLORS.shared);
     m.querySelector(".m-body").innerHTML = h;
@@ -1769,7 +1802,7 @@
     back.innerHTML = '<span aria-hidden="true">' + (yi() ? "→" : "←") + '</span><span class="sbtn-lbl">' + esc(yi() ? "צוריק" : "Back") + "</span>";
     back.setAttribute("aria-label", yi() ? "צוריק" : "Back");
     m.querySelector(".close").setAttribute("aria-label", yi() ? "פארמאכן" : "Close");
-    m.querySelector(".sheet-title").textContent = noStars(d.name);
+    m.querySelector(".sheet-title").textContent = "";
     m.setAttribute("aria-label", d.name);
     m.querySelector(".m-scroll").scrollTop = 0;
     document.getElementById("overlay").hidden = false;
@@ -1802,6 +1835,7 @@
       '</div>';
     var m = document.getElementById("modal");
     m.classList.add("town-sheet");
+    m.classList.remove("person-sheet");
     m.style.setProperty("--b", townColor(id));
     m.querySelector(".m-body").innerHTML = h;
     var back = m.querySelector(".sheet-back");

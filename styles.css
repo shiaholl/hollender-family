@@ -783,3 +783,40 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
   .date-item{padding:10px 11px}
   .date-name{font-size:15px}
 }
+
+/* Cleaner profile pop-ups (ASS-52) */
+.modal.sheet.person-sheet .sheet-bar{min-height:52px;background:var(--card);border-bottom:1px solid color-mix(in srgb,var(--hair) 70%,transparent)}
+.modal.sheet.person-sheet .sheet-bar:before{height:2px;opacity:.55}
+.modal.sheet.person-sheet .sheet-title{visibility:hidden}
+.modal.sheet.person-sheet .sbtn{border-color:var(--hair);background:transparent}
+.modal.sheet.person-sheet .m-hero{margin:0 -22px 0;padding:14px 22px 18px;gap:4px;background:none;border-bottom:1px solid var(--hair)}
+.modal.sheet.person-sheet .m-portrait{margin-bottom:8px}
+.modal.sheet.person-sheet .m-name{font-size:25px;line-height:1.25}
+.m-sub{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:2px 7px;margin-top:4px;font-size:14px;line-height:1.45;color:var(--muted)}
+.m-sub-dot{color:color-mix(in srgb,var(--muted) 60%,transparent);padding:0 1px}
+.m-sub-tz{color:var(--gold);font-weight:600;white-space:nowrap}
+.modal.sheet.person-sheet .m-facts{display:flex;flex-direction:column;gap:4px;padding:16px 0 0;border:0;border-radius:0;background:none;margin:0;text-align:start}
+.modal.sheet.person-sheet .m-facts .m-line{margin:0;font-size:14.5px;line-height:1.5}
+.modal.sheet.person-sheet .m-facts .m-line b{font-weight:600;color:var(--muted)}
+.modal.sheet.person-sheet .m-story{font-size:15.5px;line-height:1.65;margin-top:14px}
+.modal.sheet.person-sheet .rels{margin:18px 0 0;border:0;border-top:1px solid var(--hair);border-radius:0;padding:14px 0 0;background:none}
+.modal.sheet.person-sheet .rels-title{font-size:15px;margin-bottom:4px;color:var(--ink)}
+.modal.sheet.person-sheet .rel-row{padding:6px 0}
+.modal.sheet.person-sheet .rel-row + .rel-row{border-top:0}
+.modal.sheet.person-sheet .rel-chip{border-color:var(--hair);background:color-mix(in srgb,var(--soft) 40%,var(--card))}
+.modal.sheet.person-sheet .m-sibs{margin:18px 0 0;padding:14px 0 0;border:0;border-top:1px solid var(--hair);border-radius:0;background:none}
+.modal.sheet.person-sheet .m-sibs-title{font-size:15px;color:var(--ink);margin-bottom:8px}
+.modal.sheet.person-sheet .msib-chip{background:color-mix(in srgb,var(--soft) 45%,var(--card));border-color:var(--hair);font-weight:500}
+.modal.sheet.person-sheet .fam{margin:18px 0 0;padding:14px 0 0;border:0;border-top:1px solid var(--hair);border-radius:0;background:none}
+.modal.sheet.person-sheet .fam-title{font-size:15px;color:var(--ink);margin-bottom:6px}
+.modal.sheet.person-sheet .fam-row{padding:4px 0}
+.modal.sheet.person-sheet .fam-row + .fam-row{border-top:0}
+.modal.sheet.person-sheet .fam-kid{border-color:var(--hair);background:color-mix(in srgb,var(--soft) 40%,var(--card))}
+.modal.sheet.person-sheet .m-img,.modal.sheet.person-sheet .m-couple,.modal.sheet.person-sheet .m-photos{margin-top:12px}
+.modal.sheet.person-sheet .m-strip-title{margin-top:20px;padding-top:14px;border-top:1px solid var(--hair)}
+.modal.sheet.person-sheet .m-sources{margin-top:20px;padding-top:14px;border-top:1px solid var(--hair)}
+@media (max-width:767px){
+  .modal.sheet.person-sheet .sheet-bar{min-height:56px}
+  .modal.sheet.person-sheet .m-hero{margin:0 -16px 0;padding:8px 16px 16px}
+  .modal.sheet.person-sheet .m-name{font-size:23px}
+}
