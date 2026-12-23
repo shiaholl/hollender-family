@@ -601,6 +601,51 @@
       }
     },
     {
+      year: "1940s",
+      title: { yi: "ר' בערל'ס אפענע שטוב אין דעברעצין", en: "R' Berl's Open House in Debrecen" },
+      branch: "eisdorfer",
+      body: {
+        yi: "נאך די מלחמה זענען ר' בערל אייזדארפער ז\"ל און זיין פרוי געבליבן וואוינען אין דעברעצין, און זייער שטוב איז געווען אפן פאר יעדן. הונדערטער פליטים האבן דארט געטראפן א ווארימע אכסניא מיט נארהאפטיגע סעודות און ריינע בגדים, וואס האט זיי געגעבן דעם טרייב-קראפט צוריק אנצוהייבן א נייעם לעבן.",
+        en: "After the war, R' Berl Eisdorfer z\"l and his wife stayed on in Debrecen, and their home was open to everyone. Hundreds of refugees found a warm place to stay there, with hearty meals and clean clothes, which gave them the strength to start a new life again."
+      }
+    },
+    {
+      year: "Late 1940s",
+      title: { yi: "די ירושה חפצים אנשטאט דאס פארמעגן", en: "The Family Heirlooms Instead of the Fortune" },
+      branch: "eisdorfer",
+      body: {
+        yi: "ווען אונגארן איז געווארן קאמוניסטיש, האט ר' בערל ז\"ל געוואלט פארלאזן אייראפע. ביים איבערלאזן אייראפע האט ער נישט געקענט מיטנעמען צופיל חפצים, אבער ער האט אויסגעקליבן מיטצונעמען די טייערע ירושה חפצים, זאגנדיג אז געלט וועט ער נאך קענען פארדינען אין אמעריקע, אבער די ירושה חפצים וועט ער קיינמאל נישט קענען צוריקבאקומען. אזוי האט ער מיטגענומען אן אלטע ירושה ספר תורה, א ש\"ס, א סלאוויטא תהלים, און א קובץ מיט חידושי תורה פון זיין טאטן הגה\"צ רבי אברהם פנחס זצ\"ל.",
+        en: "When Hungary became communist, R' Berl z\"l wanted to leave Europe. He couldn't take many belongings with him, so he chose to take the precious family heirlooms, saying that money he could always earn again in America, but the heirlooms he would never be able to get back. So he took along an old family Sefer Torah, a Shas, a Slavita Tehillim, and a volume of chiddushei Torah from his father, R' Avraham Pinchas ztz\"l."
+      }
+    },
+    {
+      year: "Late 1940s",
+      title: { yi: "\"שלום עליכם סאטמאר רב\"", en: "\"Shalom Aleichem, Satmar Rov!\"" },
+      branch: "eisdorfer",
+      body: {
+        yi: "אנקומענדיג קיין ניו יארק זענען ר' בערל'ס צוויי קינדער געווען אפגעשוואכט, און מען האט זיי איבערגעלאזט אין א שפיטאל. ר' בערל ז\"ל איז ווייטער געפארן קיין קאנאדע, און פון דארט האט אים די סאטמארער קהלה געשיקט שריפטן, אנגעבענדיג אז ער איז א רב אין זייער קהלה, און אזוי האט ער געקענט קומען קיין ניו יארק. גלייך ביים אנקומען איז ער מיט זיין יונגן זון ר' אברהם יצחק ז\"ל געגאנגען שלום נעמען פונעם סאטמארן רבי'ן זי\"ע. דער רבי האט אים באגריסט מיט א שמייכל: \"שלום עליכם סאטמאר רב!\" און דער קליינער אברהם יצחק האט מיט זיין קינדערליכע תמימות געפרעגט זיין טאטן, צו דער רבי איז אויך סאטמארער רב...",
+        en: "When they arrived in New York, R' Berl's two children were weak, and they were left in a hospital. R' Berl z\"l went on to Canada, and from there the Satmar kehillah sent him papers saying he was a rov in their kehillah, and with those he was able to come to New York. Right after arriving, he and his young son R' Avraham Yitzchak z\"l went to greet the Satmar Rebbe. The Rebbe greeted him with a smile: \"Shalom aleichem, Satmar Rov!\" And little Avraham Yitzchak, in his childlike innocence, asked his father if the Rebbe was also the Satmar Rov..."
+      }
+    },
+    {
+      year: "1950s",
+      title: { yi: "וואס דער רבי האט איינגערוימט ביי כל נדרי", en: "What the Rebbe Whispered at Kol Nidrei" },
+      branch: "eisdorfer",
+      body: {
+        yi: "איין יאר ביי כל נדרי, ווען דער סאטמארער רבי זי\"ע איז אריינגעקומען אין בית המדרש מיט א פנים ווי א מלאך אלקים, איז ער אנשטאט גלייך ארויפצוגיין צום עמוד, צוגעגאנגען צו ר' בערל ז\"ל און אים עפעס איינגערוימט. אלע ארום זענען געווארן נייגעריג, און טייל האבן אפילו אנגעטראגן געלט, אבי צו הערן וואס דער רבי האט געזאגט. שפעטער האט ר' בערל דערציילט: אינמיטן חודש אלול איז אן ארימאן געקומען צום רבי'ן אז ער דארף חתונה מאכן א קינד און האט נישט קיין געלט, און דער רבי האט געבעטן ר' בערל זאל עס נעמען אויף זיך. ר' בערל האט גלייך מסכים געווען, ער האט יעדן פון די וואס האבן אנגעטראגן געלט געבעטן זיך משתתף צו זיין, אליינס געגעבן א גרויסן סכום, און אין א קורצע צייט אריינגעטראגן דעם גאנצן סכום צום רבי'ן, וואס האט שטארק הנאה געהאט.",
+        en: "One year at Kol Nidrei, as the Satmar Rebbe came into the beis medrash with a face like an angel, instead of going straight up to begin, he walked over to R' Berl z\"l and whispered something to him. Everyone around got curious, and some even offered money just to hear what the Rebbe had said. Later R' Berl told them: in the middle of Elul, a poor man had come to the Rebbe because he needed to marry off a child and had no money, and the Rebbe asked R' Berl to take it upon himself. R' Berl agreed right away. He asked everyone who had offered him money to join in, gave a large sum himself, and within a short time brought the whole amount to the Rebbe, who was very pleased."
+      }
+    },
+    {
+      year: "1950s-1962",
+      title: { yi: "ר' בערל וויל זיך אפזאגן אלס טרעזשורער", en: "R' Berl Tries to Step Down as Treasurer" },
+      branch: "eisdorfer",
+      body: {
+        yi: "ר' אברהם יצחק ז\"ל איז אלס בחור געפארן לערנען אין דער נייטרא ישיבה אין מאנט-קיסקא. א צייט שפעטער האבן זיך געוויסע מענטשן אפגערעדט פארן רבי'ן אז ר' בערל שיקט זיין זון לערנען ערגעץ אנדערש. איז ר' בערל ז\"ל אנגעקומען צום רבי'ן אין שטוב מיט די ביכער פון דער קהלה און די שליסל פונעם אפיס, און געזאגט אז ער זאגט זיך אפ אלס טרעזשורער. דעם רבי'ן האט עס זייער פארדראסן, און ער האט געזאגט: \"ר' בערל, איר זענט דאך א קלוגער איד, איר ווייסט דאך יא ווי גוט עס איז א ישיבה אויסער די שטאט!\" און ער האט אים שטארק געבעטן ווייטער צו בלייבן אויף זיין פאזיציע.",
+        en: "As a bachur, R' Avraham Yitzchak z\"l went to learn in the Nitra Yeshiva in Mount Kisco. A while later, some people complained to the Rebbe that R' Berl was sending his son to learn somewhere else. So R' Berl z\"l came to the Rebbe's house holding the kehillah's books and the office keys, and said he was stepping down as treasurer. The Rebbe was very upset and said: \"R' Berl, you're a clever Jew, you know how good a yeshiva outside the city is!\" And he urged him to stay on in his position."
+      }
+    },
+    {
       year: "1958",
       title: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8, \u05D0 \u05D1\u05D3\u05D7\u05DF \u05D5\u05D5\u05D0\u05E1 \u05D4\u05D0\u05D8 \u05DE\u05E9\u05DE\u05D7 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D0\u05D9\u05D3\u05DF", en: "R' Chaim Zafir, a Badchan Who Brought Simcha" },
       branch: "zafir",
@@ -616,6 +661,33 @@
       body: {
         yi: `\u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB"\u05D2 (18 \u05D0\u05E7\u05D8\u05D0\u05D1\u05E2\u05E8 1962), \u05D1\u05E9\u05E2\u05EA \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9"\u05D3 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05D8\u05E8\u05D0\u05D2\u05DF \u05D2\u05E2\u05DC\u05D8-\u05E0\u05D3\u05D1\u05D5\u05EA \u05E4\u05D0\u05E8 \u05D0 \u05D9\u05E9\u05D9\u05D1\u05D4 \u05D0\u05D9\u05DF \u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2, \u05D0\u05D9\u05D6 \u05E2\u05E8 \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2\u05DC \u05E7\u05D9\u05D3\u05D5\u05E9 \u05D4\u05E9\u05DD. \u05D3\u05D9 \u05D2\u05D0\u05E0\u05E6\u05E2 \u05E9\u05D8\u05D0\u05D8 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D0\u05D5\u05D9\u05E4\u05D2\u05E2\u05D8\u05E8\u05D9\u05D9\u05E1\u05DC\u05D8, \u05D0\u05D5\u05DF \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7'\u05E1 \u05DE\u05E2\u05D9\u05D0\u05E8 \u05E8\u05D0\u05D1\u05E2\u05E8\u05D8 \u05D5\u05D5\u05D0\u05D2\u05E0\u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05E9\u05D9\u05E7\u05D8 \u05D0 \u05E4\u05E2\u05E8\u05D6\u05E2\u05E0\u05DC\u05D9\u05DB\u05E2 \u05D8\u05E2\u05DC\u05E2\u05D2\u05E8\u05D0\u05DE\u05E2 \u05E6\u05D5 \u05D3\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4.`,
         en: `On 20 Tishrei 5723 (Oct 18, 1962), R' Dov Eisdorfer \u05D4\u05D9"\u05D3 was murdered in Williamsburg while carrying yeshiva charity funds. All of New York was shaken, and Mayor Robert F. Wagner sent a personal condolence telegram to the family.`
+      }
+    },
+    {
+      year: "1962-1963",
+      title: { yi: "\"איצט וועל איך זיין דיין נאנטסטער מענטש\"", en: "\"Now I Will Be Your Closest Person\"" },
+      branch: "eisdorfer",
+      body: {
+        yi: "נאך די פטירה פון זיין טאטן, האט ר' אברהם יצחק ז\"ל זוכה געווען צו א קירבות יתירה פונעם סאטמארן רבי'ן זי\"ע, וואס האט זיך אראפגעלאזט צו אים ממש ווי א טאטע צו א קינד. דער רבי האט אים געזאגט: \"דיין טאטע איז מיר געווען דער נאנטסטער מענטש, איצט וועל איך זיין דיין נאנטסטער מענטש,\" און אז וואס ער וויל נאר, זאל ער קומען ביי אים בעטן. ר' אברהם יצחק איז געווארן ווי א בן בית ביים רבי'ן אין שטוב, און פאר יעדע זאך, גרויס אדער קליין, האט ער זיך געוואנדן צום רבי'ן.",
+        en: "After his father's passing, R' Avraham Yitzchak z\"l was zocheh to a special closeness from the Satmar Rebbe, who came down to him just like a father to a child. The Rebbe told him: \"Your father was my closest person, now I will be your closest person,\" and that whatever he wanted, he should come and ask him. R' Avraham Yitzchak became like one of the family in the Rebbe's home, and for everything, big or small, he turned to the Rebbe."
+      }
+    },
+    {
+      year: "1960s",
+      title: { yi: "דער נייטרא רב פארט מיט צום דאקטאר", en: "The Nitra Rav Goes Along to the Doctor" },
+      branch: "eisdorfer",
+      body: {
+        yi: "אלס בחור אין דער נייטרא ישיבה האט זיך ר' אברהם יצחק ז\"ל אמאל נישט גוט געשפירט, מיט שטארקע מאגן ווייטאג. דער נייטרא רב זצ\"ל האט אים אויסגעפרעגט און געזאגט אז מען דארף גיין צו א דאקטאר. דעם טאג פונעם אפוינטמענט איז דער רב אריינגעקומען אין בית המדרש מיטן אויבער-מלבוש אין האנט, און איז מיטגעגאנגען מיט אים צו דער באן. צום גרויסן וואונדער פונעם בחור איז דער רב אויך אריין אין דער באן, מיטגעפארן קיין מאנהעטן, און אפילו מיטגעהערט דעם דיאגנאז. יארן שפעטער האט דער נייטרא רב אים דערציילט אז פון די תשובות האט ער גלייך געזען אז עס איז גארנישט, נאר ווייל ער האט אין דער ישיבה נישט געהאט גענוג צייט צו פארברענגען מיט אים פערזענליך, האט ער אויסגעשטעלט א נסיעה פון צוויי שעה אהין און צוויי שעה צוריק, כדי צו קענען שמועסן מיט אים כדבר איש אל בנו.",
+        en: "As a bachur in the Nitra Yeshiva, R' Avraham Yitzchak z\"l once didn't feel well and had strong stomach pains. The Nitra Rav ztz\"l asked him all about it and said he should see a doctor. On the day of the appointment, the Rav walked into the beis medrash with his coat in his hand and went with him to the train. To the bachur's great surprise, the Rav got on the train too, rode with him to Manhattan, and even stayed to hear the diagnosis. Years later, the Nitra Rav told him that from his answers he had seen right away that it was nothing, but since in the yeshiva he never had enough time to spend with him personally, he set up a trip of two hours there and two hours back, so he could talk with him like a father with his son."
+      }
+    },
+    {
+      year: "Later years",
+      title: { yi: "די גאנצע דירה פארן נייטרא רב", en: "The Whole Apartment for the Nitra Rav" },
+      branch: "eisdorfer",
+      body: {
+        yi: "ווען דער נייטרא רב זצ\"ל פלעגט קומען קיין בארא פארק אויף שבתים און אקציעס פאר דער ישיבה, איז ער איינגעשטאנען ביי ר' אברהם יצחק ז\"ל. ר' אברהם יצחק האט זיך מיט זיין גאנצע משפחה אראפגעצויגן אויפן אונטערשטן שטאק, און איבערגעגעבן זיין גאנצע דירה פארן רב. איין יאר האט ער עקסטער איינגעקויפט טיש און בענקלעך און זיי אראפגעשטעלט ביים וואלד, כדי דער רב זאל דארט קענען זיצן און לערנען. ווען די בני משפחה האבן געפרעגט פארוואס, עס איז דאך שוין דא א טיש און בענקלעך אויפן גאניק, האט ער געענטפערט מיט א פשטות: אויב דער רב וועט זיך וועלן זיצן אונטער די ביימער, וויל ער נישט אז ער זאל זיך דארפן מטריח זיין צו שלעפן א בענקל ביז צום וואלד.",
+        en: "When the Nitra Rav ztz\"l came to Boro Park for Shabbosim and events for the yeshiva, he stayed at R' Avraham Yitzchak z\"l's home. R' Avraham Yitzchak and his whole family moved down to the lower floor and gave their whole apartment over to the Rav. One year he bought an extra table and benches and set them up by the woods, so the Rav could sit and learn there. When the family asked why, since there was already a table and benches on the porch, he answered simply: if the Rav wants to sit under the trees, he doesn't want him to have to bother dragging a bench all the way to the woods."
       }
     },
     {
