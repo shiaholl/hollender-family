@@ -226,8 +226,8 @@
       if (it.pair) h += '<div class="pair">' + it.pair.map(chainCard).join("") + "</div>";
       if (it.tracks) {
         var two = split && (single || it.beside);
-        h += '<div class="tracks' + (two ? " two" : "") + (it.beside ? " beside" : "") + '" ' + (two ? 'style="display:grid;grid-template-columns:1fr 1fr;align-items:start"' : "") + ">" + it.tracks.map(function (tr) {
-          return '<div class="track' + (split ? " split" : "") + '">' + chainItems(tr, single) + "</div>";
+        h += '<div class="tracks' + (two ? " two" : "") + (it.beside ? " beside" : "") + (it.gpSplit ? " gp-tracks" : "") + '" ' + (two ? 'style="display:grid;grid-template-columns:1fr 1fr;align-items:start"' : "") + ">" + it.tracks.map(function (tr) {
+          return '<div class="track' + (split && !it.gpSplit ? " split" : "") + '">' + chainItems(tr, single) + "</div>";
         }).join("") + "</div>";
       }
       if (it.bridge) h += '<div class="bridge">' + (yi() ? "★ דא טרעפן זיך ביידע זייטן" : "★ Both sides meet here") + "</div>";
@@ -1517,6 +1517,10 @@
     "weber-yichus": [
       { src: "./photos/ruchel-weber.jpg", title: { yi: "רחל וועבער", en: "Ruchel Weber" } },
     ],
+    "getzil-sarah-hollender": [
+      { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" } },
+      { src: "./photos/matzeiva-sarah-hollender-1211.jpg", title: { yi: "מצבה: שרה האללענדער (געב' פרידמאן)", en: "Matzeiva: Sarah Hollender (née Friedman)" } }
+    ],
     "getzil-hollender": [
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, sub: { yi: "קרית יואל (#1732), כ\"א כסלו תשנ\"ז", en: "Kiryas Yoel (#1732), 21 Kislev 5757" } }
     ],
@@ -1952,6 +1956,7 @@
     "yachet-eisdorfer": { parents: ["weber-yichus"], spouse: ["avraham-yitzchak-eisdorfer"] },
     "shlomo-zev-breuer": { parents: ["moshe-bracha-breuer"], spouse: ["fraida-breuer"], children: ["esther-perl-eisdorfer"] },
     "fraida-breuer": { spouse: ["shlomo-zev-breuer"], children: ["esther-perl-eisdorfer"] },
+    "getzil-sarah-hollender": { parents: ["yisrael-moshe-hollender", "h4"], children: ["yaakov-zalman-hollender"] },
     "getzil-hollender": { parents: ["yisrael-moshe-hollender"], spouse: ["sarah-hollender"], children: ["yaakov-zalman-hollender"] },
     "yisrael-moshe-hollender": { parents: ["h_yz0"], children: ["getzil-hollender"] },
     "h_yz0": { children: ["yisrael-moshe-hollender"] },

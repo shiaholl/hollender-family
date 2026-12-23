@@ -797,3 +797,11 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
 .fan-wedge:hover path,.fan-wedge:focus-visible path{filter:brightness(.96);stroke-opacity:.95}
 .fan-legend{gap:6px 10px;padding:4px}
 .fleg{padding:3px 10px;border-radius:999px;background:var(--card);border:1px solid var(--border);font-size:12.5px}
+
+/* Grandparent side-by-side tracks: always 2 aligned columns (RTL & LTR) with direct straight-down arrows */
+.tracks.gp-tracks{display:grid!important;grid-template-columns:1fr 1fr!important;align-items:start;gap:6px}
+.tracks.gp-tracks > .track{min-width:0}
+@media print{
+  .treebody .tracks.gp-tracks{display:grid!important;grid-template-columns:1fr 1fr!important}
+  .treebody .item:has(> .tracks.gp-tracks) > .arrow{display:block!important}
+}
