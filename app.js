@@ -7,7 +7,7 @@
   function yi() { return state.lang === "yi"; }
   function t(b) { return b ? (yi() ? b.yi : b.en) : ""; }
   // Everyday English names (English mode only; Yiddish keeps the formal names).
-  var EN_EVERYDAY = { "chana-faiga-hollender": "Chani Hollender", "gp-z-3": "Chani", "sib-chanani": "Lippy", "gp-z-1": "Hershy", "gp-z-6": "Esty", "gp-z-8": "Mendy", "matisyahu-hollender": "Matis Hollender", "gp-h-4": "Matis" };
+  var EN_EVERYDAY = {};
   function enName(id) { return (!yi() && id && EN_EVERYDAY[id]) ? EN_EVERYDAY[id] : null; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function el(html) { var d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstElementChild; }
@@ -76,18 +76,18 @@
     "gp-h-4": pic("matisyahu-dov-hollender.jpg", "ר' מתתיהו דוב האללענדער", "R' Matisyahu Dov Hollender"),
     "chana-faiga-hollender": pic("chana-faiga-hollender.jpg", "חנה פיגא האללענדער", "Chana Faiga Hollender"),
     "gp-z-3": pic("chana-faiga-hollender.jpg", "חנה פיגא האללענדער", "Chana Faiga Hollender"),
-    "sib-elyakim": pic("elyakim-tzvi-hollender.jpg", "אליקים צבי האללענדער", "Hershy Hollender"),
-    "sib-mordechai": pic("av-mordechai-hollender.jpg", "מרדכי האללענדער", "Motty Hollender"),
-    "sib-yisrael-yosef": pic("av-yisroel-yosef-hollender.jpg", "ישראל יוסף האללענדער", "Yossi Hollender"),
-    "sib-esther-yenta": pic("av-esther-yenta-hollender.jpg", "אסתר יענטא האללענדער", "Esty Hollender"),
+    "sib-elyakim": pic("elyakim-tzvi-hollender.jpg", "אליקים צבי (הערשי) האללענדער", "Elyakim Tzvi (Hershy) Hollender"),
+    "sib-mordechai": pic("av-mordechai-hollender.jpg", "מרדכי האללענדער", "Mordechai Hollender"),
+    "sib-yisrael-yosef": pic("av-yisroel-yosef-hollender.jpg", "ישראל יוסף האללענדער", "Yisrael Yosef Hollender"),
+    "sib-esther-yenta": pic("av-esther-yenta-hollender.jpg", "אסתר יענטא האללענדער", "Esther Yenta Hollender"),
     "sib-chaim-zanvil": pic("av-moshe-hollender.jpg", "חיים זאנוויל האללענדער", "Chaim Hollender"),
     "sib-moshe": pic("av-chaim-zanvil-hollender.jpg", "משה האללענדער", "Moshe Hollender"),
-    "sib-sarah": pic("sarah-hollender.jpg", "שרה האללענדער", "Suri Hollender"),
-    "sib-shmuel-yoel": pic("shmuel-yoel-eisdorfer.jpg", "שמואל יואל אייזדארפער", "Yoely Eisdorfer"),
-    "sib-bracha-eidel": pic("bracha-eidel-eisdorfer-solo.png", "ברכה איידל אייזדארפער", "Idy Eisdorfer"),
+    "sib-sarah": pic("sarah-hollender.jpg", "שרה האללענדער", "Sarah Hollender"),
+    "sib-shmuel-yoel": pic("shmuel-yoel-eisdorfer.jpg", "שמואל יואל אייזדארפער", "Shmuel Yoel Eisdorfer"),
+    "sib-bracha-eidel": pic("bracha-eidel-eisdorfer-solo.png", "ברכה איידל (אידי) אייזדארפער", "Bracha Eidel (Idy) Eisdorfer"),
     "sib-chanani": pic("chanani-lipa-eisdorfer.jpg", "חנני יום טוב ליפא אייזדארפער", "Lippy Eisdorfer"),
-    "sib-yaakov-yosef": pic("yaakov-yosef-eisdorfer.jpg", "יעקב יוסף אייזדארפער", "Yanky Eisdorfer"),
-    "sib-shimon": pic("av-shimon-eisdorfer.jpg", "שמעון אייזדארפער", "Shimmy Eisdorfer"),
+    "sib-yaakov-yosef": pic("yaakov-yosef-eisdorfer.jpg", "יעקב יוסף אייזדארפער", "Yaakov Yosef Eisdorfer"),
+    "sib-shimon": pic("av-shimon-eisdorfer.jpg", "שמעון אייזדארפער", "Shimon Eisdorfer"),
     "moshe-dov-eisdorfer": pic("moshe-dov-eisdorfer.jpg", "ר' משה דוב אייזדארפער", "R' Moshe Dov Eisdorfer"),
     "esther-perl-eisdorfer": pic("esther-perl-eisdorfer.jpg", "אסתר פערל אייזדארפער", "Esther Perl Eisdorfer"),
     "shlomo-zev-breuer": pic("shlomo-zev-breuer.jpg", "ר' שלמה זאב ברייער ז\"ל", "R' Shloma Zev Breier z\"l"),
