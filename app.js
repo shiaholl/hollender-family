@@ -1130,6 +1130,7 @@
     "gp-h-2": { spouse: { yi: "יעקב קאפל ליכטענשטיין", en: "Yaakov Koppel Lichtenstein" } },
     "gp-h-3": { spouse: { yi: "אברהם יודא אינדיג", en: "Avrum Yida Indig" } },
     "gp-h-5": { spouse: { yi: "יואל יודא רובינפעלד", en: "Yoel Yida Rubinfeld" } },
+    "gp-h-6": { spouse: { yi: "יענטי", en: "Yenty" } },
     "gp-h-7": { spouse: { yi: "לאה", en: "Leah" } },
     "gp-h-8": { spouse: { yi: "עטל לאה", en: "Etel Leah" } },
     "gp-h-9": { spouse: { yi: "שרה רייזי", en: "Sura Raizy" } },

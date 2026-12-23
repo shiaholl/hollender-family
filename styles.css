@@ -143,13 +143,12 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
 @media (max-width:400px){ .cols2{grid-template-columns:1fr }}
 
 @media print{
-  @page{margin:12mm}
+  @page{size:letter landscape;margin:0.35in}
   body{background:#fff!important;background-image:none!important}
   .noprint,.hdr-actions,.tabs,.pills,.sibt,.lb,.overlay{display:none!important}
   .hdr{position:static;border:none}
-  .panel[hidden]{display:block!important}
-  .panel{break-before:page}
-  .panel:first-of-type{break-before:auto}
+  .panel[hidden]{display:none!important}
+  .panel{break-before:auto}
   .print-title{display:block;text-align:center;margin:6px 0 14px}
   .print-title h2{font-size:22px}
   .sibs[hidden]{display:block!important}
@@ -491,7 +490,6 @@ button.fam-zoom{
 
 /* Printable desktop & mobile: expanded vertical tree */
 @media print{
-  @page{margin:0.45in}
   .tree-tools,.sugg{display:none!important}
   .treebody{overflow:visible!important}
   .coltitle,.side-label{break-after:avoid;page-break-after:avoid}
@@ -539,18 +537,23 @@ button.fam-zoom{
   .hdr h1{font-size:22px!important;text-align:center!important}
   .hdr-actions,.tabs,.tree-tools,.pills,.sibt,.lb,.overlay,.noprint,footer,.psearch-wrap,.sugg{display:none!important}
   main{max-width:none!important;padding:0!important;margin:0!important}
-  #panel-map,#panel-stories,#panel-photos{display:none!important}
-  #panel-tree{display:block!important;break-before:auto!important}
   .panel{break-before:auto!important}
   .print-title{display:none!important}
   .sibs,.sibs[hidden],.sibt{display:none!important}
   .treebody{
   overflow:visible!important;
-  width:1250px!important;
+  width:1252px!important;
   max-width:none!important;
   margin:0 auto!important;
-  zoom:.62}
-  .treebody .tracks,.treebody .bridge{display:none!important}
+  zoom:.78!important}
+  .tpz-stage > .treebody.tpz-board{width:1252px!important;zoom:.78!important}
+  /* full tree: show every ancestor track and the "both sides meet" bridges */
+  .treebody .tracks{display:flex!important;flex-direction:column!important}
+  .treebody .tracks.two,.treebody .tracks.gp-tracks{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}
+  .treebody .bridge{display:block!important}
+  .treebody .item:has(> .tracks) > .arrow{display:block!important}
+  /* keep whole cards together across page breaks */
+  .treebody .item:not(:has(.tracks)){break-inside:avoid!important;page-break-inside:avoid!important}
   .sides{grid-template-columns:1fr 1fr!important;gap:18px!important}
   .cols2{grid-template-columns:1fr 1fr!important;gap:10px!important}
   .cols2 > .col + .col{margin-top:0!important;padding-top:0!important;border-top:0!important}
@@ -567,8 +570,6 @@ button.fam-zoom{
   .child .nm{font-size:20px!important}
   *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important
 }}
-@media print{ .treebody .item:has(> .tracks) > .arrow{display:none!important }}
-@media print{ .treebody .item:has(> .tracks) > .arrow{display:none!important }}
 
 /* touch screens: tap feedback instead of sticky hover, no tap delay */
 button,.sibrow,.card,[data-open]{touch-action:manipulation}
