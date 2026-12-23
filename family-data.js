@@ -11,7 +11,7 @@
     hollender: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \xB7 \u05E4\u05E8\u05D9\u05D3\u05DE\u05D0\u05DF \xB7 \u05DC\u05D0\u05E7\u05E1 \xB7 \u05D5\u05D5\u05D9\u05D9\u05E1", en: "Hollender \xB7 Friedman \xB7 Laks \xB7 Weiss" },
     zafir: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \xB7 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir \xB7 Eimer" },
     eisdorfer: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \xB7 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8", en: "Eisdorfer \xB7 Weber" },
-    breuer: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \xB7 \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF", en: "Breuer \xB7 Waldman" },
+    breuer: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \xB7 \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF", en: "Breier \xB7 Waldman" },
     shared: { yi: "\u05D2\u05E2\u05DE\u05D9\u05D9\u05E0\u05D6\u05D0\u05DE\u05E2\u05E8 \u05D5\u05D5\u05D0\u05E8\u05E6\u05DC", en: "Shared root" }
   };
   var TAGS = {
@@ -21,7 +21,7 @@
     "matisyahu-hollender": { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" },
     "chana-faiga-hollender": { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" },
     "moshe-dov-eisdorfer": { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" },
-    "esther-perl-eisdorfer": { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breuer" },
+    "esther-perl-eisdorfer": { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breier" },
     "yaakov-zalman-hollender": { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \xB7 \u05D5\u05D5\u05D9\u05D9\u05E1", en: "Hollender \xB7 Weiss" },
     "dovid-dov-zafir": { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \xB7 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir \xB7 Eimer" },
     "avraham-yitzchak-eisdorfer": { yi: "\u05D3\u05E2\u05D1\u05E8\u05E2\u05E6\u05D9\u05DF 1946", en: "Debrecen 1946" },
@@ -32,7 +32,7 @@
     "yehoshua-esther-eimer": { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Bnei Brak" },
     "dov-eisdorfer": { yi: '\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 \u05EA\u05E9\u05DB"\u05D2', en: "Williamsburg 1962" },
     "rachel-eisdorfer": { yi: "\u05D7\u05D5\u05E1\u05D8 \xB7 \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9", en: "Chust \xB7 Lebovits" },
-    "moshe-bracha-breuer": { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breuer" },
+    "moshe-bracha-breuer": { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breier" },
     "yisrael-moshe-hollender": { yi: '\u05E8\u05D0\u05D7\u05D0\u05D5\u05D5 \xB7 \u05EA\u05E9"\u05D4', en: "Rahov \xB7 1944" },
     "avraham-david-laks": { yi: '\u05DE\u05E7\u05D5\u05D1\u05DC \xB7 \u05EA\u05E9"\u05D3', en: "Mekubal \xB7 1944" },
     "yisrael-dov-laks": { yi: "\u05D1\u05D9\u05D9\u05D3\u05E2 \u05E6\u05D3\u05D3\u05D9\u05DD", en: "Both sides" },
@@ -64,7 +64,7 @@
       id: "sib-bracha-eidel",
       side: "yides",
       name: { yi: "\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC", en: "Idy" },
-      namesake: { yi: "\u05D0 \u05E0\u05D0\u05DE\u05E2\u05DF \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4", en: "A name carried from the Breuer family" }
+      namesake: { yi: "\u05D0 \u05E0\u05D0\u05DE\u05E2\u05DF \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4", en: "A name carried from the Breier family" }
     },
     { id: "sib-shmuel-yoel", side: "yides", name: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC", en: "Yoely" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "\u05E9\u05DE\u05D5\u05D0\u05DC \u05D9\u05D5\u05D0\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
     { id: "sib-yaakov-yosef", side: "yides", name: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3", en: "Yanky" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "\u05D9\u05E2\u05E7\u05D1 \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05D9\u05D5\u05D3\u05EA'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
@@ -186,11 +186,11 @@
       towns: { yi: "\u05E1\u05D0\u05E4\u05E2\u05E8\u05DF, \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7", en: "Suffern, NY" },
       namesake: {
         yi: `\u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D6\u05D9\u05D9\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC`,
-        en: 'Named after his great-grandfather Reb Shlomo Zev Breuer z"l'
+        en: 'Named after his great-grandfather Reb Shlomo Zev Breier z"l'
       },
       story: {
         yi: `\u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D4\u05D9\u05D9\u05E1\u05D8 \u05E0\u05D0\u05DA \u05D6\u05D9\u05D9\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF, \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u05D0\u05D5\u05DF \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7.`,
-        en: 'Shloma Zev is named after his great-grandfather Reb Shlomo Zev Breuer z"l, of Hungary, Montreal, and Boro Park.'
+        en: 'Shloma Zev is named after his great-grandfather Reb Shlomo Zev Breier z"l, of Hungary, Montreal, and Boro Park.'
       }
     },
     // Generation 1: Parents
@@ -248,11 +248,11 @@
       id: "esther-perl-eisdorfer",
       branch: "breuer",
       gen: 2,
-      name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05E4\u05E2\u05E8\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8)", en: "Esther Perl Eisdorfer (n\xE9e Breuer)" },
+      name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05E4\u05E2\u05E8\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 (\u05D2\u05E2\u05D1' \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8)", en: "Esther Perl Eisdorfer (n\xE9e Breier)" },
       role: { yi: "\u05D1\u05D0\u05D1\u05E2 (\u05D9\u05D5\u05D3\u05EA'\u05E1 \u05DE\u05D0\u05DE\u05E2)", en: "Grandmother (Yides's mother)" },
       story: {
         yi: `\u05D8\u05D0\u05DB\u05D8\u05E2\u05E8 \u05E4\u05D5\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF.`,
-        en: 'Daughter of Reb Shlomo Zev Breuer z"l & Chasya Freida Tirtza n\xE9e Waldman.'
+        en: 'Daughter of Reb Shlomo Zev Breier z"l & Chasya Freida Tirtza n\xE9e Waldman.'
       }
     },
     // Generation 3: Great-Grandparents
@@ -310,8 +310,8 @@
       id: "shlomo-zev-breuer",
       branch: "breuer",
       gen: 3,
-      name: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 (\u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Reb Shlomo Zev & Chasya Freida Tirtza (Waldman) Breuer" },
-      role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2", en: "Great-grandparents (Breuer / Waldman)" },
+      name: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 (\u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Reb Shlomo Zev & Chasya Freida Tirtza (Waldman) Breier" },
+      role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8-\u05D1\u05D0\u05D1\u05E2", en: "Great-grandparents (Breier / Waldman)" },
       dates: { yi: "~1928 \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF, \u05E0\u05E4' \u05D0\u05E7\u05D8\u05D0\u05D1\u05E2\u05E8 2021 (\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC)", en: "~1928 Hungary, d. Oct 2021 (buried Kiryas Yoel)" },
       towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u2192 \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7 \u2192 \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Hungary \u2192 Montreal \u2192 Boro Park \u2192 Kiryas Yoel" },
       namesake: {
@@ -319,8 +319,8 @@
         en: "Our Shloma Zev carries his name!"
       },
       story: {
-        yi: "\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF, \u05D0\u05E8\u05D9\u05D1\u05E2\u05E8 \u05E7\u05D9\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC (\u05D5\u05D5\u05D0\u05D5 \u05D6\u05D9\u05D9\u05DF \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05D8 \u05D0\u05D5\u05D9\u05DA \u05D2\u05E2\u05D5\u05D5\u05D0\u05D5\u05D9\u05E0\u05D8) \u05D0\u05D5\u05DF \u05D3\u05E2\u05E8\u05E0\u05D0\u05DA \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7. \u05D1\u05D0\u05E2\u05E8\u05D3\u05D9\u05D2\u05D8 \u05D0\u05D9\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC.",
-        en: "Born in Hungary, moved to Montreal (alongside his brother R' Chaim Yosef) and later settled in Boro Park; buried in Kiryas Yoel."
+        yi: "\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF. \u05D0\u05DC\u05E1 \u05D1\u05D7\u05D5\u05E8 \u05D0\u05D9\u05D6 \u05E2\u05E8 \u05D0\u05E8\u05D5\u05D9\u05E1 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u05D0\u05D5\u05D9\u05E3 \u05D3\u05E2\u05E8 \u05DC\u05E2\u05E6\u05D8\u05E2\u05E8 \u05E9\u05D9\u05E3 \u05E4\u05D0\u05E8 \u05D3\u05D9 \u05DE\u05DC\u05D7\u05DE\u05D4, \u05DE\u05D9\u05D8 \u05D3\u05D9 \u05D1\u05E8\u05DB\u05D4 \u05E4\u05D5\u05E0\u05E2\u05DD \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05DF \u05E8\u05D1\u05D9'\u05DF. \u05D3\u05D0\u05E1 \u05E8\u05D5\u05D1 \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05DC\u05E2\u05D1\u05DF \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D2\u05E2\u05D5\u05D5\u05D0\u05D5\u05D9\u05E0\u05D8 \u05D0\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC (\u05D5\u05D5\u05D0\u05D5 \u05D6\u05D9\u05D9\u05DF \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05D8 \u05D0\u05D5\u05D9\u05DA \u05D2\u05E2\u05D5\u05D5\u05D0\u05D5\u05D9\u05E0\u05D8), \u05D5\u05D5\u05D0\u05D5 \u05E2\u05E8 \u05D0\u05D9\u05D6 \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D1\u05D0\u05E7\u05D0\u05E0\u05D8 \u05D0\u05DC\u05E1 \u05D0 \u05D2\u05E8\u05D5\u05D9\u05E1\u05E2\u05E8 \u05DE\u05EA\u05DE\u05D9\u05D3 \u05D0\u05D5\u05DF \u05D0 \u05D0\u05D9\u05D3 \u05DE\u05D9\u05D8 \u05D9\u05E8\u05D0\u05EA \u05E9\u05DE\u05D9\u05DD \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D3\u05D5\u05EA. \u05D0\u05E8\u05D5\u05DD 15 \u05D9\u05D0\u05E8 \u05E4\u05D0\u05E8 \u05D6\u05D9\u05D9\u05DF \u05E4\u05D8\u05D9\u05E8\u05D4 \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D6\u05D9\u05DA \u05D0\u05E8\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05E6\u05D5\u05D9\u05D2\u05DF \u05E7\u05D9\u05D9\u05DF \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7, \u05D5\u05D5\u05D0\u05D5 \u05E2\u05E8 \u05D4\u05D0\u05D8 \u05E4\u05D0\u05E8\u05D1\u05E8\u05E2\u05E0\u05D2\u05D8 \u05D6\u05D9\u05D9\u05E0\u05E2 \u05D8\u05E2\u05D2 \u05D0\u05D9\u05DF \u05DC\u05E2\u05E8\u05E0\u05E2\u05DF, \u05D2\u05E2\u05D6\u05D0\u05D2\u05D8 \u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05D0\u05D9\u05E0\u05E2\u05DD \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05DF \u05D1\u05D9\u05EA \u05D4\u05DE\u05D3\u05E8\u05E9 \u05D0\u05D5\u05DF \u05D2\u05E2\u05D3\u05D0\u05D5\u05D5\u05E2\u05E0\u05D8 \u05D0\u05D9\u05E0\u05E2\u05DD \u05D5\u05D5\u05D0\u05DC\u05E7\u05D0\u05E0\u05E2\u05E8 \u05D1\u05D9\u05EA \u05D4\u05DE\u05D3\u05E8\u05E9 \u05D0\u05D5\u05D9\u05E3 57\u05E1\u05D8\u05E2 \u05D2\u05D0\u05E1. \u05E0\u05E4\u05D8\u05E8 \u05D2\u05E2\u05D5\u05D5\u05D0\u05E8\u05DF \u05D0\u05E7\u05D8\u05D0\u05D1\u05E2\u05E8 2021, 93 \u05D9\u05D0\u05E8 \u05D0\u05DC\u05D8, \u05D0\u05D5\u05DF \u05D1\u05D0\u05E2\u05E8\u05D3\u05D9\u05D2\u05D8 \u05D0\u05D9\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC.",
+        en: "Born in Hungary. As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal (alongside his brother R' Chaim Yosef), where he was known for his hasmada in learning and for his yiras Shamayim and chassidus. About 15 years before his petirah he moved to Boro Park, where he spent his days learning, gave shiurim in the Satmar Beis Medrash, and davened at the Volkoner Beis Medrash on 57th Street. He was niftar in October 2021 at 93, and is buried in Kiryas Yoel."
       }
     },
     // Generation 4: 2x Great-Grandparents
@@ -440,8 +440,8 @@
       id: "moshe-bracha-breuer",
       branch: "breuer",
       gen: 4,
-      name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel Breuer" },
-      role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Breuer)" },
+      name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel Breier" },
+      role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Breier)" },
       dates: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4: \u05E0\u05E4' 1973 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10099)", en: "R' Moshe ben R' Chaim Aryeh: d. 1973 (NJ, #10099)" },
       towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9 \xB7 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05D0\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u05D0\u05D5\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Hungary \u2192 New Jersey \xB7 sons in Montreal & Kiryas Yoel" },
       namesake: {
@@ -449,8 +449,8 @@
         en: "'Bracha Eidel' is a family name that keeps being passed on!"
       },
       story: {
-        yi: `\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05E0\u05E2 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1893, \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC) \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1468).`,
-        en: `Parents of Reb Shlomo Zev Breuer z"l and his brothers R' Chaim Yosef Breuer (#1893, Montreal) and R' Avraham Breuer (#1468).`
+        yi: `\u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E4\u05D5\u05DF \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05E0\u05E2 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1893, \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC) \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1468). \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 (\u05E0\u05E4\u05D8\u05E8 \u05DB"\u05D7 \u05D0\u05D1 \u05EA\u05E9\u05E0"\u05D7) \u05D4\u05D0\u05D8, \u05D5\u05D5\u05D9 \u05D6\u05D9\u05D9\u05DF \u05DE\u05E6\u05D1\u05D4 \u05D3\u05E2\u05E8\u05E6\u05D9\u05D9\u05DC\u05D8, \u05D0\u05D5\u05D5\u05E2\u05E7\u05D2\u05E2\u05D2\u05E2\u05D1\u05DF \u05D6\u05D9\u05D9\u05DF \u05DC\u05E2\u05D1\u05DF \u05E6\u05D5 \u05DC\u05E2\u05E8\u05E0\u05E2\u05DF \u05EA\u05D5\u05E8\u05D4 \u05DE\u05D9\u05D8 \u05D0\u05D9\u05D3\u05D9\u05E9\u05E2 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05D0\u05D9\u05DF \u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2, \u05D5\u05D5\u05E2\u05DF \u05D3\u05D9 \u05D5\u05D5\u05E2\u05D2\u05DF \u05E4\u05D5\u05DF \u05D0\u05D9\u05D3\u05D9\u05E9\u05E7\u05D9\u05D9\u05D8 \u05D3\u05D0\u05E8\u05D8 \u05D6\u05E2\u05E0\u05E2\u05DF \u05E0\u05D0\u05DA \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D5\u05D5\u05D9\u05E1\u05D8. \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD (\u05E0\u05E4\u05D8\u05E8 \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E2"\u05D1, 77 \u05D9\u05D0\u05E8 \u05D0\u05DC\u05D8) \u05D5\u05D5\u05E2\u05E8\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05D6\u05D9\u05D9\u05DF \u05DE\u05E6\u05D1\u05D4 \u05D0\u05E0\u05D2\u05E2\u05E8\u05D5\u05E4\u05DF "\u05D0\u05D1\u05D9\u05E0\u05D5 \u05E8\u05D5\u05E2\u05D9\u05E0\u05D5, \u05E8\u05D0\u05E9 \u05DE\u05E9\u05E4\u05D7\u05EA\u05D9\u05E0\u05D5". \u05E2\u05E8 \u05D0\u05D9\u05D6 \u05D0\u05D5\u05D9\u05E4\u05D2\u05E2\u05D5\u05D5\u05D0\u05E7\u05E1\u05DF \u05D0\u05D9\u05DF \u05D0 \u05E6\u05D9\u05D9\u05D8 \u05D5\u05D5\u05E2\u05DF \u05D9\u05E8\u05D0\u05D9 \u05D4' \u05D6\u05E2\u05E0\u05E2\u05DF \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D5\u05D5\u05D9\u05D9\u05E0\u05D9\u05D2, \u05D4\u05D0\u05D8 \u05DE\u05D7\u05E0\u05DA \u05D2\u05E2\u05D5\u05D5\u05E2\u05DF \u05D6\u05D9\u05D9\u05E0\u05E2 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05E6\u05D5 \u05EA\u05D5\u05E8\u05D4 \u05D0\u05D5\u05DF \u05DE\u05E6\u05D5\u05D5\u05EA, \u05D0\u05D5\u05DF \u05D4\u05D0\u05D8 \u05D2\u05E2\u05E9\u05D8\u05D9\u05E6\u05D8 \u05EA\u05D5\u05E8\u05D4 \u05D0\u05D5\u05DF \u05D2\u05DE\u05D9\u05DC\u05D5\u05EA \u05D7\u05E1\u05D3\u05D9\u05DD.`,
+        en: `Parents of Reb Shlomo Zev Breier z"l and his brothers R' Chaim Yosef Breier (#1893, Montreal) and R' Avraham Breier (#1468). R' Chaim Yosef (niftar 28 Av 5758), as his matzeiva tells, devoted his life to teaching Torah to Jewish children in America, when the ways of Yiddishkeit there were still bare. R' Avraham (niftar 15 Kislev 5772, at 77) is called on his matzeiva "אבינו רועינו, ראש משפחתינו", our father, our shepherd, the head of our family. He grew up in a time when God-fearing people were few, raised his children to Torah and mitzvos, and supported Torah and gemilus chesed.`
       }
     },
     // Generation 5: 3x Great-Grandparents & Martyrs
@@ -539,7 +539,7 @@
     },
     {
       child: { yi: '\u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 (\u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D8"\u05D5 \u05DB\u05E1\u05DC\u05D5 \u05EA\u05E9\u05E4"\u05D6)', en: "Shloma Zev (Born 15 Kislev 5787)" },
-      after: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC`, en: 'Reb Shlomo Zev Breuer z"l' },
+      after: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC`, en: 'Reb Shlomo Zev Breier z"l' },
       branch: "breuer",
       note: { yi: "\u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u2192 \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7", en: "Hungary \u2192 Montreal \u2192 Boro Park" }
     },
@@ -566,10 +566,10 @@
     { id: "premishlan", lat: 49.67, lng: 24.56, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u2605 \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05DF (Premishlan)", en: "\u2605 Premishlan" }, detail: { yi: "\u05D7\u05E1\u05D9\u05D3\u05D9\u05E9\u05E2\u05E8 \u05D9\u05D7\u05D5\u05E1", en: "Chasidic yichus" }, people: { yi: '\u2605 \u05D3\u05E2\u05E8 \u05E4\u05E8\u05E2\u05DE\u05D9\u05E9\u05DC\u05D0\u05E0\u05E2\u05E8 \u05E8\u05D1\u05D9 \u05D6\u05D9"\u05E2', en: "\u2605 The Premishlaner Rebbe" }, note: { yi: "\u05D0 \u05D8\u05D9\u05D9\u05DC \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05D5\u05D8\u05E9\u05D0\u05D8\u05E9\u05E2\u05E8-\u05DC\u05D0\u05E7\u05E1 \u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2\u05E8 \u05E7\u05D9\u05D9\u05D8.", en: "Part of the Buczacz-Laks golden chain." } },
     { id: "zlotchov", lat: 49.81, lng: 24.9, category: { yi: "\u05D0\u05D9\u05D9\u05E8\u05D0\u05E4\u05E2", en: "Europe" }, name: { yi: "\u2605 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5 (Zlotchov)", en: "\u2605 Zlotchov" }, detail: { yi: "\u05D3\u05E2\u05E8 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3", en: "The Zlotchover Maggid" }, people: { yi: "\u2605 \u05D3\u05E2\u05E8 \u05D6\u05DC\u05D0\u05D8\u05E9\u05D0\u05D5\u05D5\u05E2\u05E8 \u05DE\u05D2\u05D9\u05D3 \u05D0\u05D5\u05DF \u2605 \u05D9\u05D5\u05E9\u05E8 \u05D3\u05D1\u05E8\u05D9 \u05D0\u05DE\u05EA", en: "\u2605 Zlotchover Maggid & \u2605 Yosher Divrei Emes" }, note: { yi: '\u05D2\u05D0\u05DC\u05D3\u05E2\u05E0\u05E2 \u05E7\u05D9\u05D9\u05D8 \u05E4\u05D5\u05DF \u05EA\u05DC\u05DE\u05D9\u05D3\u05D9 \u05D4\u05D1\u05E2\u05E9"\u05D8.', en: "Golden chain of early Chasidic masters." } },
     { id: "bnei-brak", lat: 32.08, lng: 34.83, category: { yi: "\u05D0\u05E8\u05E5 \u05D9\u05E9\u05E8\u05D0\u05DC", en: "Israel" }, name: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 (Bnei Brak)", en: "Bnei Brak, Israel" }, detail: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "Zafir & Eimer" }, people: { yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8 (1958 '\u05E9\u05E2\u05E8\u05D9\u05DD'), \u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Chaim Zafir (1958 She'arim), R' Yehoshua & Esther Yenta Eimer" }, note: { yi: "\u05D0\u05D9\u05DF \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7 \u05D4\u05D0\u05D1\u05DF \u05D3\u05D9 \u05D6\u05D0\u05E4\u05D9\u05E8 \u05D0\u05D5\u05DF \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D5\u05EA \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05D1\u05D5\u05D9\u05D8 \u05E0\u05D0\u05DA \u05D3\u05E2\u05E8 \u05DE\u05DC\u05D7\u05DE\u05D4.", en: "Postwar rebuilding home of the Zafir and Eimer families." } },
-    { id: "montreal", lat: 45.5, lng: -73.57, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC (Montreal)", en: "Montreal, Canada" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8", en: "Breuer brothers" }, people: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1893)`, en: `Reb Shlomo Zev Breuer z"l & brother R' Chaim Yosef Breuer (#1893)` }, note: { yi: "\u05E2\u05E8\u05E9\u05D8\u05E2 \u05E1\u05D8\u05D0\u05E0\u05E6\u05D9\u05E2 \u05D0\u05D9\u05DF \u05E6\u05E4\u05D5\u05DF-\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05E4\u05D0\u05E8 \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4.", en: "First North American home for the Breuer brothers." } },
+    { id: "montreal", lat: 45.5, lng: -73.57, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC (Montreal)", en: "Montreal, Canada" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8", en: "Breier brothers" }, people: { yi: `\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D6"\u05DC \u05D0\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 (#1893)`, en: `Reb Shlomo Zev Breier z"l & brother R' Chaim Yosef Breier (#1893)` }, note: { yi: "\u05E2\u05E8\u05E9\u05D8\u05E2 \u05E1\u05D8\u05D0\u05E0\u05E6\u05D9\u05E2 \u05D0\u05D9\u05DF \u05E6\u05E4\u05D5\u05DF-\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05E4\u05D0\u05E8 \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4.", en: "First North American home for the Breier brothers." } },
     { id: "williamsburg", lat: 40.71, lng: -73.96, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05D5\u05D5\u05D9\u05DC\u05D9\u05D0\u05DE\u05E1\u05D1\u05D5\u05E8\u05D2 (Williamsburg)", en: "Williamsburg, Brooklyn" }, detail: { yi: `\u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D4\u05D9"\u05D3 (1962)`, en: `R' Dov Eisdorfer \u05D4\u05D9"\u05D3 (1962)` }, people: { yi: "\u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2 \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "R' Dov & Bubby Rachel Eisdorfer" }, note: { yi: `\u05D3\u05D0 \u05D4\u05D0\u05D8 \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8 \u05D2\u05E2\u05D3\u05D9\u05E0\u05D8 \u05D3\u05E2\u05DD \u05DB\u05DC\u05DC \u05DE\u05D9\u05D8 \u05DE\u05E1\u05D9\u05E8\u05D5\u05EA \u05E0\u05E4\u05E9 \u05D1\u05D9\u05D6 \u05DB' \u05EA\u05E9\u05E8\u05D9 \u05EA\u05E9\u05DB"\u05D2.`, en: "Where R' Dov Eisdorfer served the community until he was killed al kiddush Hashem on Oct 18, 1962." } },
-    { id: "boro-park", lat: 40.63, lng: -73.99, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7 (Boro Park)", en: "Boro Park, Brooklyn" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D9\u05D9\u05DD", en: "Breuer family home" }, people: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Reb Shlomo Zev & Chasya Freida Tirtza Breuer" }, note: { yi: "\u05D4\u05D9\u05D9\u05DD \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E0\u05D0\u05DA \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC.", en: "Home of Reb Shlomo Zev Breuer after Montreal." } },
-    { id: "kiryas-yoel", lat: 41.34, lng: -74.17, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (Kiryas Yoel)", en: "Kiryas Yoel, NY" }, detail: { yi: "\u05D3\u05E2\u05E8 \u05D1\u05D9\u05EA \u05E2\u05D5\u05DC\u05DD \u05E4\u05D5\u05DF \u05D0\u05DC\u05E2 4 \u05E6\u05D5\u05D5\u05D9\u05D9\u05D2\u05DF", en: "Resting place across all 4 branches" }, people: { yi: "\u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC \u05D0\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8, \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Hollender, Zafir, Eisdorfer, Laks, and Breuer matzeivos" }, note: { yi: "\u05D3\u05D9 \u05DE\u05E6\u05D1\u05D5\u05EA \u05D3\u05D0 \u05D4\u05D0\u05D1\u05DF \u05D2\u05E2\u05D4\u05D0\u05DC\u05E4\u05DF \u05D1\u05D0\u05E9\u05D8\u05E2\u05D8\u05D9\u05D2\u05DF \u05D3\u05E2\u05DD \u05D2\u05D0\u05E0\u05E6\u05DF \u05D9\u05D5\u05D7\u05E1.", en: "The matzeivos here helped confirm the whole family tree." } },
+    { id: "boro-park", lat: 40.63, lng: -73.99, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7 (Boro Park)", en: "Boro Park, Brooklyn" }, detail: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D9\u05D9\u05DD", en: "Breier family home" }, people: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D0\u05D5\u05DF \u05D7\u05E1\u05D9\u05D0 \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05EA\u05E8\u05E6\u05D4 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Reb Shlomo Zev & Chasya Freida Tirtza Breier" }, note: { yi: "\u05D4\u05D9\u05D9\u05DD \u05E4\u05D5\u05DF \u05D3\u05E2\u05E8 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4 \u05E0\u05D0\u05DA \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC.", en: "Home of Reb Shlomo Zev Breier after Montreal." } },
+    { id: "kiryas-yoel", lat: 41.34, lng: -74.17, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC (Kiryas Yoel)", en: "Kiryas Yoel, NY" }, detail: { yi: "\u05D3\u05E2\u05E8 \u05D1\u05D9\u05EA \u05E2\u05D5\u05DC\u05DD \u05E4\u05D5\u05DF \u05D0\u05DC\u05E2 4 \u05E6\u05D5\u05D5\u05D9\u05D9\u05D2\u05DF", en: "Resting place across all 4 branches" }, people: { yi: "\u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC \u05D0\u05D5\u05DF \u05E9\u05E8\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 \u05D6\u05D0\u05E4\u05D9\u05E8, \u05E8' \u05D3\u05D5\u05D1 \u05D0\u05D5\u05DF \u05E8\u05D7\u05DC \u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8, \u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Hollender, Zafir, Eisdorfer, Laks, and Breier matzeivos" }, note: { yi: "\u05D3\u05D9 \u05DE\u05E6\u05D1\u05D5\u05EA \u05D3\u05D0 \u05D4\u05D0\u05D1\u05DF \u05D2\u05E2\u05D4\u05D0\u05DC\u05E4\u05DF \u05D1\u05D0\u05E9\u05D8\u05E2\u05D8\u05D9\u05D2\u05DF \u05D3\u05E2\u05DD \u05D2\u05D0\u05E0\u05E6\u05DF \u05D9\u05D5\u05D7\u05E1.", en: "The matzeivos here helped confirm the whole family tree." } },
     { id: "suffern", lat: 41.11, lng: -74.15, category: { yi: "\u05D0\u05DE\u05E2\u05E8\u05D9\u05E7\u05E2 \u05D0\u05D5\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2", en: "North America" }, name: { yi: "\u05E1\u05D0\u05E4\u05E2\u05E8\u05DF (Suffern, NY)", en: "Suffern, NY" }, detail: { yi: "\u05D4\u05D9\u05D9\u05E0\u05D8\u05D9\u05D2\u05E2 \u05D4\u05D9\u05D9\u05DD: \u05D9\u05D5\u05E9\u05E2, \u05D9\u05D5\u05D3\u05EA, \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D5\u05DF \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1!", en: "Home today: Shia, Yides, Avrum Yitzchok & Shloma Zev!" }, people: { yi: "\u05DE\u05E9\u05E4\u05D7\u05EA \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "The Hollender family" }, note: { yi: "\u05D3\u05D0 \u05D5\u05D5\u05D0\u05E7\u05E1\u05D8 \u05D0\u05D5\u05D9\u05E3 \u05D3\u05E2\u05E8 \u05E0\u05D9\u05D9\u05E2\u05E8 \u05D3\u05D5\u05E8 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05DE\u05E9\u05E4\u05D7\u05D4.", en: "Home to the next generation of our family." } }
   ];
   var STORIES = [
@@ -620,11 +620,11 @@
     },
     {
       year: "1950s-2021",
-      title: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8, \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u2192 \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7", en: "Reb Shlomo Zev Breuer, Hungary \u2192 Montreal \u2192 Boro Park" },
+      title: { yi: "\u05E8' \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8, \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u2192 \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7", en: "Reb Shlomo Zev Breier, Hungary \u2192 Montreal \u2192 Boro Park" },
       branch: "breuer",
       body: {
-        yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8. \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05DE\u05D9\u05D8 \u05D6\u05D9\u05D9\u05E0\u05E2 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 (\u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC) \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05E4\u05DC\u05D0\u05E0\u05E6\u05D8 \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05D9\u05E9\u05E2 \u05E2\u05E8\u05DC\u05D9\u05DB\u05E7\u05D9\u05D9\u05D8 \u05D0\u05D9\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2 \u05D0\u05D5\u05DF \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7, \u05D0\u05D5\u05DF \u05D4\u05D9\u05D9\u05E0\u05D8 \u05D8\u05E8\u05D0\u05D2\u05D8 \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D6\u05D9\u05D9\u05DF \u05E0\u05D0\u05DE\u05E2\u05DF!",
-        en: "Son of R' Moshe ben R' Chaim Aryeh & Bracha Eidel Breuer. Alongside his brothers R' Chaim Yosef (Montreal) and R' Avraham, he brought Hungarian Yiddishkeit to North America, and today our Shloma Zev carries his name."
+        yi: "\u05D6\u05D5\u05DF \u05E4\u05D5\u05DF \u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8. \u05E6\u05D5\u05D6\u05D0\u05DE\u05E2\u05DF \u05DE\u05D9\u05D8 \u05D6\u05D9\u05D9\u05E0\u05E2 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05D5\u05E1\u05E3 (\u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC) \u05D0\u05D5\u05DF \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D0\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05E4\u05DC\u05D0\u05E0\u05E6\u05D8 \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05D9\u05E9\u05E2 \u05E2\u05E8\u05DC\u05D9\u05DB\u05E7\u05D9\u05D9\u05D8 \u05D0\u05D9\u05DF \u05E7\u05D0\u05E0\u05D0\u05D3\u05E2 \u05D0\u05D5\u05DF \u05E0\u05D9\u05D5 \u05D9\u05D0\u05E8\u05E7. \u05D0\u05DC\u05E1 \u05D1\u05D7\u05D5\u05E8 \u05D0\u05D9\u05D6 \u05E2\u05E8 \u05D0\u05E8\u05D5\u05D9\u05E1 \u05E4\u05D5\u05DF \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u05D0\u05D5\u05D9\u05E3 \u05D3\u05E2\u05E8 \u05DC\u05E2\u05E6\u05D8\u05E2\u05E8 \u05E9\u05D9\u05E3 \u05E4\u05D0\u05E8 \u05D3\u05D9 \u05DE\u05DC\u05D7\u05DE\u05D4, \u05DE\u05D9\u05D8 \u05D3\u05D9 \u05D1\u05E8\u05DB\u05D4 \u05E4\u05D5\u05E0\u05E2\u05DD \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05DF \u05E8\u05D1\u05D9'\u05DF. \u05D3\u05D0\u05E1 \u05E8\u05D5\u05D1 \u05E4\u05D5\u05DF \u05D6\u05D9\u05D9\u05DF \u05DC\u05E2\u05D1\u05DF \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D2\u05E2\u05D5\u05D5\u05D0\u05D5\u05D9\u05E0\u05D8 \u05D0\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC, \u05D0\u05D5\u05DF \u05D0\u05E8\u05D5\u05DD 15 \u05D9\u05D0\u05E8 \u05E4\u05D0\u05E8 \u05D6\u05D9\u05D9\u05DF \u05E4\u05D8\u05D9\u05E8\u05D4 \u05D4\u05D0\u05D8 \u05E2\u05E8 \u05D6\u05D9\u05DA \u05D0\u05E8\u05D9\u05D1\u05E2\u05E8\u05D2\u05E2\u05E6\u05D5\u05D9\u05D2\u05DF \u05E7\u05D9\u05D9\u05DF \u05D1\u05D0\u05E8\u05D0 \u05E4\u05D0\u05E8\u05E7, \u05D5\u05D5\u05D0\u05D5 \u05E2\u05E8 \u05D4\u05D0\u05D8 \u05D2\u05E2\u05D6\u05D0\u05D2\u05D8 \u05E9\u05D9\u05E2\u05D5\u05E8\u05D9\u05DD \u05D0\u05D9\u05E0\u05E2\u05DD \u05E1\u05D0\u05D8\u05DE\u05D0\u05E8\u05DF \u05D1\u05D9\u05EA \u05D4\u05DE\u05D3\u05E8\u05E9 \u05D0\u05D5\u05DF \u05D2\u05E2\u05D3\u05D0\u05D5\u05D5\u05E2\u05E0\u05D8 \u05D0\u05D9\u05E0\u05E2\u05DD \u05D5\u05D5\u05D0\u05DC\u05E7\u05D0\u05E0\u05E2\u05E8 \u05D1\u05D9\u05EA \u05D4\u05DE\u05D3\u05E8\u05E9 \u05D0\u05D5\u05D9\u05E3 57\u05E1\u05D8\u05E2 \u05D2\u05D0\u05E1. \u05D0\u05D5\u05DF \u05D4\u05D9\u05D9\u05E0\u05D8 \u05D8\u05E8\u05D0\u05D2\u05D8 \u05D0\u05D5\u05E0\u05D6\u05E2\u05E8 \u05E9\u05DC\u05DE\u05D4 \u05D6\u05D0\u05D1 \u05D6\u05D9\u05D9\u05DF \u05E0\u05D0\u05DE\u05E2\u05DF!",
+        en: "Son of R' Moshe ben R' Chaim Aryeh & Bracha Eidel Breier. Alongside his brothers R' Chaim Yosef (Montreal) and R' Avraham, he brought Hungarian Yiddishkeit to North America. As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal, and about 15 years before his petirah he moved to Boro Park, where he gave shiurim in the Satmar Beis Medrash and davened at the Volkoner Beis Medrash on 57th Street. Today our Shloma Zev carries his name."
       }
     }
   ];
@@ -1799,7 +1799,7 @@
             "person": "esther-perl-eisdorfer",
             "name": {
                 "yi": "אסתר פערל (ברייער)",
-                "en": "Esther Perl (Breuer)"
+                "en": "Esther Perl (Breier)"
             }
         }
     },
@@ -1819,7 +1819,7 @@
             "person": "moshe-bracha-breuer",
             "name": {
                 "yi": "ר' משה און ברכה איידל ברייער",
-                "en": "R' Moshe & Bracha Eidel Breuer"
+                "en": "R' Moshe & Bracha Eidel Breier"
             }
         }
     },
@@ -1829,7 +1829,7 @@
                 "key": "b4a",
                 "name": {
                     "yi": "ר' חיים אריה ברייער",
-                    "en": "R' Chaim Aryeh Breuer"
+                    "en": "R' Chaim Aryeh Breier"
                 },
                 "tag": {
                     "yi": "דור 5 · מצבה #10099",
@@ -1838,11 +1838,11 @@
                 "detail": {
                     "role": {
                         "yi": "טאטע פון ר' משה ברייער",
-                        "en": "Father of R' Moshe Breuer"
+                        "en": "Father of R' Moshe Breier"
                     },
                     "story": {
-                        "yi": "פארשריבן אויף ר' משה ברייער'ס מצבה אין קרית יואל (#10099): ר' משה בן ר' חיים אריה ברייער (נפטר כ' אב תשל\"ג).",
-                        "en": "Recorded on R' Moshe Breuer's Kiryas Yoel matzeiva (#10099): R' Moshe ben R' Chaim Aryeh Breuer (d. 20 Av 5733 / 1973)."
+                        "yi": "פארשריבן אויף ר' משה ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10099): ר' משה בן ר' חיים אריה ברייער (נפטר כ' אב תשל\"ג).",
+                        "en": "Recorded on R' Moshe Breier's matzeiva in the Satmar cemetery in New Jersey (#10099): R' Moshe ben R' Chaim Aryeh Breier (d. 20 Av 5733 / 1973)."
                     }
                 }
             },
@@ -1859,11 +1859,11 @@
                 "detail": {
                     "role": {
                         "yi": "טאטע פון ברכה איידל ברייער",
-                        "en": "Father of Bracha Eidel Breuer"
+                        "en": "Father of Bracha Eidel Breier"
                     },
                     "story": {
-                        "yi": "פארשריבן אויף ברכה איידל ברייער'ס מצבה אין קרית יואל (#10464): מרת ברכה איידל בת ר' ראובן אליעזר ליפמאן הלוי (נפטרה ט' ניסן תשמ\"ט), אשת ר' משה ברייער.",
-                        "en": "Recorded on Bracha Eidel Breuer's Kiryas Yoel matzeiva (#10464): Bracha Eidel bas R' Reuven Eliezer Lipman HaLevi (d. 9 Nissan 5749 / 1989), wife of R' Moshe Breuer."
+                        "yi": "פארשריבן אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464): מרת ברכה איידל בת ר' ראובן אליעזר ליפמאן הלוי (נפטרה ט' ניסן תשמ\"ט), אשת ר' משה ברייער.",
+                        "en": "Recorded on Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464): Bracha Eidel bas R' Reuven Eliezer Lipman HaLevi (d. 9 Nissan 5749 / 1989), wife of R' Moshe Breier."
                     }
                 }
             }
@@ -1885,15 +1885,15 @@
             "detail": {
                 "role": {
                     "yi": "יחוס אבות אויף ברכה איידל ברייער'ס מצבה",
-                    "en": "Tzadikim lineage on Bracha Eidel Breuer's matzeiva"
+                    "en": "Tzadikim lineage on Bracha Eidel Breier's matzeiva"
                 },
                 "town": {
                     "yi": "איהעל (אונגארן) און דינאוו (גאליציע)",
                     "en": "Ujhely (Hungary) & Dinov (Galicia)"
                 },
                 "story": {
-                    "yi": "אויף ברכה איידל ברייער'ס מצבה אין קרית יואל (#10464) ווערט אנגעצייכנט איר יחוס צום הייליגן ישמח משה (ר' משה טייטלבוים מאיהעל, 1759-1841) און צום הייליגן בני יששכר (ר' צבי אלימלך מדינאוו, 1783-1841).",
-                    "en": "Bracha Eidel Breuer's Kiryas Yoel matzeiva (#10464) records her lineage back to the Yismach Moshe (R' Moshe Teitelbaum of Ujhely, 1759-1841) and the Bnei Yissaschar (R' Tzvi Elimelech of Dinov, 1783-1841)."
+                    "yi": "אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464) ווערט פארשריבן איר טאטע ר' ראובן אליעזר ליפמאן הלוי, איר זיידע ר' חיים יעקב, א תלמיד פונעם ייטב לב מסיגוט, און איר עלטער זיידע ר' ליפמאן פון אוהעל, וואס איז געווען פון די גדולי תלמידי וחסידי פונעם הייליגן ישמח משה (ר' משה טייטלבוים מאיהעל, 1759-1841) און פונעם הייליגן בני יששכר (ר' צבי אלימלך מדינאוו, 1783-1841).",
+                    "en": "Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464) records her father R' Reuven Eliezer Lipman HaLevi, her grandfather R' Chaim Yaakov, a talmid of the Yetev Lev of Sighet, and her great-grandfather R' Lipman of Ujhel, who was one of the great talmidim and chassidim of the Yismach Moshe (R' Moshe Teitelbaum of Ujhely, 1759-1841) and the Bnei Yissaschar (R' Tzvi Elimelech of Dinov, 1783-1841)."
                 }
             }
         }
@@ -1903,7 +1903,7 @@
     { key: "hollender", title: { yi: "\u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Hollender" }, side: { yi: "יושע'ס זייט", en: "Shia's Side" }, chain: CHAIN_HOLLENDER },
     { key: "zafir", title: { yi: "\u05D6\u05D0\u05E4\u05D9\u05E8", en: "Zafir" }, side: { yi: "יושע'ס זייט", en: "Shia's Side" }, chain: CHAIN_ZAFIR },
     { key: "eisdorfer", title: { yi: "\u05D0\u05D9\u05D9\u05D6\u05D3\u05D0\u05E8\u05E4\u05E2\u05E8", en: "Eisdorfer" }, side: { yi: "יודת'ס זייט", en: "Yides's Side" }, chain: CHAIN_EISDORFER },
-    { key: "breuer", title: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breuer" }, side: { yi: "יודת'ס זייט", en: "Yides's Side" }, chain: CHAIN_BREUER }
+    { key: "breuer", title: { yi: "\u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "Breier" }, side: { yi: "יודת'ס זייט", en: "Yides's Side" }, chain: CHAIN_BREUER }
   ];
   var COL_COLORS = {
     hollender: "#8B3A3A",
