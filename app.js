@@ -207,7 +207,7 @@
     return '<div class="sibs" style="--b:' + COLORS[SIDE_BRANCH[side]] + '"' + (open ? "" : " hidden") + '><div class="lbl">' + esc(t(info.strip)) + '</div><ol>' +
       siblingsOf(side).map(function (x, i) {
         return '<li><button type="button" class="sibrow' + (x.parent ? " parent" : "") + '" data-open="' + x.id + '" data-pid="' + esc(x.id) + '"><span class="n">' + (i + 1) + "</span>" + ((side === "shia" || side === "yides") ? avatar(x.id, "av-sm") : "") + "<span>" + esc(enName(x.id) || t(x.name)) + "</span>" +
-          (x.parent ? '<span class="hl">' + esc(t(info.highlight).replace(" · ", "")) + "</span>" : "") + "</button></li>";
+          (x.parent && side !== "shia" && side !== "yides" ? '<span class="hl">' + esc(t(info.highlight).replace(" · ", "")) + "</span>" : "") + "</button></li>";
       }).join("") + "</ol></div>";
   }
   function chainCard(n) {
