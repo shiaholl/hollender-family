@@ -84,7 +84,7 @@
     "sib-moshe": pic("av-chaim-zanvil-hollender.jpg", "משה האללענדער", "Moshe Hollender"),
     "sib-sarah": pic("sarah-hollender.jpg", "שרה האללענדער", "Sarah Hollender"),
     "sib-shmuel-yoel": pic("shmuel-yoel-eisdorfer.jpg", "שמואל יואל אייזדארפער", "Shmuel Yoel Eisdorfer"),
-    "sib-bracha-eidel": pic("bracha-eidel-eisdorfer-solo.png", "ברכה איידל (אידי) אייזדארפער", "Bracha Eidel (Idy) Eisdorfer"),
+    "sib-bracha-eidel": pic("bracha-eidel-eisdorfer-solo.png", "ברכה איידל (איידי) אייזדארפער", "Bracha Eidel (Idy) Eisdorfer"),
     "sib-chanani": pic("chanani-lipa-eisdorfer.jpg", "חנני יום טוב ליפא אייזדארפער", "Lippy Eisdorfer"),
     "sib-yaakov-yosef": pic("yaakov-yosef-eisdorfer.jpg", "יעקב יוסף אייזדארפער", "Yaakov Yosef Eisdorfer"),
     "sib-shimon": pic("av-shimon-eisdorfer.jpg", "שמעון אייזדארפער", "Shimon Eisdorfer"),
