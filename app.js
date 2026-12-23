@@ -324,7 +324,7 @@
     breuer: P("esther-perl-eisdorfer", "breuer", "אסתר פערל", "Esther Perl", { parents: [
       P("shlomo-zev-breuer", "breuer", "ר' שלמה זאב", "R' Shlomo Zev", { parents: [
         P("b3", "breuer", "ר' משה ברייער", "R' Moshe Breier", { onlyF: P("b4a", "breuer", "ר' חיים אריה ברייער", "R' Chaim Aryeh Breier") }),
-        P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליפמאן", "R' Reuven E. Lipman", { kids: [
+        P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליכטמאן", "R' Reuven E. Lichtman", { kids: [
           P("b5", "breuer", "★ ישמח משה", "★ Yismach Moshe", { tz: true, gold: true }),
           P("b5", "breuer", "★ בני יששכר", "★ Bnei Yissaschar", { tz: true, gold: true })
         ] }) })
@@ -905,7 +905,7 @@
     ungvar: { yi: "אייזדארפער ווארצלען, ר' אברהם פנחס און ר' דוב", en: "Eisdorfer roots, R' Avraham Pinchas and R' Dov" },
     debrecen: { yi: "דא איז געבוירן ר' אברהם יצחק אייזדארפער, 1946", en: "Birthplace of R' Avraham Yitzchak Eisdorfer, 1946" },
     buczacz: { yi: "דא טרעפן זיך יושע'ס און יודת'ס יוחס", en: "Where Shia's and Yides's lineage meet" },
-    pupa: { yi: "וועבער משפחה, די פאפא גרינדער", en: "The Weber family, founders of Pupa" },
+    pupa: { yi: "וועבער משפחה, מבוני קהילת פאפא", en: "The Weber family, early builders of Pupa" },
     premishlan: { yi: "חסידישער יחוס אויף דער לאקס קייט", en: "Chasidic lineage on the Laks chain" },
     zlotchov: { yi: "דער זלאטשאווער מגיד, אויף דער לאקס קייט", en: "The Zlotchover Maggid, on the Laks chain" },
     "bnei-brak": { yi: "זאפיר און איימער האבן דא איבערגעבויט נאך דער מלחמה", en: "Zafir and Eimer rebuilt here after the war" },
