@@ -821,16 +821,16 @@
       gen: 4,
       name: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D5\u05DF \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8", en: "R' Shia & Esther Yenta Eimer" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Eimer)" },
-      dates: { yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05E0\u05E4' \u05D8\u05D1\u05EA \u05EA\u05E9\u05E0"\u05D1 \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05E0\u05E4' \u05D9' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE"\u05D0`, en: "R' Shia: d. Tevet 5752 \xB7 Esther Yenta: d. 10 Nissan 5741" },
+      dates: { yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05D2\u05E2\u05D1' 15 \u05D0\u05D5\u05D9\u05D2\u05D5\u05E1\u05D8 1912 (\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF), \u05E0\u05E4' 24 \u05D3\u05E2\u05E6\u05E2\u05DE\u05D1\u05E2\u05E8 1992 (\u05D8\u05D1\u05EA \u05EA\u05E9\u05E0"\u05D1) \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05D2\u05E2\u05D1' \u05E0\u05D9\u05E8\u05D1\u05D0\u05D8\u05D0\u05E8, \u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF, \u05E0\u05E4' 14 \u05D0\u05E4\u05E8\u05D9\u05DC 1981 (\u05D9' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE"\u05D0) \xB7 \u05D1\u05D9\u05D9\u05D3\u05E2 \u05D1\u05D0\u05E2\u05E8\u05D3\u05D9\u05D2\u05D8 \u05D0\u05D9\u05DF \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7`, en: "R' Shia: b. Aug 15, 1912 (Hungary), d. Dec 24, 1992 (Tevet 5752), buried Bnei Brak \xB7 Esther Yenta: born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak" },
       yahrzeit: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05D8\u05D1\u05EA \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05D9' \u05E0\u05D9\u05E1\u05DF", en: "R' Shia: Tevet \xB7 Esther Yenta: 10 Nissan" },
-      towns: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Bnei Brak" },
+      towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF (\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D2\u05E2\u05D1\u05D5\u05D9\u05E8\u05DF \u05D0\u05D9\u05DF \u05E0\u05D9\u05E8\u05D1\u05D0\u05D8\u05D0\u05E8) \u2190 \u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Hungary (Esther Yenta born in Nyírbátor) \u2192 Bnei Brak" },
       namesake: {
         "yi": "אסתר יענטא האללענדער, טאכטער פון חנה פייגא, הייסט נאך אסתר יענטא איימער ע\"ה",
         "en": "Esther Yenta Hollender, daughter of Chana Faiga, is named after Esther Yenta Eimer a\"h"
       },
       story: {
-        yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E8' \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 (\u05D9"\u05D1/\u05D9"\u05D2 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D1\u05EA \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05DB"\u05D7 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05DE\u05D9\u05D8 9 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD. \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF: \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05D2' \u05E1\u05D9\u05D5\u05DF) \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D1\u05EA \u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 \u05D4\u05D9\"\u05D3.`,
-        en: `R' Shia's parents R' Tzvi ben R' Naftali (12/13 Iyar 5704) & Feiga bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi ben R' Yisrael Moshe (3 Sivan) & Rivkah bas R' Zev Dov \u05D4\u05D9\"\u05D3.`
+        yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E8' \u05E6\u05D1\u05D9 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D1\u05DF \u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 (\u05D9"\u05D1/\u05D9"\u05D2 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05D2\u05D5\u05E0\u05E6\u05DC\u05E2\u05E8) \u05D1\u05EA \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05DB"\u05D7 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05DE\u05D9\u05D8 9 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD. \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF: \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05D2' \u05E1\u05D9\u05D5\u05DF) \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 (\u05E9\u05D5\u05D5\u05D0\u05E8\u05E5) \u05D1\u05EA \u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 \u05D4\u05D9\"\u05D3.`,
+        en: `R' Shia's parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov \u05D4\u05D9\"\u05D3.`
       },
       image: {
         src: "./photos/esther-yenta-eimer-portrait.jpg",
@@ -1829,8 +1829,8 @@
                         "en": "Murdered in the Holocaust, May 1944"
                       },
                       "story": {
-                        "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
-                        "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
+                        "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא (גונצלער) בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
+                        "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga (Gunczler) bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
                       }
                     }
                   },
@@ -1854,8 +1854,8 @@
                         "en": "Murdered in the Holocaust, May 1944"
                       },
                       "story": {
-                        "yi": "ר' אברהם צבי בן ר' ישראל משה הי\"ד און זיין ווייב רבקה בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
-                        "en": "R' Avraham Tzvi ben R' Yisrael Moshe הי\"ד and his wife Rivkah bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Rivkah Zafir carries her name."
+                        "yi": "ר' אברהם צבי שטיינבערגער בן ר' ישראל משה הי\"ד און זיין ווייב רבקה (שווארץ) בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
+                        "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Rivkah Zafir carries her name."
                       }
                     }
                   }

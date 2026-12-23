@@ -38,8 +38,7 @@
     { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breier ben R' Chaim Aryeh" }, caption: { yi: "סאטמארער בית החיים, ניו דזשערזי (#10099), כ' אב תשל\"ג", en: "Satmar cemetery, New Jersey (#10099), 20 Av 5733" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x25", kind: "matzeivos", src: "./photos/matzeiva-getzil-hollender.jpg", ratio: "1206/2580", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, caption: { yi: 'קרית יואל (#1732), כ"א כסלו תשנ"ז', en: "Kiryas Yoel (#1732), 21 Kislev 5757" }, branch: { yi: "האללענדער", en: "Hollender" } },
     {"id": "x26", "kind": "matzeivos", "src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "people": ["moshe-bracha-breuer", "b4b", "b5"], "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breier a\"h"}, "caption": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט, מיט איר יחוס צום ישמח משה און בני יששכר", "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749, with her Yismach Moshe and Bnei Yissaschar lineage"}, "branch": {"yi": "ברייער", "en": "Breier"}},
-    {"id": "x27", "kind": "matzeivos", "src": "./photos/eimer-yehoshua-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5a", "z6a", "z6a2"], "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "caption": {"yi": "בני ברק, מיט זיין טאטע ר' צבי בן ר' נפתלי איימער", "en": "Bnei Brak, naming his father R' Tzvi ben R' Naftali Eimer"}, "branch": {"yi": "איימער", "en": "Eimer"}},
-    {"id": "x28", "kind": "matzeivos", "src": "./photos/eimer-esther-yenta-matzeiva.jpg", "people": ["yehoshua-esther-eimer", "z5b", "z6b", "z6b2"], "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "caption": {"yi": "בני ברק, מיט אירע עלטערן ר' אברהם צבי און רבקה הי\"ד", "en": "Bnei Brak, naming her parents R' Avraham Tzvi & Rivkah הי\"ד"}, "branch": {"yi": "איימער", "en": "Eimer"}},
+    {"id": "x27", "kind": "matzeivos", "src": "./photos/eimer-bnei-brak-matzeivos.jpg", "people": ["yehoshua-esther-eimer", "z5a", "z5b", "z6a", "z6a2", "z6b", "z6b2"], "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "caption": {"yi": "בני ברק, ביידע מצבות איינע נעבן די אנדערע, מיט די נעמען פון זייערע עלטערן הי\"ד", "en": "Bnei Brak, both matzeivos side by side, naming their parents הי\"ד"}, "branch": {"yi": "איימער", "en": "Eimer"}},
     {"id": "x29", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "caption": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999", "en": "Submitted by Shmuel Berenblut Kehati, 1999"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x30", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-2.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: פנחס אברהם אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: Pinkas Abraham Eisdorfer הי\"ד"}, "caption": {"yi": "געב' 1881 אילניצע, געוואוינט אין אוזשהאראד", "en": "b. 1881 Ilnice, lived in Uzhorod"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x31", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "caption": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן 2016", "en": "Lived in Debrecen, submitted 2016"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
@@ -1231,29 +1230,25 @@
       {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבא חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
     ],
     "z5a": [
-      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
-      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
     ],
     "z5b": [
-      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+      {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
     ],
     "z6a": [
-      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
-      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+      {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
     ],
     "z6a2": [
-      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
-      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+      {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
     ],
     "z6b": [
-      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+      {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
     ],
     "z6b2": [
-      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}}
+      {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
     ],
     "yehoshua-esther-eimer": [
-      {"src": "./photos/eimer-yehoshua-matzeiva.jpg", "title": {"yi": "מצבה: ר' יהושע איימער ז\"ל", "en": "Matzeiva: R' Shia Eimer z\"l"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
-      {"src": "./photos/eimer-esther-yenta-matzeiva.jpg", "title": {"yi": "מצבה: מרת אסתר יענטא איימער ע\"ה", "en": "Matzeiva: Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
+      {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia & Esther Yenta Eimer"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
       {"src": "./photos/esther-yenta-eimer-wedding.jpg", "title": {"yi": "חתונה בילד מיט אסתר יענטא איימער", "en": "Vintage wedding photo with Esther Yenta Eimer"}, "sub": {"yi": "אין צענטער מיט דער גאלדענער קייט, רעכטס פון דער כלה", "en": "Center with gold chain, right of the kallah"}},
     ],
     "chaim-zafir": [
