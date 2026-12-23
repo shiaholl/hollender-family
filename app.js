@@ -322,7 +322,7 @@
         P("b3", "breuer", "ר' משה ברייער", "R' Moshe Breier", { onlyF: P("b4a", "breuer", "ר' חיים אריה ברייער", "R' Chaim Aryeh Breier") }),
         P("b3", "breuer", "ברכה איידל", "Bracha Eidel", { onlyF: P("b4b", "breuer", "ר' ראובן אליעזר ליכטמאן", "R' Reuven E. Lichtman", { onlyF: P("b5", "breuer", "ר' חיים יעקב", "R' Chaim Yaakov", { onlyF: P("b5", "breuer", "ר' ליפמאן מאיהעל", "R' Lipman of Ujhel") }) }) })
       ] }),
-      P("fraida-breuer", "breuer", "פריידא (וואלדמאן)", "Freida (Waldman)")
+      P("fraida-breuer", "breuer", "פריידא (וואלדמאן)", "Freida (Waldman)", { onlyF: P("chaim-waldman", "breuer", "ר' חיים וואלדמאן", "R' Chaim Waldman") })
     ] })
   };
 
@@ -1955,7 +1955,8 @@
     "avraham-yitzchak-eisdorfer": { parents: ["dov-eisdorfer", "rachel-eisdorfer"], spouse: ["yachet-eisdorfer"] },
     "yachet-eisdorfer": { parents: ["weber-yichus"], spouse: ["avraham-yitzchak-eisdorfer"] },
     "shlomo-zev-breuer": { parents: ["moshe-bracha-breuer"], spouse: ["fraida-breuer"], children: ["esther-perl-eisdorfer"] },
-    "fraida-breuer": { spouse: ["shlomo-zev-breuer"], children: ["esther-perl-eisdorfer"] },
+    "fraida-breuer": { parents: ["chaim-waldman"], spouse: ["shlomo-zev-breuer"], children: ["esther-perl-eisdorfer"] },
+    "chaim-waldman": { children: ["fraida-breuer"] },
     "getzil-sarah-hollender": { parents: ["yisrael-moshe-hollender", "h4"], children: ["yaakov-zalman-hollender"] },
     "getzil-hollender": { parents: ["yisrael-moshe-hollender"], spouse: ["sarah-hollender"], children: ["yaakov-zalman-hollender"] },
     "yisrael-moshe-hollender": { parents: ["h_yz0"], children: ["getzil-hollender"] },

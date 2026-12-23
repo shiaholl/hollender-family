@@ -496,6 +496,23 @@
         "en": "Born Waldman, wife of R' Shlomo Zev Breier z\"l."
       }
     },
+    {
+      "id": "chaim-waldman",
+      "branch": "breuer",
+      "gen": 4,
+      "name": {
+        "yi": "ר' חיים וואלדמאן",
+        "en": "R' Chaim Waldman"
+      },
+      "role": {
+        "yi": "עלטער-עלטער-זיידע (וואלדמאן)",
+        "en": "2x Great-grandfather (Waldman)"
+      },
+      "story": {
+        "yi": "טאטע פון חסיה פריידא תרצה (וואלדמאן) ברייער.",
+        "en": "Father of Chasya Freida Tirtza (Waldman) Breier."
+      }
+    },
     // Generation 4: 2x Great-Grandparents
     {
       "id": "getzil-sarah-hollender",
@@ -2244,6 +2261,16 @@
                   "name": {
                     "yi": "חסיה פריידא תרצה (וואלדמאן)",
                     "en": "Freida (Waldman)"
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "b3b",
+                  "person": "chaim-waldman",
+                  "name": {
+                    "yi": "ר' חיים וואלדמאן",
+                    "en": "R' Chaim Waldman"
                   }
                 }
               }
