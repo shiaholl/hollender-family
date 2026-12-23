@@ -50,10 +50,10 @@
   // === 2. SIBLINGS (Shia & Yides + Grandparents' children) ===
   var SIBLINGS = [
     { id: "sib-shia", side: "shia", name: { yi: "\u05D9\u05D5\u05E9\u05E2", en: "Shia" }, parent: true },
-    { id: "sib-elyakim", side: "shia", name: { yi: "\u05D0\u05DC\u05D9\u05E7\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9\u05D9)", en: "Elyakim Tzvi (Hershy)" } },
-    { id: "sib-mordechai", side: "shia", name: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9", en: "Mordechai" }, image: { src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Mordechai Hollender" }, caption: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Mordechai Hollender, Shia's brother" } } },
+    { id: "sib-elyakim", side: "shia", name: { yi: "\u05D0\u05DC\u05D9\u05E7\u05D9\u05DD \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9\u05D9)", en: "Elyakim Tzvi (Hershy)" }, namesake: {"yi": "הייסט נאך זיין עלטער-זיידן ר' אליקים צבי (געציל) האללענדער ז\"ל", "en": "Named after his great-grandfather R' Elyakim Tzvi (Getzil) Hollender z\"l"} },
+    { id: "sib-mordechai", side: "shia", name: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9", en: "Mordechai" }, namesake: {"yi": "הייסט נאך ר' מרדכי פרידמאן, דער שוחט, דער טאטע פון באבע שרה האללענדער", "en": "Named after R' Mordechai Friedman, the shochet, father of Bubby Sarah Hollender"}, image: { src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Mordechai Hollender" }, caption: { yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Mordechai Hollender, Shia's brother" } } },
     { id: "sib-yisrael-yosef", side: "shia", name: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3", en: "Yisrael Yosef" }, image: { src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Yisroel Yosef Hollender" }, caption: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC \u05D9\u05D5\u05E1\u05E3 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05D1\u05E8\u05D5\u05D3\u05E2\u05E8", en: "Yisroel Yosef Hollender, Shia's brother" } } },
-    { id: "sib-esther-yenta", side: "shia", name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0", en: "Esther Yenta" }, image: { src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Esther Yenta Hollender" }, caption: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E9\u05D5\u05D5\u05E2\u05E1\u05D8\u05E2\u05E8", en: "Esther Yenta Hollender, Shia's sister" } } },
+    { id: "sib-esther-yenta", side: "shia", name: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0", en: "Esther Yenta" }, namesake: {"yi": "הייסט נאך איר עלטער-באבע אסתר יענטא איימער ע\"ה", "en": "Named after her great-grandmother Esther Yenta Eimer a\"h"}, image: { src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", alt: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8", en: "Esther Yenta Hollender" }, caption: { yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8, \u05D9\u05D5\u05E9\u05E2'\u05E1 \u05E9\u05D5\u05D5\u05E2\u05E1\u05D8\u05E2\u05E8", en: "Esther Yenta Hollender, Shia's sister" } } },
     {
       id: "sib-chaim-zanvil",
       side: "shia",
@@ -716,6 +716,10 @@
         "yi": "ראחאוו (מאראמאראש) → קרית יואל (#1732)",
         "en": "Rahov (Maramureș) → Kiryas Yoel (#1732)"
       },
+      "namesake": {
+        "yi": "זיין אור-אייניקל אליקים צבי (הערשי) האללענדער הייסט נאך אים",
+        "en": "His great-grandson Elyakim Tzvi (Hershy) Hollender is named after him"
+      },
       "story": {
         "yi": "די מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו און צוויי פריערדיגע דורות ביז ר' יעקב זלמן האללענדער!",
         "en": "His Kiryas Yoel matzeiva (#1732) showed us the Hollender hometown of Rahov and two earlier generations back to R' Yaakov Zalman Hollender!"
@@ -812,6 +816,10 @@
       dates: { yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05E0\u05E4' \u05D8\u05D1\u05EA \u05EA\u05E9\u05E0"\u05D1 \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05E0\u05E4' \u05D9' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE"\u05D0`, en: "R' Shia: d. Tevet 5752 \xB7 Esther Yenta: d. 10 Nissan 5741" },
       yahrzeit: { yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2: \u05D8\u05D1\u05EA \xB7 \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0: \u05D9' \u05E0\u05D9\u05E1\u05DF", en: "R' Shia: Tevet \xB7 Esther Yenta: 10 Nissan" },
       towns: { yi: "\u05D1\u05E0\u05D9 \u05D1\u05E8\u05E7", en: "Bnei Brak" },
+      namesake: {
+        "yi": "אסתר יענטא האללענדער, טאכטער פון חנה פייגא, הייסט נאך אסתר יענטא איימער ע\"ה",
+        "en": "Esther Yenta Hollender, daughter of Chana Faiga, is named after Esther Yenta Eimer a\"h"
+      },
       story: {
         yi: `\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF \u05E8' \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 (\u05D9"\u05D1/\u05D9"\u05D2 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D1\u05EA \u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05DB"\u05D7 \u05D0\u05D9\u05D9\u05E8 \u05EA\u05E9"\u05D3) \u05DE\u05D9\u05D8 9 \u05E7\u05D9\u05E0\u05D3\u05E2\u05E8 \u05D6\u05E2\u05E0\u05E2\u05DF \u05D0\u05D5\u05DE\u05D2\u05E2\u05E7\u05D5\u05DE\u05E2\u05DF \u05E2"\u05E7 \u05D4\u05E9\u05DD. \u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0'\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF: \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05D1\u05DF \u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05D2' \u05E1\u05D9\u05D5\u05DF) \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D1\u05EA \u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 \u05D4\u05D9\"\u05D3.`,
         en: `R' Shia's parents R' Tzvi ben R' Naftali (12/13 Iyar 5704) & Feiga bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi ben R' Yisrael Moshe (3 Sivan) & Rivkah bas R' Zev Dov \u05D4\u05D9\"\u05D3.`
@@ -1324,8 +1332,8 @@
                             "en": "Parents of Sarah Hollender"
                           },
                           "story": {
-                            "yi": "ר' מרדכי פרידמאן, דער שוחט, און זיין ווייב גיטל געבוירן לאקס, די עלטערן פון שרה האללענדער. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פרידמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
-                            "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks), parents of Sarah Hollender. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav. R' Mordechai Friedman lived from about 1902 to 2002 in New York. Gittel (also recorded as Gitty, Laks) was a daughter of R' Avraham Dovid Wahrman-Lax הי\"ד and Chaya Ruchel (Kirshenbaum)."
+                            "yi": "ר' מרדכי פרידמאן, דער שוחט, און זיין ווייב גיטל געבוירן לאקס, די עלטערן פון שרה האללענדער. זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פרידמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
+                            "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks), parents of Sarah Hollender. His great-great-grandson Mordechai Hollender, son of R' Matisyahu Dov, is named after him. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav. R' Mordechai Friedman lived from about 1902 to 2002 in New York. Gittel (also recorded as Gitty, Laks) was a daughter of R' Avraham Dovid Wahrman-Lax הי\"ד and Chaya Ruchel (Kirshenbaum)."
                           }
                         }
                       }
