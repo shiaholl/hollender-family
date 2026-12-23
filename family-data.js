@@ -308,8 +308,8 @@
       "branch": "hollender",
       "gen": 3,
       "name": {
-        "yi": "פרומעט (ווייס) האללענדער",
-        "en": "Frimet (Weiss) Hollender"
+        "yi": "פרומעט האללענדער (געב' ווייס)",
+        "en": "Frimet Hollender (née Weiss)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן ווייס)",
@@ -370,8 +370,8 @@
       "branch": "zafir",
       "gen": 3,
       "name": {
-        "yi": "רבקה (איימער) זאפיר",
-        "en": "Rivkah (Eimer) Zafir"
+        "yi": "רבקה זאפיר (געב' איימער)",
+        "en": "Rivkah Zafir (née Eimer)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן איימער)",
@@ -426,8 +426,8 @@
       "branch": "eisdorfer",
       "gen": 3,
       "name": {
-        "yi": "יכט (וועבער) אייזדארפער",
-        "en": "Yachet (Weber) Eisdorfer"
+        "yi": "יכט אייזדארפער (געב' וועבער)",
+        "en": "Yachet Eisdorfer (née Weber)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן וועבער)",
@@ -476,8 +476,8 @@
       "branch": "breuer",
       "gen": 3,
       "name": {
-        "yi": "חסיה פריידא תרצה (וואלדמאן) ברייער",
-        "en": "Chasya Freida Tirtza (Waldman) Breier"
+        "yi": "חסיה פריידא תרצה ברייער (געב' וואלדמאן)",
+        "en": "Chasya Freida Tirtza Breier (née Waldman)"
       },
       "role": {
         "yi": "עלטער-באבע (געבוירן וואלדמאן)",
@@ -521,8 +521,8 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "ר' אליקים צבי (געציל) און שרה (פרידמאן) האללענדער",
-        "en": "R' Elyakim Tzvi (Getzil) & Sarah (Friedman) Hollender"
+        "yi": "ר' אליקים צבי (געציל) און שרה (געב' פרידמאן) האללענדער",
+        "en": "R' Elyakim Tzvi (Getzil) & Sarah (née Friedman) Hollender"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און עלטער-עלטער-באבע",
@@ -661,7 +661,7 @@
       id: "moshe-bracha-breuer",
       branch: "breuer",
       gen: 4,
-      name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel (n\xE9e Lichtman) Breier" },
+      name: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05D2\u05E2\u05D1' \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8", en: "R' Moshe & Bracha Eidel (n\xE9e Lichtman) Breier" },
       role: { yi: "\u05E2\u05DC\u05D8\u05E2\u05E8-\u05E2\u05DC\u05D8\u05E2\u05E8-\u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05D1\u05D0\u05D1\u05E2", en: "2x Great-grandparents (Breier)" },
       dates: { yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D1\u05DF \u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4: 1901-1973 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10099) \xB7 \u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF): \u05D2\u05E2\u05D1' 1903, \u05E0\u05E4' \u05D8' \u05E0\u05D9\u05E1\u05DF \u05EA\u05E9\u05DE\"\u05D8 (\u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9, #10464), 86 \u05D9\u05D0\u05E8", en: "R' Moshe ben R' Chaim Aryeh: 1901-1973 (NJ, #10099) · Bracha Eidel (née Lichtman): b. 1903, d. 9 Nissan 5749 (NJ, #10464), age 86" },
       towns: { yi: "\u05D0\u05D5\u05E0\u05D2\u05D0\u05E8\u05DF \u2192 \u05E0\u05D9\u05D5 \u05D3\u05D6\u05E9\u05E2\u05E8\u05D6\u05D9 \xB7 \u05D1\u05E8\u05D9\u05D3\u05E2\u05E8 \u05D0\u05D9\u05DF \u05DE\u05D0\u05E0\u05D8\u05E8\u05E2\u05D0\u05DC \u05D0\u05D5\u05DF \u05E7\u05E8\u05D9\u05EA \u05D9\u05D5\u05D0\u05DC", en: "Hungary \u2192 New Jersey \xB7 sons in Montreal & Kiryas Yoel" },

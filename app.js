@@ -1479,15 +1479,15 @@
 
 
   var FAMILIES = {
-    "sib-elyakim": { spouse: { yi: "העני (גרין)", en: "Henny Green", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
+    "sib-elyakim": { spouse: { yi: "העני האללענדער (געב' גרין)", en: "Henny Hollender (née Green)", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
     "sib-bracha-eidel": { spouse: { yi: "שמילי בראדי", en: "Shmily Brody", img: "./photos/shmily-brody.jpg" }, children: [
       { yi: "חיים יואל", en: "Chaim Yoel" }, { yi: "שרה", en: "Sura" }, { yi: "אברהם יצחק", en: "Avrum Yitzchok" },
       { yi: "מרים", en: "Miriam" }, { yi: "רחל", en: "Ruchel" }, { yi: "יודת", en: "Yides" } ] },
     "sib-yaakov-yosef": { single: true, children: [{ yi: "אברהם יצחק", en: "Avrum Yitzchok", img: "./photos/av-avrum-yitzchok-eisdorfer.jpg", full: "./photos/avrum-yitzchok-eisdorfer.jpg", cap: { yi: "אברהם יצחק אייזדארפער, זון פון יעקב יוסף (יאנקי) אייזדארפער", en: "Avrum Yitzchok Eisdorfer, Yanky's son" } }] },
-    "sib-shmuel-yoel": { spouse: { yi: "ביילא ווירצבערגער", en: "Beilu Wurtzberger", img: "./photos/beilu-eisdorfer.jpg" }, children: [
+    "sib-shmuel-yoel": { spouse: { yi: "ביילא אייזדארפער (געב' ווירצבערגער)", en: "Beilu Eisdorfer (née Wurtzberger)", img: "./photos/beilu-eisdorfer.jpg" }, children: [
       { yi: "מרדכי", en: "Mordechai" }, { yi: "יטי", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg" }, { yi: "שעיה", en: "Shaya" },
       { yi: "רחל", en: "Ruchel" }, { yi: "אייגי", en: "Aigy" } ] },
-    "sib-shimon": { spouse: { yi: "גאלדי שפיצער", en: "Goldy Spitzer", img: "./photos/goldy-eisdorfer.jpg" }, children: [{ yi: "אלי", en: "Eli", img: "./photos/eli-eisdorfer.jpg" }] }
+    "sib-shimon": { spouse: { yi: "גאלדי אייזדארפער (געב' שפיצער)", en: "Goldy Eisdorfer (née Spitzer)", img: "./photos/goldy-eisdorfer.jpg" }, children: [{ yi: "אלי", en: "Eli", img: "./photos/eli-eisdorfer.jpg" }] }
   };
   function familyBlock(id) {
     var f = FAMILIES[id]; if (!f) return "";
@@ -1758,8 +1758,6 @@
   function personLabel(id) {
     var en = enName(id);
     if (en) {
-      if (id === "chana-faiga-hollender") return "Chani Hollender";
-      if (id === "matisyahu-hollender") return "Matis Hollender";
       var sx = sibling(id);
       if (sx && (sx.side === "shia" || sx.side === "yides")) { var s2 = t(D.SIDE_INFO[sx.side].surname); return en + (s2 ? " " + s2 : ""); }
       return en;
