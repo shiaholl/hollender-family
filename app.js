@@ -1024,6 +1024,20 @@
     drawRootsMap(towns);
   }
   // Preferred label spots around each pin, as compass angles (0 = right, 90 = down, 180 = left, 270 = up), in order of preference.
+  // Israel inset outlines: Natural Earth 50m (public domain), simplified and projected.
+  var ROOTS_IL = { w: 213.4, h: 410.0, lon0: 33.55, lat1: 33.45, scale: 100.0, k: 0.853551,
+    land: [
+      "M-42.7 460L-42.7 230.2L-35.9 228.2L-30.4 236.5L-14.7 231.9L9.9 232L30.1 226.9L53.5 214.6L55.3 212.7L80.2 285.4L83.6 300.4L94.6 325.9L115.6 397.3L110.8 401.8L101.3 417.9L92.9 460L-31.8 460L-35.8 447.2L-40.5 437.7L-42.7 435L-42.7 460Z", // EGY
+      "M256.1 460L109.3 460L119.6 409.6L210.4 426L215 424.9L249.8 395.5L256.1 384.6Z", // SAU
+      "M191 71.5L200.1 73.6L205.4 78.3L214.2 91.6L227.9 95.5L233.4 99.3L240.9 106.3L256.1 109.8L256.1 384.6L249.8 395.5L215 424.9L210.4 426L119.6 409.6L122.2 396.6L121.5 389.5L129.6 347.2L135.9 330.8L135.1 325.5L136.4 306.6L135.8 302.9L144 277.7L156.5 246.8L161.3 231.8L158 221.9L163.5 188.8L166.4 177.8L171.5 168.4L169.1 146.5L169.4 134.7L172.6 121.2L170.8 105.4L172.7 80.9L175.9 76.8L186.5 72.1L191 71.5Z", // JOR
+      "M256.1 -50L256.1 109.8L240.9 106.3L233.4 99.3L227.9 95.5L214.2 91.6L205.4 78.3L200.1 73.6L191 71.5L194.9 63L195.6 57.4L199.6 50.6L197.1 46.1L195.9 36.5L193.5 31.7L194.9 28.6L194.3 25.5L192.8 24.1L190.8 15.9L191.4 11.6L195.5 3.4L201.8 -1.5L202.9 -5L206.4 -8.5L211 -11.2L212.1 -13.5L211.4 -14.8L206.7 -17.3L204.2 -21.8L206.4 -28.2L210.7 -33.4L217 -38.2L226.1 -39L238.9 -37.7L240.3 -38.9L240.1 -40.5L233.2 -44.4L232.8 -47.5L234.1 -50Z", // SYR
+      "M234.1 -50L232.8 -47.5L233.2 -44.4L240.1 -40.5L240.3 -38.9L238.9 -37.7L226.1 -39L217 -38.2L210.7 -33.4L206.4 -28.2L204.2 -21.8L206.7 -17.3L211.4 -14.8L212.1 -13.5L211 -11.2L206.4 -8.5L202.9 -5L201.8 -1.5L191 8L177.3 17.5L175.2 20.9L173.2 17.9L169.2 20L165.9 33.1L158.9 37.4L142.8 35.8L133 36.6L141.1 19.1L145.2 5.7L152.4 -5.3L167.4 -43L171.3 -50Z", // LBN
+      "M79.2 186.5L83.1 190.8L83.3 192.4L68.3 208.7L68.1 215.7L59.3 224.2L55.3 212.7L71.5 196.6L79.2 186.5ZM170.8 105.4L172.6 121.2L169.4 134.7L169.1 146.5L171.5 168.4L166.4 177.8L162.2 197.1L158.6 196.7L147.4 202.7L132.4 208.4L115.9 209.9L113.6 208.2L112.9 205.3L119.6 184.8L126.7 177.7L136.9 171.6L141.2 170L140.7 167.4L134.6 163.3L128.3 161.2L122.3 163.3L120.4 162.7L119.8 160.9L121.9 158.4L122.9 153.7L120 128.9L124.7 111.2L129.3 99L140.3 91.6L154.7 94.3L156.8 95.7L158.1 99.9L165.1 104.8L170.8 105.4Z", // PSX
+      "M195.5 3.4L191.4 11.6L190.8 15.9L192.8 24.1L194.3 25.5L194.9 28.6L193.5 31.7L195.9 36.5L197.1 46.1L199.6 50.6L195.6 57.4L194.9 63L191 71.5L186.5 72.1L175.9 76.8L172.7 80.9L170.8 105.4L165.1 104.8L158.1 99.9L156.8 95.7L154.7 94.3L140.3 91.6L129.3 99L124.7 111.2L120 128.9L122.9 153.7L121.9 158.4L119.8 160.9L120.4 162.7L122.3 163.3L128.3 161.2L134.6 163.3L140.7 167.4L141.2 170L136.9 171.6L126.7 177.7L119.6 184.8L112.9 205.3L113.6 208.2L115.9 209.9L132.4 208.4L147.4 202.7L158.6 196.7L162.2 197.1L158 221.9L161.3 231.8L156.5 246.8L144 277.7L135.8 302.9L136.4 306.6L135.1 325.5L135.9 330.8L129.6 347.2L121.5 389.5L115.6 397.3L94.6 325.9L83.6 300.4L80.2 285.4L59.3 224.2L68.1 215.7L68.3 208.7L83.3 192.4L83.1 190.8L79.2 186.5L96.3 155.4L107 125.4L117.1 83.6L124.3 62.3L130.3 48.3L133 36.6L142.8 35.8L158.9 37.4L165.9 33.1L169.2 20L173.2 17.9L175.2 20.9L177.3 17.5L186.5 11.7L195.5 3.4Z", // ISR
+    ],
+    lakes: ["M173.7 172.6L170.3 209.1L168.2 212.3L159.9 212.5L158.2 210.2L158.1 195.8L159.7 183.1L163.2 174L168.3 169.4L171.5 168.4L173.7 172.6Z", "M168.4 227.3L166.3 234.5L163 235.4L159.3 234.6L157.2 231.5L155.9 227.2L156.4 223.4L158 221.9L161.8 221.8L165.9 224.5L168.4 227.3Z", "M177.7 66.8L176.3 70.1L173 73L170.8 70L169.3 64.7L169.8 59.4L172 55.8L174.9 55L176.9 57.2L178 61.6L177.7 66.8Z"]
+  };
+  var ROOTS_IL_BOX = { x: 766, y: 372, w: 246, h: 316 };
   var ROOTS_PREF = {
     zlotchov: [300, 270, 330, 0, 240],
     premishlan: [180, 210, 150, 240, 120],
@@ -1062,6 +1076,28 @@
       '<path d="M0 -23L0 0L-5.5 0Z" class="rc-north"/><path d="M0 -23L0 0L5.5 0Z" class="rc-north2"/>' +
       '<text y="-30" class="rc-n">' + (yi() ? "צ" : "N") + '</text></g>';
   }
+  function rootsIsraelXY(lat, lng) {
+    var I = ROOTS_IL, B = ROOTS_IL_BOX;
+    var top = 8, bottom = 34;
+    var sc = Math.min((B.w - 12) / I.w, (B.h - top - bottom) / I.h);
+    var ox = B.x + (B.w - I.w * sc) / 2, oy = B.y + top + ((B.h - top - bottom) - I.h * sc) / 2;
+    return [ox + (lng - I.lon0) * I.k * I.scale * sc, oy + (I.lat1 - lat) * I.scale * sc, sc];
+  }
+  function rootsIsraelInset(showTown) {
+    var I = ROOTS_IL, B = ROOTS_IL_BOX;
+    var o = rootsIsraelXY(I.lat1, I.lon0), sc = o[2];
+    var s = '<g class="roots-il">';
+    s += '<defs><clipPath id="rootsIlClip"><rect x="' + (B.x + 3) + '" y="' + (B.y + 3) + '" width="' + (B.w - 6) + '" height="' + (B.h - 6) + '" rx="5"/></clipPath></defs>';
+    s += '<g clip-path="url(#rootsIlClip)">';
+    s += '<rect class="roots-sea" x="' + B.x + '" y="' + B.y + '" width="' + B.w + '" height="' + B.h + '"/>';
+    s += '<g transform="translate(' + o[0].toFixed(2) + ' ' + o[1].toFixed(2) + ') scale(' + sc.toFixed(4) + ')">';
+    s += '<g class="roots-land">' + I.land.map(function (d) { return '<path d="' + d + '"/>'; }).join("") + '</g>';
+    s += '<g class="roots-lakes">' + I.lakes.map(function (d) { return '<path d="' + d + '"/>'; }).join("") + '</g>';
+    s += '</g></g>';
+    s += '<rect class="roots-il-frame" x="' + B.x + '" y="' + B.y + '" width="' + B.w + '" height="' + B.h + '" rx="7"/>';
+    s += '<rect class="roots-il-frame thin" x="' + (B.x + 4) + '" y="' + (B.y + 4) + '" width="' + (B.w - 8) + '" height="' + (B.h - 8) + '" rx="5"/>';
+    return s + '</g>';
+  }
   function rootsSvg() {
     var G = ROOTS_GEO;
     var s = '<svg class="roots-svg" viewBox="0 0 ' + G.w + ' ' + G.h + '" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">';
@@ -1086,6 +1122,7 @@
       }
     });
     s += '</g>';
+    s += rootsIsraelInset();
     s += '<rect class="roots-frame" x="7" y="7" width="' + (G.w - 14) + '" height="' + (G.h - 14) + '" rx="6"/>';
     s += '<rect class="roots-frame thin" x="13" y="13" width="' + (G.w - 26) + '" height="' + (G.h - 26) + '" rx="4"/>';
     s += '</svg>';
@@ -1105,13 +1142,22 @@
       var p = rootsXY(c.lat, c.lon);
       return '<span class="roots-clabel" aria-hidden="true" style="left:' + (p[0] / G.w * 100).toFixed(3) + '%;top:' + (p[1] / G.h * 100).toFixed(3) + '%">' + esc(yi() ? c.yi : c.en) + '</span>';
     }).join("");
+    var B = ROOTS_IL_BOX;
+    h += '<span class="roots-il-title" aria-hidden="true" style="left:' + ((B.x + B.w / 2) / G.w * 100).toFixed(3) + '%;top:' + ((B.y + B.h - 8) / G.h * 100).toFixed(3) + '%">' + (yi() ? "ארץ ישראל" : "Israel") + '</span>';
+    var bb = towns.filter(function (tw) { return tw.id === "bnei-brak"; })[0];
+    var ilPins = "", ilLabels = "";
+    if (bb) {
+      var q = rootsIsraelXY(bb.lat, bb.lng);
+      ilPins = rootsPinHtml(bb, q[0] / G.w * 100, q[1] / G.h * 100).replace('class="rp-town', 'class="rp-town il');
+      ilLabels = '<button type="button" class="rp-label il' + (state.town === bb.id ? " active" : "") + '" data-place="' + bb.id + '" data-mlabel="' + bb.id + '" tabindex="-1" style="--c:' + townColor(bb.id) + '">' + esc(t(MAP_SHORT[bb.id])) + '</button>';
+    }
     h += eu.map(function (tw) {
       var p = rootsXY(tw.lat, tw.lng);
       return rootsPinHtml(tw, p[0] / G.w * 100, p[1] / G.h * 100);
-    }).join("");
+    }).join("") + ilPins;
     h += eu.map(function (tw) {
       return '<button type="button" class="rp-label' + (state.town === tw.id ? " active" : "") + '" data-place="' + tw.id + '" data-mlabel="' + tw.id + '" tabindex="-1" style="--c:' + townColor(tw.id) + '">' + esc(t(MAP_SHORT[tw.id])) + '</button>';
-    }).join("");
+    }).join("") + ilLabels;
     h += '</div>';
     return h;
   }
@@ -1123,8 +1169,7 @@
   }
   function rootsAwayHtml(towns) {
     var groups = [
-      { k: "america", yi: "ניו יארק און מאנטרעאל", en: "New York & Montreal", order: ["montreal", "kiryas-yoel", "suffern", "williamsburg", "boro-park"] },
-      { k: "israel", yi: "ארץ ישראל", en: "Israel", order: ["bnei-brak"] }
+      { k: "america", yi: "ניו יארק און מאנטרעאל", en: "New York & Montreal", order: ["montreal", "kiryas-yoel", "suffern", "williamsburg", "boro-park"] }
     ];
     var h = groups.map(function (g) {
       var list = towns.filter(function (tw) { return MAP_REGION[tw.id] === g.k; });
@@ -1163,6 +1208,12 @@
     var cp = rootsXY(51.25, 14.75);
     var ccx = cp[0] / ROOTS_GEO.w * W, ccy = cp[1] / ROOTS_GEO.h * H, cr = 34 * W / ROOTS_GEO.w + 6;
     obstacles.push({ x0: ccx - cr, y0: ccy - cr - 8, x1: ccx + cr, y1: ccy + cr });
+    // keep European labels off the Israel inset
+    var IB = ROOTS_IL_BOX, kx = W / ROOTS_GEO.w, ky = H / ROOTS_GEO.h;
+    var insetBox = { x0: IB.x * kx, y0: IB.y * ky, x1: (IB.x + IB.w) * kx, y1: (IB.y + IB.h) * ky };
+    obstacles.push(insetBox);
+    var ilTitle = eu.querySelector(".roots-il-title");
+    if (ilTitle) { ilTitle.style.fontSize = ""; }
     var placed = [];
     var order = labels.slice().sort(function (a, b) {
       var pa = pinPos[a.getAttribute("data-mlabel")], pb = pinPos[b.getAttribute("data-mlabel")];
@@ -1170,13 +1221,15 @@
     });
     var leaders = [];
     var gap0 = narrow ? 5 : 6;
+    var ilTitleH = ilTitle ? ilTitle.offsetHeight : 0;
     order.forEach(function (lb) {
       var id = lb.getAttribute("data-mlabel");
       var pos = pinPos[id];
       if (!pos) { lb.style.display = "none"; return; }
       lb.style.display = "";
       var lw = lb.offsetWidth, lh = lb.offsetHeight;
-      var prefs = ROOTS_PREF[id] || [0, 180, 270, 90];
+      var prefs = ROOTS_PREF[id] || (id === "bnei-brak" ? [0, 45, 315, 90, 270] : [0, 180, 270, 90]);
+      var inInset = id === "bnei-brak";
       var best = null;
       var radii = narrow ? [gap0, gap0 + 7, gap0 + 15, gap0 + 24, gap0 + 34, gap0 + 46] : [gap0, gap0 + 10, gap0 + 22, gap0 + 36, gap0 + 52];
       var cands = [];
@@ -1197,8 +1250,10 @@
           var cx = pos[0] + ux * dist, cy = pos[1] + uy * dist;
           var box = { x0: cx - lw / 2, y0: cy - lh / 2, x1: cx + lw / 2, y1: cy + lh / 2 };
           var m = 5;
-          if (box.x0 < m || box.y0 < m || box.x1 > W - m || box.y1 > H - m) continue;
-          var hitsPin = obstacles.some(function (o) { return rectsHit(box, o, 2); });
+          if (inInset) {
+            if (box.x0 < insetBox.x0 + 5 || box.x1 > insetBox.x1 - 5 || box.y0 < insetBox.y0 + 5 || box.y1 > insetBox.y1 - (ilTitleH + 8)) continue;
+          } else if (box.x0 < m || box.y0 < m || box.x1 > W - m || box.y1 > H - m) continue;
+          var hitsPin = obstacles.some(function (o) { return inInset && o === insetBox ? false : rectsHit(box, o, 2); });
           var hitsLabel = placed.some(function (o) { return rectsHit(box, o, narrow ? 3 : 4); });
           if (hitsPin || hitsLabel) continue;
           cands.push({ box: box, r: radii[ri], score: ri * 10 + rank });

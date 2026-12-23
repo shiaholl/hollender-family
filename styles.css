@@ -735,3 +735,13 @@ html[lang=yi] .roots-clabel{letter-spacing:.04em;text-transform:none;font-weight
   .meet-details .root h3{font-size:15px}
 }
 @media print{.meet-details>summary{display:none}.meet-details .conv{display:grid}}
+
+/* Israel inset in the corner of the Roots Map */
+.roots-land path{vector-effect:non-scaling-stroke}
+.roots-lakes path{vector-effect:non-scaling-stroke}
+.roots-il-frame{fill:none;stroke:#B39A6E;stroke-width:2.2}
+.roots-il-frame.thin{stroke:#C9B691;stroke-width:1}
+.roots-il-title{position:absolute;transform:translate(-50%,-100%);pointer-events:none;white-space:nowrap;z-index:2;
+  font:700 clamp(11px,1.5vw,18px)/1.2 var(--serif);color:#6E5429;letter-spacing:.06em;text-transform:uppercase}
+html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
+.roots-aways{grid-template-columns:1fr}
