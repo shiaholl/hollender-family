@@ -959,8 +959,8 @@
         "en": "Rahov, Maramureș"
       },
       "story": {
-        "yi": "ר' ישראל משה בן ר' יעקב זלמן האללענדער הי\"ד און זיין פרוי אלטא ... גאלדא בת ר' אברהם משה הי\"ד, וועלכע איז אומגעקומען מיט אירע קינדער כ\"ה אייר תש\"ד. זייער זון ר' געציל האט איבערגעלעבט און געבויט א דור ישרים. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, א זון פון יעקב זלמן פריד. אלטא גאלדא (אויך פארשריבן אלטא גענענטשא גאלדא) איז געבוירן געווארן שפינדל, א טאכטער פון אברהם משה שפינדל און חיה דבורה.",
-        "en": "R' Yisrael Moshe ben R' Yaakov Zalman Hollender הי\"ד and Alta ... Golda bas R' Avraham Moshe הי\"ד (murdered with her children 25 Iyar 5704). Their son R' Getzil survived and rebuilt. Family records list R' Yisrael Moshe as born Fried, a son of Jacob Zalman Fried. Alta Golda (also recorded as Alta Genentza Golde) was born Schpindel, a daughter of Avraham Moshe Schpindel and Chaya Devorah."
+        "yi": "ר' ישראל משה בן ר' יעקב זלמן האללענדער הי\"ד און זיין פרוי אלטא מענצא גאלדא בת ר' אברהם משה הי\"ד, וועלכע איז אומגעקומען מיט אירע קינדער כ\"ה אייר תש\"ד. זייער זון ר' געציל האט איבערגעלעבט און געבויט א דור ישרים. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, א זון פון יעקב זלמן פריד. אלטא מענצא גאלדא איז געבוירן געווארן שפינדל, א טאכטער פון אברהם משה שפינדל און חיה דבורה.",
+        "en": "R' Yisrael Moshe ben R' Yaakov Zalman Hollender הי\"ד and Alta Mentza Golda bas R' Avraham Moshe הי\"ד (murdered with her children 25 Iyar 5704). Their son R' Getzil survived and rebuilt. Family records list R' Yisrael Moshe as born Fried, a son of Jacob Zalman Fried. Alta Mentza Golda was born Schpindel, a daughter of Avraham Moshe Schpindel and Chaya Devorah."
       }
     },
     {
@@ -1295,6 +1295,7 @@
                 }
               },
               {
+                "beside": true,
                 "tracks": [
                   [
                     {

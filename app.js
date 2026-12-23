@@ -13,7 +13,7 @@
   function el(html) { var d = document.createElement("div"); d.innerHTML = html.trim(); return d.firstElementChild; }
 
   var SIDE_BRANCH = { shia: "hollender", yides: "eisdorfer", hollender: "hollender", zafir: "zafir", eisdorfer: "eisdorfer", breier: "breuer" };
-  var COLORS = { hollender: "#8B3A3A", zafir: "#2F5D50", eisdorfer: "#9A6B16", breuer: "#3D5A73", shared: "#8A6A3B", gold: "#B8892B" };
+  var COLORS = { hollender: "#8E4A45", zafir: "#3C6759", eisdorfer: "#96702F", breuer: "#47637A", shared: "#8A6E45", gold: "#8A6E45" };
 
   // Extra archival photos with captions documented in the family research notes.
   var EXTRA = [
@@ -34,7 +34,7 @@
     { id: "x23", kind: "documents", src: "./photos/crop_evening-star_1962-10-19_p28_funeral.jpg", ratio: "1251/1699", title: { yi: "צייטונג 1962, באריכט פון דער לוויה (Evening Star)", en: "1962 newspaper, Funeral report (Evening Star)" }, caption: { yi: "וואשינגטאן עוונינג סטאר, 19 אקטאבער 1962, זייט 28, געקומען פון טשעכאסלאוואקיי מיט זיין ווייב און פינף קינדער", en: "Washington Evening Star, Oct 19, 1962, p. 28, came from Czechoslovakia with his wife and five children" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" }, people: ["dov-eisdorfer"], url: "https://www.loc.gov/resource/sn83045462/1962-10-19/ed-1/?sp=28" },
     { id: "x24", kind: "documents", src: "./photos/crop_phoenix-jewish-news_1962-11-09_p1_jta.jpg", ratio: "878/1346", title: { yi: "צייטונג 1962, JTA באריכט (Phoenix Jewish News)", en: "1962 newspaper, JTA follow-up (Phoenix Jewish News)" }, caption: { yi: "פעניקס דזשואיש ניוס, 9 נאוועמבער 1962, זייט 1, בארויבט פון $2,000 ישיבה-נדבות פאר שמחת תורה", en: "Phoenix Jewish News, Nov 9, 1962, p. 1, robbed of $2,000 in yeshiva donations for Simchas Torah" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" }, people: ["dov-eisdorfer"], url: "https://www.loc.gov/resource/sn78001213/1962-11-09/ed-1/?sp=1" },
     { id: "x19", kind: "portraits", src: "./photos/hollender-vintage-wedding.jpg", ratio: "900/1122", title: { yi: "חתונה בילד, ר' יעקב זלמן און פרומעט האללענדער", en: "Wedding photo, R' Yaakov Zalman & Frimet Hollender" }, caption: { yi: "ר' יעקב זלמן און פרומעט (ווייס) האללענדער", en: "R' Yaakov Zalman & Frimet (Weiss) Hollender" }, branch: { yi: "האללענדער", en: "Hollender" } },
-    { id: "x20", kind: "portraits", src: "./photos/hollender-vintage-family.jpg", ratio: "880/1444", title: { yi: "אלטע משפחה בילד, ר' יעקב זלמן און פרומעט האללענדער מיט קינדער", en: "Vintage family photo, R' Yaakov Zalman & Frimet Hollender with children" }, caption: { yi: "ר' יעקב זלמן און פרומעט מיט זייערע קינדער", en: "R' Yaakov Zalman & Frimet with their children" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "x20", kind: "portraits", src: "./photos/hollender-vintage-family.jpg", ratio: "880/1444", title: { yi: "אלטע משפחה בילד, ר' געציל (אליקים צבי) און שרה האללענדער מיט זייערע זין", en: "Vintage family photo, R' Getzil (Elyakim Tzvi) & Sarah Hollender with their sons" }, caption: { yi: "ר' געציל און שרה האללענדער מיט זייערע זין (ר' יעקב זלמן איז דער ערשטער יונגל פון רעכטס)", en: "R' Getzil & Sarah Hollender with their sons (R' Yaakov Zalman is the first boy from the right)" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breier ben R' Chaim Aryeh" }, caption: { yi: "סאטמארער בית החיים, ניו דזשערזי (#10099), כ' אב תשל\"ג", en: "Satmar cemetery, New Jersey (#10099), 20 Av 5733" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x25", kind: "matzeivos", src: "./photos/matzeiva-getzil-hollender.jpg", ratio: "1206/2580", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, caption: { yi: 'קרית יואל (#1732), כ"א כסלו תשנ"ז', en: "Kiryas Yoel (#1732), 21 Kislev 5757" }, branch: { yi: "האללענדער", en: "Hollender" } },
     {"id": "x26", "kind": "matzeivos", "src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "people": ["moshe-bracha-breuer", "b4b", "b5"], "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breier a\"h"}, "caption": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט, מיט איר יחוס צום ישמח משה און בני יששכר", "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749, with her Yismach Moshe and Bnei Yissaschar lineage"}, "branch": {"yi": "ברייער", "en": "Breier"}},
@@ -173,7 +173,7 @@
 
   // ---------- header ----------
   var TABS = [
-    { key: "tree", yi: "יוחס", en: "Family Tree" },
+    { key: "tree", yi: "יוחס", en: "Family Tree", enShort: "Tree" },
     { key: "map", yi: "מאפע", en: "Roots Map" },
     { key: "stories", yi: "מעשיות", en: "Stories" },
     { key: "photos", yi: "בילדער", en: "Photos" },
@@ -189,7 +189,9 @@
     pb.title = pl; pb.setAttribute("aria-label", pl);
     pb.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8V3h10v5"/><rect x="3" y="8" width="18" height="9" rx="2"/><path d="M7 14h10v7H7z"/><circle cx="17.5" cy="11" r=".6" fill="currentColor"/></svg>';
     document.getElementById("tabs").innerHTML = TABS.map(function (tb) {
-      return '<button class="tab" role="tab" data-tab="' + tb.key + '" aria-selected="' + (state.tab === tb.key) + '">' + esc(yi() ? tb.yi : tb.en) + "</button>";
+      var lbl = yi() ? tb.yi : tb.en;
+      if (!yi() && tb.enShort) return '<button class="tab" role="tab" data-tab="' + tb.key + '" aria-selected="' + (state.tab === tb.key) + '" aria-label="' + esc(tb.en) + '"><span class="tab-long" aria-hidden="true">' + esc(tb.en) + '</span><span class="tab-short" aria-hidden="true">' + esc(tb.enShort) + "</span></button>";
+      return '<button class="tab" role="tab" data-tab="' + tb.key + '" aria-selected="' + (state.tab === tb.key) + '">' + esc(lbl) + "</button>";
     }).join("");
   }
 
@@ -293,19 +295,42 @@
     e.board.classList.toggle("tpz-anim", !!animate);
     e.board.style.transform = "translate(" + tpz.x.toFixed(1) + "px," + tpz.y.toFixed(1) + "px) scale(" + tpz.s.toFixed(4) + ")";
   }
+  function tpzFitScale() {
+    var span = tpzFocusSpan();
+    var w = Math.max(40, span.x1 - span.x0);
+    return Math.min(1, (tpz.sw - 8) / w);
+  }
   function tpzFit(animate) {
     if (!tpzMeasure()) return;
     var span = tpzFocusSpan();
-    var w = Math.max(40, span.x1 - span.x0);
-    var s = Math.min(1, (tpz.sw - 8) / w);
-    tpz.fit = s; tpz.s = s;
+    var s = tpzFitScale();
+    tpz.fit = s; tpz.s = s; tpz.mode = "fit";
     tpz.x = tpz.sw / 2 - ((span.x0 + span.x1) / 2) * s;
+    tpz.y = 0;
+    tpzClamp(); tpzApply(animate);
+  }
+  // Phone start view: zoomed in on the top of the tree (the children, Shia and Yides), centered, at a readable scale.
+  // The reset button still goes back to the full overview (tpzFit).
+  var TPZ_TOP_SCALE = 0.8;
+  function tpzInitial(animate) {
+    if (!tpzMeasure()) return;
+    tpz.fit = tpzFitScale();
+    var s = Math.max(tpz.fit, Math.min(1, TPZ_TOP_SCALE));
+    if (s <= tpz.fit + 0.002) { tpzFit(animate); return; }
+    var e = tpzEls(), cx = tpz.bw / 2;
+    var top = e.board.querySelector(".children");
+    // Use the scale the board is actually drawn at: after a re-render (language or branch change) the new board starts unscaled.
+    var cur = new DOMMatrix(getComputedStyle(e.board).transform).a || 1;
+    if (top) { var br = e.board.getBoundingClientRect(), tr = top.getBoundingClientRect(); cx = (tr.left - br.left + tr.width / 2) / cur; }
+    tpz.s = s; tpz.mode = "initial";
+    tpz.x = tpz.sw / 2 - cx * s;
     tpz.y = 0;
     tpzClamp(); tpzApply(animate);
   }
   function tpzZoomBy(factor, cx, cy, animate) {
     if (!tpzMeasure()) return;
     var ns = Math.max(tpz.fit * 0.9, Math.min(2.2, tpz.s * factor));
+    tpz.mode = "custom";
     if (cx == null) { cx = tpz.sw / 2; cy = tpz.sh / 2; }
     var bx = (cx - tpz.x) / tpz.s, by = (cy - tpz.y) / tpz.s;
     tpz.s = ns; tpz.x = cx - bx * ns; tpz.y = cy - by * ns;
@@ -328,12 +353,12 @@
     var stage = e.stage;
     var key = state.branch + "|" + state.lang + "|" + Math.round(window.innerWidth);
     tpzMeasure();
-    if (tpz.key !== key) { tpz.key = key; tpzFit(false); }
+    if (tpz.key !== key) { tpz.key = key; tpzInitial(false); }
     else { tpz.s = Math.max(tpz.fit * 0.9, tpz.s); tpzClamp(); tpzApply(false); }
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () {
       if (!tpzMeasure()) return;
       var span = tpzFocusSpan(); var f = Math.min(1, (tpz.sw - 8) / Math.max(40, span.x1 - span.x0));
-      if (Math.abs(f - tpz.fit) > 0.002) { var wasFit = Math.abs(tpz.s - tpz.fit) < 0.002; tpz.fit = f; if (wasFit) { tpzFit(false); return; } }
+      if (Math.abs(f - tpz.fit) > 0.002) { var wasFit = Math.abs(tpz.s - tpz.fit) < 0.002; tpz.fit = f; if (wasFit && tpz.mode !== "initial") { tpzFit(false); return; } if (tpz.mode === "initial") { tpzInitial(false); return; } }
       tpzClamp(); tpzApply(false);
     });
 
@@ -362,6 +387,7 @@
         var r = stage.getBoundingClientRect();
         var mx = (a.x + b.x) / 2 - r.left, my = (a.y + b.y) / 2 - r.top;
         var ns = Math.max(tpz.fit * 0.9, Math.min(2.2, pinch.s * dist(a, b) / Math.max(1, pinch.d)));
+        tpz.mode = "custom";
         var bx = (pinch.mx - pinch.x) / pinch.s, by = (pinch.my - pinch.y) / pinch.s;
         tpz.s = ns; tpz.x = mx - bx * ns; tpz.y = my - by * ns;
         tpzClamp(); tpzApply(false);
@@ -406,7 +432,7 @@
       if (state.tab !== "tree") { tpzWasMobile = tpzMobile(); return; }
       var m = tpzMobile();
       if (m !== tpzWasMobile) { tpzWasMobile = m; tpz.key = null; renderTree(); return; }
-      if (m && tpzMeasure()) { tpz.key = null; tpz.key = state.branch + "|" + state.lang + "|" + Math.round(window.innerWidth); tpzFit(false); }
+      if (m && tpzMeasure()) { tpz.key = null; tpz.key = state.branch + "|" + state.lang + "|" + Math.round(window.innerWidth); tpzInitial(false); }
     }, 150);
   });
 
@@ -974,7 +1000,7 @@
     if (ls) {
       ls.setAttribute("viewBox", "0 0 " + W + " " + H);
       ls.innerHTML = leaders.map(function (l) {
-        return '<line x1="' + l.x0.toFixed(1) + '" y1="' + l.y0.toFixed(1) + '" x2="' + l.x1.toFixed(1) + '" y2="' + l.y1.toFixed(1) + '" stroke="' + (l.c || "#8A6A3B").trim() + '"/>';
+        return '<line x1="' + l.x0.toFixed(1) + '" y1="' + l.y0.toFixed(1) + '" x2="' + l.x1.toFixed(1) + '" y2="' + l.y1.toFixed(1) + '" stroke="' + (l.c || "#8A6E45").trim() + '"/>';
       }).join("");
     }
   }
@@ -1062,6 +1088,26 @@
   function stepLb(d) { var n = state.lbList.length; state.lb = (state.lb + d + n) % n; showLb(); }
 
 
+  // Yiddish spouse label matched to the card's person: a woman's card shows her husband (מאן), a man's card shows his wife (ווייב)
+  var FEMALE_IDS = ("sib-yides sib-bracha-eidel sib-esther-yenta sib-sarah gp-h-2 gp-h-3 gp-h-5 gp-z-3 gp-z-6 gp-e-4 gp-e-6 " +
+    "gp-b-4 gp-b-5 gp-b-6 gp-b-7 gp-b-8 gp-b-9 leah-klein chana-faiga-hollender frimet-hollender rivkah-zafir yachet-eisdorfer " +
+    "esther-perl-eisdorfer rachel-eisdorfer fraida-breuer sarah-hollender").split(" ");
+  function isFemale(id) { return FEMALE_IDS.indexOf(id) >= 0; }
+  function spouseLabelYi(id) { return isFemale(id) ? "מאן" : "ווייב"; }
+  // Singular subtitle for one sibling, aunt or uncle instead of the plural group label
+  var GP_SIB_SIDES = { hollender: 1, zafir: 1, eisdorfer: 1, breier: 1 };
+  function siblingRole(s) {
+    var f = isFemale(s.id);
+    if (s.side === "shia" || s.side === "yides") {
+      if (s.parent) return "";
+      var who = s.side === "shia" ? { yi: "יושע", en: "Shia" } : { yi: "יודת", en: "Yides" };
+      return yi() ? (f ? "שוועסטער פון " : "ברודער פון ") + who.yi : (f ? "Sister of " : "Brother of ") + who.en;
+    }
+    if (!GP_SIB_SIDES[s.side]) return null;
+    if (s.parent) return "";  // the parent himself or herself: just "Shia's father" etc.
+    var aunt = { hollender: { yi: "יושע'ס טאטע", en: "Shia's father" }, zafir: { yi: "יושע'ס מאמע", en: "Shia's mother" }, eisdorfer: { yi: "יודת'ס טאטע", en: "Yides's father" }, breier: { yi: "יודת'ס מאמע", en: "Yides's mother" } }[s.side];
+    return yi() ? (f ? "שוועסטער פון " : "ברודער פון ") + aunt.yi : (f ? "Sister of " : "Brother of ") + aunt.en;
+  }
   var FAMILIES = {
     "sib-elyakim": { spouse: { yi: "העני האללענדער (גרין)", en: "Henny Hollender (Green)", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
     "sib-bracha-eidel": { spouse: { yi: "שמילי בראדי", en: "Shmily Brody", img: "./photos/shmily-brody.jpg" }, children: [
@@ -1114,7 +1160,7 @@
     function closeTag(o) { return (o.open || o.img) ? "</button>" : "</span>"; }
     var h = "";
     if (f.spouse) {
-      h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true">⚭</span>' + (yi() ? "מאן אדער ווייב" : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
+      h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true">⚭</span>' + (yi() ? spouseLabelYi(id) : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
     }
     if (f.children && f.children.length) {
       h += '<div class="rel-row fam-rel" data-fam="children"><div class="rel-k"><span class="rel-ico" aria-hidden="true">↓</span>' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</div><div class="rel-v fam-kids">' +
@@ -1160,10 +1206,15 @@
     ],
     "getzil-sarah-hollender": [
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" } },
-      { src: "./photos/matzeiva-sarah-hollender-1211.jpg", title: { yi: "מצבה: שרה האללענדער (פריעדמאן)", en: "Matzeiva: Sarah Hollender (Friedman)" } }
+      { src: "./photos/matzeiva-sarah-hollender-1211.jpg", title: { yi: "מצבה: שרה האללענדער (פריעדמאן)", en: "Matzeiva: Sarah Hollender (Friedman)" } },
+      { src: "./photos/hollender-vintage-family.jpg", title: { yi: "אלטע משפחה בילד, ר' געציל און שרה האללענדער מיט זייערע זין (ר' יעקב זלמן איז דער ערשטער יונגל פון רעכטס)", en: "Vintage family photo, R' Getzil & Sarah Hollender with their sons (R' Yaakov Zalman is the first boy from the right)" } }
+    ],
+    "sarah-hollender": [
+      { src: "./photos/hollender-vintage-family.jpg", title: { yi: "אלטע משפחה בילד, ר' געציל און שרה האללענדער מיט זייערע זין (ר' יעקב זלמן איז דער ערשטער יונגל פון רעכטס)", en: "Vintage family photo, R' Getzil & Sarah Hollender with their sons (R' Yaakov Zalman is the first boy from the right)" } }
     ],
     "getzil-hollender": [
-      { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, sub: { yi: "קרית יואל (#1732), כ\"א כסלו תשנ\"ז", en: "Kiryas Yoel (#1732), 21 Kislev 5757" } }
+      { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, sub: { yi: "קרית יואל (#1732), כ\"א כסלו תשנ\"ז", en: "Kiryas Yoel (#1732), 21 Kislev 5757" } },
+      { src: "./photos/hollender-vintage-family.jpg", title: { yi: "אלטע משפחה בילד, ר' געציל און שרה האללענדער מיט זייערע זין (ר' יעקב זלמן איז דער ערשטער יונגל פון רעכטס)", en: "Vintage family photo, R' Getzil & Sarah Hollender with their sons (R' Yaakov Zalman is the first boy from the right)" } }
     ],
     "shlomo-zev-breuer": [
       { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shloma Zev Breier z\"l with Avrum Yitzchok" } },
@@ -1203,7 +1254,7 @@
     ],
     "yaakov-zalman-hollender": [
       { src: "./photos/hollender-vintage-wedding.jpg", title: { yi: "חתונה בילד, ר' יעקב זלמן און פרומעט האללענדער", en: "Wedding photo, R' Yaakov Zalman & Frimet Hollender" } },
-      { src: "./photos/hollender-vintage-family.jpg", title: { yi: "אלטע משפחה בילד, ר' יעקב זלמן און פרומעט האללענדער מיט קינדער", en: "Vintage family photo, R' Yaakov Zalman & Frimet Hollender with children" } }
+      { src: "./photos/hollender-vintage-family.jpg", title: { yi: "אלטע משפחה בילד, ר' געציל און שרה האללענדער מיט זייערע זין (ר' יעקב זלמן איז דער ערשטער יונגל פון רעכטס)", en: "Vintage family photo, R' Getzil & Sarah Hollender with their sons (R' Yaakov Zalman is the first boy from the right)" } }
     ],
     "buczacz-rav": [
       { src: "./photos/buczacz-great-synagogue.jpg", title: { yi: "די גרויסע שול אין בוטשאטש (פאר דער מלחמה)", en: "The Great Synagogue of Buczacz (pre-war)" }, sub: { yi: "וויקימעדיא, רשות הרבים", en: "Wikimedia Commons, Public Domain" } },
@@ -1394,7 +1445,7 @@
     "1962-wagner-telegram.jpg": ["dov-eisdorfer"],
     "debrecen-32-simonffy-house.jpg": ["avraham-yitzchak-eisdorfer"],
     "hollender-vintage-wedding.jpg": ["yaakov-zalman-hollender"],
-    "hollender-vintage-family.jpg": ["yaakov-zalman-hollender"],
+    "hollender-vintage-family.jpg": ["getzil-hollender", "sarah-hollender", "yaakov-zalman-hollender"],
     "nitra-yeshiva-1.jpg": ["avraham-yitzchak-eisdorfer"],
     "nitra-yeshiva-2.jpg": ["avraham-yitzchak-eisdorfer"]
   };
@@ -1707,11 +1758,66 @@
     });
     return r;
   }
+  // Couple cards hold two people. When a link touches only one of them, show just that person's name
+  // (the chip still opens the couple card). Key: "<card being viewed>><linked card>".
+  var REL_CHIP = {
+    // parents' cards: the Child chip names their own child
+    "h_yz0>yisrael-moshe-hollender": { en: "R' Yisrael Moshe Hollender \u05D4\u05D9\"\u05D3", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
+    "h_am>yisrael-moshe-hollender": { en: "Alta Mentza Golda Hollender \u05D4\u05D9\"\u05D3", yi: "\u05D0\u05DC\u05D8\u05D0 \u05DE\u05E2\u05E0\u05E6\u05D0 \u05D2\u05D0\u05DC\u05D3\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
+    "avraham-david-laks>h4": { en: "Gittel (Laks) Friedman", yi: "\u05D2\u05D9\u05D8\u05DC (\u05DC\u05D0\u05E7\u05E1) \u05E4\u05E8\u05D9\u05E2\u05D3\u05DE\u05D0\u05DF" },
+    "h5b>avraham-david-laks": { en: "Mekubal R' Avraham David Laks \u05D4\u05D9\"\u05D3", yi: "\u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3" },
+    "h4b>mordechai-hersh-weiss": { en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss", yi: "\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 (\u05D4\u05E2\u05E8\u05E9) \u05D4\u05DB\u05D4\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1" },
+    "h4b-g>mordechai-hersh-weiss": { en: "Breindel Leah (Guttman) Weiss", yi: "\u05D1\u05E8\u05D9\u05D9\u05E0\u05D3\u05DC \u05DC\u05D0\u05D4 (\u05D2\u05D5\u05D8\u05DE\u05D0\u05DF) \u05D5\u05D5\u05D9\u05D9\u05E1" },
+    "z4a>chaim-zafir": { en: "R' Chaim Zafir", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D6\u05D0\u05E4\u05D9\u05E8" },
+    "z4b>chaim-zafir": { en: "Baba Chaya Sarah (Gross) Zafir", yi: "\u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4 (\u05D2\u05E8\u05D0\u05E1) \u05D6\u05D0\u05E4\u05D9\u05E8" },
+    "z5a>yehoshua-esther-eimer": { en: "R' Shia Eimer", yi: "\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8" },
+    "z5b>yehoshua-esther-eimer": { en: "Esther Yenta (Steinberger) Eimer", yi: "\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0 (\u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8) \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8" },
+    "z6a>z5a": { en: "R' Tzvi Eimer \u05D4\u05D9\"\u05D3", yi: "\u05E8' \u05E6\u05D1\u05D9 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
+    "z6a2>z5a": { en: "Feiga (Gunczler) Eimer \u05D4\u05D9\"\u05D3", yi: "\u05E4\u05D9\u05D9\u05D2\u05D0 (\u05D2\u05D5\u05E0\u05E6\u05DC\u05E2\u05E8) \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
+    "z6b>z5b": { en: "R' Avraham Tzvi Steinberger \u05D4\u05D9\"\u05D3", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
+    "z6b2>z5b": { en: "Rivkah (Schwartz) Steinberger \u05D4\u05D9\"\u05D3", yi: "\u05E8\u05D1\u05E7\u05D4 (\u05E9\u05D5\u05D5\u05D0\u05E8\u05E5) \u05E9\u05D8\u05D9\u05D9\u05E0\u05D1\u05E2\u05E8\u05D2\u05E2\u05E8 \u05D4\u05D9\"\u05D3" },
+    "e5>e4": { en: "Leah (Laks) Lebovits", yi: "\u05DC\u05D0\u05D4 (\u05DC\u05D0\u05E7\u05E1) \u05DC\u05E2\u05D1\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9" },
+    "w_ys>weber-yichus": { en: "R' Avraham Yuda Weber", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0 \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8" },
+    "w_ymt>weber-yichus": { en: "Ruchel (Teller) Weber", yi: "\u05E8\u05D7\u05DC (\u05D8\u05E2\u05DC\u05DC\u05E2\u05E8) \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8" },
+    "b4a>moshe-bracha-breuer": { en: "R' Moshe Breier", yi: "\u05E8' \u05DE\u05E9\u05D4 \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8" },
+    "b4b>moshe-bracha-breuer": { en: "Bracha Eidel (Lichtman) Breier", yi: "\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC (\u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8" },
+    "b5>b4b": { en: "R' Reuven Eliezer Lipman Lichtman", yi: "\u05E8' \u05E8\u05D0\u05D5\u05D1\u05DF \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05DC\u05D9\u05E4\u05DE\u05D0\u05DF \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF" },
+    "zalmen-leib-waldman>chaim-waldman": { en: "R' Chaim Waldman", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF" },
+    "yosef-greenbaum>zalmen-leib-waldman": { en: "Chaya Perel (Greenbaum) Waldman \u05D4\u05D9\"\u05D3", yi: "\u05D7\u05D9\u05D4 \u05E4\u05E2\u05E8\u05DC (\u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD) \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF \u05D4\u05D9\"\u05D3" },
+    "mordechai-grunbaum>yosef-greenbaum": { en: "R' Yosef Greenbaum", yi: "\u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD" },
+    // couple cards: each Parents chip says whose parent it is
+    "yisrael-moshe-hollender>h_yz0": { en: "R' Yaakov Zalman Hollender (R' Yisrael Moshe's father)", yi: "\u05E8' \u05D9\u05E2\u05E7\u05D1 \u05D6\u05DC\u05DE\u05DF \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 (\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "yisrael-moshe-hollender>h_am": { en: "R' Avraham Moshe (Alta Mentza Golda's father)", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05DE\u05E9\u05D4 (\u05D0\u05DC\u05D8\u05D0 \u05DE\u05E2\u05E0\u05E6\u05D0 \u05D2\u05D0\u05DC\u05D3\u05D0\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "getzil-sarah-hollender>yisrael-moshe-hollender": { en: "R' Yisrael Moshe & Alta Golda Hollender \u05D4\u05D9\"\u05D3 (R' Getzil's parents)", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 \u05D0\u05D5\u05DF \u05D0\u05DC\u05D8\u05D0 \u05D2\u05D0\u05DC\u05D3\u05D0 \u05D4\u05D0\u05DC\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (\u05E8' \u05D2\u05E2\u05E6\u05D9\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "getzil-sarah-hollender>h4": { en: "R' Mordechai Friedman & Gittel (Laks) (Sarah's parents)", yi: "\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E4\u05E8\u05D9\u05E2\u05D3\u05DE\u05D0\u05DF \u05D0\u05D5\u05DF \u05D2\u05D9\u05D8\u05DC (\u05DC\u05D0\u05E7\u05E1) (\u05E9\u05E8\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "h4>avraham-david-laks": { en: "Mekubal R' Avraham David & Chaya Rachel Laks \u05D4\u05D9\"\u05D3 (Gittel's parents)", yi: "\u05D4\u05DE\u05E7\u05D5\u05D1\u05DC \u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E8\u05D7\u05DC \u05DC\u05D0\u05E7\u05E1 \u05D4\u05D9\"\u05D3 (\u05D2\u05D9\u05D8\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "avraham-david-laks>h5b": { en: "R' Mordechai Tzvi Laks (R' Avraham David's father)", yi: "\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9 \u05DC\u05D0\u05E7\u05E1 (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D3\u05D5\u05D3\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "mordechai-hersh-weiss>h4b": { en: "R' Yosef Chaim HaKohen Weiss (R' Mordechai Tzvi's father)", yi: "\u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D7\u05D9\u05D9\u05DD \u05D4\u05DB\u05D4\u05DF \u05D5\u05D5\u05D9\u05D9\u05E1 (\u05E8' \u05DE\u05E8\u05D3\u05DB\u05D9 \u05E6\u05D1\u05D9\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "mordechai-hersh-weiss>h4b-g": { en: "R' Yitzchok & Frimet Guttman (Breindel Leah's parents)", yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05D2\u05D5\u05D8\u05DE\u05D0\u05DF (\u05D1\u05E8\u05D9\u05D9\u05E0\u05D3\u05DC \u05DC\u05D0\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "chaim-zafir>z4a": { en: "R' Ephraim Tzvi & Henya Zafir (R' Chaim's parents)", yi: "\u05E8' \u05D0\u05E4\u05E8\u05D9\u05DD \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05D4\u05E2\u05E0\u05D9\u05D0 \u05D6\u05D0\u05E4\u05D9\u05E8 (\u05E8' \u05D7\u05D9\u05D9\u05DD\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "chaim-zafir>z4b": { en: "R' Eliezer Zev (Gross) & Chana Feiga (Pasternak) (Baba Chaya Sarah's parents)", yi: "\u05E8' \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05D6\u05D0\u05D1 (\u05D2\u05E8\u05D0\u05E1) \u05D0\u05D5\u05DF \u05D7\u05E0\u05D4 \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05E4\u05D0\u05E1\u05D8\u05E2\u05E8\u05E0\u05D0\u05E7) (\u05D1\u05D0\u05D1\u05E2 \u05D7\u05D9\u05D4 \u05E9\u05E8\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "yehoshua-esther-eimer>z5a": { en: "R' Tzvi & Feiga Eimer \u05D4\u05D9\"\u05D3 (R' Shia's parents)", yi: "\u05E8' \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (\u05E8' \u05D9\u05D4\u05D5\u05E9\u05E2\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "yehoshua-esther-eimer>z5b": { en: "R' Avraham Tzvi & Rivkah \u05D4\u05D9\"\u05D3 (Esther Yenta's parents)", yi: "\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9 \u05D0\u05D5\u05DF \u05E8\u05D1\u05E7\u05D4 \u05D4\u05D9\"\u05D3 (\u05D0\u05E1\u05EA\u05E8 \u05D9\u05E2\u05E0\u05D8\u05D0\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "z5a>z6a": { en: "R' Naftali Eimer (R' Tzvi's father)", yi: "\u05E8' \u05E0\u05E4\u05EA\u05DC\u05D9 \u05D0\u05D9\u05D9\u05DE\u05E2\u05E8 (\u05E8' \u05E6\u05D1\u05D9\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "z5a>z6a2": { en: "R' Yitzchak Isaac (Feiga's father)", yi: "\u05E8' \u05D9\u05E6\u05D7\u05E7 \u05D0\u05D9\u05D9\u05D6\u05D9\u05E7 (\u05E4\u05D9\u05D9\u05D2\u05D0\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "z5b>z6b": { en: "R' Yisrael Moshe (R' Avraham Tzvi's father)", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05DE\u05E9\u05D4 (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05E6\u05D1\u05D9\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "z5b>z6b2": { en: "R' Zev Dov (Rivkah's father)", yi: "\u05E8' \u05D6\u05D0\u05D1 \u05D3\u05D5\u05D1 (\u05E8\u05D1\u05E7\u05D4\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "e4>e5": { en: "R' Moshe Laks (Leah's father)", yi: "\u05E8' \u05DE\u05E9\u05D4 \u05DC\u05D0\u05E7\u05E1 (\u05DC\u05D0\u05D4\u0027\u05E1 \u05D8\u05D0\u05D8\u05E2)" },
+    "weber-yichus>w_ys": { en: "R' Yisrael Weber (& Mrs. Zabel) (R' Avraham Yuda's parents)", yi: "\u05E8' \u05D9\u05E9\u05E8\u05D0\u05DC \u05D5\u05D5\u05E2\u05D1\u05E2\u05E8 (\u05D0\u05D5\u05DF \u05DE\u05E8\u05EA \u05D6\u05D0\u05D1\u05E2\u05DC) (\u05E8' \u05D0\u05D1\u05E8\u05D4\u05DD \u05D9\u05D5\u05D3\u05D0\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "weber-yichus>w_ymt": { en: "R' Yechezkel Meshulam Teller (& Mrs. Mann) (Ruchel's parents)", yi: "\u05E8' \u05D9\u05D7\u05D6\u05E7\u05D0\u05DC \u05DE\u05E9\u05D5\u05DC\u05DD \u05D8\u05E2\u05DC\u05DC\u05E2\u05E8 (\u05D0\u05D5\u05DF \u05DE\u05E8\u05EA \u05DE\u05D0\u05E0\u05DF) (\u05E8\u05D7\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "moshe-bracha-breuer>b4a": { en: "R' Chaim Aryeh & Freida Baba (Moskowitz) Breier \u05D4\u05D9\"\u05D3 (R' Moshe's parents)", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D0\u05E8\u05D9\u05D4 \u05D0\u05D5\u05DF \u05E4\u05E8\u05D9\u05D9\u05D3\u05D0 \u05D1\u05D0\u05D1\u05E2 (\u05DE\u05D0\u05E1\u05E7\u05D0\u05D5\u05D5\u05D9\u05D8\u05E9) \u05D1\u05E8\u05D9\u05D9\u05E2\u05E8 \u05D4\u05D9\"\u05D3 (\u05E8' \u05DE\u05E9\u05D4\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "moshe-bracha-breuer>b4b": { en: "R' Reuven Eliezer Lipman & Feiga (Niederman) Lichtman (Bracha Eidel's parents)", yi: "\u05E8' \u05E8\u05D0\u05D5\u05D1\u05DF \u05D0\u05DC\u05D9\u05E2\u05D6\u05E8 \u05DC\u05D9\u05E4\u05DE\u05D0\u05DF \u05D0\u05D5\u05DF \u05E4\u05D9\u05D9\u05D2\u05D0 (\u05E0\u05D9\u05D3\u05E2\u05E8\u05DE\u05D0\u05DF) \u05DC\u05D9\u05DB\u05D8\u05DE\u05D0\u05DF (\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "b4b>b5": { en: "R' Chaim Yaakov & R' Lipman of Ujhel (Bracha Eidel's grandfather and great-grandfather)", yi: "\u05E8' \u05D7\u05D9\u05D9\u05DD \u05D9\u05E2\u05E7\u05D1 \u05D0\u05D5\u05DF \u05E8' \u05DC\u05D9\u05E4\u05DE\u05D0\u05DF \u05DE\u05D0\u05D9\u05D4\u05E2\u05DC (\u05D1\u05E8\u05DB\u05D4 \u05D0\u05D9\u05D9\u05D3\u05DC\u0027\u05E1 \u05D6\u05D9\u05D9\u05D3\u05E2 \u05D0\u05D5\u05DF \u05E2\u05DC\u05D8\u05E2\u05E8 \u05D6\u05D9\u05D9\u05D3\u05E2)" },
+    "chaim-waldman>zalmen-leib-waldman": { en: "R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman \u05D4\u05D9\"\u05D3 (R' Chaim's parents)", yi: "\u05E8' \u05D6\u05DC\u05DE\u05DF \u05DC\u05D9\u05D9\u05D1 \u05D0\u05D5\u05DF \u05D7\u05D9\u05D4 \u05E4\u05E2\u05E8\u05DC (\u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD) \u05D5\u05D5\u05D0\u05DC\u05D3\u05DE\u05D0\u05DF \u05D4\u05D9\"\u05D3 (\u05E8' \u05D7\u05D9\u05D9\u05DD\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "zalmen-leib-waldman>yosef-greenbaum": { en: "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum (Chaya Perel's parents)", yi: "\u05E8' \u05D9\u05D5\u05E1\u05E3 \u05D0\u05D5\u05DF \u05E8\u05D0\u05D6\u05D0 \u05E4\u05E8\u05D5\u05DE\u05E2\u05D8 \u05E8\u05D7\u05DC (\u05D1\u05E8\u05D0\u05D5\u05DF) \u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD (\u05D7\u05D9\u05D4 \u05E4\u05E2\u05E8\u05DC\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" },
+    "yosef-greenbaum>mordechai-grunbaum": { en: "Mordechai (Marczell) & Perel (Friedlander) Gr\u00FCnbaum (R' Yosef's parents)", yi: "\u05DE\u05E8\u05D3\u05DB\u05D9 (\u05DE\u05D0\u05E8\u05E6\u05E2\u05DC) \u05D0\u05D5\u05DF \u05E4\u05E2\u05E8\u05DC (\u05E4\u05E8\u05D9\u05D3\u05DC\u05E2\u05E0\u05D3\u05E2\u05E8) \u05D2\u05E8\u05D9\u05E0\u05D1\u05D5\u05D9\u05DD (\u05E8' \u05D9\u05D5\u05E1\u05E3\u0027\u05E1 \u05E2\u05DC\u05D8\u05E2\u05E8\u05DF)" }
+  };
   function chipLabel(id) {
     if (id === "w1") return yi() ? "יכט (וועבער)" : "Yachet (Weber)";
     var s0 = personLabel(id).replace(/^★\s*/, "");
     return s0;
   }
+  function relChipText(from, to) { var o = REL_CHIP[from + ">" + to]; return o ? t(o) : chipLabel(to); }
   function relChips(id, famRows) {
     famRows = famRows || "";
     var r = relOf(id);
@@ -1724,12 +1830,13 @@
     var rows = groups.filter(function (g) { return r[g[0]].length; }).map(function (g) {
       var ids = r[g[0]];
       var lbl = t(g[1]);
+      if (g[0] === "spouse" && yi()) lbl = spouseLabelYi(id);
       if (g[0] === "children" && ids.length === 1) lbl = yi() ? "קינד" : "Child";
       if (g[0] === "parents" && ids.length === 1) lbl = yi() ? "עלטערן" : "Parents";
       return '<div class="rel-row"><div class="rel-k"><span class="rel-ico" aria-hidden="true">' + g[2] + "</span>" + esc(lbl) + '</div><div class="rel-v">' + ids.map(function (x) {
         var av = avatarGroup(x, "av-xs");
         var br = PERSON_COL[x] || "shared";
-        return '<button type="button" class="rel-chip" data-walk="' + esc(x) + '" style="--b:' + COLORS[br] + '">' + av + '<span>' + esc(chipLabel(x)) + "</span></button>";
+        return '<button type="button" class="rel-chip" data-walk="' + esc(x) + '" style="--b:' + COLORS[br] + '">' + av + '<span>' + esc(relChipText(id, x)) + "</span></button>";
       }).join("") + "</div></div>";
     });
     if (famRows) {
@@ -1785,7 +1892,7 @@
       d = { id: p.id, branch: p.branch, name: enName(p.id) || t(p.name), role: t(p.role), dates: t(p.dates), yahrzeit: t(p.yahrzeit), towns: t(p.towns), namesake: t(p.namesake), story: t(p.story), siblings: p.siblings, siblingsPartial: p.siblingsPartial, image: p.image, badge: t(D.GEN_SHORT[p.gen]) };
     } else if (s) {
       var info = D.SIDE_INFO[s.side];
-      d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: t(info.label) + (s.parent ? t(info.highlight) : ""), story: t(info.parents), namesake: t(s.namesake), image: s.image, badge: t(info.strip) };
+      d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: (siblingRole(s) === null ? t(info.label) : siblingRole(s)) + (s.parent ? t(info.highlight) : ""), story: t(info.parents), namesake: t(s.namesake), image: s.image, badge: "" };
     } else if (n && n.detail) {
       d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story) };
       // find column branch
