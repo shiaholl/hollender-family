@@ -541,7 +541,7 @@
     "dovid-dov-zafir": { yi: "ר' דוד דוב", en: "R' Dovid Dov" }, "rivkah-zafir": { yi: "רבקה (איימער)", en: "Rivkah (Eimer)" },
     "fraida-breuer": { yi: "פריידא (וואלדמאן)", en: "Freida (Waldman)" },
     "chaim-waldman": { yi: "ר' חיים און יהודית (דייטש) וואלדמאן", en: "R' Chaim & Yides (Deutsch) Waldman" },
-    "moshe-dov-eisdorfer": { yi: "ר' משה דוב", en: "R' Moshe Dov" }, "esther-perl-eisdorfer": { yi: "אסתר פרל", en: "Esther Perl" },
+    "moshe-dov-eisdorfer": { yi: "ר' משה דוב", en: "R' Moshe Dov" }, "esther-perl-eisdorfer": { yi: "אסתר פערל", en: "Esther Perl" },
     "sib-shia": { yi: "יושע", en: "Shia" }, "sib-yides": { yi: "יודת", en: "Yides" },
     "avrum-yitzchok": { yi: "אברהם יצחק", en: "Avrum Yitzchok" }, "zev": { yi: "שלמה זאב", en: "Shloma Zev" }
   };
