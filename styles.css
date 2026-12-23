@@ -808,7 +808,7 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
 /* ASS43: Dates tab */
 .dates-wrap{max-width:720px;margin:0 auto}
 .dates-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.dates-month{font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.02em;margin:10px 4px 0}
+.dates-month{font-size:15px;font-weight:700;color:var(--ink);letter-spacing:.02em;margin:14px 4px 0;padding-bottom:4px;border-bottom:1px solid var(--border)}
 .dates-month:first-child{margin-top:0}
 .date-item{width:100%;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:start;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--border);border-inline-start:4px solid var(--b,var(--shared));border-radius:14px;padding:11px 14px;box-shadow:0 1px 4px rgba(60,42,18,.06);transition:box-shadow .15s,border-color .15s}
 .date-item:hover,.date-item:focus-visible{box-shadow:0 3px 12px rgba(60,42,18,.12);outline:none}
@@ -818,7 +818,6 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
 .date-sub{font-size:13.5px;color:var(--muted);line-height:1.35}
 .date-kind{font-weight:600;color:var(--b,var(--shared))}
 .date-badge{flex:0 0 auto;font-size:12.5px;font-weight:700;white-space:nowrap;border-radius:999px;padding:4px 10px;background:var(--soft);border:1px solid var(--border);color:var(--ink)}
-.date-badge.is-today{background:color-mix(in srgb,var(--shared) 16%,var(--card));border-color:var(--shared)}
 @media (max-width:860px){
   .tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
 }

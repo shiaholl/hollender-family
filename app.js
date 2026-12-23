@@ -2378,7 +2378,7 @@
   });
   window.addEventListener("beforeprint", function () { if (state.view === "fan") { state.fanZoom = 1; state.fanX = 0; state.fanY = 0; updateFanTransform(); } });
 
-  // ---------- ASS43: Dates tab (upcoming yahrzeits and birthdays, by the Hebrew calendar) ----------
+  // ---------- ASS43: Dates tab (yahrzeits and birthdays, by the Hebrew calendar) ----------
   var DATE_EVENTS = [
     { type: "birthday", open: "avrum-yitzchok", m: "Elul", d: 10, name: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }, heb: { yi: "י' אלול", en: "10 Elul" }, born: 5778 },
     { type: "birthday", open: "zev", m: "Kislev", d: 15, name: { yi: "שלמה זאב האללענדער", en: "Shloma Zev Hollender" }, heb: { yi: "ט\"ו כסלו", en: "15 Kislev" }, born: 5787 },
@@ -2410,53 +2410,32 @@
     { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פרידמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
     { type: "yahrzeit", open: "fraida-breuer", m: "Nisan", d: 9, name: { yi: "ר' שמחה וואלדמאן ז\"ל", en: "R' Simcha Waldman z\"l" }, heb: { yi: "ט' ניסן", en: "9 Nissan" }, note: { yi: "ברודער פון באבע פריידא", en: "Brother of Baba Fraida" } }
   ];
-  var hebFmt = null;
-  function hebParts(dt) {
-    if (!hebFmt) hebFmt = new Intl.DateTimeFormat("en-u-ca-hebrew", { year: "numeric", month: "long", day: "numeric" });
-    var o = {};
-    hebFmt.formatToParts(dt).forEach(function (p) { o[p.type] = p.value; });
-    return { y: parseInt(o.year, 10), m: o.month, d: parseInt(o.day, 10) };
+  // ---------- ASS44: Dates tab grouped by steady Hebrew months (Tishrei to Elul), no Gregorian months, no ages ----------
+  var HEB_MONTH_ORDER = [
+    { keys: ["Tishrei"], yi: "תשרי", en: "Tishrei" },
+    { keys: ["Cheshvan", "Heshvan"], yi: "חשון", en: "Cheshvan" },
+    { keys: ["Kislev"], yi: "כסלו", en: "Kislev" },
+    { keys: ["Tevet"], yi: "טבת", en: "Tevet" },
+    { keys: ["Shevat", "Shvat"], yi: "שבט", en: "Shevat" },
+    { keys: ["Adar1", "Adar", "Adar2"], yi: "אדר", en: "Adar" },
+    { keys: ["Nisan", "Nissan"], yi: "ניסן", en: "Nissan" },
+    { keys: ["Iyyar", "Iyar"], yi: "אייר", en: "Iyar" },
+    { keys: ["Sivan"], yi: "סיון", en: "Sivan" },
+    { keys: ["Tamuz", "Tammuz"], yi: "תמוז", en: "Tammuz" },
+    { keys: ["Av"], yi: "אב", en: "Av" },
+    { keys: ["Elul"], yi: "אלול", en: "Elul" }
+  ];
+  function hebMonthIndex(m) {
+    for (var i = 0; i < HEB_MONTH_ORDER.length; i++) if (HEB_MONTH_ORDER[i].keys.indexOf(m) >= 0) return i;
+    return HEB_MONTH_ORDER.length;
   }
-  function hebLeap(y) { return (7 * y + 1) % 19 < 7; }
-  function hebMonthMatches(want, got, year) {
-    if (want === "Adar1") return got === "Adar I" || got === "Adar";
-    if (want === "Adar") return got === "Adar" || got === "Adar II";
-    if (want === "Tishrei") return got === "Tishri" || got === "Tishrei";
-    if (want === "Iyyar") return got === "Iyar" || got === "Iyyar";
-    return want === got;
-  }
-  function nextOccurrence(ev, today) {
-    for (var i = 0; i < 800; i++) {
-      var dt = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12);
-      var h = hebParts(dt);
-      if (h.d === ev.d && hebMonthMatches(ev.m, h.m, h.y)) return { date: dt, days: i, hy: h.y };
-      // a 30th that falls in a short month is kept on the 29th
-      if (ev.d === 30 && h.d === 29 && i > 0) {
-        var nx = hebParts(new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + 1, 12));
-        if (nx.d === 1 && hebMonthMatches(ev.m, h.m, h.y)) return { date: dt, days: i, hy: h.y };
-      }
-    }
-    return null;
-  }
-  function countdown(days) {
-    if (days === 0) return yi() ? "היינט" : "Today";
-    if (days === 1) return yi() ? "מארגן" : "Tomorrow";
-    return yi() ? "אין " + days + " טעג" : "In " + days + " days";
-  }
-  var YI_MON_SHORT = ["יאנואר", "פעברואר", "מערץ", "אפריל", "מאי", "יוני", "יולי", "אויגוסט", "סעפטעמבער", "אקטאבער", "נאוועמבער", "דעצעמבער"];
-  var YI_DAYS_SHORT = ["זונטאג", "מאנטאג", "דינסטאג", "מיטוואך", "דאנערשטאג", "פרייטאג", "שבת"];
-  function fmtGreg(dt, monthOnly) {
-    if (!yi()) return dt.toLocaleDateString("en-US", monthOnly ? { month: "long", year: "numeric" } : { weekday: "short", month: "short", day: "numeric" });
-    if (monthOnly) return YI_MON_SHORT[dt.getMonth()] + " " + dt.getFullYear();
-    return YI_DAYS_SHORT[dt.getDay()] + ", " + dt.getDate() + " " + YI_MON_SHORT[dt.getMonth()];
-  }
+  function adarRank(m) { return m === "Adar1" ? 0 : m === "Adar2" ? 2 : 1; }
   function renderDates() {
     var host = document.getElementById("dates"); if (!host) return;
-    var now = new Date();
-    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12);
     var list = DATE_EVENTS.filter(function (ev) { return state.dfilter === "all" || (state.dfilter === "yahrzeit" ? ev.type === "yahrzeit" : ev.type === "birthday"); })
-      .map(function (ev) { var n = nextOccurrence(ev, today); return n ? { ev: ev, n: n } : null; }).filter(Boolean)
-      .sort(function (a, b) { return a.n.days - b.n.days; });
+      .slice().sort(function (a, b) {
+        return (hebMonthIndex(a.m) - hebMonthIndex(b.m)) || (adarRank(a.m) - adarRank(b.m)) || (a.d - b.d) || (a.type === b.type ? 0 : a.type === "yahrzeit" ? -1 : 1);
+      });
     var pills = [
       { k: "all", yi: "אלע", en: "All" },
       { k: "yahrzeit", yi: "יארצייטן", en: "Yahrzeits" },
@@ -2465,36 +2444,23 @@
     var h = printTitle("dates") + '<div class="dates-wrap"><div class="pills noprint dates-pills">' + pills.map(function (x) {
       return '<button class="pill" data-df="' + x.k + '" aria-pressed="' + (state.dfilter === x.k) + '" style="--b:var(--shared)">' + esc(yi() ? x.yi : x.en) + "</button>";
     }).join("") + "</div><ol class=\"dates-list\">";
-    var lastMonth = "";
-    list.forEach(function (it) {
-      var ev = it.ev, dt = it.n.date;
-      var mk = dt.getFullYear() + "-" + dt.getMonth();
-      if (mk !== lastMonth) {
-        lastMonth = mk;
-        h += '<li class="dates-month">' + esc(fmtGreg(dt, true)) + "</li>";
+    var lastMonth = -1;
+    list.forEach(function (ev) {
+      var mi = hebMonthIndex(ev.m);
+      if (mi !== lastMonth) {
+        lastMonth = mi;
+        var mo = HEB_MONTH_ORDER[mi] || { yi: "", en: "" };
+        h += '<li class="dates-month">' + esc(yi() ? mo.yi : mo.en) + "</li>";
       }
-      var g = fmtGreg(dt, false);
-      var heb = t(ev.heb);
-      if (ev.type === "birthday") heb += " " + hebYear(it.n.hy) + (yi() ? " (ווערט " : " (turns ") + (it.n.hy - ev.born) + ")";
-      else heb += " " + hebYear(it.n.hy);
       var kind = ev.type === "birthday" ? (yi() ? "געבורטסטאג" : "Birthday") : (yi() ? "יארצייט" : "Yahrzeit");
       var col = PERSON_COL[ev.open] || "shared";
       h += '<li><button type="button" class="date-item" data-open="' + esc(ev.open) + '" style="--b:' + (COLORS[col] || COLORS.shared) + '">' +
         '<span class="date-main"><span class="date-name">' + esc(t(ev.name)) + (ev.note ? ' <span class="date-note">(' + esc(t(ev.note)) + ")</span>" : "") + "</span>" +
-        '<span class="date-sub"><span class="date-kind date-kind-' + ev.type + '">' + esc(kind) + "</span> · " + esc(heb) + " · " + esc(g) + "</span></span>" +
-        '<span class="date-badge' + (it.n.days === 0 ? " is-today" : "") + '">' + esc(countdown(it.n.days)) + "</span></button></li>";
+        '<span class="date-sub"><span class="date-kind date-kind-' + ev.type + '">' + esc(kind) + "</span></span></span>" +
+        '<span class="date-badge">' + esc(t(ev.heb)) + "</span></button></li>";
     });
     h += "</ol></div>";
     host.innerHTML = h;
-  }
-  var HEB_ONES = ["", "א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט"], HEB_TENS = ["", "י", "כ", "ל", "מ", "נ", "ס", "ע", "פ", "צ"], HEB_HUND = ["", "ק", "ר", "ש", "ת"];
-  function hebYear(y) {
-    if (!yi()) return String(y);
-    var n = y % 1000, s = "";
-    while (n >= 400) { s += "ת"; n -= 400; }
-    s += HEB_HUND[Math.floor(n / 100)]; n %= 100;
-    if (n === 15) s += "טו"; else if (n === 16) s += "טז"; else { s += HEB_TENS[Math.floor(n / 10)]; s += HEB_ONES[n % 10]; }
-    return s.length > 1 ? s.slice(0, -1) + '"' + s.slice(-1) : s + "'";
   }
   renderAll();
 })();
