@@ -95,7 +95,7 @@
     { id: "gp-e-2", side: "eisdorfer", name: { yi: "\u05E7\u05DC\u05DE\u05DF", en: "Kalman" } },
     { id: "gp-e-3", side: "eisdorfer", name: { yi: "\u05D9\u05E9\u05E8\u05D0\u05DC", en: "Yisrael" } },
     { id: "gp-e-4", side: "eisdorfer", name: { yi: "\u05D2\u05E2\u05E0\u05E2\u05E0\u05D3\u05D9\u05DC (\u05E4\u05D9\u05E9\u05D1\u05D9\u05D9\u05DF)", en: "Genendel (Fishbein)" } },
-    { id: "gp-e-5", side: "eisdorfer", name: { yi: "\u05D7\u05D6\u05E7\u05D9", en: "Chizki" } },
+    { id: "gp-e-5", side: "eisdorfer", name: { yi: "\u05D7\u05D6\u05E7\u05D9", en: "Chesky" } },
     { id: "gp-e-6", side: "eisdorfer", name: { yi: '\u05E9\u05D1\u05D4 \u05E8\u05D1\u05E7\u05D4 \u05D7\u05D9\u05D4 \u05E2"\u05D4', en: 'Sheva Rivkah Chaya a"h' } },
     { id: "gp-e-7", side: "eisdorfer", name: { yi: "\u05D9\u05D5\u05D0\u05DC", en: "Yoel" } }
   ];
