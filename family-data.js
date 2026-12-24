@@ -520,7 +520,7 @@
         "en": "Named after her grandmother Yachet Mann הי\"ד, the wife of R' Yechezkel Meshulam Teller"
       },
       "siblings": [
-        { "yi": "ישראל וועבער", "en": "Yisrael Weber", "open": "yw-sib-yisrael" },
+        { "yi": "ישראל וועבער ז\"ל", "en": "Yisrael Weber z\"l", "open": "yw-sib-yisrael" },
         { "yi": "גענענדל (אלטמאן)", "en": "Genendel (Altman)", "open": "yw-sib-genendel" },
         { "yi": "יחזקאל משולם וועבער", "en": "Yechezkel Meshulam Weber", "open": "yw-sib-yechezkel" }
       ],
