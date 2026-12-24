@@ -126,6 +126,8 @@
   var MODERN_SRC = ["shia-hollender.jpg", "yides-hollender.jpg", "dovid-dov-zafir.jpg", "rivkah-zafir.jpg", "matisyahu-dov-hollender.jpg", "chana-faiga-hollender.jpg", "shloma-zev-hollender.jpg", "shlomo-zev-breuer.jpg", "fraida-breuer.jpg", "av-avraham-yitzchak-eisdorfer.jpg", "yachet-eisdorfer.jpg"].map(function (f) { return "./photos/" + f; });
   // Modern portrait headshots that are also shown (cropped) in the detail pop-up.
   var MODERN_PORTRAIT = ["sib-shia", "sib-yides", "sib-elyakim", "sib-mordechai", "sib-yisrael-yosef", "sib-esther-yenta", "sib-chaim-zanvil", "sib-moshe", "sib-sarah", "sib-shmuel-yoel", "sib-yaakov-yosef", "sib-chanani", "sib-shimon", "sib-bracha-eidel", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "yaakov-zalman-hollender", "frimet-hollender", "dovid-dov-zafir", "rivkah-zafir", "avraham-yitzchak-eisdorfer", "yachet-eisdorfer", "shlomo-zev-breuer", "fraida-breuer", "avrum-yitzchok", "zev", "matisyahu-hollender", "chana-faiga-hollender", "gp-h-4", "gp-z-3"];
+  // Parents' pop-ups: no big photo box inside, the round header avatar (tap to enlarge) is enough.
+  var PARENT_PROFILE_IDS = ["matisyahu-hollender", "chana-faiga-hollender", "gp-h-4", "gp-z-3", "moshe-dov-eisdorfer", "esther-perl-eisdorfer", "gp-e-1", "gp-b-4"];
   function isMatzeiva(img) { return !!(img && /matzeiva/i.test(img.src)); }
   function imageFor(id) {
     var p = person(id); if (p && p.image) return p.image;
@@ -1969,8 +1971,8 @@
     if (cpExtra.length > 1 && (!img || cpExtra.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
       cpExtra.forEach(function (a) { shownSrc[normSrc(a.src)] = true; });
       h += '<div class="m-couple">' + cpExtra.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + esc(avCap(a, t(a.caption))) + "</figcaption></figure>"; }).join("") + "</div>";
-    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && /^sib-/.test(d.id) && pav && img.src === pav.src)) {
-      // Siblings: the profile photo stays as the round header avatar (tap it to enlarge); no big photo box.
+    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && (/^sib-/.test(d.id) || PARENT_PROFILE_IDS.indexOf(d.id) >= 0) && pav && img.src === pav.src)) {
+      // Siblings and Shia's & Yides's parents: the profile photo stays as the round header avatar (tap it to enlarge); no big photo box.
       shownSrc[normSrc(img.src)] = true;
       h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + esc(avCap(img, t(img.caption))) + "</div></div>";
       cpExtra.forEach(function (a) { if (!shownSrc[normSrc(a.src)]) { shownSrc[normSrc(a.src)] = true; h += '<div class="m-img"><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><div class="m-cap">' + esc(avCap(a, t(a.caption))) + "</div></div>"; } });

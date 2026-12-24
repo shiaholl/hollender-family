@@ -892,3 +892,9 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
   body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody .cols2 .col .card{ padding:4px 8px!important; }
   body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody .cols2 .col .av-lg{ width:30px!important; height:30px!important; }
 }
+
+/* ASS-65: phone branch filters wrap onto two centered rows so Breier is fully visible and tappable (no sideways scroll) */
+@media (max-width:767px){
+  .branch-pills{flex-wrap:wrap;justify-content:center;overflow:visible;gap:6px;scroll-snap-type:none}
+  .branch-pills .pill{flex:0 0 auto;padding:6px 14px}
+}

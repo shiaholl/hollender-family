@@ -73,7 +73,7 @@
       id: "sib-bracha-eidel",
       side: "yides",
       name: { yi: "ברכה איידל (איידי)", en: "Bracha Eidel (Idy)" },
-      namesake: { yi: "א נאמען פון דער ברייער משפחה", en: "A name carried from the Breier family" }
+      namesake: { yi: "הייסט נאך איר עלטער-באבע ברכה איידל ברייער ע\"ה", en: "Named after her great-grandmother Bracha Eidel Breier a\"h" }
     },
     { id: "sib-shmuel-yoel", side: "yides", name: { yi: "שמואל יואל", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", alt: { yi: "שמואל יואל אייזדארפער", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "שמואל יואל אייזדארפער, יודת'ס ברודער", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
     { id: "sib-yaakov-yosef", side: "yides", name: { yi: "יעקב יוסף", en: "Yaakov Yosef" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", alt: { yi: "יעקב יוסף אייזדארפער", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "יעקב יוסף אייזדארפער, יודת'ס ברודער", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
