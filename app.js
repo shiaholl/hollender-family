@@ -449,7 +449,7 @@
   function renderTree() {
     var h = treeTools();
     var tpzWrap = tpzMobile();
-    if (tpzWrap) h += '<div class="tpz" id="tpz">' + tpzBar() + '<div class="tpz-stage" id="tpzStage">';
+    if (tpzWrap) h += '<div class="tpz" id="tpz"><div class="tpz-stage" id="tpzStage">';
     h += '<div class="treebody" id="treebody"><div class="col" style="--b:' + COLORS.shared + '">';
     h += '<div class="children">' + ["avrum-yitzchok", "zev"].map(function (cid) {
       var tag = D.TAGS[cid];
