@@ -2141,7 +2141,7 @@
         d.siblings.map(function (sb) { return sb.open ? '<button type="button" class="msib-chip msib-open" data-walk="' + esc(sb.open) + '">' + esc(t(sb)) + '</button>' : '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
         '</div></div>';
     }
-    var normSrc = function (u) { return String(u || "").replace(/^\.\//, ""); };
+    var normSrc = function (u) { return String(u || "").split("?")[0].replace(/^\.\//, "").replace(/(^|\/)av-/, "$1"); };
     var shownSrc = {};
     var px = POPUP_PHOTOS[d.id];
     if (px) {
