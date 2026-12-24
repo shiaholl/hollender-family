@@ -86,8 +86,9 @@
     "sib-mordechai": pic("av-mordechai-hollender.jpg", "מרדכי האללענדער", "Mordechai Hollender"),
     "sib-yisrael-yosef": pic("av-yisroel-yosef-hollender.jpg", "ישראל יוסף האללענדער", "Yisrael Yosef Hollender"),
     "sib-esther-yenta": pic("av-esther-yenta-hollender.jpg", "אסתר יענטא האללענדער", "Esther Yenta Hollender"),
-    "sib-chaim-zanvil": pic("av-chaim-zanvil-hollender.jpg", "חיים זאנוויל האללענדער", "Chaim Hollender"),
-    "sib-moshe": pic("av-moshe-hollender.jpg", "משה האללענדער", "Moshe Hollender"),
+    // Intentional: av- files are swapped relative to their filenames (confirmed by Shia).
+    "sib-chaim-zanvil": pic("av-moshe-hollender.jpg", "חיים זאנוויל האללענדער", "Chaim Hollender"),
+    "sib-moshe": pic("av-chaim-zanvil-hollender.jpg", "משה האללענדער", "Moshe Hollender"),
     "sib-sarah": pic("sarah-hollender.jpg", "שרה האללענדער", "Sarah Hollender"),
     "sib-shmuel-yoel": pic("shmuel-yoel-eisdorfer.jpg", "שמואל יואל אייזדארפער", "Shmuel Yoel Eisdorfer"),
     "sib-bracha-eidel": pic("bracha-eidel-eisdorfer-solo.png", "ברכה איידל (איידי) אייזדארפער", "Bracha Eidel (Idy) Eisdorfer"),
@@ -2191,7 +2192,7 @@
     var normSrc = function (u) { return String(u || "").split("?")[0].replace(/^\.\//, "").replace(/(^|\/)av-/, "$1"); };
     var shownSrc = {};
     // New round-avatar portraits whose full booklet page is already in this pop-up: keep them in the header only, not as big boxes.
-    var HEADER_ONLY = { "avraham-yitzchak-eisdorfer": ["photos/av-avraham-yitzchak-eisdorfer.jpg"], "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] };
+    var HEADER_ONLY = { "avraham-yitzchak-eisdorfer": ["photos/av-avraham-yitzchak-eisdorfer.jpg"], "yachet-eisdorfer": ["photos/yachet-eisdorfer.jpg"], "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] };
     (HEADER_ONLY[d.id] || []).forEach(function (u) { shownSrc[normSrc(u)] = true; });
     var px = POPUP_PHOTOS[d.id];
     if (px) {
