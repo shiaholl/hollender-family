@@ -487,7 +487,7 @@
       },
       "siblings": [
         { "yi": "רבקה (פערלשטיין)", "en": "Rivka (Perlstein)", "open": "aye-sib-rivka" },
-        { "yi": "אלישבע (שעווי) קורץ", "en": "Elisheva (Shavy) Kurtz", "open": "aye-sib-elisheva" },
+        { "yi": "שעווי (קורץ)", "en": "Shavy (Kurtz)", "open": "aye-sib-elisheva" },
         { "yi": "לאה (שענפעלד)", "en": "Leah (Schonfeld)", "open": "aye-sib-leah" }
       ],
       "story": {
