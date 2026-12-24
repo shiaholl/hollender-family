@@ -1210,6 +1210,7 @@
 
   var POPUP_PHOTOS = { /* ASS21 */
     "moshe-dov-eisdorfer": [
+      {"src": "./photos/moshe-dov-eisdorfer-with-avrum-yitzchok.jpg", "title": {"yi": "ר' משה דוב אייזדארפער מיט אברהם יצחק", "en": "R' Moshe Dov Eisdorfer with Avrum Yitzchok"}},
       {"src": "./photos/pinchas-samatarer-restoration-plaque.jpg", "title": {"yi": "טאוול: הרחבת אהל הגג מעל ציון הישמח משה והעמדת מקום להדלקת הנרות", "en": "Plaque: expansion of the roof of the Yismach Moshe's ohel and setting up a candle-lighting area"}, "sub": {"yi": "לע\"נ ר' פנחס סאמאטארער זצ\"ל, נדבת נכדו ר' משה דוב בן יכט אייזדארפער", "en": "Next to R' Pinchas Samatarer's kever, l'ilui nishmas R' Pinchas Samatarer zt\"l, donated by his descendant R' Moshe Dov ben Yachet Eisdorfer"}}
     ],
     "w_rap": [
