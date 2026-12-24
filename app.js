@@ -243,7 +243,7 @@
     var avId = (n.detail || AVATARS[n.key] || COUPLES[n.key]) ? n.key : (n.person || n.key);
     var inner = (n.tzadik ? '<span class="seal">★</span>' : "") + avatarGroup(avId, "av-lg") + '<div class="nm">' + esc(name) + "</div>";
     var btn = clickable ? '<button class="card' + (n.gold ? " gold" : "") + '" data-open="' + id + '" data-pid="' + esc(id) + '">' + inner + "</button>" : '<div class="card' + (n.gold ? " gold" : "") + '" data-pid="' + esc(id) + '">' + inner + "</div>";
-    return '<div class="cc">' + btn + (n.sibs ? sibToggle(n.sibs) + sibList(n.sibs) : "") + "</div>";
+    return '<div class="cc">' + btn + "" + "</div>";
   }
   function chainItems(items, single) {
     return items.map(function (it, i) {
@@ -267,7 +267,7 @@
     return '<div class="col" style="--b:' + COLORS[k] + '">' + arrow(20) + '<div class="coltitle">' + esc(t(col.title)) + "</div>" + chainItems(col.chain, single) + "</div>";
   }
   function parentCol(side, name, surname) {
-    return '<div class="pcol" style="--b:' + COLORS[SIDE_BRANCH[side]] + '"><button class="pcard" data-open="shia-yides" data-pid="' + (side === "shia" ? "sib-shia" : "sib-yides") + '">' + avatar(side === "shia" ? "sib-shia" : "sib-yides", "av-lg") + '<div class="nm">' + esc(name) + "</div></button>" + sibToggle(side) + sibList(side) + "</div>";
+    return '<div class="pcol" style="--b:' + COLORS[SIDE_BRANCH[side]] + '"><button class="pcard" data-open="' + (side === "shia" ? "sib-shia" : "sib-yides") + '" data-pid="' + (side === "shia" ? "sib-shia" : "sib-yides") + '">' + avatar(side === "shia" ? "sib-shia" : "sib-yides", "av-lg") + '<div class="nm">' + esc(name) + "</div></button>" + sibToggle(side) + sibList(side) + "</div>";
   }
 
   // ---------- ASS25: mobile Tree view = desktop 4-branch board inside a pan and zoom stage ----------
@@ -1532,6 +1532,8 @@
   // Same-person ids that are not caught by canon() (avatar-only ids)
   var LINK_ALIAS = { "chaya-sarah-zafir": "chaim-zafir", "w1": "yachet-eisdorfer" };
   function linkCanon(id) { return LINK_ALIAS[id] || canon(id); }
+  // Search: keep the old couple entry's words (Monsey, "Parents") on Shia's entry without renaming it
+  function searchKey(id) { var k = canon(id); return id === "shia-yides" ? "sib-shia" : k; }
   var OPEN_CACHE = {};
   function linkOpens(id) {
     if (OPEN_CACHE[id] != null) return OPEN_CACHE[id];
@@ -1819,7 +1821,8 @@
     if (SEARCH_INDEX) return SEARCH_INDEX;
     var items = [], seen = {};
     function add(id, label, extra, sub) {
-      var key = canon(id);
+      var key = searchKey(id);
+      if (id === "shia-yides") { if (seen[key]) { seen[key].hay += " " + norm(extra + " " + label.yi + " " + label.en); return; } label = (sibling(key) || {}).name ? { yi: sibling(key).name.yi + " " + D.SIDE_INFO.shia.surname.yi, en: sibling(key).name.en + " " + D.SIDE_INFO.shia.surname.en } : label; extra += " " + label.yi + " " + label.en; sub = null; }
       if (seen[key]) { seen[key].hay += " " + norm(extra + " " + label.en); return; }
       var it = { id: key, label: label, sub: sub || "", hay: norm(label.yi + " " + label.en + " " + extra) };
       seen[key] = it; items.push(it);
@@ -1827,12 +1830,15 @@
     D.PEOPLE.forEach(function (p) { add(p.id, EN_EVERYDAY[p.id] ? { yi: p.name.yi, en: EN_EVERYDAY[p.id] } : p.name, [t2(p.role), t2(p.towns), t2(p.dates), t2(D.TAGS[p.id])].join(" "), p.role); });
     D.ALL_SIBLINGS.forEach(function (x) { var info = D.SIDE_INFO[x.side]; add(x.id, { yi: x.name.yi + (info.surname.yi ? " " + info.surname.yi : ""), en: EN_EVERYDAY[x.id] ? (EN_EVERYDAY[x.id] + ((x.side === "shia" || x.side === "yides") && info.surname.en ? " " + info.surname.en : "")) : x.name.en + (info.surname.en ? " " + info.surname.en : "") }, t2(info.strip) + " " + x.name.en, info.strip); });
     Object.keys(chainNodes).forEach(function (k) { var n = chainNodes[k]; if (n.detail) add(k, { yi: n.name.yi.replace(/^★\s*/, ""), en: n.name.en.replace(/^★\s*/, "") }, t2(n.tag) + " " + t2(n.detail.role), n.detail.role || n.tag); });
-    NAME_LINKS.forEach(function (e) { var it = seen[canon(e[0])]; if (it) it.hay += " " + e[1].map(norm).join(" "); });
+    NAME_LINKS.forEach(function (e) { var it = seen[searchKey(e[0])]; if (it) it.hay += " " + e[1].map(norm).join(" "); });
     SEARCH_INDEX = items;
     return items;
   }
   function t2(b) { return b ? (b.yi || "") + " " + (b.en || "") : ""; }
+  // ASS72: the parents' sibling-list ids and the old combined Shia & Yides card all open the one canonical card
+  var ID_ALIAS = { "gp-h-4": "matisyahu-hollender", "gp-z-3": "chana-faiga-hollender", "gp-e-1": "moshe-dov-eisdorfer", "gp-b-4": "esther-perl-eisdorfer", "shia-yides": "sib-shia" };
   function canon(id) {
+    if (ID_ALIAS[id]) return ID_ALIAS[id];
     if (id === "w1") return "yachet-eisdorfer";
     if (person(id) || sibling(id)) return id;
     var n = chainNodes[id];
@@ -2007,6 +2013,9 @@
       if (GP_MAIN[side].indexOf(id) < 0) return;
       siblingsOf(side).forEach(function (x) { var cid = x.parent ? GP_CHILD[side] : x.id; if (r.children.indexOf(cid) < 0) r.children.push(cid); });
     });
+    // ASS72: each parent's card lists their own brothers and sisters (aunts and uncles), whoever they are the parent
+    var PAR_SIB_SIDE = { "matisyahu-hollender": "hollender", "chana-faiga-hollender": "zafir", "moshe-dov-eisdorfer": "eisdorfer", "esther-perl-eisdorfer": "breier" };
+    if (PAR_SIB_SIDE[id]) r.siblings = siblingsOf(PAR_SIB_SIDE[id]).filter(function (x) { return !x.parent; }).map(function (x) { return x.id; });
     // couple card of the parents
     if (id === "matisyahu-hollender" || id === "chana-faiga-hollender") siblingsOf("shia").forEach(function (x) { if (x.id !== "sib-shia" && r.children.indexOf(x.id) < 0) r.children.push(x.id); });
     if (id === "moshe-dov-eisdorfer" || id === "esther-perl-eisdorfer") siblingsOf("yides").forEach(function (x) { if (x.id !== "sib-yides" && r.children.indexOf(x.id) < 0) r.children.push(x.id); });
@@ -2149,13 +2158,14 @@
   var navStack = [], currentDetail = null;
   function openDetail(id, keepStack) {
     if (!keepStack) navStack = [];
+    id = canon(id);
     var p = person(id), s = sibling(id), n = chainNodes[id];
     var d = { branch: "shared" };
     if (p) {
       d = { id: p.id, branch: p.branch, name: enName(p.id) || t(p.name), role: t(p.role), dates: t(p.dates), yahrzeit: t(p.yahrzeit), towns: t(p.towns), namesake: t(p.namesake), story: t(p.story), siblings: p.siblings, siblingsTitle: p.siblingsTitle, siblingsPartial: p.siblingsPartial, image: p.image, badge: t(D.GEN_SHORT[p.gen]) };
     } else if (s) {
       var info = D.SIDE_INFO[s.side];
-      d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: (siblingRole(s) === null ? t(info.label) : siblingRole(s)) + (s.parent ? t(info.highlight) : ""), story: t(info.parents), namesake: t(s.namesake), image: s.image, badge: "" };
+      d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: (siblingRole(s) === null ? t(info.label) : siblingRole(s)) + (s.parent ? t(info.highlight) : ""), story: t(s.story) || t(info.parents), towns: t(s.towns), namesake: t(s.namesake), image: s.image, badge: "" };
     } else if (n && n.detail) {
       d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle, dates: (n.key === "w_rap" && n.detail.dates) ? t(n.detail.dates) : "", yahrzeit: (n.key === "w_rap" && n.detail.yahrzeit) ? t(n.detail.yahrzeit) : "" };
       // find column branch
