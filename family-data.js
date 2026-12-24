@@ -1191,7 +1191,7 @@
       title: { yi: "ר' חיים זאפיר, א בדחן וואס האט משמח געווען אידן", en: "R' Chaim Zafir, a Badchan Who Brought Simcha" },
       branch: "zafir",
       body: {
-        yi: "נאכדעם וואס ר' חיים זאפיר האט פארלוירן זיין ערשטע משפחה אין חורבן, האט ער חתונה געהאט מיט באבע חיה שרה און געברענגט שמחה צו טויזנטער אידן אלס באליבטער בדחן און זינגער. די 1958 בני-ברק צייטונג 'שערים' דערמאנט אים בפירוש! ער האט זוכה געווען צו לעבן ביז 90 יאר.",
+        yi: "נאכדעם וואס ר' חיים זאפיר האט פארלוירן זיין ערשטע משפחה אין חורבן, האט ער חתונה געהאט מיט באבע חיה שרה און געברענגט שמחה צו טויזנטער אידן אלס באליבטער בדחן און זינגער. אפילו די 1958 בני-ברק צייטונג 'שערים' שרייבט וועגן אים. ער האט זוכה געווען צו לעבן ביז 90 יאר.",
         en: "After losing his first family in the Holocaust, R' Chaim Zafir rebuilt with Baba Chaya Sarah and brought simcha to so many as a beloved badchan and wedding singer, even mentioned in the 1958 Bnei Brak newspaper She'arim! He lived to age 90."
       }
     },
