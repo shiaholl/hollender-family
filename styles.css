@@ -905,3 +905,33 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
 .plink.inline-person:focus-visible{outline:1px dotted rgba(120,95,65,.6);outline-offset:1px}
 span.inline-person{border-radius:2px}
 @media print{.plink.inline-person,.plink:not(.pchip){text-decoration:none!important;color:inherit!important;padding:0!important}}
+
+/* Split sub-columns (e.g. under R' Getzil & Sarah Hollender): never break a word in the middle */
+.tracks.beside .card .nm, .tracks.beside .pair .card .nm, .pair .card .nm, .tracks.gp-tracks .card .nm{word-break:normal;overflow-wrap:normal;hyphens:manual}
+/* Mobile Tree board: the split cards are narrow, so give names the full card width and a size where the longest word fits */
+.tpz-board .tracks.beside .track .card{padding-inline:2px!important}
+.tpz-board .tracks.beside .track .card .nm{font-size:10.5px!important}
+/* Tablet widths: the split sub-columns get narrow, so shrink the names just enough that whole words fit */
+@media (min-width:768px) and (max-width:1100px){
+  .tracks.beside .track .card{padding-inline:1px}
+  .tracks.beside .track .card .nm{font-size:8.5px!important}
+}
+@media (min-width:768px) and (max-width:1000px){
+  .tracks.beside .track .card .nm{font-size:7px!important}
+}
+@media (min-width:768px) and (max-width:860px){
+  .tracks.beside .track .card .nm{font-size:5.5px!important}
+}
+@media (min-width:768px) and (max-width:1100px){
+  .tracks.beside .track .pair .card .nm, .tracks.beside .tracks.beside .pair .card .nm{font-size:9px!important}
+}
+@media (min-width:768px) and (max-width:1000px){
+  .tracks.beside .track .pair .card .nm, .tracks.beside .tracks.beside .pair .card .nm{font-size:7px!important}
+}
+@media (min-width:768px) and (max-width:860px){
+  .tracks.beside .track .pair .card .nm, .tracks.beside .tracks.beside .pair .card .nm{font-size:5.5px!important}
+}
+@media (min-width:1101px) and (max-width:1199px){
+  .tracks.beside .card .nm, .tracks.beside .pair .card .nm, .tracks.beside .tracks.beside .pair .card .nm, .tracks.gp-tracks .pair .card .nm{font-size:8.5px!important}
+  .tracks.beside .track .card, .tracks.gp-tracks .pair .card{padding-inline:2px}
+}
