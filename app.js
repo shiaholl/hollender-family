@@ -76,7 +76,7 @@
   var AVATARS = {
     "avrum-yitzchok": pic("av-avrum-yitzchok.jpg", "אברהם יצחק האללענדער", "Avrum Yitzchok Hollender"),
     "sib-shia": pic("shia-hollender.jpg", "יושע האללענדער", "Shia Hollender"),
-    "sib-yides": pic("yides-hollender.jpg", "יודת האללענדער", "Yides Hollender"),
+    "sib-yides": pic("yides-hollender.jpg", "יהודית האללענדער", "Yides Hollender"),
     "zev": pic("shloma-zev-hollender.jpg", "שלמה זאב האללענדער", "Shloma Zev Hollender"),
     "matisyahu-hollender": pic("matisyahu-dov-hollender.jpg", "ר' מתתיהו דוב האללענדער", "R' Matisyahu Dov Hollender"),
     "gp-h-4": pic("matisyahu-dov-hollender.jpg", "ר' מתתיהו דוב האללענדער", "R' Matisyahu Dov Hollender"),
@@ -466,7 +466,7 @@
     h += arrow(30);
     h += '<div class="parents">' + parentCol("shia", yi() ? "יושע" : "Shia", yi() ? "(האללענדער)" : "(Hollender)") +
       '<div class="marriage"><svg width="44" height="14" viewBox="0 0 44 14" aria-hidden="true"><line x1="0" y1="7" x2="44" y2="7" stroke="currentColor" stroke-width="2"/><circle cx="22" cy="7" r="5.5" fill="#FFFDF9" stroke="currentColor" stroke-width="1.5"/></svg></div>' +
-      parentCol("yides", yi() ? "יודת" : "Yides", yi() ? "(אייזדארפער)" : "(Eisdorfer)") + "</div>";
+      parentCol("yides", yi() ? "יהודית" : "Yides", yi() ? "(אייזדארפער)" : "(Eisdorfer)") + "</div>";
     if (state.branch === "all") {
       h += fork();
       h += '<div class="sides">' + [["hollender", "zafir"], ["eisdorfer", "breuer"]].map(function (sd) {
@@ -535,7 +535,7 @@
     chust: { yi: "פון דא קומט באבע רחל (לעבאוויטש)", en: "Home of Bubby Rachel's Lebovits family" },
     ungvar: { yi: "אייזדארפער ווארצלען, ר' אברהם פנחס און ר' דוב", en: "Eisdorfer roots, R' Avraham Pinchas and R' Dov" },
     debrecen: { yi: "דא איז געבוירן ר' אברהם יצחק אייזדארפער, 1946", en: "Birthplace of R' Avraham Yitzchak Eisdorfer, 1946" },
-    buczacz: { yi: "דא טרעפן זיך יושע'ס און יודת'ס יוחס", en: "Where Shia's and Yides's lineage meet" },
+    buczacz: { yi: "דא טרעפן זיך יושע'ס און יהודית'ס יוחס", en: "Where Shia's and Yides's lineage meet" },
     pupa: { yi: "וועבער משפחה, מבוני קהילת פאפא", en: "The Weber family, early builders of Pupa" },
     premishlan: { yi: "חסידישער יחוס אויף דער לאקס קייט", en: "Chasidic lineage on the Laks chain" },
     zlotchov: { yi: "דער זלאטשאווער מגיד, אויף דער לאקס קייט", en: "The Zlotchover Maggid, on the Laks chain" },
@@ -544,7 +544,7 @@
     williamsburg: { yi: "היים פון יושע'ס עלטערן און ביידע זיידעס, און ר' דוב אייזדארפער", en: "Home of Shia's parents and both grandfathers, and R' Dov Eisdorfer" },
     "boro-park": { yi: "היים פון ר' שלמה זאב ברייער נאך מאנטרעאל", en: "Home of R' Shlomo Zev Breier after Montreal" },
     "kiryas-yoel": { yi: "דער בית עולם פון אלע 4 צווייגן", en: "Resting place across all 4 branches" },
-    monsey: { yi: "היינטיגע היים פון יושע, יודת, און יודת'ס עלטערן", en: "Home today of Shia, Yides, and Yides's parents" }
+    monsey: { yi: "היינטיגע היים פון יושע, יהודית, און יהודית'ס עלטערן", en: "Home today of Shia, Yides, and Yides's parents" }
   };
   var MAP_PEOPLE = {
     rahov: ["h_yz0", "yisrael-moshe-hollender", "getzil-hollender"],
@@ -586,7 +586,7 @@
     "fraida-breuer": { yi: "פריידא (וואלדמאן)", en: "Chasya Freida Tirtza (Waldman)" },
     "chaim-waldman": { yi: "ר' חיים און יהודית (דייטש) וואלדמאן", en: "R' Chaim & Yides (Deutsch) Waldman" },
     "moshe-dov-eisdorfer": { yi: "ר' משה דוב", en: "R' Moshe Dov" }, "esther-perl-eisdorfer": { yi: "אסתר פערל", en: "Esther Perl" },
-    "sib-shia": { yi: "יושע", en: "Shia" }, "sib-yides": { yi: "יודת", en: "Yides" },
+    "sib-shia": { yi: "יושע", en: "Shia" }, "sib-yides": { yi: "יהודית", en: "Yides" },
     "avrum-yitzchok": { yi: "אברהם יצחק", en: "Avrum Yitzchok" }, "zev": { yi: "שלמה זאב", en: "Shloma Zev" }
   };
   function mapBranch() { return state.mapBranch || "all"; }
@@ -1055,10 +1055,10 @@
   function renderStories() {
     var h = "";
     var shia = yi() ? ["יושע", "האללענדער", "פריעדמאן", "גיטל (לאקס)", "★ המקובל ר' אברהם דוד לאקס הי\"ד", "ר' ישראל דוב לאקס"] : ["Shia", "Hollender", "Friedman", "Gittel (Laks)", "★ Mekubal R' Avraham David Laks הי\"ד", "R' Yisrael Dov Laks"];
-    var yides = yi() ? ["יודת", "אייזדארפער", "באבע רחל (לעבאוויטש)", "לאה (לאקס)", "ר' משה לאקס", "ר' ישראל דוב לאקס"] : ["Yides", "Eisdorfer", "Bubby Rachel (Lebovits)", "Leah (Laks)", "R' Moshe Laks", "R' Yisrael Dov Laks"];
+    var yides = yi() ? ["יהודית", "אייזדארפער", "באבע רחל (לעבאוויטש)", "לאה (לאקס)", "ר' משה לאקס", "ר' ישראל דוב לאקס"] : ["Yides", "Eisdorfer", "Bubby Rachel (Lebovits)", "Leah (Laks)", "R' Moshe Laks", "R' Yisrael Dov Laks"];
     var meetDetails = '<details class="meet-details"><summary>' + (yi() ? "זע ביידע ליניעס" : "See both lines") + '</summary><div class="conv">' +
       '<div class="sidebox" style="--b:' + COLORS.hollender + '"><b>' + (yi() ? "יושע'ס זייט" : "Shia's Side") + '</b><div class="steps">' + steps(shia) + "</div></div>" +
-      '<div class="sidebox" style="--b:' + COLORS.eisdorfer + '"><b>' + (yi() ? "יודת'ס זייט" : "Yides's Side") + '</b><div class="steps">' + steps(yides) + "</div></div>" +
+      '<div class="sidebox" style="--b:' + COLORS.eisdorfer + '"><b>' + (yi() ? "יהודית'ס זייט" : "Yides's Side") + '</b><div class="steps">' + steps(yides) + "</div></div>" +
       '<div class="root"><h3>' + personLinks(yi() ? "★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי\"ע)" : "★ The Buczacz Rav (R' Avraham David Wahrmann zt\"l)") + '</h3><div class="bridge" style="display:inline-block">' + (yi() ? "★ דא טרעפן זיך ביידע זייטן" : "★ Both sides meet here") + "</div></div></div></details>";
     function steps(a) { return a.map(function (s, i) { return "<div>" + personLinks(s) + "</div>" + (i < a.length - 1 ? '<div style="color:var(--muted)">↓</div>' : ""); }).join(""); }
     var meetAt = D.STORIES.findIndex(function (s) { return s.branch === "shared" && /Both Sides Meet|ביידע/.test((s.title && (s.title.en + " " + s.title.yi)) || ""); });
@@ -1118,19 +1118,19 @@
     var f = isFemale(s.id);
     if (s.side === "shia" || s.side === "yides") {
       if (s.parent) return "";
-      var who = s.side === "shia" ? { yi: "יושע", en: "Shia" } : { yi: "יודת", en: "Yides" };
+      var who = s.side === "shia" ? { yi: "יושע", en: "Shia" } : { yi: "יהודית", en: "Yides" };
       return yi() ? (f ? "שוועסטער פון " : "ברודער פון ") + who.yi : (f ? "Sister of " : "Brother of ") + who.en;
     }
     if (!GP_SIB_SIDES[s.side]) return null;
     if (s.parent) return "";  // the parent himself or herself: just "Shia's father" etc.
-    var aunt = { hollender: { yi: "יושע'ס טאטע", en: "Shia's father" }, zafir: { yi: "יושע'ס מאמע", en: "Shia's mother" }, eisdorfer: { yi: "יודת'ס טאטע", en: "Yides's father" }, breier: { yi: "יודת'ס מאמע", en: "Yides's mother" } }[s.side];
+    var aunt = { hollender: { yi: "יושע'ס טאטע", en: "Shia's father" }, zafir: { yi: "יושע'ס מאמע", en: "Shia's mother" }, eisdorfer: { yi: "יהודית'ס טאטע", en: "Yides's father" }, breier: { yi: "יהודית'ס מאמע", en: "Yides's mother" } }[s.side];
     return yi() ? (f ? "שוועסטער פון " : "ברודער פון ") + aunt.yi : (f ? "Sister of " : "Brother of ") + aunt.en;
   }
   var FAMILIES = {
     "sib-elyakim": { spouse: { yi: "העני האללענדער (גרין)", en: "Henny Hollender (Green)", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
     "sib-bracha-eidel": { spouse: { yi: "שמילי בראדי", en: "Shmily Brody", img: "./photos/shmily-brody.jpg" }, children: [
       { yi: "חיים יואל", en: "Chaim Yoel" }, { yi: "שרה", en: "Sura" }, { yi: "אברהם יצחק", en: "Avrum Yitzchok" },
-      { yi: "מרים", en: "Miriam" }, { yi: "רחל", en: "Ruchel" }, { yi: "יודת", en: "Yides" } ] },
+      { yi: "מרים", en: "Miriam" }, { yi: "רחל", en: "Ruchel" }, { yi: "יהודית", en: "Yides" } ] },
     "sib-yaakov-yosef": { single: true, children: [{ yi: "אברהם יצחק", en: "Avrum Yitzchok", img: "./photos/av-avrum-yitzchok-eisdorfer.jpg", full: "./photos/avrum-yitzchok-eisdorfer.jpg", cap: { yi: "אברהם יצחק אייזדארפער, זון פון יעקב יוסף (יאנקי) אייזדארפער", en: "Avrum Yitzchok Eisdorfer, Yanky's son" } }] },
     "sib-shmuel-yoel": { spouse: { yi: "ביילא אייזדארפער (ווירצבערגער)", en: "Beilu Eisdorfer (Wurtzberger)", img: "./photos/beilu-eisdorfer.jpg" }, children: [
       { yi: "מרדכי", en: "Mordechai", img: "./photos/mordechai-yoely-eisdorfer.jpg?v=2" }, { yi: "יטי", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg?v=2" }, { yi: "ישעיה", en: "Shaya", img: "./photos/shaya-yoely-eisdorfer.jpg?v=2" },
@@ -1413,7 +1413,7 @@
     ["avrum-yitzchok", ["אברהם יצחק האללענדער", "אונזער אברהם יצחק", "Avrum Yitzchok Hollender", "Avrum Yitzchok", "Our Avrum Yitzchok"]],
     ["zev", ["שלמה זאב האללענדער", "אונזער שלמה זאב", "Shloma Zev Hollender", "Shloma Zev", "Our Shloma Zev"]],
     ["sib-shia", ["טאטע יושע", "יושע", "Shia"]],
-    ["sib-yides", ["מאמע יודת", "יודת'ס", "יודת", "Yides's", "Yides"]],
+    ["sib-yides", ["מאמע יהודית", "יהודית'ס", "יהודית", "Yides's", "Yides"]],
     ["yaakov-zalman-hollender", ["זיידע ר' יעקב זלמן האללענדער", "ר' יעקב זלמן האללענדער", "ר' יעקב זלמן", "Zeide R' Yaakov Zalman Hollender", "R' Yaakov Zalman Hollender", "R' Yaakov Zalman"]],
     ["frimet-hollender", ["פרומעט (ווייס)", "פרומעט האללענדער", "פרומעט", "Frimet (Weiss)", "Frimet Hollender", "Frimet"]],
     ["mordechai-hersh-weiss", ["ר' מרדכי צבי הכהן ווייס", "ר' מרדכי הערש ווייס", "ר' מרדכי הערש", "בריינדל לאה ווייס (גוטמאן)", "בריינדל לאה (גוטמאן)", "ברענדל לאה ווייס (גוטמאן)", "ברענדל לאה (גוטמאן)", "ברענדל לאה", "R' Mordechai Tzvi (Hersh) Weiss", "R' Mordechai Hersh Weiss", "Breindel Leah Weiss (Guttman)", "Brandel Leah Weiss (Guttman)", "Brandel Leah (Guttman)", "Brandel Leah"]],
@@ -1512,7 +1512,7 @@
     ["b4a", ["R' Chaim Aryeh & Freida Baba (Moskowitz) Breier", "ר' חיים אריה און פריידא באבע (מאסקאוויטש) ברייער", "R' Chaim Aryeh Breier", "ר' חיים אריה ברייער", "R' Chaim Aryeh", "ר' חיים אריה", "Freida Baba (Moskowitz) Breier", "פריידא באבע (מאסקאוויטש) ברייער"]],
     ["b4b", ["R' Reuven Eliezer Lipman & Feiga (Niederman) Lichtman", "ר' ראובן אליעזר ליפמאן און פייגא (נידערמאן) ליכטמאן", "R' Reuven Eliezer Lipman HaLevi Lichtman", "ר' ראובן אליעזר ליפמאן הלוי ליכטמאן", "R' Reuven Eliezer Lipman HaLevi", "ר' ראובן אליעזר ליפמאן הלוי", "R' Reuven Eliezer Lipman", "ר' ראובן אליעזר ליפמאן", "R' Reuven Eliezer Lichtman HaLevi", "ר' ראובן אליעזר ליכטמאן הלוי", "Feiga (Niederman) Lichtman", "פייגא (נידערמאן) ליכטמאן"]],
     ["b5", ["R' Chaim Yaakov", "ר' חיים יעקב", "R' Lipman of Ujhel", "ר' ליפמאן פון אוהעל", "ר' ליפמאן מאיהעל"]],
-    ["chaim-waldman", ["יודת וואלדמאן", "R' Chaim & Yides (Deutsch) Waldman", "ר' חיים און יהודית (דייטש) וואלדמאן", "R' Chaim & Yides Waldman", "ר' חיים און יהודית וואלדמאן", "Yides (Deutsch) Waldman", "יהודית (דייטש) וואלדמאן", "Yides Waldman", "יהודית וואלדמאן", "Yides (Deutsch)", "יהודית (דייטש)"]],
+    ["chaim-waldman", ["R' Chaim & Yides (Deutsch) Waldman", "ר' חיים און יהודית (דייטש) וואלדמאן", "R' Chaim & Yides Waldman", "ר' חיים און יהודית וואלדמאן", "Yides (Deutsch) Waldman", "יהודית (דייטש) וואלדמאן", "Yides Waldman", "יהודית וואלדמאן", "Yides (Deutsch)", "יהודית (דייטש)"]],
     ["zalmen-leib-waldman", ["R' Zalmen Leib & Chaya Perel (Greenbaum) Waldman", "ר' זלמן לייב און חיה פערל (גרינבוים) וואלדמאן", "Chaya Perel (Greenbaum) Waldman", "חיה פערל (גרינבוים) וואלדמאן", "Chaya Perel Waldman (Greenbaum)", "חיה פערל וואלדמאן (גרינבוים)"]],
     ["yosef-greenbaum", ["R' Yosef & Roza Frimet Rachel (Braun) Greenbaum", "ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים", "R' Yosef (József) Greenbaum", "ר' יוסף (יאזשעף) גרינבוים", "Roza Frimet Rachel (Braun)", "ראזא פרומעט רחל (בראון)", "Roza Frimet Rachel Greenbaum (Braun)", "ראזא פרומעט רחל גרינבוים (בראון)"]],
     ["mordechai-grunbaum", ["Mordechai (Marczell) & Perel (Friedlander) Grünbaum", "מרדכי (מארצעל) און פערל (פרידלענדער) גרינבוים", "Mordechai (Marczell) Grünbaum", "מרדכי (מארצעל) גרינבוים"]],
@@ -1649,7 +1649,7 @@
   ["R' Yisrael Moshe", "ר' ישראל משה"].forEach(function (p) { LINK_FIX[p] = yisraelMosheFix; });
   ["Sarah Hollender", "שרה האללענדער"].forEach(function (p) { LINK_FIX[p] = sarahHollenderFix; });
   ["R' Dov", "ר' דוב", "R' Dov Eisdorfer", "ר' דוב אייזדארפער"].forEach(function (p) { LINK_FIX[p] = dovFix; });
-  ["Yides", "יודת"].forEach(function (p) { LINK_FIX[p] = yidesFix; });
+  ["Yides", "יהודית"].forEach(function (p) { LINK_FIX[p] = yidesFix; });
   LINK_FIX["חנה פייגא"] = chanaFeigaYiFix;
   LINK_FIX["Chana Feiga"] = function () { return "z4b"; };
   var NAME_INDEX = null;

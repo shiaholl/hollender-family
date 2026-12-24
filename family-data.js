@@ -75,11 +75,11 @@
       name: { yi: "ברכה איידל (איידי)", en: "Bracha Eidel (Idy)" },
       namesake: { yi: "הייסט נאך איר עלטער-באבע ברכה איידל ברייער ע\"ה", en: "Named after her great-grandmother Bracha Eidel Breier a\"h" }
     },
-    { id: "sib-shmuel-yoel", side: "yides", name: { yi: "שמואל יואל", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", alt: { yi: "שמואל יואל אייזדארפער", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "שמואל יואל אייזדארפער, יודת'ס ברודער", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
-    { id: "sib-yaakov-yosef", side: "yides", name: { yi: "יעקב יוסף", en: "Yaakov Yosef" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", alt: { yi: "יעקב יוסף אייזדארפער", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "יעקב יוסף אייזדארפער, יודת'ס ברודער", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
+    { id: "sib-shmuel-yoel", side: "yides", name: { yi: "שמואל יואל", en: "Shmuel Yoel" }, image: { src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", alt: { yi: "שמואל יואל אייזדארפער", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "שמואל יואל אייזדארפער, יהודית'ס ברודער", en: "Shmuel Yoel Eisdorfer, Yides's brother" } } },
+    { id: "sib-yaakov-yosef", side: "yides", name: { yi: "יעקב יוסף", en: "Yaakov Yosef" }, image: { src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", alt: { yi: "יעקב יוסף אייזדארפער", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "יעקב יוסף אייזדארפער, יהודית'ס ברודער", en: "Yaakov Yosef Eisdorfer, Yides's brother" } } },
     { id: "sib-chanani", side: "yides", name: { yi: "חנני יום טוב ליפא", en: "Chananya Yom Tov Lipa" } },
-    { id: "sib-yides", side: "yides", name: { yi: "יודת", en: "Yides" }, parent: true, namesake: { yi: "הייסט נאך איר עלטער-באבע יודת וואלדמאן ע\"ה (1912-1991)", en: "Named after her maternal great-grandmother Yides Waldman (1912-1991)" } },
-    { id: "sib-shimon", side: "yides", name: { yi: "שמעון", en: "Shimon" }, image: { src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "שמעון אייזדארפער", en: "Shimon Eisdorfer" }, caption: { yi: "שמעון אייזדארפער, יודת'ס ברודער", en: "Shimon Eisdorfer, Yides's brother" } } }
+    { id: "sib-yides", side: "yides", name: { yi: "יהודית", en: "Yides" }, parent: true, namesake: { yi: "הייסט נאך איר עלטער-באבע יהודית וואלדמאן ע\"ה (1912-1991)", en: "Named after her maternal great-grandmother Yides Waldman (1912-1991)" } },
+    { id: "sib-shimon", side: "yides", name: { yi: "שמעון", en: "Shimon" }, image: { src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", alt: { yi: "שמעון אייזדארפער", en: "Shimon Eisdorfer" }, caption: { yi: "שמעון אייזדארפער, יהודית'ס ברודער", en: "Shimon Eisdorfer, Yides's brother" } } }
   ];
   var GRAND_SIBLINGS = [
     { id: "gp-h-1", side: "hollender", name: { yi: "יוסף חיים משה", en: "Yosef Chaim Moshe" } },
@@ -129,8 +129,8 @@
     },
     yides: {
       accent: "#9A6B16",
-      strip: { yi: "יודת'ס געשוויסטער", en: "Yides's siblings" },
-      label: { yi: "געשוויסטער פון יודת", en: "Sibling of Yides" },
+      strip: { yi: "יהודית'ס געשוויסטער", en: "Yides's siblings" },
+      label: { yi: "געשוויסטער פון יהודית", en: "Sibling of Yides" },
       parents: { yi: "", en: "" },
       surname: { yi: "אייזדארפער", en: "Eisdorfer" },
       highlight: { yi: " \xB7 מאמע פון אברהם יצחק און שלמה זאב", en: " \xB7 Mother of Avrum Yitzchok & Shloma Zev" }
@@ -153,19 +153,19 @@
     },
     eisdorfer: {
       accent: "#9A6B16",
-      strip: { yi: "אייזדארפער, יודת'ס טאטע'ס געשוויסטער", en: "Eisdorfer, Yides's father's siblings" },
+      strip: { yi: "אייזדארפער, יהודית'ס טאטע'ס געשוויסטער", en: "Eisdorfer, Yides's father's siblings" },
       label: { yi: "אייזדארפער געשוויסטער", en: "Eisdorfer siblings" },
       parents: { yi: "", en: "" },
       surname: { yi: "", en: "" },
-      highlight: { yi: " \xB7 יודת'ס טאטע", en: " \xB7 Yides's father" }
+      highlight: { yi: " \xB7 יהודית'ס טאטע", en: " \xB7 Yides's father" }
     },
     breier: {
       accent: "#3D5A73",
-      strip: { yi: "ברייער, יודת'ס מאמע'ס געשוויסטער", en: "Breier, Yides's mother's siblings" },
+      strip: { yi: "ברייער, יהודית'ס מאמע'ס געשוויסטער", en: "Breier, Yides's mother's siblings" },
       label: { yi: "ברייער געשוויסטער", en: "Breier siblings" },
       parents: { yi: "", en: "" },
       surname: { yi: "", en: "" },
-      highlight: { yi: " · יודת'ס מאמע", en: " · Yides's mother" }
+      highlight: { yi: " · יהודית'ס מאמע", en: " · Yides's mother" }
     }
   };
   var GEN_SHORT = {
@@ -225,11 +225,11 @@
       id: "shia-yides",
       branch: "shared",
       gen: 1,
-      name: { yi: "יושע און יודת האללענדער", en: "Shia & Yides Hollender" },
+      name: { yi: "יושע און יהודית האללענדער", en: "Shia & Yides Hollender" },
       role: { yi: "טאטע און מאמע", en: "Parents (Hollender & Eisdorfer)" },
       towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       story: {
-        yi: "דא קומען צוזאמען אלע פיר גאלדענע צווייגן: האללענדער-פריעדמאן-לאקס, זאפיר-איימער, אייזדארפער-וועבער, און ברייער-וואלדמאן. און וואס איז אזוי וואונדערליך: יושע און יודת טרעפן זיך צוריק ביים בוטשאטשער רב! יודת הייסט נאך איר עלטער-באבע יודת וואלדמאן ע\"ה (1912-1991).",
+        yi: "דא קומען צוזאמען אלע פיר גאלדענע צווייגן: האללענדער-פריעדמאן-לאקס, זאפיר-איימער, אייזדארפער-וועבער, און ברייער-וואלדמאן. און וואס איז אזוי וואונדערליך: יושע און יהודית טרעפן זיך צוריק ביים בוטשאטשער רב! יהודית הייסט נאך איר עלטער-באבע יהודית וואלדמאן ע\"ה (1912-1991).",
         en: "Here all four branches come together. And amazingly, both Shia's and Yides's trees meet back at R' Yisrael Dov Laks and the Buczacz Rav! Yides is named after her maternal great-grandmother Yides Waldman (1912-1991)."
       }
     },
@@ -267,7 +267,7 @@
       branch: "eisdorfer",
       gen: 2,
       name: { yi: "ר' משה דוב אייזדארפער", en: "R' Moshe Dov Eisdorfer" },
-      role: { yi: "זיידע (יודת'ס טאטע)", en: "Grandfather (Yides's father)" },
+      role: { yi: "זיידע (יהודית'ס טאטע)", en: "Grandfather (Yides's father)" },
       towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       namesake: {
         yi: "הייסט דוב נאך זיין זיידן ר' דוב אייזדארפער הי\"ד, און דעם צוגעלייגטן נאמען משה נאכן ישמח משה",
@@ -283,7 +283,7 @@
       branch: "breuer",
       gen: 2,
       name: { yi: "אסתר פערל אייזדארפער (ברייער)", en: "Esther Perl Eisdorfer (Breier)" },
-      role: { yi: "באבע (יודת'ס מאמע)", en: "Grandmother (Yides's mother)" },
+      role: { yi: "באבע (יהודית'ס מאמע)", en: "Grandmother (Yides's mother)" },
       towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" }
     },
     // Generation 3: Great-Grandparents (8 individual profiles; add more siblings anytime)
@@ -608,7 +608,7 @@
         }
       ],
       "story": {
-        "yi": "זיי זענען אויך געווען די עלטערן פון ר' שמחה וואלדמאן ז\"ל. זייער אור-אייניקל יודת האללענדער הייסט נאך יהודית וואלדמאן. אירע עלטערן: יעקב (יאקאב) דייטש איז געבוירן געווארן י\"ז אב תרמ\"ה (29 יולי 1885) אין סיגעט, און איז געווען א בעל מלאכה. ער האט חתונה געהאט מיט מינדל (באש) דעם 16טן יוני 1910 אין סיגעט, און איז נפטר געווארן כ\"ז אייר תש\"ד (20 מאי 1944) אין סיגעט. מינדל (באש) איז געבוירן געווארן י\"ז אייר תרנ\"א (25 מאי 1891) אין סיגעט, און איז נפטר געווארן אין סיגעט.",
+        "yi": "זיי זענען אויך געווען די עלטערן פון ר' שמחה וואלדמאן ז\"ל. זייער אור-אייניקל יהודית האללענדער הייסט נאך יהודית וואלדמאן. אירע עלטערן: יעקב (יאקאב) דייטש איז געבוירן געווארן י\"ז אב תרמ\"ה (29 יולי 1885) אין סיגעט, און איז געווען א בעל מלאכה. ער האט חתונה געהאט מיט מינדל (באש) דעם 16טן יוני 1910 אין סיגעט, און איז נפטר געווארן כ\"ז אייר תש\"ד (20 מאי 1944) אין סיגעט. מינדל (באש) איז געבוירן געווארן י\"ז אייר תרנ\"א (25 מאי 1891) אין סיגעט, און איז נפטר געווארן אין סיגעט.",
         "en": "They were also the parents of R' Simcha Waldman z\"l. Their great-granddaughter Yides Hollender is named after Yides Waldman. Her parents: Yakov (Jakob) Deutsch was born July 29, 1885 in Sighet, and was a tradesman. He married Mindel (Basch) on June 16, 1910 in Sighet, and passed away May 20, 1944 in Sighet. Mindel (Basch) was born May 25, 1891 in Sighet, and passed away in Sighet."
       }
     },
@@ -1016,7 +1016,7 @@
       tzadik: true,
       sharedRoot: true,
       story: {
-        yi: "דא קומען צוזאמען ביידע יוחס: יושע קומט אראפ דורך ר' מרדכי צבי, ר' אברהם דוד לאקס, גיטל פריעדמאן, שרה האללענדער; און יודת קומט אראפ דורך ר' משה לאקס, לאה לעבאוויטש, באבע רחל אייזדארפער!",
+        yi: "דא קומען צוזאמען ביידע יוחס: יושע קומט אראפ דורך ר' מרדכי צבי, ר' אברהם דוד לאקס, גיטל פריעדמאן, שרה האללענדער; און יהודית קומט אראפ דורך ר' משה לאקס, לאה לעבאוויטש, באבע רחל אייזדארפער!",
         en: "Here both family trees meet: Shia descends via R' Mordechai Tzvi, R' Avraham David Laks, Gittel Friedman, Sarah Hollender; Yides descends via R' Moshe Laks, Leah Lebovits, Bubby Rachel Eisdorfer!"
       }
     },
@@ -1025,7 +1025,7 @@
       branch: "shared",
       gen: 6,
       name: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: `★ The Buczacz Rav (R' Avraham David Wahrmann zt\"l)` },
-      role: { yi: "גאון וקדוש \xB7 געמיינזאמער זיידע פון יושע און יודת", en: "Tzadik & Gadol \xB7 Shared ancestor of both parents" },
+      role: { yi: "גאון וקדוש \xB7 געמיינזאמער זיידע פון יושע און יהודית", en: "Tzadik & Gadol \xB7 Shared ancestor of both parents" },
       towns: { yi: "בוטשאטש, גאליציע", en: "Buczacz, Galicia" },
       tzadik: true,
       sharedRoot: true,
@@ -1092,7 +1092,7 @@
     { id: "chust", lat: 48.18, lng: 23.29, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "חוסט (Chust)", en: "Chust" }, detail: { yi: "לעבאוויטש און לאקס", en: "Lebovits & Laks" }, people: { yi: "ר' יצחק הלוי לעבאוויטש, לאה לאקס, באבע רחל אייזדארפער", en: "R' Yitzchak HaLevi Lebovits, Leah Laks, Bubby Rachel Eisdorfer" }, note: { yi: "פון דא קומט באבע רחל וועלכע האט איבערגעלעבט די מלחמה אין א הייל.", en: "Home of Bubby Rachel's family before WWII." } },
     { id: "ungvar", lat: 48.62, lng: 22.29, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "אונגוואר (Ungv\xE1r)", en: "Ungv\xE1r (Uzhhorod)" }, detail: { yi: "אייזדארפער ווארצלען", en: "Eisdorfer roots" }, people: { yi: `ר' אברהם פנחס אייזדארפער, ר' דוב אייזדארפער הי\"ד`, en: `R' Avraham Pinchas Eisdorfer, R' Dov Eisdorfer הי\"ד` }, note: { yi: "אייזדארפער משפחה פון אונגוואר און יאנקאוויץ.", en: "Eisdorfer family origins in Ungv\xE1r & Yankowitz." } },
     { id: "debrecen", lat: 47.53, lng: 21.62, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "דעברעצין (Debrecen)", en: "Debrecen, Hungary" }, detail: { yi: "32a Simonffy utca, 1946", en: "32a Simonffy utca, 1946" }, people: { yi: "ר' דוב, באבע רחל, און ר' אברהם יצחק אייזדארפער", en: "R' Dov, Bubby Rachel, & R' Avraham Yitzchak Eisdorfer" }, note: { yi: `דא איז געבוירן ר' אברהם יצחק אייזדארפער ז"ל דעם 22סטן אפריל 1946.`, en: `Birthplace of R' Avraham Yitzchak Eisdorfer z"l on Apr 22, 1946.` } },
-    { id: "buczacz", lat: 49.06, lng: 25.39, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ בוטשאטש (Buczacz)", en: "★ Buczacz, Galicia" }, detail: { yi: "געמיינזאמער ווארצל פון ביידע צדדים!", en: "Shared ancestral root of both sides!" }, people: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: "★ The Buczacz Rav (R' Avraham David Wahrmann)" }, note: { yi: "די שטאט וואו יושע'ס און יודת'ס יוחס קומען זיך צוזאמען.", en: "The town where Shia's and Yides's family trees meet." } },
+    { id: "buczacz", lat: 49.06, lng: 25.39, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ בוטשאטש (Buczacz)", en: "★ Buczacz, Galicia" }, detail: { yi: "געמיינזאמער ווארצל פון ביידע צדדים!", en: "Shared ancestral root of both sides!" }, people: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: "★ The Buczacz Rav (R' Avraham David Wahrmann)" }, note: { yi: "די שטאט וואו יושע'ס און יהודית'ס יוחס קומען זיך צוזאמען.", en: "The town where Shia's and Yides's family trees meet." } },
     { id: "pupa", lat: 47.33, lng: 17.47, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "פאפא (P\xE1pa)", en: "Pupa (P\xE1pa), Hungary" }, detail: { yi: "וועבער \xB7 מבוני קהילת פאפא", en: "Weber \xB7 early Pupa builders" }, people: { yi: `ר' אברהם יודא וועבער, ביז ★ רמ"א, ★ מהר"ל, ★ ש"ך, ★ רש"י`, en: "R' Avraham Yuda Weber, back to ★ Rema, ★ Maharal, ★ Shach, ★ Rashi" }, note: { yi: "איינע פון אונגארן'ס בארימטסטע קהילות.", en: "One of Hungary's most renowned Torah communities." } },
     { id: "premishlan", lat: 49.67, lng: 24.56, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ פרעמישלאן (Premishlan)", en: "★ Premishlan" }, detail: { yi: "חסידישער יחוס", en: "Chasidic yichus" }, people: { yi: '★ דער פרעמישלאנער רבי זי"ע', en: "★ The Premishlaner Rebbe" }, note: { yi: "א טייל פון דער בוטשאטשער-לאקס גאלדענער קייט.", en: "Part of the Buczacz-Laks golden chain." } },
     { id: "zlotchov", lat: 49.81, lng: 24.9, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ זלאטשאוו (Zlotchov)", en: "★ Zlotchov" }, detail: { yi: "דער זלאטשאווער מגיד", en: "The Zlotchover Maggid" }, people: { yi: "★ דער זלאטשאווער מגיד און ★ יושר דברי אמת", en: "★ Zlotchover Maggid & ★ Yosher Divrei Emes" }, note: { yi: 'גאלדענע קייט פון תלמידי הבעש"ט.', en: "Golden chain of early Chasidic masters." } },
@@ -1101,7 +1101,7 @@
     { id: "williamsburg", lat: 40.71, lng: -73.96, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "וויליאמסבורג (Williamsburg)", en: "Williamsburg, Brooklyn" }, detail: { yi: "האללענדער און זאפיר היים, און ר' דוב אייזדארפער הי\"ד (1962)", en: "Hollender & Zafir home, and R' Dov Eisdorfer הי\"ד (1962)" }, people: { yi: "ר' מתתיהו דוב און חנה פייגא האללענדער, ר' יעקב זלמן און פרומעט האללענדער, ר' דוד דוב און רבקה זאפיר, און ר' דוב און באבע רחל אייזדארפער", en: "R' Matisyahu Dov & Chana Faiga Hollender, R' Yaakov Zalman & Frimet Hollender, R' Dovid Dov & Rivkah Zafir, and R' Dov & Bubby Rachel Eisdorfer" }, note: { yi: "דא וואוינען יושע'ס עלטערן און ביידע זיידעס, און דא האט ר' דוב אייזדארפער געדינט דעם כלל מיט מסירות נפש ביז כ' תשרי תשכ\"ג.", en: "Home today of Shia's parents and both of his grandfathers, and where R' Dov Eisdorfer served the community until he was killed al kiddush Hashem on Oct 18, 1962." } },
     { id: "boro-park", lat: 40.63, lng: -73.99, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "בארא פארק (Boro Park)", en: "Boro Park, Brooklyn" }, detail: { yi: "ברייער היים", en: "Breier family home" }, people: { yi: "ר' שלמה זאב און חסיא פריידא תרצה ברייער", en: "Reb Shlomo Zev & Chasya Freida Tirtza Breier" }, note: { yi: "היים פון דער ברייער משפחה נאך מאנטרעאל.", en: "Home of Reb Shlomo Zev Breier after Montreal." } },
     { id: "kiryas-yoel", lat: 41.34, lng: -74.17, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "קרית יואל (Kiryas Yoel)", en: "Kiryas Yoel, NY" }, detail: { yi: "דער בית עולם פון אלע 4 צווייגן", en: "Resting place across all 4 branches" }, people: { yi: "ר' געציל און שרה האללענדער, ר' חיים און חיה שרה זאפיר, ר' דוב און רחל אייזדארפער, ר' שלמה זאב ברייער", en: "Hollender, Zafir, Eisdorfer, Laks, and Breier matzeivos" }, note: { yi: "די מצבות דא האבן געהאלפן באשטעטיגן דעם גאנצן יוחס.", en: "The matzeivos here helped confirm the whole family tree." } },
-    { id: "monsey", lat: 41.1112, lng: -74.0685, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "מאנסי (Monsey, NY)", en: "Monsey, NY" }, detail: { yi: "היינטיגע היים פון יושע, יודת און די קינדער, און פון יודת'ס עלטערן", en: "Home today of Shia, Yides and the children, and of Yides's parents" }, people: { yi: "יושע, יודת, אברהם יצחק און שלמה זאב, ר' משה דוב און אסתר פערל אייזדארפער", en: "Shia, Yides, Avrum Yitzchok & Shloma Zev, R' Moshe Dov & Esther Perl Eisdorfer" }, note: { yi: "דא וואוינען יושע, יודת און די קינדער, און אויך יודת'ס עלטערן.", en: "Home of Shia, Yides and the children, and Yides's parents." } }
+    { id: "monsey", lat: 41.1112, lng: -74.0685, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "מאנסי (Monsey, NY)", en: "Monsey, NY" }, detail: { yi: "היינטיגע היים פון יושע, יהודית און די קינדער, און פון יהודית'ס עלטערן", en: "Home today of Shia, Yides and the children, and of Yides's parents" }, people: { yi: "יושע, יהודית, אברהם יצחק און שלמה זאב, ר' משה דוב און אסתר פערל אייזדארפער", en: "Shia, Yides, Avrum Yitzchok & Shloma Zev, R' Moshe Dov & Esther Perl Eisdorfer" }, note: { yi: "דא וואוינען יושע, יהודית און די קינדער, און אויך יהודית'ס עלטערן.", en: "Home of Shia, Yides and the children, and Yides's parents." } }
   ];
   // === 5. STORIES TIMELINE ===
   var STORIES = [
@@ -1110,7 +1110,7 @@
       title: { yi: "★ דער בוטשאטשער רב, וואו ביידע צדדים טרעפן זיך", en: "★ The Buczacz Rav, Where Both Sides Meet" },
       branch: "shared",
       body: {
-        yi: `דאס שענסטע חידוש אין אונזער משפחה-געשיכטע: סיי טאטע יושע (דורך האללענדער, פריעדמאן, גיטל לאקס, המקובל ר' אברהם דוד לאקס הי\"ד) און סיי מאמע יודת (דורך אייזדארפער, באבע רחל לעבאוויטש, לאה לאקס, ר' משה לאקס) קומען צוריק צו ר' ישראל דוב לאקס און ★ דעם בוטשאטשער רב זי"ע, און פון דארט צום פרעמישלאנער, זלאטשאווער מגיד, ש"ך, תוספות יום טוב און נודע ביהודה!`,
+        yi: `דאס שענסטע חידוש אין אונזער משפחה-געשיכטע: סיי טאטע יושע (דורך האללענדער, פריעדמאן, גיטל לאקס, המקובל ר' אברהם דוד לאקס הי\"ד) און סיי מאמע יהודית (דורך אייזדארפער, באבע רחל לעבאוויטש, לאה לאקס, ר' משה לאקס) קומען צוריק צו ר' ישראל דוב לאקס און ★ דעם בוטשאטשער רב זי"ע, און פון דארט צום פרעמישלאנער, זלאטשאווער מגיד, ש"ך, תוספות יום טוב און נודע ביהודה!`,
         en: `The most special find in our family tree: both Shia (Hollender, Friedman, Gittel Laks, Mekubal R' Avraham David Laks הי\"ד) and Yides (Eisdorfer, Bubby Rachel Lebovits, Leah Laks, R' Moshe Laks) meet back at R' Yisrael Dov Laks and ★ the Buczacz Rav, and from there the golden chain goes on to the Premishlaner, Zlotchover Maggid, Shach, Tosafos Yom Tov, and Noda BiYehuda.`
       }
     },
@@ -1253,9 +1253,9 @@
     { id: "g15", kind: "portraits", src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", title: { yi: "ישראל יוסף האללענדער", en: "Yisroel Yosef Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "g16", kind: "portraits", src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", title: { yi: "מרדכי האללענדער", en: "Mordechai Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "g17", kind: "portraits", src: "./photos/esther-yenta-hollender.jpg", ratio: "1600/2400", title: { yi: "אסתר יענטא האללענדער", en: "Esther Yenta Hollender" }, caption: { yi: "יושע'ס שוועסטער", en: "Shia's sister" }, branch: { yi: "האללענדער", en: "Hollender" } },
-    { id: "g19", kind: "portraits", src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", title: { yi: "שמואל יואל אייזדארפער", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "יודת'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
-    { id: "g20", kind: "portraits", src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", title: { yi: "שמעון אייזדארפער", en: "Shimon Eisdorfer" }, caption: { yi: "יודת'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
-    { id: "g21", kind: "portraits", src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", title: { yi: "יעקב יוסף אייזדארפער", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "יודת'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g19", kind: "portraits", src: "./photos/shmuel-yoel-eisdorfer.jpg", ratio: "1/1", title: { yi: "שמואל יואל אייזדארפער", en: "Shmuel Yoel Eisdorfer" }, caption: { yi: "יהודית'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g20", kind: "portraits", src: "./photos/shimon-eisdorfer.jpg", ratio: "667/1000", title: { yi: "שמעון אייזדארפער", en: "Shimon Eisdorfer" }, caption: { yi: "יהודית'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g21", kind: "portraits", src: "./photos/yaakov-yosef-eisdorfer.jpg", ratio: "1/1", title: { yi: "יעקב יוסף אייזדארפער", en: "Yaakov Yosef Eisdorfer" }, caption: { yi: "יהודית'ס ברודער", en: "Yides's brother" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "g22", kind: "portraits", src: "./photos/chaim-zanvil-hollender.jpg", ratio: "459/1100", title: { yi: "חיים זאנוויל האללענדער", en: "Chaim Zanvil Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "g23", kind: "portraits", src: "./photos/moshe-hollender.jpg", ratio: "488/1100", title: { yi: "משה האללענדער", en: "Moshe Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "g7", kind: "documents", src: "./photos/1946-debrecen-birth-cert.jpg", ratio: "1100/761", title: { yi: "1946 געבורטס-שיין פון דעברעצין", en: "1946 Debrecen Birth Certificate" }, caption: { yi: "אפריל 22, 1946, אברהם יצחק (טיבאר) אייזדארפער", en: "Apr 22, 1946, Avraham Yitzchak (Tibor) Eisdorfer" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
@@ -2041,7 +2041,7 @@
         "en": "Eisdorfer"
       },
       "side": {
-        "yi": "יודת'ס זייט",
+        "yi": "יהודית'ס זייט",
         "en": "Yides's Side"
       },
       "chain": [
@@ -2141,7 +2141,7 @@
                         "en": "Chust (Khust), Carpathian Ruthenia"
                       },
                       "story": {
-                        "yi": "ר' יצחק הלוי לעבאוויטש מחוסט (זון פון ר' יחיאל מיכל הלוי לעבאוויטש) און לאה (לאקס), די עלטערן פון באבע רחל. לאה איז געווען א טאכטער פון ר' משה לאקס, און אזוי קומט יודת'ס צד צו ר' ישראל דוב לאקס און צום בוטשאטשער רב.",
+                        "yi": "ר' יצחק הלוי לעבאוויטש מחוסט (זון פון ר' יחיאל מיכל הלוי לעבאוויטש) און לאה (לאקס), די עלטערן פון באבע רחל. לאה איז געווען א טאכטער פון ר' משה לאקס, און אזוי קומט יהודית'ס צד צו ר' ישראל דוב לאקס און צום בוטשאטשער רב.",
                         "en": "R' Yitzchak HaLevi Lebovits of Chust (son of R' Yechiel Michel HaLevi Lebovits) & Leah (Laks), parents of Bubby Rachel. Leah was a daughter of R' Moshe Laks, connecting Yides's side to R' Yisrael Dov Laks and the Buczacz Rav."
                       }
                     }
@@ -2619,7 +2619,7 @@
         "en": "Breier"
       },
       "side": {
-        "yi": "יודת'ס זייט",
+        "yi": "יהודית'ס זייט",
         "en": "Yides's Side"
       },
       "chain": [
