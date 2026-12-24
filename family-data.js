@@ -2379,72 +2379,150 @@
                         "en": "Nyiregyhaza & Ujfeherto, Hungary"
                       },
                       "story": {
-                        "yi": "ר' יחזקאל משולם טעללער מנירעדהאזע, דער שווער פון ר' אברהם יודא וועבער, איז געבוירן געווארן אין 1899 אין נאדיקאלא און איז אומגעקומען דעם 16טן מאי 1944 אין אוישוויץ. זיין ווייב יכט (מאן) הי\"ד איז געבוירן געווארן דעם 24טן אקטאבער 1898 אין געבע (נאדיקאלא), אונגארן, און איז אומגעקומען דעם 25טן מאי 1944 אין אוישוויץ. באבע יכט אייזדארפער הייסט נאך איר. יכט און ר' יחזקאל משולם זענען געווען ערשטע קוזינען. יכט'ס עלטערן זענען געווען ר' מנחם צבי הלוי מאן (געבוירן ארום 1868, שוחט אין ראצפערט, אומגעקומען 1944 אין אוישוויץ) און רבקה (גוטמאן) (געבוירן 1875, אומגעקומען 1944 אין אוישוויץ), א טאכטער פון ר' משה דוד גוטמאן און גאלדא (האלפערט). ר' יחזקאל משולם'ס עלטערן זענען געווען ר' יודא דוב טעללער (געבוירן ארום 1861, נפטר 1926, א זון פון ר' יצחק אהרן און חני) און רחל ראזא (מאן) (1864-1903), א שוועסטער פון ר' מנחם צבי מאן.",
-                        "en": "R' Yechezkel Meshulam Teller of Nyiregyhaza, father-in-law of R' Avraham Yuda Weber, was born in 1899 in Nagykallo and was murdered on May 16, 1944 in Auschwitz. His wife Yachet (Mann) הי\"ד was born on October 24, 1898 in Gebe (Nagykallo), Hungary, and was murdered on May 25, 1944 in Auschwitz. Bubby Yachet Eisdorfer is named after her. Yachet and R' Yechezkel Meshulam were first cousins. Yachet's parents were R' Menachem Tzvi HaLevi Mann (born about 1868, shochet of Ujfeherto, murdered in 1944 in Auschwitz) and Rivka (Guttman) (born 1875, murdered in 1944 in Auschwitz), a daughter of R' Moshe David Guttman and Golda (Halpert). R' Yechezkel Meshulam's parents were R' Yehuda Dov Teller (born about 1861, niftar 1926, a son of R' Yitzchak Aharon and Chani) and Rachel Rosa (Mann) (1864-1903), a sister of R' Menachem Tzvi Mann."
+                        "yi": "ר' יחזקאל משולם טעללער מנירעדהאזע, דער שווער פון ר' אברהם יודא וועבער, איז געבוירן געווארן אין 1899 אין נאדיקאלא און איז אומגעקומען כ\"ג אייר תש\"ד (16 מאי 1944) אין אוישוויץ. זיין ווייב יכט (מאן) הי\"ד איז געבוירן געווארן דעם 24טן אקטאבער 1898 אין געבע (נאדיקאלא), אונגארן, און איז אומגעקומען ג' סיון תש\"ד (25 מאי 1944) אין אוישוויץ. באבע יכט אייזדארפער הייסט נאך איר. יכט און ר' יחזקאל משולם זענען געווען ערשטע קוזינען, ווייל יכט'ס טאטע ר' מנחם צבי הלוי מאן הי\"ד און ר' יחזקאל משולם'ס מאמע רחל ראזא (מאן) זענען געווען געשוויסטער. יכט'ס עלטערן, ר' מנחם צבי הלוי מאן און רבקה (גוטמאן) הי\"ד, האבן זייער אייגענעם קארטל, און ר' יחזקאל משולם'ס עלטערן זענען געווען ר' יודא דוב טעללער און רחל ראזא (מאן).",
+                        "en": "R' Yechezkel Meshulam Teller of Nyiregyhaza, father-in-law of R' Avraham Yuda Weber, was born in 1899 in Nagykallo and was murdered on 23 Iyar 5704 (May 16, 1944) in Auschwitz. His wife Yachet (Mann) הי\"ד was born on October 24, 1898 in Gebe (Nagykallo), Hungary, and was murdered on 3 Sivan 5704 (May 25, 1944) in Auschwitz. Bubby Yachet Eisdorfer is named after her. Yachet and R' Yechezkel Meshulam were first cousins, because Yachet's father R' Menachem Tzvi HaLevi Mann הי\"ד and R' Yechezkel Meshulam's mother Rachel Rosa (Mann) were brother and sister. Yachet's parents, R' Menachem Tzvi HaLevi Mann & Rivka (Guttman) הי\"ד, have their own card, and R' Yechezkel Meshulam's parents were R' Yuda Dov Teller and Rachel Rosa (Mann)."
                       },
-                      "siblingsTitle": {"yi": "געשוויסטער פון רחל ראזא (מאן)", "en": "Siblings of Rachel Rosa (Mann)"},
-                      "siblings": [
-                        { "yi": "ר' מנחם צבי הלוי מאן הי\"ד (שוחט אין ראצפערט)", "en": "R' Menachem Tzvi HaLevi Mann הי\"ד (shochet of Ujfeherto)" },
-                        { "yi": "לאה לינא (פאללאק) (געבוירן 1866 אין קארלאט, נפטר 1917 אין ירושלים, באערדיגט אויפן הר הזיתים)", "en": "Lea Lina (Pollak) (born 1866 in Korlat, died 1917 in Jerusalem, buried on Har Hazeisim)" }
-                      ]
                     }
                   }
                 ]
               },
               {
-                "pair": [
-                  {
-                    "key": "w_yos",
-                    "name": {
-                      "yi": "ר' יוסף, ר' שמואל, ר' אפרים וועבער",
-                      "en": "R' Yosef, R' Shmuel, R' Ephraim Weber"
-                    },
-                    "tag": {
-                      "yi": "מאקעווע · גזע הרמ\"א",
-                      "en": "Mako · Rema line"
-                    },
-                    "detail": {
-                      "role": {
-                        "yi": "3 עלטערע וועבער דורות (עמוד 1-2 אין זכרון-בוך)",
-                        "en": "3 earlier Weber generations (Memorial Book pp. 1-2)"
+                "tracks": [
+                  [
+                    { "node": {
+                      "key": "w_yos",
+                      "name": {
+                        "yi": "ר' יוסף, ר' שמואל, ר' אפרים וועבער",
+                        "en": "R' Yosef, R' Shmuel, R' Ephraim Weber"
                       },
-                      "town": {
-                        "yi": "מאקעווע, אונגארן",
-                        "en": "Mako, Hungary"
+                      "tag": {
+                        "yi": "מאקעווע · גזע הרמ\"א",
+                        "en": "Mako · Rema line"
                       },
-                      "story": {
-                        "yi": "ר' יוסף וועבער ממאקעווע (איידעם ביי ר' מרדכי קליין, נכד הרמ\"א), זון פון ר' שמואל, זון פון ר' אפרים וועבער מגזע רבינו הרמ\"א. דער בעלזער רב (מהר\"א זי\"ע) האט בפירוש עדות געזאגט אז משפחת וועבער איז א מיוחסת'ע משפחה מצאצאי הרמ\"א.",
-                        "en": "R' Yosef Weber of Mako (son-in-law of R' Mordechai Klein, descendant of the Rema), son of R' Shmuel, son of R' Ephraim Weber of the lineage of the Rema. The Belzer Rebbe (Mahara zt\"l) attested that the Weber family descends directly from the Rema."
+                      "detail": {
+                        "role": {
+                          "yi": "3 עלטערע וועבער דורות (עמוד 1-2 אין זכרון-בוך)",
+                          "en": "3 earlier Weber generations (Memorial Book pp. 1-2)"
+                        },
+                        "town": {
+                          "yi": "מאקעווע, אונגארן",
+                          "en": "Mako, Hungary"
+                        },
+                        "story": {
+                          "yi": "ר' יוסף וועבער ממאקעווע (איידעם ביי ר' מרדכי קליין, נכד הרמ\"א), זון פון ר' שמואל, זון פון ר' אפרים וועבער מגזע רבינו הרמ\"א. דער בעלזער רב (מהר\"א זי\"ע) האט בפירוש עדות געזאגט אז משפחת וועבער איז א מיוחסת'ע משפחה מצאצאי הרמ\"א.",
+                          "en": "R' Yosef Weber of Mako (son-in-law of R' Mordechai Klein, descendant of the Rema), son of R' Shmuel, son of R' Ephraim Weber of the lineage of the Rema. The Belzer Rebbe (Mahara zt\"l) attested that the Weber family descends directly from the Rema."
+                        }
                       }
-                    }
-                  },
-                  {
-                    "key": "w_tel2",
-                    "tzadik": true,
-                    "name": {
-                      "yi": "ר' יודא דוב, ר' יצחק אהרן, ★ ר' יחזקאל משולם אב\"ד נירמאדע",
-                      "en": "R' Yuda Dov, R' Yitzchak Aharon, ★ R' Yechezkel Meshulam (ABD Nyirmada)"
-                    },
-                    "tag": {
-                      "yi": "נירמאדע / קאמרן",
-                      "en": "Nyirmada / Komarom"
-                    },
-                    "detail": {
-                      "role": {
-                        "yi": "טעללער רבנים קייט",
-                        "en": "Teller rabbinic chain"
+                    } },
+                    { "node": {
+                      "key": "w_man1",
+                      "name": {
+                        "yi": "ר' מנחם צבי הלוי מאן און רבקה (גוטמאן) הי\"ד",
+                        "en": "R' Menachem Tzvi HaLevi Mann & Rivka (Guttman) הי\"ד"
                       },
-                      "town": {
-                        "yi": "נירמאדע און קאמרן",
-                        "en": "Nyirmada & Komarom"
+                      "tag": {
+                        "yi": "ראצפערט",
+                        "en": "Ujfeherto"
                       },
-                      "story": {
-                        "yi": "ר' יחזקאל משולם טעללער בן ר' יודא דוב בן ר' יצחק אהרן בן הגה\"צ ר' יחזקאל משולם אבדק\"ק נירמאדע (בן הגביר הצדיק ר' אליהו מקאמרן בן הצדיק ר' דוד). דער נירמאדער רב איז געווען אן איידעם ביי ר' פנחס סאמאטארער. די מאן משפחה אויף דעם צד: ר' יודא דוב טעללער האט חתונה געהאט מיט רחל ראזא (מאן) (געבוירן 1864 אין קארלאט, נפטר 3 סעפטעמבער 1903 אין נאדיקאלא), א טאכטער פון ר' אברהם (אבריש) מאן (געבוירן ארום 1838 אין אלפאר, נפטר 19 פעברואר 1921 אין נאדיקאלא) און אסתר רבקה (שווארץ) (געבוירן ארום 1839 אין קארלאט, נפטר 14 סעפטעמבער 1897 אין נאדיקאלא), א טאכטער פון ר' דוד. ר' אברהם איז געווען א זון פון ר' יעקב דוב בער מאן (געבוירן ארום 1814 אין פעלשעגאדי, נפטר 12 אקטאבער 1897 אין באלאדאגקאוואראליא) און מלכה מאלי (שווארץ) (געבוירן ארום 1815 אין אלפאר, נפטר 3 דעצעמבער 1893 אין באלאדאגקאוואראליא). ר' יעקב דוב בער איז געווען א זון פון ר' עקיבא מאן הלוי (עקיבא סג\"ל). אויף דער מצבה פון מלכה מאן שטייט \"מרת מלכה בת מוה' אברהם הלוי ז\"ל\", דאס הייסט אז איר טאטע איז געווען ר' אברהם הלוי, און זי איז נפטר געווארן כ\"ד כסלו תרנ\"ד (3 דעצעמבער 1893). ר' אברהם (אבריש) מאן האט געהאט א ברודער, ר' חיים מאן, וואס האט געוואוינט אין פרעשאוו און איז נפטר געווארן אין 1907.",
-                        "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom, R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer. The Mann family on this side: R' Yehuda Dov Teller married Rachel Rosa (Mann) (born 1864 in Korlat, niftar September 3, 1903 in Nagykallo), a daughter of R' Avraham (Abrish) Mann (born about 1838 in Alpar, niftar February 19, 1921 in Nagykallo) and Esther Rivka (Schwartz) (born about 1839 in Korlat, niftar September 14, 1897 in Nagykallo), a daughter of David. R' Avraham was a son of R' Yaakov Dov Ber Mann (born about 1814 in Felsogagy, niftar October 12, 1897 in Boldogkovaralja) and Malka Mali (Schwartz) (born about 1815 in Alpar, niftar December 3, 1893 in Boldogkovaralja). R' Yaakov Dov Ber was a son of R' Akiva Mann HaLevi (Akiva Segal). Malka Mann's matzeiva reads \"מרת מלכה בת מוה' אברהם הלוי ז\"ל\", so her father was R' Avraham HaLevi, and she passed away on 24 Kislev 5654 (December 3, 1893). R' Avraham (Abrish) Mann had a brother, R' Chaim Mann, who lived in Presov and passed away in 1907."
+                      "detail": {
+                        "role": {
+                          "yi": "עלטערן פון יכט (מאן) טעללער הי\"ד",
+                          "en": "Parents of Yachet (Mann) Teller הי\"ד"
+                        },
+                        "town": {
+                          "yi": "ראצפערט, קארלאט און נאדיקאלא",
+                          "en": "Ujfeherto, Korlat & Nagykallo"
+                        },
+                        "dates": {
+                          "yi": "ר' מנחם צבי הלוי מאן: אומגעקומען כ\"ג אייר תש\"ד (16 מאי 1944) · רבקה (גוטמאן): אומגעקומען כ\"ג אייר תש\"ד (16 מאי 1944), אין אוישוויץ",
+                          "en": "R' Menachem Tzvi HaLevi Mann: murdered 23 Iyar 5704 (May 16, 1944) · Rivka (Guttman): murdered 23 Iyar 5704 (May 16, 1944), in Auschwitz"
+                        },
+                        "yahrzeit": {
+                          "yi": "כ\"ג אייר",
+                          "en": "23 Iyar"
+                        },
+                        "story": {
+                          "yi": "ר' מנחם צבי הלוי מאן הי\"ד איז געבוירן געווארן ארום 1868 אין קארלאט און איז געווען דער שוחט אין ראצפערט (Ujfeherto). ער איז געווען א זון פון ר' אברהם (אבריש) מאן און אסתר רבקה (שווארץ), און אן אייניקל פון ר' יעקב דוב בער און מלכה מאן. זיין ווייב רבקה (גוטמאן) הי\"ד איז געבוירן געווארן אין 1875 אין מונקאטש, א טאכטער פון ר' משה דוד גוטמאן און גאלדא (האלפערט), און זיי האבן חתונה געהאט דעם 24טן יאנואר 1893 אין נירעדהאזע. ביידע זענען אומגעקומען כ\"ג אייר תש\"ד (16 מאי 1944) אין אוישוויץ. זייער טאכטער יכט (מאן) הי\"ד האט חתונה געהאט מיט איר ערשטן קוזין ר' יחזקאל משולם טעללער, א זון פון איר טאנטע רחל ראזא (מאן).",
+                          "en": "R' Menachem Tzvi HaLevi Mann הי\"ד was born about 1868 in Korlat and was the shochet of Ujfeherto (Ratzfert). He was a son of R' Avraham (Abrish) Mann and Esther Rivka (Schwartz), and a grandson of R' Yaakov Dov Ber & Malka Mann. His wife Rivka (Guttman) הי\"ד was born in 1875 in Munkacs, a daughter of R' Moshe David Guttman and Golda (Halpert), and they married on January 24, 1893 in Nyiregyhaza. Both were murdered on 23 Iyar 5704 (May 16, 1944) in Auschwitz. Their daughter Yachet (Mann) הי\"ד married her first cousin R' Yechezkel Meshulam Teller, a son of her aunt Rachel Rosa (Mann)."
+                        },
+                        "siblingsTitle": {
+                          "yi": "געשוויסטער פון ר' מנחם צבי הלוי מאן",
+                          "en": "Siblings of R' Menachem Tzvi HaLevi Mann"
+                        },
+                        "siblings": [
+                          {
+                            "yi": "רחל ראזא (מאן) טעללער (1864-1903), די מאמע פון ר' יחזקאל משולם טעללער",
+                            "en": "Rachel Rosa (Mann) Teller (1864-1903), mother of R' Yechezkel Meshulam Teller",
+                            "open": "w_tel2"
+                          },
+                          {
+                            "yi": "לאה לינא (פאללאק) (געבוירן 1866 אין קארלאט, נפטר ד' ניסן תרע\"ז, 1917, אין ירושלים, באערדיגט אויפן הר הזיתים)",
+                            "en": "Lea Lina (Pollak) (born 1866 in Korlat, passed away 4 Nissan 5677, 1917, in Jerusalem, buried on Har Hazeisim)"
+                          }
+                        ]
                       }
-                    }
-                  }
-                ]
+                    } },
+                    { "node": {
+                      "key": "w_man2",
+                      "name": {
+                        "yi": "ר' יעקב דוב און מלכה מאן",
+                        "en": "R' Yaakov Dov & Malka Mann"
+                      },
+                      "tag": {
+                        "yi": "באלאדאגקאוואראליא",
+                        "en": "Boldogkovaralja"
+                      },
+                      "detail": {
+                        "role": {
+                          "yi": "זיידע און באבע פון ר' מנחם צבי הלוי מאן",
+                          "en": "Grandparents of R' Menachem Tzvi HaLevi Mann"
+                        },
+                        "town": {
+                          "yi": "פעלשעגאדי, אלפאר און באלאדאגקאוואראליא",
+                          "en": "Felsogagy, Alpar & Boldogkovaralja"
+                        },
+                        "dates": {
+                          "yi": "ר' יעקב דוב בער: נפטר ב' דחוה\"מ סוכות תרנ\"ח (י\"ח תשרי) · מלכה: נפטר כ\"ד כסלו תרנ\"ד (3 דעצעמבער 1893)",
+                          "en": "R' Yaakov Dov Ber: passed away 2nd day of Chol HaMoed Sukkos 5658 (18 Tishrei) · Malka: passed away 24 Kislev 5654 (December 3, 1893)"
+                        },
+                        "story": {
+                          "yi": "ר' יעקב דוב בער מאן איז געבוירן געווארן ארום 1814 אין פעלשעגאדי, א זון פון ר' עקיבא מאן הלוי, און איז נפטר געווארן אין באלאדאגקאוואראליא. אויף זיין מצבה שטייט \"מו\"ה יעקב דוב מאנן ז\"ל הלוי, בן מו\"ה עקיבא סג\"ל זצ\"ל\", און אז ער איז נפטר געווארן ביום ב' דחוה\"מ סוכות תרנ\"ח. זיין ווייב מלכה מאלי (שווארץ) איז געבוירן געווארן ארום 1815 אין אלפאר און איז נפטר געווארן כ\"ד כסלו תרנ\"ד (3 דעצעמבער 1893) אין באלאדאגקאוואראליא. אויף איר מצבה שטייט \"מרת מלכה בת מו\"ה אברהם הלוי ז\"ל\", דאס הייסט אז איר טאטע איז געווען ר' אברהם הלוי. זייער זון ר' אברהם (אבריש) מאן (געבוירן ארום 1838 אין אלפאר, נפטר י\"א אדר א' תרפ\"א, 19 פעברואר 1921, אין נאדיקאלא) און זיין ווייב אסתר רבקה (שווארץ) (געבוירן ארום 1839 אין קארלאט, נפטר י\"ז אלול תרנ\"ז, 14 סעפטעמבער 1897, אין נאדיקאלא) זענען געווען די עלטערן פון ר' מנחם צבי הלוי מאן הי\"ד און פון רחל ראזא (מאן) טעללער. ר' אברהם האט געהאט א ברודער, ר' חיים מאן, וואס האט געוואוינט אין פרעשאוו און איז נפטר געווארן אין 1907.",
+                          "en": "R' Yaakov Dov Ber Mann was born about 1814 in Felsogagy, a son of R' Akiva Mann HaLevi, and passed away in Boldogkovaralja. His matzeiva reads \"מו\"ה יעקב דוב מאנן ז\"ל הלוי, בן מו\"ה עקיבא סג\"ל זצ\"ל\", and says he passed away on the second day of Chol HaMoed Sukkos 5658. His wife Malka Mali (Schwartz) was born about 1815 in Alpar and passed away on 24 Kislev 5654 (December 3, 1893) in Boldogkovaralja. Her matzeiva reads \"מרת מלכה בת מו\"ה אברהם הלוי ז\"ל\", so her father was R' Avraham HaLevi. Their son R' Avraham (Abrish) Mann (born about 1838 in Alpar, niftar 11 Adar I 5681, February 19, 1921, in Nagykallo) and his wife Esther Rivka (Schwartz) (born about 1839 in Korlat, niftar 17 Elul 5657, September 14, 1897, in Nagykallo) were the parents of R' Menachem Tzvi HaLevi Mann הי\"ד and of Rachel Rosa (Mann) Teller. R' Avraham had a brother, R' Chaim Mann, who lived in Presov and passed away in 1907."
+                        }
+                      }
+                    } }
+                  ],
+                  [
+                    { "node": {
+                      "key": "w_tel2",
+                      "tzadik": true,
+                      "name": {
+                        "yi": "ר' יודא דוב, ר' יצחק אהרן, ★ ר' יחזקאל משולם אב\"ד נירמאדע",
+                        "en": "R' Yuda Dov, R' Yitzchak Aharon, ★ R' Yechezkel Meshulam (ABD Nyirmada)"
+                      },
+                      "tag": {
+                        "yi": "נירמאדע / קאמרן",
+                        "en": "Nyirmada / Komarom"
+                      },
+                      "detail": {
+                        "role": {
+                          "yi": "טעללער רבנים קייט",
+                          "en": "Teller rabbinic chain"
+                        },
+                        "town": {
+                          "yi": "נירמאדע און קאמרן",
+                          "en": "Nyirmada & Komarom"
+                        },
+                        "story": {
+                          "yi": "ר' יחזקאל משולם טעללער בן ר' יודא דוב בן ר' יצחק אהרן בן הגה\"צ ר' יחזקאל משולם אבדק\"ק נירמאדע (בן הגביר הצדיק ר' אליהו מקאמרן בן הצדיק ר' דוד). דער נירמאדער רב איז געווען אן איידעם ביי ר' פנחס סאמאטארער. ר' יודא דוב טעללער (געבוירן ארום 1861 אין נירמאדע, נפטר כ\"ד אייר תרפ\"ו, 8 מאי 1926, אין איהעל) האט חתונה געהאט מיט רחל ראזא (מאן) (געבוירן 1864 אין קארלאט, נפטר י\"א אלול תרס\"ג, 3 סעפטעמבער 1903, אין נאדיקאלא). רחל ראזא איז געווען א שוועסטער פון ר' מנחם צבי הלוי מאן הי\"ד, און די מאן משפחה האט אירע אייגענע קארטלעך.",
+                          "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom, R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer. R' Yuda Dov Teller (born about 1861 in Nyirmada, niftar 24 Iyar 5686, May 8, 1926, in Ujhely) married Rachel Rosa (Mann) (born 1864 in Korlat, niftar 11 Elul 5663, September 3, 1903, in Nagykallo). Rachel Rosa was a sister of R' Menachem Tzvi HaLevi Mann הי\"ד, and the Mann family has its own cards."
+                        }
+                      }
+                    } }
+                  ]
+                ],
+                "beside": true,
+                "stackNarrow": true
               },
               {
                 "node": {

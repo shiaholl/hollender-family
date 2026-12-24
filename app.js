@@ -49,7 +49,9 @@
     {"id": "x43", "kind": "matzeivos", "src": "./photos/yisrael-weber-matzeiva.jpg", "people": ["yw-sib-yisrael"], "title": {"yi": "מצבה: ישראל וועבער ז\"ל", "en": "Matzeiva: Yisrael Weber z\"l"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, י' אייר תשס\"ד", "en": "Kiryas Pupa Cemetery, Ossining, NY, 10 Iyar 5764"}, "branch": {"yi": "וועבער", "en": "Weber"}},
     {"id": "x44", "kind": "matzeivos", "src": "./photos/esther-weber-matzeiva.jpg", "people": ["yw-sib-yisrael"], "title": {"yi": "מצבה: אסתר (ווייס) וועבער ע\"ה", "en": "Matzeiva: Esther (Weiss) Weber a\"h"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"א אייר תשס\"א", "en": "Kiryas Pupa Cemetery, Ossining, NY, 21 Iyar 5761"}, "branch": {"yi": "וועבער", "en": "Weber"}},
     {"id": "x45", "kind": "matzeivos", "src": "./photos/avraham-yuda-weber-matzeiva.jpg", "people": ["weber-yichus"], "title": {"yi": "מצבה: ר' אברהם יודא וועבער ז\"ל", "en": "Matzeiva: R' Avraham Yuda Weber z\"l"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"ח תמוז תש\"ע", "en": "Kiryas Pupa Cemetery, Ossining, NY, 28 Tammuz 5770"}, "branch": {"yi": "וועבער", "en": "Weber"}},
-    {"id": "x46", "kind": "matzeivos", "src": "./photos/matzeiva-drezil-rosenbaum-damack.jpg", "people": ["e_ros", "e_ap"], "title": {"yi": "מצבה: דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Matzeiva: Drezil (Friedman) Rosenbaum a\"h"}, "caption": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, ה' אדר א' תרפ\"ז", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, 5 Adar I 5687"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
+    {"id": "x46", "kind": "matzeivos", "src": "./photos/matzeiva-drezil-rosenbaum-damack.jpg", "people": ["e_ros", "e_ap"], "title": {"yi": "מצבה: דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Matzeiva: Drezil (Friedman) Rosenbaum a\"h"}, "caption": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, ה' אדר א' תרפ\"ז", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, 5 Adar I 5687"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},,
+    {"id": "x47", "kind": "matzeivos", "src": "./photos/matzeiva-yaakov-dov-mann.jpg", "ratio": "587/697", "people": ["w_man2"], "title": {"yi": "מצבה: ר' יעקב דוב בער מאן הלוי ז\"ל", "en": "Matzeiva: R' Yaakov Dov Ber Mann HaLevi z\"l"}, "caption": {"yi": "בן מו\"ה עקיבא סג\"ל, נפטר ב' דחוה\"מ סוכות תרנ\"ח, באלאדאגקאוואראליא", "en": "Son of R' Akiva Segal, passed away 2nd day of Chol HaMoed Sukkos 5658, Boldogkovaralja"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x48", "kind": "matzeivos", "src": "./photos/matzeiva-malka-mann.jpg", "ratio": "587/744", "people": ["w_man2"], "title": {"yi": "מצבה: מלכה מאן ע\"ה", "en": "Matzeiva: Malka Mann a\"h"}, "caption": {"yi": "מרת מלכה בת מו\"ה אברהם הלוי, כ\"ד כסלו תרנ\"ד, באלאדאגקאוואראליא", "en": "Malka bas R' Avraham HaLevi, 24 Kislev 5654, Boldogkovaralja"}, "branch": {"yi": "וועבער", "en": "Weber"}}
   ];
   // Gallery (בילדער) is strictly historical photos, archival documents and matzeivos.
   var MODERN_GALLERY = ["avrum-yitzchok.jpg", "yisroel-yosef-hollender.jpg", "mordechai-hollender.jpg", "esther-yenta-hollender.jpg", "shmuel-yoel-eisdorfer.jpg", "shimon-eisdorfer.jpg", "yaakov-yosef-eisdorfer.jpg", "chaim-zanvil-hollender.jpg", "moshe-hollender.jpg", "elyakim-tzvi-hollender.jpg", "hershy-henny-yitty.jpg", "moshe-avrum-chaim-group.jpg", "eisdorfer-brothers-group.jpg"];
@@ -1409,6 +1411,11 @@
   };
 
   // ---------- clickable person names (Stories, Photos, Map) ----------
+  // ASS74: Mann line split out of the Teller cards
+  POPUP_PHOTOS["w_man2"] = [
+      {"src": "./photos/matzeiva-yaakov-dov-mann.jpg", "title": {"yi": "מצבה: ר' יעקב דוב בער מאן הלוי ז\"ל", "en": "Matzeiva: R' Yaakov Dov Ber Mann HaLevi z\"l"}, "sub": {"yi": "בן מו\"ה עקיבא סג\"ל, נפטר ב' דחוה\"מ סוכות תרנ\"ח, באלאדאגקאוואראליא", "en": "Son of R' Akiva Segal, passed away 2nd day of Chol HaMoed Sukkos 5658, Boldogkovaralja"}},
+      {"src": "./photos/matzeiva-malka-mann.jpg", "title": {"yi": "מצבה: מלכה מאן ע\"ה", "en": "Matzeiva: Malka Mann a\"h"}, "sub": {"yi": "מרת מלכה בת מו\"ה אברהם הלוי, נפטר כ\"ד כסלו תרנ\"ד (3 דעצעמבער 1893), באלאדאגקאוואראליא", "en": "Malka bas R' Avraham HaLevi, passed away 24 Kislev 5654 (December 3, 1893), Boldogkovaralja"}}
+  ];
   POPUP_PHOTOS["e_ros"] = [
       {"src": "./photos/matzeiva-drezil-rosenbaum-damack.jpg", "title": {"yi": "מצבה: דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Matzeiva: Drezil (Friedman) Rosenbaum a\"h"}, "sub": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, ה' אדר א' תרפ\"ז (7 פעברואר 1927)", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, 5 Adar I 5687 (February 7, 1927)"}}
     ];
@@ -1502,6 +1509,9 @@
     ["w_ys", ["R' Yisrael & Genendel Weber", "ר' ישראל און גענענדל וועבער", "R' Yisrael Weber", "ר' ישראל וועבער"]],
     ["w_ymt", ["R' Yechezkel Meshulam Teller & Yachet (Mann)", "ר' יחזקאל משולם טעללער און יכט (מאן)", "R' Yechezkel Meshulam Teller", "ר' יחזקאל משולם טעללער", "Yachet (Mann)", "יכט (מאן)", "Yachet Mann", "יכט מאן", "באבע יכט מאן"]],
     ["w_yos", ["R' Yosef Weber", "ר' יוסף וועבער", "R' Ephraim Weber", "ר' אפרים וועבער"]],
+    ["w_tel2", ["R' Yuda Dov Teller", "ר' יודא דוב טעללער", "R' Yehuda Dov Teller", "Rachel Rosa (Mann)", "רחל ראזא (מאן)"]],
+    ["w_man1", ["R' Menachem Tzvi HaLevi Mann & Rivka (Guttman)", "ר' מנחם צבי הלוי מאן און רבקה (גוטמאן)", "R' Menachem Tzvi HaLevi Mann", "ר' מנחם צבי הלוי מאן", "R' Menachem Tzvi Mann", "ר' מנחם צבי מאן", "Menachem Tzvi HaLevi Mann", "מנחם צבי הלוי מאן", "Rivka (Guttman)", "רבקה (גוטמאן)"]],
+    ["w_man2", ["R' Yaakov Dov & Malka Mann", "ר' יעקב דוב און מלכה מאן", "R' Yaakov Dov Ber Mann", "ר' יעקב דוב בער מאן", "R' Yaakov Dov Mann", "ר' יעקב דוב מאן", "Yaakov Dov Ber & Malka Mann", "Malka Mali (Schwartz)", "מלכה מאלי (שווארץ)", "Malka Mann", "מלכה מאן", "R' Avraham (Abrish) Mann", "ר' אברהם (אבריש) מאן", "R' Akiva Mann HaLevi", "ר' עקיבא מאן הלוי", "R' Akiva Mann", "ר' עקיבא מאן", "R' Chaim Mann", "ר' חיים מאן"]],
     ["w_rap", ["R' Pinchas Aryeh HaKohen Rapoport", "ר' פנחס אריה הכהן ראפופרט", "R' Pinchas Aryeh Rapoport", "R' Pinchas Samatarer", "ר' פנחס סאמאטארער"]],
     ["w_yk", ["R' Yaakov HaKohen Katz Rapoport", "ר' יעקב הכהן כ\"ץ ראפופרט"]],
     ["w_sc", ["R' Naftali HaKohen Katz", "ר' נפתלי הכהן כ\"ץ", "Baal Semichas Chachamim", "בעל סמיכת חכמים"]],
@@ -1972,8 +1982,10 @@
     "weber-yichus": { parents: ["w_ys", "w_ymt"], children: ["yachet-eisdorfer"] },
     "w_ys": { parents: ["w_yos"], children: ["weber-yichus"] },
     "w_yos": { parents: ["w_rema"], children: ["w_ys"] },
-    "w_ymt": { parents: ["w_tel2"], children: ["weber-yichus"] },
+    "w_ymt": { parents: ["w_tel2", "w_man1"], children: ["weber-yichus"] },
     "w_tel2": { parents: ["w_rap"], children: ["w_ymt"] },
+    "w_man1": { parents: ["w_man2"], children: ["w_ymt"] },
+    "w_man2": { children: ["w_man1"] },
     "w_rap": { parents: ["w_yk"], children: ["w_tel2"] },
     "w_yk": { parents: ["w_sc"], children: ["w_rap"] },
     "w_sc": { parents: ["w_ys2"], children: ["w_yk"] },
@@ -2063,6 +2075,11 @@
     "e_ap>e_km": { en: "R' Kalonymus Meir, R' Eliyahu Tzvi, R' Nosson Avraham Eisdorfer (R' Avraham Pinchas's side)", yi: "ר' קלונימוס מאיר, ר' אליהו צבי, ר' נתן אברהם אייזדארפער (ר' אברהם פנחס'ס צד)" },
     "e_ap>e_ros": { en: "R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum (Sheva's parents)", yi: "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל און דרעזיל (פריעדמאן) ע\"ה (שבע'ס עלטערן)" },
     "w_tel2>w_ymt": { en: "R' Yechezkel Meshulam Teller הי\"ד", yi: "ר' יחזקאל משולם טעללער הי\"ד" },
+    "w_ymt>w_tel2": { en: "R' Yuda Dov, R' Yitzchak Aharon, R' Yechezkel Meshulam (ABD Nyirmada) (Teller line)", yi: "ר' יודא דוב, ר' יצחק אהרן, ר' יחזקאל משולם אב\"ד נירמאדע (טעללער)" },
+    "w_ymt>w_man1": { en: "R' Menachem Tzvi HaLevi Mann & Rivka (Guttman) (Yachet's parents)", yi: "ר' מנחם צבי הלוי מאן און רבקה (גוטמאן) הי\"ד (יכט'ס עלטערן)" },
+    "w_man1>w_ymt": { en: "Yachet (Mann) Teller הי\"ד", yi: "יכט (מאן) טעללער הי\"ד" },
+    "w_man1>w_man2": { en: "R' Yaakov Dov & Malka Mann (grandparents)", yi: "ר' יעקב דוב און מלכה מאן (זיידע און באבע)" },
+    "w_man2>w_man1": { en: "R' Menachem Tzvi HaLevi Mann הי\"ד (grandson)", yi: "ר' מנחם צבי הלוי מאן הי\"ד (אייניקל)" },
     "w_rashi>w_rema": { en: "The Rema zt\"l", yi: "רבינו הרמ\"א זצ\"ל" },
     // couple cards: each Parents chip says whose parent it is
     "yisrael-moshe-hollender>h_yz0": { en: "R' Yaakov Zalman Hollender (R' Yisrael Moshe's father)", yi: "ר' יעקב זלמן האללענדער (ר' ישראל משה'ס טאטע)" },
@@ -2113,7 +2130,7 @@
       if (g[0] === "children" && ids.length === 1) lbl = yi() ? "קינד" : "Child";
       if (g[0] === "parents" && ids.length === 1) lbl = yi() ? "עלטערן" : "Parents";
       return '<div class="rel-row"><div class="rel-k"><span class="rel-ico" aria-hidden="true">' + g[2] + "</span>" + esc(lbl) + '</div><div class="rel-v">' + ids.map(function (x) {
-        var av = avatarGroup(x, "av-xs");
+        var av = (id === "e_ap" && (x === "dov-eisdorfer" || x === "e3a")) ? "" : avatarGroup(x, "av-xs"); // ASS74: R' Dov's portrait stays on his own card only
         var br = PERSON_COL[x] || "shared";
         return '<button type="button" class="rel-chip" data-walk="' + esc(x) + '" style="--b:' + COLORS[br] + '">' + av + '<span>' + esc(relChipText(id, x)) + "</span></button>";
       }).join("") + "</div></div>";
@@ -2174,7 +2191,7 @@
       var info = D.SIDE_INFO[s.side];
       d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: (siblingRole(s) === null ? t(info.label) : siblingRole(s)) + (s.parent ? t(info.highlight) : ""), story: t(s.story) || t(info.parents), towns: t(s.towns), namesake: t(s.namesake), image: s.image, badge: "" };
     } else if (n && n.detail) {
-      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle, dates: (n.key === "w_rap" && n.detail.dates) ? t(n.detail.dates) : "", yahrzeit: (n.key === "w_rap" && n.detail.yahrzeit) ? t(n.detail.yahrzeit) : "" };
+      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle, dates: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.dates) ? t(n.detail.dates) : "", yahrzeit: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.yahrzeit) ? t(n.detail.yahrzeit) : "" };
       // find column branch
       D.COLUMNS.forEach(function (c) { var found = false; (function w(items) { items.forEach(function (it) { if (it.node && it.node.key === n.key) found = true; if (it.pair) it.pair.forEach(function (q) { if (q.key === n.key) found = true; }); if (it.tracks) it.tracks.forEach(w); }); })(c.chain); if (found) d.branch = c.key; });
     } else if (n && n.person) { return openDetail(n.person, true); }
@@ -2475,6 +2492,12 @@
     {"type": "yahrzeit", "open": "w_rap", "m": "Nisan", "d": 20, "name": {"yi": "★ ר' פנחס אריה הכהן ראפופרט זצ\"ל (ר' פנחס סאמאטארער)", "en": "★ R' Pinchas Aryeh HaKohen Rapoport zt\"l (R' Pinchas Samatarer)"}, "heb": {"yi": "כ' ניסן", "en": "20 Nissan"}},
     {"type": "yahrzeit", "open": "e_ros", "m": "Adar1", "d": 5, "name": {"yi": "דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Drezil (Friedman) Rosenbaum a\"h"}, "heb": {"yi": "ה' אדר א'", "en": "5 Adar I"}, "note": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד"}},
     {"type": "yahrzeit", "open": "e_ros", "m": "Iyyar", "d": 6, "name": {"yi": "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל", "en": "R' Yeshaya Menachem Mendel Rosenbaum z\"l"}, "heb": {"yi": "ו' אייר", "en": "6 Iyar"}, "note": {"yi": "טאטע פון שבע (ראזענבוים) אייזדארפער הי\"ד", "en": "Father of Sheva (Rosenbaum) Eisdorfer הי\"ד"}},
+    {"type": "yahrzeit", "open": "w_ymt", "m": "Iyyar", "d": 23, "name": {"yi": "ר' יחזקאל משולם טעללער הי\"ד", "en": "R' Yechezkel Meshulam Teller הי\"ד"}, "heb": {"yi": "כ\"ג אייר", "en": "23 Iyar"}, "note": {"yi": "אומגעקומען תש\"ד אין אוישוויץ, טאטע פון רחל (טעללער) וועבער", "en": "Murdered in 5704 in Auschwitz, father of Ruchel (Teller) Weber"}},
+    {"type": "yahrzeit", "open": "w_ymt", "m": "Sivan", "d": 3, "name": {"yi": "יכט (מאן) טעללער הי\"ד", "en": "Yachet (Mann) Teller הי\"ד"}, "heb": {"yi": "ג' סיון", "en": "3 Sivan"}, "note": {"yi": "אומגעקומען תש\"ד אין אוישוויץ, ווייב פון ר' יחזקאל משולם טעללער", "en": "Murdered in 5704 in Auschwitz, wife of R' Yechezkel Meshulam Teller"}},
+    {"type": "yahrzeit", "open": "w_man1", "m": "Iyyar", "d": 23, "name": {"yi": "ר' מנחם צבי הלוי מאן הי\"ד", "en": "R' Menachem Tzvi HaLevi Mann הי\"ד"}, "heb": {"yi": "כ\"ג אייר", "en": "23 Iyar"}, "note": {"yi": "שוחט אין ראצפערט, אומגעקומען תש\"ד אין אוישוויץ, טאטע פון יכט (מאן) טעללער", "en": "Shochet of Ujfeherto, murdered in 5704 in Auschwitz, father of Yachet (Mann) Teller"}},
+    {"type": "yahrzeit", "open": "w_man1", "m": "Iyyar", "d": 23, "name": {"yi": "רבקה (גוטמאן) מאן הי\"ד", "en": "Rivka (Guttman) Mann הי\"ד"}, "heb": {"yi": "כ\"ג אייר", "en": "23 Iyar"}, "note": {"yi": "אומגעקומען תש\"ד אין אוישוויץ, מאמע פון יכט (מאן) טעללער", "en": "Murdered in 5704 in Auschwitz, mother of Yachet (Mann) Teller"}},
+    {"type": "yahrzeit", "open": "w_man2", "m": "Kislev", "d": 24, "name": {"yi": "מלכה מאן ע\"ה", "en": "Malka Mann a\"h"}, "heb": {"yi": "כ\"ד כסלו", "en": "24 Kislev"}, "note": {"yi": "באבע פון ר' מנחם צבי הלוי מאן, באערדיגט אין באלאדאגקאוואראליא", "en": "Grandmother of R' Menachem Tzvi HaLevi Mann, buried in Boldogkovaralja"}},
+    {"type": "yahrzeit", "open": "w_man2", "m": "Tishrei", "d": 18, "name": {"yi": "ר' יעקב דוב בער מאן הלוי ז\"ל", "en": "R' Yaakov Dov Ber Mann HaLevi z\"l"}, "heb": {"yi": "י\"ח תשרי (ב' דחוה\"מ סוכות)", "en": "18 Tishrei (2nd day Chol HaMoed Sukkos)"}, "note": {"yi": "זיידע פון ר' מנחם צבי הלוי מאן, באערדיגט אין באלאדאגקאוואראליא", "en": "Grandfather of R' Menachem Tzvi HaLevi Mann, buried in Boldogkovaralja"}},
   ];
   // ---------- ASS44: Dates tab grouped by steady Hebrew months (Tishrei to Elul), no Gregorian months, no ages ----------
   var HEB_MONTH_ORDER = [
