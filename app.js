@@ -98,7 +98,7 @@
     "esther-perl-eisdorfer": pic("esther-perl-eisdorfer.jpg", "אסתר פערל אייזדארפער", "Esther Perl Eisdorfer"),
     "shlomo-zev-breuer": pic("shlomo-zev-breuer.jpg", "ר' שלמה זאב ברייער ז\"ל", "R' Shlomo Zev Breier z\"l"),
     "fraida-breuer": pic("fraida-breuer.jpg", "באבע פריידא ברייער", "Baba Fraida Breier"),
-    "chaim-waldman": pic("chaim-waldman.jpg", "ר' חיים וואלדמאן", "R' Chaim Waldman"),
+    "chaim-waldman": pic("av-chaim-waldman.jpg", "ר' חיים וואלדמאן", "R' Chaim Waldman"),
     "chaim-waldman-w": pic("yides-deutsch-waldman.jpg", "יהודית (דייטש) וואלדמאן", "Yides (Deutsch) Waldman"),
     "mordechai-grunbaum": pic("mordechai-grunbaum.jpg", "מרדכי (מארצעל) גרינבוים", "Mordechai (Marczell) Grünbaum"),
     "zalmen-leib-waldman-h": pic("zalmen-leib-waldman.jpg", "ר' זלמן לייב וואלדמאן הי\"ד", "R' Zalmen Leib Waldman הי\"ד"),
@@ -115,8 +115,8 @@
     "w1": pic("yachet-eisdorfer.jpg", "באבע יכט אייזדארפער", "Baba Yachet Eisdorfer"),
     "w2": pic("ruchel-weber.jpg", "רחל וועבער", "Ruchel Weber"),
     "w_ys": pic("av-yisrael-weber-bekescsaba.jpg", "ר' ישראל וועבער ז\"ל", "R' Yisrael Weber z\"l"),
-    "e3a": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
-    "dov-eisdorfer": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
+    "e3a": pic("av-r-berl-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
+    "dov-eisdorfer": pic("av-r-berl-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "h8e": pic("noda-biyehuda-portrait.jpg", "בעל נודע ביהודה (גראווירונג)", "The Noda BiYehuda (18th-c. engraving)")
   };
   // Portrait captions in the profile sheet: everyday name in English, formal name in Yiddish.
@@ -1198,6 +1198,19 @@
   }
 
   var POPUP_PHOTOS = { /* ASS21 */
+    "w_rap": [
+      {"src": "./photos/matzeiva-pinchas-samatarer.jpg", "title": {"yi": "מצבה: ר' פנחס אריה הכהן ראפאפארט זצ\"ל (ר' פנחס סאמאטארער)", "en": "Matzeiva: R' Pinchas Aryeh HaKohen Rapoport zt\"l (R' Pinchas Samatarer)"}},
+      {"src": "./photos/matzeiva-pinchas-samatarer-ohel.jpg", "title": {"yi": "דער אוהל פון ר' פנחס סאמאטארער זצ\"ל", "en": "The ohel of R' Pinchas Samatarer zt\"l"}},
+      {"src": "./photos/pinchas-samatarer-restoration-plaque.jpg", "title": {"yi": "טאוול פון די באנייאונג פון דער מצבה", "en": "Plaque for the restoration of the matzeiva"}, "sub": {"yi": "באנייט דורך ר' משה דוב בן יכט אייזדארפער", "en": "Restored by R' Moshe Dov ben Yachet Eisdorfer"}},
+    ],
+    "w_ymt": [
+      {"src": "./photos/matzeiva-yechezkel-meshulam-teller.jpg", "title": {"yi": "מצבה לזכר ר' יחזקאל משולם טעללער הי\"ד און זיין ווייב יכט (מאן) הי\"ד", "en": "Memorial stone for R' Yechezkel Meshulam Teller הי\"ד and his wife Yachet (Mann) הי\"ד"}},
+    ],
+    "rachel-eisdorfer": [
+      {"src": "./photos/r-berl-eisdorfer-family.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
+      {"src": "./photos/r-berl-eisdorfer-family-indoors.jpg", "title": {"yi": "ר' בערל אייזדארפער הי\"ד און באבע רחל מיט א טאכטער", "en": "R' Berl Eisdorfer הי\"ד and Bubby Rachel with a daughter"}},
+      {"src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "title": {"yi": "זיידע ר' בערל אייזדארפער מיט זיין בן יחיד ר' אברהם יצחק קליין יונגעל", "en": "Zeide R' Berl Eisdorfer with his only son R' Avraham Yitzchak as a little boy"}},
+    ],
     "mordechai-hersh-weiss": [
       {"src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "sub": {"yi": "קרית יואל (ב 12 - 41), נפטר י\"א תשרי תשנ\"ו, בן ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), niftar 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}},
       {"src": "./photos/matzeiva-breindel-leah-weiss.jpg", "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "sub": {"yi": "קרית יואל (א 30 - 40), נפטר י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומעט", "en": "Kiryas Yoel (א 30 - 40), niftar 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}}
@@ -1212,10 +1225,13 @@
     "chaim-waldman": [
       {"src": "./photos/chaim-waldman.jpg", "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "sub": {"yi": "געבוירן 31 דעצעמבער 1913 אין מיהאפאלווא, רומעניע", "en": "Born December 31, 1913 in Mihafolvo, Romania"}},
       {"src": "./photos/matzeiva-simcha-waldman-2339.jpg", "title": {"yi": "מצבה פון ר' שמחה וואלדמאן ז\"ל, זייער זון", "en": "Matzeiva of R' Simcha Waldman z\"l, their son"}, "sub": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן ע\"ו שנים, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, age 76, mother's name Yides"}},
-      {"src": "./photos/yides-deutsch-waldman.jpg", "title": {"yi": "יהודית (דייטש) וואלדמאן ע\"ה", "en": "Yides (Deutsch) Waldman a\"h"}, "sub": {"yi": "געבוירן 20 מערץ 1912 אין סיגעט, רומעניע, נפטר געווארן 9 אויגוסט 1991 אין מאנטרעאל", "en": "Born March 20, 1912 in Sighet, Romania, passed away August 9, 1991 in Montreal"}}
+      {"src": "./photos/yides-deutsch-waldman.jpg", "title": {"yi": "יהודית (דייטש) וואלדמאן ע\"ה", "en": "Yides (Deutsch) Waldman a\"h"}, "sub": {"yi": "געבוירן 20 מערץ 1912 אין סיגעט, רומעניע, נפטר געווארן 9 אויגוסט 1991 אין מאנטרעאל", "en": "Born March 20, 1912 in Sighet, Romania, passed away August 9, 1991 in Montreal"}},
+      {"src": "./photos/chaim-waldman-portrait.jpg", "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "sub": {"yi": "פון דעם בילד מיט זיין איידעם ר' שלמה זאב ברייער ז\"ל", "en": "From the photo with his son-in-law R' Shlomo Zev Breier z\"l"}},
+      {"src": "./photos/shlomo-zev-breier-with-chaim-waldman.jpg", "title": {"yi": "ר' שלמה זאב ברייער ז\"ל מיט זיין שווער ר' חיים וואלדמאן", "en": "R' Shlomo Zev Breier z\"l with his father-in-law R' Chaim Waldman"}},
     ],
     "mordechai-grunbaum": [
-      {"src": "./photos/mordechai-grunbaum.jpg", "title": {"yi": "מרדכי (מארצעל) גרינבוים ז\"ל", "en": "Mordechai (Marczell) Grünbaum z\"l"}, "sub": {"yi": "געבוירן 1824 אין טעגלאש, אונגארן, נפטר געווארן 1 אקטאבער 1909, באערדיגט אין האדנאנאש", "en": "Born 1824 in Téglás, Hungary, passed away October 1, 1909, buried in Hajdúnánás"}}
+      {"src": "./photos/mordechai-grunbaum.jpg", "title": {"yi": "מרדכי (מארצעל) גרינבוים ז\"ל", "en": "Mordechai (Marczell) Grünbaum z\"l"}, "sub": {"yi": "געבוירן 1824 אין טעגלאש, אונגארן, נפטר געווארן 1 אקטאבער 1909, באערדיגט אין האדנאנאש", "en": "Born 1824 in Téglás, Hungary, passed away October 1, 1909, buried in Hajdúnánás"}},
+      {"src": "./photos/matzeiva-mordechai-grunbaum.jpg", "title": {"yi": "מצבה: מרדכי (מארצעל) גרינבוים ז\"ל", "en": "Matzeiva: Mordechai (Marczell) Grünbaum z\"l"}},
     ],
     "zev": [
       { src: "./photos/yachet-holding-shloma-zev-with-ay.jpg", title: { yi: "באבע יכט האלט שלמה זאב, מיט אברהם יצחק", en: "Baba Yachet holding Shloma Zev, with Avrum Yitzchok" } }
@@ -1223,12 +1239,15 @@
     "yachet-eisdorfer": [
       { src: "./photos/avraham-yitzchak-yachet-couple.jpg", title: { yi: "ר' אברהם יצחק ז\"ל און באבע יכט אייזדארפער", en: "R' Avraham Yitzchak z\"l & Baba Yachet Eisdorfer" } },
       { src: "./photos/yachet-holding-shloma-zev-with-ay.jpg", title: { yi: "באבע יכט האלט שלמה זאב, מיט אברהם יצחק", en: "Baba Yachet holding Shloma Zev, with Avrum Yitzchok" } },
-      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } }
+      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } },
+      {"src": "./photos/yachet-with-father-avraham-yuda-weber.jpg", "title": {"yi": "באבע יכט מיט איר טאטע ר' אברהם יודא וועבער ז\"ל", "en": "Bubby Yachet with her father R' Avraham Yuda Weber z\"l"}},
     ],
     "weber-yichus": [
       { src: "./photos/ruchel-weber.jpg", title: { yi: "רחל וועבער", en: "Ruchel Weber" } },
       { src: "./photos/avraham-yuda-weber.jpg", title: { yi: "ר' אברהם יודא וועבער ז\"ל", en: "R' Avraham Yuda Weber z\"l" }, sub: { yi: "פון דעם אייזדארפער ספר זכרון", en: "From the Eisdorfer memorial booklet" } },
       { src: "./photos/avraham-yuda-weber-matzeiva.jpg", title: { yi: "מצבה: ר' אברהם יודא וועבער ז\"ל", en: "Matzeiva: R' Avraham Yuda Weber z\"l" }, sub: { yi: "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"ח תמוז תש\"ע (10 יולי 2010)", en: "Kiryas Pupa Cemetery, Ossining, NY, 28 Tammuz 5770 (July 10, 2010)" } },
+      {"src": "./photos/yachet-with-father-avraham-yuda-weber.jpg", "title": {"yi": "באבע יכט מיט איר טאטע ר' אברהם יודא וועבער ז\"ל", "en": "Bubby Yachet with her father R' Avraham Yuda Weber z\"l"}},
+      {"src": "./photos/matzeiva-ruchel-weber.jpg", "title": {"yi": "מצבה: רחל וועבער (טעללער) ע\"ה", "en": "Matzeiva: Ruchel Weber (Teller) a\"h"}, "sub": {"yi": "בת מוה\"ר יחזקאל משולם טעללער ז\"ל מק\"ק קאלוב - נאפקאר", "en": "Daughter of R' Yechezkel Meshulam Teller z\"l of Kalov - Napkor"}},
     ],
     "getzil-sarah-hollender": [
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" } },
@@ -1244,12 +1263,15 @@
     ],
     "shlomo-zev-breuer": [
       { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shlomo Zev Breier z\"l with Avrum Yitzchok" } },
-      {"src": "./photos/matzeiva-1893.jpg", "title": {"yi": "מצבה: ר' חיים יוסף ברייער ז\"ל (מאנטרעאל)", "en": "Matzeiva: R' Chaim Yosef Breier z\"l (Montreal)"}, "sub": {"yi": "קרית יואל (#1893), כ\"ח אב תשנ\"ח", "en": "Kiryas Yoel (#1893), 28 Av 5758"}}
+      {"src": "./photos/matzeiva-1893.jpg", "title": {"yi": "מצבה: ר' חיים יוסף ברייער ז\"ל (מאנטרעאל)", "en": "Matzeiva: R' Chaim Yosef Breier z\"l (Montreal)"}, "sub": {"yi": "קרית יואל (#1893), כ\"ח אב תשנ\"ח", "en": "Kiryas Yoel (#1893), 28 Av 5758"}},
+      {"src": "./photos/shlomo-zev-breier-with-chaim-waldman.jpg", "title": {"yi": "ר' שלמה זאב ברייער ז\"ל מיט זיין שווער ר' חיים וואלדמאן", "en": "R' Shlomo Zev Breier z\"l with his father-in-law R' Chaim Waldman"}},
+      {"src": "./photos/shlomo-zev-breier-chosson.jpg", "title": {"yi": "חתן ר' שלמה ברייער", "en": "The chosson R' Shlomo Breier"}, "sub": {"yi": "חתן איז ר' שלמה ברייער, זיין פאטער ר' משה מיט ווייסע בארד אינטערן חתן, פאפא רב ויחי יוסף רעכטע זייט, לינקע זייט סאטמאר סיגעט רב בעל ברך משה", "en": "The chosson is R' Shlomo Breier, his father R' Moshe with the white beard behind the chosson, the Pupa Rav Vayechi Yosef on the right side, on the left side the Satmar-Sighet Rav, author of Barchu Moshe"}},
     ],
     "avrum-yitzchok": [
       { src: "./photos/yachet-holding-shloma-zev-with-ay.jpg", title: { yi: "באבע יכט האלט שלמה זאב, מיט אברהם יצחק", en: "Baba Yachet holding Shloma Zev, with Avrum Yitzchok" } },
       { src: "./photos/shlomo-zev-breuer-with-ay.jpg", title: { yi: "ר' שלמה זאב ברייער ז\"ל מיט אברהם יצחק", en: "R' Shlomo Zev Breier z\"l with Avrum Yitzchok" } },
-      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } }
+      { src: "./photos/yachet-eisdorfer-with-ay.jpg", title: { yi: "באבע יכט אייזדארפער מיט אברהם יצחק", en: "Baba Yachet Eisdorfer with Avrum Yitzchok" } },
+      {"src": "./photos/moshe-dov-eisdorfer-with-avrum-yitzchok.jpg", "title": {"yi": "ר' משה דוב אייזדארפער מיט אברהם יצחק", "en": "R' Moshe Dov Eisdorfer with Avrum Yitzchok"}},
     ],
     "avraham-yitzchak-eisdorfer": [
       { src: "./photos/avraham-yitzchak-yachet-couple.jpg", title: { yi: "ר' אברהם יצחק ז\"ל און באבע יכט אייזדארפער", en: "R' Avraham Yitzchak z\"l & Baba Yachet Eisdorfer" } },
@@ -1266,6 +1288,12 @@
       {"src": "./photos/avraham-yitzchak-eisdorfer-matzeiva.jpg", "title": {"yi": "מצבה: ר' אברהם יצחק אייזדארפער ז\"ל", "en": "Matzeiva: R' Avraham Yitzchak Eisdorfer z\"l"}, "sub": {"yi": "כ\"ב אדר א' תשע\"א", "en": "22 Adar I 5771"}}
     ],
     "dov-eisdorfer": [
+      {"src": "./photos/r-berl-eisdorfer-portrait.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד", "en": "R' Berl (Dov) Eisdorfer הי\"ד"}},
+      {"src": "./photos/r-berl-eisdorfer-family.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
+      {"src": "./photos/r-berl-eisdorfer-family-indoors.jpg", "title": {"yi": "ר' בערל אייזדארפער הי\"ד און באבע רחל מיט א טאכטער", "en": "R' Berl Eisdorfer הי\"ד and Bubby Rachel with a daughter"}},
+      {"src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "title": {"yi": "זיידע ר' בערל אייזדארפער מיט זיין בן יחיד ר' אברהם יצחק קליין יונגעל", "en": "Zeide R' Berl Eisdorfer with his only son R' Avraham Yitzchak as a little boy"}},
+      {"src": "./photos/r-berl-eisdorfer-at-meeting.jpg", "title": {"yi": "זיידע ר' בערל ביי א מיטינג", "en": "Zeide R' Berl at a meeting"}},
+      {"src": "./photos/r-berl-eisdorfer-in-shop.jpg", "title": {"yi": "זיידע ר' בערל אין געשעפט מיט זיין שוואגער אהרן שמואל שמולאוויטש", "en": "Zeide R' Berl in the shop with his brother-in-law Aharon Shmuel Shmulevitz"}},
       { src: "./photos/crop_keywest-citizen_1962-10-19_p1_rabbi-slain.jpg", title: { yi: "צייטונג 1962, \"In Vicious Street Attack\" (Key West Citizen)", en: "1962 newspaper, \"In Vicious Street Attack\" (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 1, ר׳ בערנארד (דוב) אייזדארפער, 55 יאר אלט", en: "Key West Citizen, Oct 19, 1962, p. 1, Rabbi Bernard (Dov) Eisdorfer, 55" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=1" },
       { src: "./photos/crop_keywest-citizen_1962-10-19_p10_funeral.jpg", title: { yi: "צייטונג 1962, די לוויה פון ר׳ דוב אייזדארפער הי\"ד (Key West Citizen)", en: "1962 newspaper, Funeral of R’ Dov Eisdorfer הי\"ד (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 10, ארום 10,000 מלווים ביי ישיבה יטב לב דסאטמאר", en: "Key West Citizen, Oct 19, 1962, p. 10, about 10,000 mourners at Yeshiva Yetev Lev D’Satmar" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=10" },
       { src: "./photos/crop_evening-star_1962-10-19_p28_funeral.jpg", title: { yi: "צייטונג 1962, באריכט פון דער לוויה (Evening Star)", en: "1962 newspaper, Funeral report (Evening Star)" }, sub: { yi: "וואשינגטאן עוונינג סטאר, 19 אקטאבער 1962, זייט 28, געקומען פון טשעכאסלאוואקיי מיט זיין ווייב און פינף קינדער", en: "Washington Evening Star, Oct 19, 1962, p. 28, came from Czechoslovakia with his wife and five children" }, url: "https://www.loc.gov/resource/sn83045462/1962-10-19/ed-1/?sp=28" },
@@ -1304,12 +1332,21 @@
       {"src": "./photos/matzeiva-10099.jpg", "title": {"yi": "מצבה: ר' משה ברייער ז\"ל בן ר' חיים אריה", "en": "Matzeiva: R' Moshe Breier z\"l ben R' Chaim Aryeh"}, "sub": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10099), כ' אב תשל\"ג", "en": "Satmar cemetery, New Jersey (#10099), 20 Av 5733"}}
     ],
     "b4b": [
+      {"src": "./photos/feiga-niederman-lichtman.jpg", "title": {"yi": "פייגא (נידערמאן) ליכטמאן ע\"ה", "en": "Feiga (Niederman) Lichtman a\"h"}, "sub": {"yi": "פון דעם ספר זכרון", "en": "From the memorial booklet"}},
+      {"src": "./photos/matzeiva-feiga-lichtman.jpg", "title": {"yi": "מצבה: פייגא (נידערמאן) ליכטמאן ע\"ה", "en": "Matzeiva: Feiga (Niederman) Lichtman a\"h"}, "sub": {"yi": "נפטרה כ\"ה אדר א' תשי\"ז", "en": "Passed away 25 Adar I 5717"}},
+      {"src": "./photos/bracha-eidel-and-feiga-booklet-page.jpg", "title": {"yi": "ברכה איידל ברייער ע\"ה אלס מיידל, און איר מאמע פייגא (נידערמאן) ליכטמאן ע\"ה", "en": "Bracha Eidel Breier a\"h as a girl, and her mother Feiga (Niederman) Lichtman a\"h"}},
       {"src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breier a\"h"}, "sub": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט", "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749"}}
     ],
     "b5": [
       {"src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breier a\"h"}, "sub": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט", "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749"}}
     ],
     "moshe-bracha-breuer": [
+      {"src": "./photos/bracha-eidel-breier-portrait.jpg", "title": {"yi": "ברכה איידל ברייער (ליכטמאן) ע\"ה", "en": "Bracha Eidel Breier (Lichtman) a\"h"}, "sub": {"yi": "פון דעם ספר זכרון", "en": "From the memorial booklet"}},
+      {"src": "./photos/moshe-breier-portrait.jpg", "title": {"yi": "ר' משה ברייער ז\"ל", "en": "R' Moshe Breier z\"l"}, "sub": {"yi": "פון דעם ספר זכרון", "en": "From the memorial booklet"}},
+      {"src": "./photos/bracha-eidel-breier-booklet-page.jpg", "title": {"yi": "ברכה איידל ברייער ע\"ה, זייט פון ספר זכרון", "en": "Bracha Eidel Breier a\"h, page from the memorial booklet"}},
+      {"src": "./photos/bracha-eidel-and-feiga-booklet-page.jpg", "title": {"yi": "ברכה איידל ברייער ע\"ה אלס מיידל, און איר מאמע פייגא (נידערמאן) ליכטמאן ע\"ה", "en": "Bracha Eidel Breier a\"h as a girl, and her mother Feiga (Niederman) Lichtman a\"h"}},
+      {"src": "./photos/moshe-breier-booklet-page.jpg", "title": {"yi": "ר' משה ברייער ז\"ל, זייט פון ספר זכרון", "en": "R' Moshe Breier z\"l, page from the memorial booklet"}},
+      {"src": "./photos/shlomo-zev-breier-chosson.jpg", "title": {"yi": "חתן ר' שלמה ברייער", "en": "The chosson R' Shlomo Breier"}, "sub": {"yi": "חתן איז ר' שלמה ברייער, זיין פאטער ר' משה מיט ווייסע בארד אינטערן חתן, פאפא רב ויחי יוסף רעכטע זייט, לינקע זייט סאטמאר סיגעט רב בעל ברך משה", "en": "The chosson is R' Shlomo Breier, his father R' Moshe with the white beard behind the chosson, the Pupa Rav Vayechi Yosef on the right side, on the left side the Satmar-Sighet Rav, author of Barchu Moshe"}},
       {"src": "./photos/matzeiva-10099.jpg", "title": {"yi": "מצבה: ר' משה ברייער ז\"ל בן ר' חיים אריה", "en": "Matzeiva: R' Moshe Breier z\"l ben R' Chaim Aryeh"}, "sub": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10099), כ' אב תשל\"ג", "en": "Satmar cemetery, New Jersey (#10099), 20 Av 5733"}},
       {"src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breier a\"h"}, "sub": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט", "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749"}},
       {"src": "./photos/matzeiva-1468.jpg", "title": {"yi": "מצבה: ר' אברהם ברייער ז\"ל", "en": "Matzeiva: R' Avraham Breier z\"l"}, "sub": {"yi": "קרית יואל (#1468), ט\"ו כסלו תשע\"ב", "en": "Kiryas Yoel (#1468), 15 Kislev 5772"}}
@@ -2104,12 +2141,12 @@
     var p = person(id), s = sibling(id), n = chainNodes[id];
     var d = { branch: "shared" };
     if (p) {
-      d = { id: p.id, branch: p.branch, name: enName(p.id) || t(p.name), role: t(p.role), dates: t(p.dates), yahrzeit: t(p.yahrzeit), towns: t(p.towns), namesake: t(p.namesake), story: t(p.story), siblings: p.siblings, siblingsPartial: p.siblingsPartial, image: p.image, badge: t(D.GEN_SHORT[p.gen]) };
+      d = { id: p.id, branch: p.branch, name: enName(p.id) || t(p.name), role: t(p.role), dates: t(p.dates), yahrzeit: t(p.yahrzeit), towns: t(p.towns), namesake: t(p.namesake), story: t(p.story), siblings: p.siblings, siblingsTitle: p.siblingsTitle, siblingsPartial: p.siblingsPartial, image: p.image, badge: t(D.GEN_SHORT[p.gen]) };
     } else if (s) {
       var info = D.SIDE_INFO[s.side];
       d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: (siblingRole(s) === null ? t(info.label) : siblingRole(s)) + (s.parent ? t(info.highlight) : ""), story: t(info.parents), namesake: t(s.namesake), image: s.image, badge: "" };
     } else if (n && n.detail) {
-      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story) };
+      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle };
       // find column branch
       D.COLUMNS.forEach(function (c) { var found = false; (function w(items) { items.forEach(function (it) { if (it.node && it.node.key === n.key) found = true; if (it.pair) it.pair.forEach(function (q) { if (q.key === n.key) found = true; }); if (it.tracks) it.tracks.forEach(w); }); })(c.chain); if (found) d.branch = c.key; });
     } else if (n && n.person) { return openDetail(n.person, true); }
@@ -2137,7 +2174,7 @@
     if (d.story) h += '<div class="m-story">' + linkPeople(d.story, d.id, "span") + "</div>";
     h += relChips(d.id, (s || EXTRA_PEOPLE[d.id]) ? familyBlock(d.id) : "");
     if (d.siblings && d.siblings.length) {
-      h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(yi() ? "געשוויסטער" : "Siblings") + '</div><div class="m-sibs-list">' +
+      h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(d.siblingsTitle ? t(d.siblingsTitle) : (yi() ? "געשוויסטער" : "Siblings")) + '</div><div class="m-sibs-list">' +
         d.siblings.map(function (sb) { return sb.open ? '<button type="button" class="msib-chip msib-open" data-walk="' + esc(sb.open) + '">' + esc(t(sb)) + '</button>' : '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
         '</div></div>';
     }
@@ -2377,6 +2414,7 @@
     { type: "yahrzeit", open: "avraham-yitzchak-eisdorfer", m: "Adar1", d: 22, name: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל", en: "R' Avraham Yitzchak Eisdorfer z\"l" }, heb: { yi: "כ\"ב אדר א'", en: "22 Adar I" } },
     { type: "yahrzeit", open: "shlomo-zev-breuer", m: "Cheshvan", d: 8, name: { yi: "ר' שלמה זאב ברייער ז\"ל", en: "R' Shlomo Zev Breier z\"l" }, heb: { yi: "ח' חשון", en: "8 Cheshvan" } },
     { type: "yahrzeit", open: "moshe-bracha-breuer", m: "Av", d: 20, name: { yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breier z\"l" }, heb: { yi: "כ' אב", en: "20 Av" } },
+    { type: "yahrzeit", open: "b4b", m: "Adar1", d: 25, name: { yi: "פייגא (נידערמאן) ליכטמאן ע\"ה", en: "Feiga (Niederman) Lichtman a\"h" }, heb: { yi: "כ\"ה אדר א'", en: "25 Adar I" } },
     { type: "yahrzeit", open: "moshe-bracha-breuer", m: "Nisan", d: 9, name: { yi: "ברכה איידל ברייער (ליכטמאן) ע\"ה", en: "Bracha Eidel Breier (Lichtman) a\"h" }, heb: { yi: "ט' ניסן", en: "9 Nissan" } },
     { type: "yahrzeit", open: "yisrael-moshe-hollender", m: "Kislev", d: 20, name: { yi: "ר' ישראל משה האללענדער הי\"ד", en: "R' Yisrael Moshe Hollender הי\"ד" }, heb: { yi: "כ' כסלו", en: "20 Kislev" } },
     { type: "yahrzeit", open: "yisrael-moshe-hollender", m: "Iyyar", d: 25, name: { yi: "אלטא מענצא גאלדא האללענדער הי\"ד", en: "Alta Mentza Golda Hollender הי\"ד" }, heb: { yi: "כ\"ה אייר", en: "25 Iyar" } },
