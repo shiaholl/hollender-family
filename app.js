@@ -2167,8 +2167,6 @@
 
   // ---------- ASS43: Dates tab (yahrzeits and birthdays, by the Hebrew calendar) ----------
   var DATE_EVENTS = [
-    { type: "birthday", open: "avrum-yitzchok", m: "Elul", d: 10, name: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }, heb: { yi: "י' אלול", en: "10 Elul" }, born: 5778 },
-    { type: "birthday", open: "zev", m: "Kislev", d: 15, name: { yi: "שלמה זאב האללענדער", en: "Shloma Zev Hollender" }, heb: { yi: "ט\"ו כסלו", en: "15 Kislev" }, born: 5787 },
     { type: "yahrzeit", open: "sarah-hollender", m: "Nisan", d: 26, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "כ\"ו ניסן", en: "26 Nissan" } },
     { type: "yahrzeit", open: "getzil-hollender", m: "Kislev", d: 21, name: { yi: "ר' אליקים צבי (געציל) האללענדער ז\"ל", en: "R' Elyakim Tzvi (Getzil) Hollender z\"l" }, heb: { yi: "כ\"א כסלו", en: "21 Kislev" } },
     { type: "yahrzeit", open: "chaim-zafir", m: "Sivan", d: 21, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "כ\"א סיון", en: "21 Sivan" } },
