@@ -1115,6 +1115,15 @@
       }
     },
     {
+      year: "1927 / 1989",
+      title: { yi: "דרעזיל (פריעדמאן) ראזענבוים'ס איינציגע מצבה אין דאמאץ", en: "Drezil (Friedman) Rosenbaum's Lone Matzeiva in Damack" },
+      branch: "eisdorfer",
+      body: {
+        yi: "דרעזיל (פריעדמאן) ראזענבוים ע\"ה, די מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, איז נפטר געווארן אין 1927 (ה' אדר א' תרפ\"ז) אין דאמאץ, ווען זי איז געקומען באזוכן איר טאכטער לאה רחל ווייס. אין דאמאץ האבן געוואוינט נאר צוויי אידישע משפחות און עס איז נישט געווען קיין אידישער בית החיים, האט מען איר באערדיגט אינדרויסן פון דעם פארקאן פונעם בית החיים. איבער זעכציג יאר שפעטער, אין 1989, זענען איר אייניקל שרה (אייזדארפער) לאנדא און איר מאן אברהם צבי לאנדא פון ניו יארק געפארן זוכן דעם קבר, איר געפונען, און צוריק אויפגעשטעלט די מצבה אזוי ווי זי שטייט היינט. דאס איז די איינציגסטע אידישע מצבה אין דעם גאנצן דארף.",
+        en: "Drezil (Friedman) Rosenbaum a\"h, the mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, passed away in 1927 (5 Adar I 5687) in Damack while visiting her daughter Leah Rachel Weiss. Only two Jewish families lived in Damack and there was no Jewish cemetery, so she was buried just outside the fence of the village cemetery. Over sixty years later, in 1989, her granddaughter Sarah (Eisdorfer) Landau and her husband Avraham Tzvi Landau of New York traveled there, located the grave, and rebuilt the matzeiva as it stands today. It is the only Jewish gravestone in the entire village."
+      }
+    },
+    {
       year: "1944",
       title: { yi: 'ראחאוו און די קדושים פון תש"ד-תש"ה', en: "Rahov & the Martyrs of 1944" },
       branch: "hollender",
