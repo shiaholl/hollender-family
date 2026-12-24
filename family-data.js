@@ -108,7 +108,7 @@
     { id: "gp-e-6", side: "eisdorfer", name: { yi: 'שבה רבקה חיה ע"ה', en: 'Sheva Rivkah Chaya a"h' } },
     { id: "gp-e-7", side: "eisdorfer", name: { yi: "יואל", en: "Yoel" } },
     { id: "gp-b-1", side: "breier", name: { yi: "לייבי", en: "Leiby" } },
-    { id: "gp-b-2", side: "breier", name: { yi: "לייזער", en: "Lazer" } },
+    { id: "gp-b-2", side: "breier", name: { yi: "אליעזר", en: "Lazer" } },
     { id: "gp-b-5", side: "breier", name: { yi: "מינדי (הערשקא)", en: "Mindy (Hersko)" } },
     { id: "gp-b-4", side: "breier", name: { yi: "אסתר פערל (אייזדארפער)", en: "Esther Perl (Eisdorfer)" }, parent: true },
     { id: "gp-b-3", side: "breier", name: { yi: "הערשי", en: "Hershy" } },
