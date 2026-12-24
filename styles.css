@@ -898,3 +898,10 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
   .branch-pills{flex-wrap:wrap;justify-content:center;overflow:visible;gap:6px;scroll-snap-type:none}
   .branch-pills .pill{flex:0 0 auto;padding:6px 14px}
 }
+
+/* ASS67: very subtle inline person links in pop-ups, Stories, Dates notes and Roots Map town cards */
+.plink.inline-person{display:inline;padding:0;margin:0;font:inherit;font-weight:inherit;line-height:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-decoration-color:rgba(120,95,65,.38);text-decoration-thickness:1px;text-underline-offset:2px;-webkit-tap-highlight-color:transparent}
+.plink.inline-person:hover,.plink.inline-person:focus-visible{color:#6B5335;text-decoration-style:solid;text-decoration-color:rgba(120,95,65,.78)}
+.plink.inline-person:focus-visible{outline:1px dotted rgba(120,95,65,.6);outline-offset:1px}
+span.inline-person{border-radius:2px}
+@media print{.plink.inline-person,.plink:not(.pchip){text-decoration:none!important;color:inherit!important;padding:0!important}}
