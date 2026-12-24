@@ -1115,6 +1115,15 @@
       }
     },
     {
+      year: "1893",
+      title: { yi: "★ ר' פנחס סאמאטארער און דער אוהל פונעם ישמח משה אין איהעל", en: "★ R' Pinchas Samatarer & the Yismach Moshe's Ohel in Ujhely" },
+      branch: "eisdorfer",
+      body: {
+        yi: "הגה\"צ ר' פנחס אריה הכהן ראפופרט זצ\"ל, באקאנט אלס ר' פנחס סאמאטארער (נפטר כ' ניסן תרנ\"ג, 1893), איז געווען פון די נאנטע תלמידים און דער בעל תוקע ביים ישמח משה זי\"ע, און ער ליגט באגראבן אין איהעל ממש לעבן אוהל פונעם ישמח משה. דורות שפעטער האט זיין אייניקל ר' משה דוב אייזדארפער מנדב געווען די הרחבה פונעם אהל הגג איבערן ציון פונעם ישמח משה און דאס אויפשטעלן פון א פלאץ צו צינדן ליכט לעבן ר' פנחס סאמאטארער'ס קבר, לעילוי נשמתו.",
+        en: "R' Pinchas Aryeh HaKohen Rapoport zt\"l, known as R' Pinchas Samatarer (passed away 20 Nissan 5653, 1893), was a close disciple and the Baal Tokea of the Yismach Moshe zt\"l, and is buried in Ujhely right beside the Yismach Moshe's ohel. Generations later, his descendant R' Moshe Dov Eisdorfer donated the expansion of the roof of the Yismach Moshe's ohel and the candle-lighting area right next to R' Pinchas Samatarer's kever, l'ilui nishmaso."
+      }
+    },
+    {
       year: "1927 / 1989",
       title: { yi: "דרעזיל (פריעדמאן) ראזענבוים'ס איינציגע מצבה אין דאמאץ", en: "Drezil (Friedman) Rosenbaum's Lone Matzeiva in Damack" },
       branch: "eisdorfer",
@@ -1200,8 +1209,8 @@
       title: { yi: "די פטירה על קידוש השם פון ר' דוב אייזדארפער הי\"ד", en: "The Passing of R' Dov (Berl) Eisdorfer הי\"ד" },
       branch: "eisdorfer",
       body: {
-        yi: `כ' תשרי תשכ\"ג (18 אקטאבער 1962), בשעת ר' דוב אייזדארפער הי\"ד האט געטראגן געלט-נדבות פאר א ישיבה אין וויליאמסבורג, איז ער אומגעקומען על קידוש השם. די גאנצע שטאט איז געווען אויפגעטרייסלט, און ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א פערזענליכע טעלעגראמע צו דער משפחה.`,
-        en: `On 20 Tishrei 5723 (Oct 18, 1962), R' Dov Eisdorfer הי\"ד was murdered in Williamsburg while carrying yeshiva charity funds. All of New York was shaken, and Mayor Robert F. Wagner sent a personal condolence telegram to the family.`
+        yi: `דעם ד' חול המועד סוכות, כ' תשרי תשכ\"ג (18 אקטאבער 1962), אין עלטער פון 55 יאר, איז ר' דוב (בערל) אייזדארפער הי\"ד אומגעקומען על קידוש השם אין וויליאמסבורג, בשעת ער האט געטראגן נדבות פאר ישיבה יטב לב דסאטמאר וואו ער איז געווען דער קאסירער. גאנץ אידיש ניו יארק איז געווען אויפגעטרייסלט. ארום 10,000 אידן האבן אנגעפילט די גאסן פון וויליאמסבורג אים צו מלווה זיין צו זיין לוויה, אזוי ווי עס שטייט אויף זיין מצבה: "והובל לקברות ע\"י אלפי ישראל שקוננו עליו במר נפשם." אויך דער ניו יארק'ער מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים צו דער משפחה.`,
+        en: `On 20 Tishrei 5723 (October 18, 1962), Chol HaMoed Sukkos, at age 55, R' Dov (Berl) Eisdorfer הי\"ד was murdered in Williamsburg while carrying charity donations for Yeshiva Yetev Lev D'Satmar, where he served as treasurer. All of Jewish New York was shaken by the tragedy. About 10,000 mourners filled the streets of Williamsburg to escort him at his levayah, echoing the words inscribed on his matzeiva ("escorted to burial by thousands of Jews who wept bitterly over him"). NYC Mayor Robert F. Wagner also sent a condolence telegram to the family.`
       }
     },
     {
