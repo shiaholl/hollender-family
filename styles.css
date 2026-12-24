@@ -855,3 +855,40 @@ html[lang=yi] .roots-il-title{letter-spacing:0;text-transform:none}
   .tracks.beside .card .nm{font-size:10px!important}
   .tracks.beside .pair .card .nm, .tracks.beside .tracks.beside .pair .card .nm{font-size:10px!important}
 }
+
+
+/* ASS-60: Tree print = Letter portrait, cover page with the boys and Shia & Yides, then one branch per page (Hollender, Zafir, Eisdorfer, Breier). Other tabs keep Letter landscape. */
+@media print{
+  @page{size:letter portrait;margin:0.3in}
+  @page land{size:letter landscape;margin:0.35in}
+  body:has(#panel-tree[hidden]){ page: land; }
+  .panel:not([hidden]){ page: land; }
+  #panel-tree:not([hidden]){ page: auto; }
+  body:has(#panel-tree:not([hidden]) .treebody:not(.br-all)),
+  body:has(#panel-tree:not([hidden]) .treebody:not(.br-all)) #panel-tree{ page: land; }
+
+  /* cover page: bigger family cards, centered vertically */
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .hdr h1{ font-size:34px!important; margin:0 0 26px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .children{ margin-top:250px!important; padding:16px 26px!important; gap:34px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .children .child .nm{ font-size:30px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .children .av-lg{ width:76px!important; height:76px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .parents{ margin-top:10px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .parents .pcard{ padding:18px 22px!important; min-width:190px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .parents .pcard .nm{ font-size:28px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .parents .av-lg{ width:76px!important; height:76px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .arrow{ height:46px!important; width:26px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody,
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .tpz-stage > .treebody.tpz-board{ width:760px!important; zoom:1!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody > .col > .fork,
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .sides .side > .arrow,
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .sides .side > .side-label,
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .sides .side > .fork,
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .sides .cols2 > .col > .arrow{ display:none!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .sides{ display:block!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .side{ display:block!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .cols2{ display:block!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .cols2 > .col{ break-before:page; page-break-before:always; width:100%!important; max-width:none!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody .cols2 .col .arrow{ height:14px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody .cols2 .col .card{ padding:4px 8px!important; }
+  body:has(#panel-tree:not([hidden]) .treebody.br-all) .treebody .cols2 .col .av-lg{ width:30px!important; height:30px!important; }
+}
