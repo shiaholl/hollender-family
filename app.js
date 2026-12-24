@@ -1202,7 +1202,7 @@
       h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true">⚭</span>' + (yi() ? spouseLabelYi(id) : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
     }
     if (f.children && f.children.length) {
-      h += '<div class="rel-row fam-rel" data-fam="children"><div class="rel-k"><span class="rel-ico" aria-hidden="true">↓</span>' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</div><div class="rel-v fam-kids">' +
+      h += '<div class="rel-row fam-rel" data-fam="children"><div class="rel-k"><span class="rel-ico" aria-hidden="true">' + REL_ARROW_DOWN + '</span>' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</div><div class="rel-v fam-kids">' +
         f.children.map(function (c, i) { return openTag(c, "fam-kid" + (c.img ? " with-pic" : "")) + (f.children.length > 1 ? '<span class="n">' + (i + 1) + "</span>" : "") + thumb(c) + esc(t(c)) + closeTag(c); }).join("") + "</div></div>";
     }
     return h;
@@ -2115,13 +2115,62 @@
     return s0;
   }
   function relChipText(from, to) { var o = REL_CHIP[from + ">" + to]; return o ? t(o) : chipLabel(to); }
+  // ASS75: parent cards show every known child: the direct-line child plus that child's brothers and sisters.
+  var REL_ARROW_DOWN = '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function cardSiblings(id) {
+    var p = person(id);
+    if (p) return p.siblings || null;
+    var n = chainNodes[id];
+    if (n && n.detail) return n.detail.siblings || null;
+    return null;
+  }
+  // Couple cards whose siblings list belongs to only ONE spouse: those brothers and sisters are children of that spouse's parents only.
+  var SPOUSE_SIBS_OF = {
+    "e_ap": { parent: "e_ros" },        // "Siblings of Sheva (Rosenbaum)" are children of the Rosenbaums, never of e_km
+    "weber-yichus": { parent: "w_ymt" } // "Siblings of Ruchel Weber" (Tellers) are children of w_ymt, never of w_ys
+  };
+  // The tree links R' Yaakov Dov & Malka Mann straight to their grandson; their own sons are named in the story.
+  var KIDS_SKIP_PULL = { "w_man2": true };
+  var KIDS_EXTRA = {
+    "w_man2": [
+      { yi: "ר' אברהם (אבריש) מאן", en: "R' Avraham (Abrish) Mann" },
+      { yi: "ר' חיים מאן (פרעשאוו)", en: "R' Chaim Mann (Presov)" }
+    ],
+    "avraham-david-laks": [
+      { yi: "ר' יהוסף לאקס", en: "R' Yehosef Laks" }
+    ]
+  };
+  function kidsOf(id, childIds) {
+    var out = childIds.map(function (x) { return { id: x }; });
+    var seenIds = childIds.slice(), seenNames = [];
+    function add(sb) {
+      if (sb.open) {
+        var oid = canon(sb.open);
+        if (seenIds.indexOf(oid) >= 0 || oid === id) return;
+        seenIds.push(oid);
+        if (linkable(oid)) { out.push({ id: oid }); return; }
+      }
+      var key = String(sb.en || sb.yi || "").toLowerCase().replace(/\(.*?\)/g, "").replace(/[^a-z\u0590-\u05ff]+/g, " ").trim();
+      if (seenNames.indexOf(key) >= 0) return;
+      seenNames.push(key);
+      out.push({ text: sb });
+    }
+    if (!KIDS_SKIP_PULL[id]) childIds.forEach(function (c) {
+      var sibs = cardSiblings(c);
+      if (!sibs || !sibs.length) return;
+      if (SPOUSE_SIBS_OF[c] && SPOUSE_SIBS_OF[c].parent !== id) return;
+      sibs.forEach(add);
+    });
+    (KIDS_EXTRA[id] || []).forEach(add);
+    return out;
+  }
   function relChips(id, famRows) {
     famRows = famRows || "";
     var r = relOf(id);
     var groups = [
-      ["parents", { yi: "עלטערן", en: "Parents" }, "↑"],
+      ["parents", { yi: "עלטערן", en: "Parents" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 20V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'],
       ["spouse", { yi: "מאן אדער ווייב", en: "Spouse" }, "⚭"],
-      ["children", { yi: "קינדער", en: "Children" }, "↓"],
+      ["children", { yi: "קינדער", en: "Children" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'],
       ["siblings", { yi: "געשוויסטער", en: "Siblings" }, "↔"]
     ];
     var rows = groups.filter(function (g) { return r[g[0]].length; }).map(function (g) {
@@ -2130,11 +2179,19 @@
       if (g[0] === "spouse" && yi()) lbl = spouseLabelYi(id);
       if (g[0] === "children" && ids.length === 1) lbl = yi() ? "קינד" : "Child";
       if (g[0] === "parents" && ids.length === 1) lbl = yi() ? "עלטערן" : "Parents";
-      return '<div class="rel-row"><div class="rel-k"><span class="rel-ico" aria-hidden="true">' + g[2] + "</span>" + esc(lbl) + '</div><div class="rel-v">' + ids.map(function (x) {
+      var kids = g[0] === "children" ? kidsOf(id, ids) : null;
+      if (kids) { if (kids.length === 1) lbl = yi() ? "קינד" : "Child"; else if (kids.length > 1) lbl = yi() ? "קינדער" : "Children"; }
+      var chipsHtml = kids ? kids.map(function (k) {
+        if (k.text) return '<span class="rel-chip rel-kid-plain">' + esc(t(k.text)) + "</span>";
+        var x = k.id;
+        var av2 = (id === "e_ap" && (x === "dov-eisdorfer" || x === "e3a")) ? "" : avatarGroup(x, "av-xs");
+        return '<button type="button" class="rel-chip" data-walk="' + esc(x) + '" style="--b:' + COLORS[PERSON_COL[x] || "shared"] + '">' + av2 + '<span>' + esc(relChipText(id, x)) + "</span></button>";
+      }).join("") : null;
+      return '<div class="rel-row"' + (g[0] === "children" ? ' data-rel="children"' : '') + '><div class="rel-k"><span class="rel-ico" aria-hidden="true">' + (/^<svg/.test(g[2]) ? g[2] : esc(g[2])) + "</span>" + esc(lbl) + '</div><div class="rel-v">' + (chipsHtml !== null ? chipsHtml : ids.map(function (x) {
         var av = (id === "e_ap" && (x === "dov-eisdorfer" || x === "e3a")) ? "" : avatarGroup(x, "av-xs"); // ASS74: R' Dov's portrait stays on his own card only
         var br = PERSON_COL[x] || "shared";
         return '<button type="button" class="rel-chip" data-walk="' + esc(x) + '" style="--b:' + COLORS[br] + '">' + av + '<span>' + esc(relChipText(id, x)) + "</span></button>";
-      }).join("") + "</div></div>";
+      }).join("")) + "</div></div>";
     });
     if (famRows) {
       // Sibling spouse and children sit right after Parents and above Siblings, inside the one Family section.
