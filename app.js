@@ -1215,10 +1215,6 @@
     "mordechai-grunbaum": [
       {"src": "./photos/mordechai-grunbaum.jpg", "title": {"yi": "מרדכי (מארצעל) גרינבוים", "en": "Mordechai (Marczell) Grünbaum"}, "sub": {"yi": "געבוירן 1824 אין טעגלאש, אונגארן, נפטר געווארן 1 אקטאבער 1909, באערדיגט אין האדנאנאש", "en": "Born 1824 in Téglás, Hungary, passed away October 1, 1909, buried in Hajdúnánás"}}
     ],
-    "sib-yides": [
-      { src: "./photos/yides-at-dov-eisdorfer-matzeiva.jpg", title: { yi: "יודת ביי די מצבה פון ר' דוב אייזדארפער הי\"ד", en: "Yides at the matzeiva of R' Dov Eisdorfer Hy\"d" } },
-      { src: "./photos/yides-at-avraham-yitzchak-eisdorfer-matzeiva.jpg", title: { yi: "יודת ביי די מצבה פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Yides at the matzeiva of R' Avraham Yitzchak Eisdorfer z\"l" } },
-    ],
     "zev": [
       { src: "./photos/yachet-holding-shloma-zev-with-ay.jpg", title: { yi: "באבע יכט האלט שלמה זאב, מיט אברהם יצחק", en: "Baba Yachet holding Shloma Zev, with Avrum Yitzchok" } }
     ],
@@ -1255,7 +1251,6 @@
     ],
     "avraham-yitzchak-eisdorfer": [
       { src: "./photos/avraham-yitzchak-yachet-couple.jpg", title: { yi: "ר' אברהם יצחק ז\"ל און באבע יכט אייזדארפער", en: "R' Avraham Yitzchak z\"l & Baba Yachet Eisdorfer" } },
-      { src: "./photos/yides-at-avraham-yitzchak-eisdorfer-matzeiva.jpg", title: { yi: "יודת ביי די מצבה פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Yides at the matzeiva of R' Avraham Yitzchak Eisdorfer z\"l" } },
       {"src": "./photos/avraham-yitzchak-eisdorfer-portrait.jpg", "title": {"yi": "ר' אברהם יצחק אייזדארפער ז\"ל", "en": "R' Avraham Yitzchak Eisdorfer z\"l"}, "sub": {"yi": "נאך וועמען אברהם יצחק הייסט", "en": "Avrum Yitzchok's namesake"}},
       {"src": "./photos/avraham-yitzchak-eisdorfer-child.jpg", "title": {"yi": "ר' אברהם יצחק אייזדארפער ז\"ל אלס קינד", "en": "R' Avraham Yitzchak Eisdorfer z\"l as a child"}},
       {"src": "./photos/nitra-yeshiva-1.jpg", "title": {"yi": "ר' אברהם יצחק אייזדארפער ז\"ל לערנען אין ניטרא ישיבה", "en": "R' Avraham Yitzchak Eisdorfer z\"l learning in Nitra Yeshiva"}, "sub": {"yi": "אינעווייניג", "en": "Indoors"}},
@@ -1269,7 +1264,6 @@
       {"src": "./photos/avraham-yitzchak-eisdorfer-matzeiva.jpg", "title": {"yi": "מצבה: ר' אברהם יצחק אייזדארפער ז\"ל", "en": "Matzeiva: R' Avraham Yitzchak Eisdorfer z\"l"}, "sub": {"yi": "כ\"ב אדר א' תשע\"א", "en": "22 Adar I 5771"}}
     ],
     "dov-eisdorfer": [
-      { src: "./photos/yides-at-dov-eisdorfer-matzeiva.jpg", title: { yi: "יודת ביי די מצבה פון ר' דוב אייזדארפער הי\"ד", en: "Yides at the matzeiva of R' Dov Eisdorfer Hy\"d" } },
       { src: "./photos/crop_keywest-citizen_1962-10-19_p1_rabbi-slain.jpg", title: { yi: "צייטונג 1962, \"In Vicious Street Attack\" (Key West Citizen)", en: "1962 newspaper, \"In Vicious Street Attack\" (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 1, ר׳ בערנארד (דוב) אייזדארפער, 55 יאר אלט", en: "Key West Citizen, Oct 19, 1962, p. 1, Rabbi Bernard (Dov) Eisdorfer, 55" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=1" },
       { src: "./photos/crop_keywest-citizen_1962-10-19_p10_funeral.jpg", title: { yi: "צייטונג 1962, די לוויה פון ר׳ דוב אייזדארפער הי\"ד (Key West Citizen)", en: "1962 newspaper, Funeral of R’ Dov Eisdorfer הי\"ד (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 10, ארום 10,000 מלווים ביי ישיבה יטב לב דסאטמאר", en: "Key West Citizen, Oct 19, 1962, p. 10, about 10,000 mourners at Yeshiva Yetev Lev D’Satmar" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=10" },
       { src: "./photos/crop_evening-star_1962-10-19_p28_funeral.jpg", title: { yi: "צייטונג 1962, באריכט פון דער לוויה (Evening Star)", en: "1962 newspaper, Funeral report (Evening Star)" }, sub: { yi: "וואשינגטאן עוונינג סטאר, 19 אקטאבער 1962, זייט 28, געקומען פון טשעכאסלאוואקיי מיט זיין ווייב און פינף קינדער", en: "Washington Evening Star, Oct 19, 1962, p. 28, came from Czechoslovakia with his wife and five children" }, url: "https://www.loc.gov/resource/sn83045462/1962-10-19/ed-1/?sp=28" },
