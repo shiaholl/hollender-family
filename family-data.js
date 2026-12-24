@@ -105,7 +105,7 @@
     { id: "gp-e-2", side: "eisdorfer", name: { yi: "קלמן", en: "Kalman" } },
     { id: "gp-e-4", side: "eisdorfer", name: { yi: "גענענדל (פישביין)", en: "Genendel (Fishbein)" } },
     { id: "gp-e-5", side: "eisdorfer", name: { yi: "יחזקאל משולם (חזקי)", en: "Yechezkel Meshulam (Chesky)" } },
-    { id: "gp-e-6", side: "eisdorfer", name: { yi: 'שבה רבקה חיה ע"ה', en: 'Sheva Rivkah Chaya a"h' } },
+    { id: "gp-e-6", side: "eisdorfer", name: { yi: 'שבע רבקה חיה ע"ה', en: 'Sheva Rivkah Chaya a"h' } },
     { id: "gp-e-7", side: "eisdorfer", name: { yi: "יואל", en: "Yoel" } },
     { id: "gp-b-1", side: "breier", name: { yi: "לייבי", en: "Leiby" } },
     { id: "gp-b-2", side: "breier", name: { yi: "אליעזר", en: "Lazer" } },
@@ -542,8 +542,12 @@
         "en": "Great-grandfather (Breier)"
       },
       "dates": {
-        "yi": "ארום תרפ\"ח (1928) אונגארן, נפ' אקטאבער 2021 (תשפ\"ב), באערדיגט קרית יואל",
-        "en": "~1928 Hungary, d. Oct 2021 (buried Kiryas Yoel)"
+        "yi": "ארום תרפ\"ח (1928) אונגארן, נפ' ח' חשון תשפ\"ב (14 אקטאבער 2021), באערדיגט קרית יואל",
+        "en": "~1928 Hungary, d. 8 Cheshvan 5782 (Oct 14, 2021, buried Kiryas Yoel)"
+      },
+      "yahrzeit": {
+        "yi": "ח' חשון",
+        "en": "8 Cheshvan"
       },
       "towns": {
         "yi": "אונגארן, מאנטרעאל, בארא פארק, קרית יואל",
@@ -554,8 +558,8 @@
         "en": "Our Shloma Zev carries his name!"
       },
       "story": {
-        "yi": "געבוירן אין אונגארן. אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל (וואו זיין ברודער ר' חיים יוסף האט אויך געוואוינט), וואו ער איז געווען באקאנט אלס א גרויסער מתמיד און א איד מיט יראת שמים און חסידות. ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט פארברענגט זיינע טעג אין לערנען, געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. נפטר געווארן אקטאבער 2021, 93 יאר אלט, און באערדיגט אין קרית יואל.",
-        "en": "Born in Hungary. As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal (alongside his brother R' Chaim Yosef), where he was known for his hasmada in learning and for his yiras Shamayim and chassidus. About 15 years before his petirah he moved to Boro Park, where he spent his days learning, gave shiurim in the Satmar Beis Medrash, and davened at the Volkoner Beis Medrash on 57th Street. He was niftar in October 2021 at 93, and is buried in Kiryas Yoel."
+        "yi": "געבוירן אין אונגארן. אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל (וואו זיין ברודער ר' חיים יוסף האט אויך געוואוינט), וואו ער איז געווען באקאנט אלס א גרויסער מתמיד און א איד מיט יראת שמים און חסידות. ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט פארברענגט זיינע טעג אין לערנען, געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. נפטר געווארן ח' חשון תשפ\"ב (14 אקטאבער 2021), 93 יאר אלט, און באערדיגט אין קרית יואל.",
+        "en": "Born in Hungary. As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal (alongside his brother R' Chaim Yosef), where he was known for his hasmada in learning and for his yiras Shamayim and chassidus. About 15 years before his petirah he moved to Boro Park, where he spent his days learning, gave shiurim in the Satmar Beis Medrash, and davened at the Volkoner Beis Medrash on 57th Street. He was niftar on 8 Cheshvan 5782 (October 14, 2021) at 93, and is buried in Kiryas Yoel."
       }
     },
     {
@@ -2062,7 +2066,7 @@
                         "en": "Ungvar (Uzhhorod) & Yankowitz"
                       },
                       "story": {
-                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער הי\"ד, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ, געבוירן יאנואר 1881 אין אילניצע. זיין ווייב שבע (ראזענבוים) אייזדארפער הי\"ד איז געבוירן געווארן כ' נאוועמבער 1880 (י\"א כסלו תרמ\"א) אין אלשא-האראסטא / אילניצע. זיי האבן חתונה געהאט דעם 17טן פעברואר 1902 (י' אדר א' תרס\"ב) אין אילניצע, און ביידע זענען אומגעקומען צוזאמען דעם 19טן מאי 1944 אין אוישוויץ. זייער אור-אייניקל שבה רבקה חיה ע\"ה הייסט נאך שבע. שבע'ס עלטערן זענען געווען ר' ישעיה מנחם מענדל ראזענבוים (געבוירן ארום 1847, נפטר ו' אייר תרפ\"ד, 10 מאי 1924, אין אילניצע) און דרעזיל (פריעדמאן) (געבוירן ארום 1850, נפטר ה' אדר א' תרפ\"ז, 7 פעברואר 1927, אין דאמאץ), א טאכטער פון ר' אברהם אליהו און איטא. ר' ישעיה מנחם מענדל איז געווען א זון פון ר' שמואל און הני ליבא ראזענבוים.",
+                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער הי\"ד, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ, געבוירן יאנואר 1881 אין אילניצע. זיין ווייב שבע (ראזענבוים) אייזדארפער הי\"ד איז געבוירן געווארן כ' נאוועמבער 1880 (י\"א כסלו תרמ\"א) אין אלשא-האראסטא / אילניצע. זיי האבן חתונה געהאט דעם 17טן פעברואר 1902 (י' אדר א' תרס\"ב) אין אילניצע, און ביידע זענען אומגעקומען צוזאמען דעם 19טן מאי 1944 אין אוישוויץ. זייער אור-אייניקל שבע רבקה חיה ע\"ה הייסט נאך שבע. שבע'ס עלטערן זענען געווען ר' ישעיה מנחם מענדל ראזענבוים (געבוירן ארום 1847, נפטר ו' אייר תרפ\"ד, 10 מאי 1924, אין אילניצע) און דרעזיל (פריעדמאן) (געבוירן ארום 1850, נפטר ה' אדר א' תרפ\"ז, 7 פעברואר 1927, אין דאמאץ), א טאכטער פון ר' אברהם אליהו און איטא. ר' ישעיה מנחם מענדל איז געווען א זון פון ר' שמואל און הני ליבא ראזענבוים.",
                         "en": "R' Avraham Pinchas Eisdorfer הי\"ד, Marbitz Torah in Ungvar and earlier shochet in Yankowitz, born January 1881 in Iloncza. His wife Sheva (Rosenbaum) Eisdorfer הי\"ד was born November 20, 1880 (11 Kislev 5641) in Alsó-Harasztó / Iloncza. They married on February 17, 1902 (10 Adar I 5662) in Iloncza, and both were murdered together on May 19, 1944 in Auschwitz. Their great-granddaughter Sheva Rivkah Chaya a\"h is named after Sheva. Sheva's parents were R' Yeshaya Menachem Mendel Rosenbaum (born about 1847, niftar 6 Iyar 5684, May 10, 1924, in Ilnice) and Drezil (Friedman) (born about 1850, niftar 5 Adar I 5687, February 7, 1927, in Damoc), a daughter of R' Avraham Eliyahu and Yitta. R' Yeshaya Menachem Mendel was a son of R' Shmuel and Hani Lieba Rosenbaum."
                       }
                     }

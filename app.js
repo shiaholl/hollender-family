@@ -1161,7 +1161,7 @@
     "gp-b-9": { spouse: { yi: "יואלי לעווי", en: "Yoely Lowy" } }
   };
   var EXTRA_PEOPLE = {
-    "leah-klein": { id: "leah-klein", branch: "eisdorfer", name: { yi: "לאה (קליין)", en: "Leah (Klein)" }, role: { yi: "טאכטער פון שבה רבקה חיה ע\"ה", en: "Daughter of Sheva Rivkah Chaya a\"h" } }
+    "leah-klein": { id: "leah-klein", branch: "eisdorfer", name: { yi: "לאה (קליין)", en: "Leah (Klein)" }, role: { yi: "טאכטער פון שבע רבקה חיה ע\"ה", en: "Daughter of Sheva Rivkah Chaya a\"h" } }
   };
   // Great-grandparents' own siblings (Eisdorfer / Weber), opened from the Siblings chips in their pop-ups
   Object.assign(EXTRA_PEOPLE, {
@@ -2186,6 +2186,7 @@
     { type: "yahrzeit", open: "dov-eisdorfer", m: "Tishrei", d: 20, name: { yi: "ר' דוב (בערל) אייזדארפער הי\"ד", en: "R' Dov (Berl) Eisdorfer הי\"ד" }, heb: { yi: "כ' תשרי", en: "20 Tishrei" } },
     { type: "yahrzeit", open: "rachel-eisdorfer", m: "Nisan", d: 24, name: { yi: "באבע רחל אייזדארפער (לעבאוויטש) ע\"ה", en: "Bubby Rachel Eisdorfer (Lebovits) a\"h" }, heb: { yi: "כ\"ד ניסן", en: "24 Nissan" } },
     { type: "yahrzeit", open: "avraham-yitzchak-eisdorfer", m: "Adar1", d: 22, name: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל", en: "R' Avraham Yitzchak Eisdorfer z\"l" }, heb: { yi: "כ\"ב אדר א'", en: "22 Adar I" } },
+    { type: "yahrzeit", open: "shlomo-zev-breuer", m: "Cheshvan", d: 8, name: { yi: "ר' שלמה זאב ברייער ז\"ל", en: "R' Shlomo Zev Breier z\"l" }, heb: { yi: "ח' חשון", en: "8 Cheshvan" } },
     { type: "yahrzeit", open: "moshe-bracha-breuer", m: "Av", d: 20, name: { yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breier z\"l" }, heb: { yi: "כ' אב", en: "20 Av" } },
     { type: "yahrzeit", open: "moshe-bracha-breuer", m: "Nisan", d: 9, name: { yi: "ברכה איידל ברייער (ליכטמאן) ע\"ה", en: "Bracha Eidel Breier (Lichtman) a\"h" }, heb: { yi: "ט' ניסן", en: "9 Nissan" } },
     { type: "yahrzeit", open: "yisrael-moshe-hollender", m: "Kislev", d: 20, name: { yi: "ר' ישראל משה האללענדער הי\"ד", en: "R' Yisrael Moshe Hollender הי\"ד" }, heb: { yi: "כ' כסלו", en: "20 Kislev" } },
