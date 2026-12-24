@@ -258,7 +258,7 @@
       role: { yi: "באבע (יושע'ס מאמע)", en: "Grandmother (Shia's mother)" },
       towns: { yi: "וויליאמסבורג, ניו יארק", en: "Williamsburg, NY" },
       namesake: {
-        yi: "הייסט נאך איר עלטער-באבע חנה פייגא (מאמע פון באבע חיה שרה זאפיר)",
+        yi: "הייסט נאך איר עלטער-באבע חנה פייגא (מאמע פון באבא חיה שרה זאפיר)",
         en: "Named after her great-grandmother Chana Feiga (mother of Baba Chaya Sarah Zafir)"
       }
     },
@@ -807,8 +807,8 @@
       "branch": "zafir",
       "gen": 4,
       "name": {
-        "yi": "ר' חיים ז\"ל און באבע חיה שרה זאפיר ע\"ה",
-        "en": "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h"
+        "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
+        "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און באבע",
@@ -827,18 +827,18 @@
         "en": "Romania (birth), Bnei Brak, Brooklyn, Satmar Cemetery, Kiryas Yoel (#184, #784)"
       },
       "story": {
-        "yi": "ר' חיים (בן ר' אפרים צבי און העניא) האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבע חיה שרה (בת ר' אליעזר זאב און חנה פייגא). א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
+        "yi": "ר' חיים (בן ר' אפרים צבי און העניא) האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבא חיה שרה (בת ר' אליעזר זאב און חנה פייגא). א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
         "en": "R' Chaim (son of R' Ephraim Tzvi & Henya) lost his first family in the Holocaust and courageously rebuilt with survivor Baba Chaya Sarah (daughter of R' Eliezer Zev & Chana Feiga). A beloved badchan & wedding singer cited in the 1958 She'arim newspaper in Bnei Brak!"
       },
       "image": {
         "src": "./photos/chaim-zafir.jpg",
         "ratio": "1100/825",
         "alt": {
-          "yi": "ר' חיים ז\"ל און באבע חיה שרה זאפיר ע\"ה",
-          "en": "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h"
+          "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
+          "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
         },
         "caption": {
-          "yi": "ר' חיים און באבע חיה שרה זאפיר (רעסטארירט בילד)",
+          "yi": "ר' חיים און באבא חיה שרה זאפיר (רעסטארירט בילד)",
           "en": "R' Chaim & Baba Chaya Sarah Zafir (restored portrait)"
         }
       }
@@ -847,7 +847,7 @@
       id: "yehoshua-esther-eimer",
       branch: "zafir",
       gen: 4,
-      name: { yi: "ר' יהושע ז\"ל און אסתר יענטא איימער ע\"ה", en: "R' Shia z\"l & Esther Yenta Eimer a\"h" },
+      name: { yi: "ר' יהושע ז\"ל און אסתר יענטא (שטיינבערגער) איימער ע\"ה", en: "R' Shia z\"l & Esther Yenta (Steinberger) Eimer a\"h" },
       role: { yi: "עלטער-עלטער-זיידע און באבע", en: "2x Great-grandparents (Eimer)" },
       dates: { yi: `ר' יהושע: געבוירן 15 אויגוסט 1912 (אונגארן), נפ' י"ז טבת תשנ"ב (24 דעצעמבער 1991) · אסתר יענטא: געבוירן נירבאטאר, אונגארן, נפ' י' ניסן תשמ"א (14 אפריל 1981) · ביידע באערדיגט אין בני ברק`, en: "R' Shia: b. Aug 15, 1912 (Hungary), d. Dec 24, 1991 (17 Tevet 5752), buried Bnei Brak · Esther Yenta: born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak" },
       yahrzeit: { yi: "ר' יהושע: י\"ז טבת · אסתר יענטא: י' ניסן", en: "R' Shia: 17 Tevet · Esther Yenta: 10 Nissan" },
@@ -1081,7 +1081,7 @@
     },
     {
       child: { yi: "באבע חנה פייגא האללענדער", en: "Bubby Chana Faiga Hollender" },
-      after: { yi: "חנה פייגא (מאמע פון באבע חיה שרה זאפיר)", en: "Chana Feiga (mother of Baba Chaya Sarah Zafir)" },
+      after: { yi: "חנה פייגא (מאמע פון באבא חיה שרה זאפיר)", en: "Chana Feiga (mother of Baba Chaya Sarah Zafir)" },
       branch: "zafir",
       note: { yi: "טראגט ווייטער איר עלטער-באבע'ס נאמען", en: "Carries her great-grandmother's name" }
     }
@@ -1201,7 +1201,7 @@
       title: { yi: "ר' חיים זאפיר, א בדחן וואס האט משמח געווען אידן", en: "R' Chaim Zafir, a Badchan Who Brought Simcha" },
       branch: "zafir",
       body: {
-        yi: "נאכדעם וואס ר' חיים זאפיר האט פארלוירן זיין ערשטע משפחה אין חורבן, האט ער חתונה געהאט מיט באבע חיה שרה און געברענגט שמחה צו טויזנטער אידן אלס באליבטער בדחן און זינגער. אפילו די 1958 בני-ברק צייטונג 'שערים' שרייבט וועגן אים. ער האט זוכה געווען צו לעבן ביז 90 יאר.",
+        yi: "נאכדעם וואס ר' חיים זאפיר האט פארלוירן זיין ערשטע משפחה אין חורבן, האט ער חתונה געהאט מיט באבא חיה שרה און געברענגט שמחה צו טויזנטער אידן אלס באליבטער בדחן און זינגער. אפילו די 1958 בני-ברק צייטונג 'שערים' שרייבט וועגן אים. ער האט זוכה געווען צו לעבן ביז 90 יאר.",
         en: "After losing his first family in the Holocaust, R' Chaim Zafir rebuilt with Baba Chaya Sarah and brought simcha to so many as a beloved badchan and wedding singer, even mentioned in the 1958 Bnei Brak newspaper She'arim! He lived to age 90."
       }
     },
@@ -1254,7 +1254,7 @@
   // === 6. PICTURES GALLERY ===
   var GALLERY = [
     { id: "g18", kind: "portraits", src: "./photos/avrum-yitzchok.jpg", ratio: "1600/2400", title: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }, caption: { yi: "אונזער בכור", en: "Our eldest son" }, branch: { yi: "האללענדער", en: "Hollender" } },
-    { id: "g1", kind: "portraits", src: "./photos/chaim-zafir.jpg", ratio: "1100/825", title: { yi: "ר' חיים ז\"ל און באבע חיה שרה זאפיר ע\"ה", en: "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "רעסטארירט פאמיליע-בילד", en: "Restored family portrait" }, branch: { yi: "זאפיר", en: "Zafir" } },
+    { id: "g1", kind: "portraits", src: "./photos/chaim-zafir.jpg", ratio: "1100/825", title: { yi: "ר' חיים ז\"ל און באבא חיה שרה זאפיר ע\"ה", en: "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "רעסטארירט פאמיליע-בילד", en: "Restored family portrait" }, branch: { yi: "זאפיר", en: "Zafir" } },
     { id: "g2", kind: "portraits", src: "./photos/esther-yenta-eimer-portrait.jpg", ratio: "864/887", title: { yi: 'מרת אסתר יענטא איימער ע"ה', en: 'Esther Yenta Eimer a"h' }, caption: { yi: "רעסטארירט פארטרעט (מאמע פון באבע זאפיר)", en: "Restored portrait (mother of Bubby Zafir)" }, branch: { yi: "איימער", en: "Eimer" } },
     { id: "g3", kind: "portraits", src: "./photos/esther-yenta-eimer-wedding.jpg", ratio: "1100/827", title: { yi: "חתונה בילד מיט אסתר יענטא איימער", en: "Vintage wedding photo with Esther Yenta Eimer" }, caption: { yi: "אין צענטער מיט דער גאלדענער קייט, רעכטס פון דער כלה", en: "Center with gold chain, right of the kallah" }, branch: { yi: "איימער", en: "Eimer" } },
     { id: "g4", kind: "portraits", src: "./photos/havdalah-with-r-dov.jpg", ratio: "1100/1075", title: { yi: "ר' דוב אייזדארפער הי\"ד ביי הבדלה", en: "R' Dov Eisdorfer הי\"ד making Havdalah" }, caption: { yi: `א טייער היסטאריש בילד פון ר' דוב הי\"ד`, en: `Historic photo of R' Dov Eisdorfer הי\"ד` }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
@@ -1864,11 +1864,11 @@
                     },
                     "detail": {
                       "role": {
-                        "yi": "עלטערן פון באבע חיה שרה זאפיר",
+                        "yi": "עלטערן פון באבא חיה שרה זאפיר",
                         "en": "Parents of Baba Chaya Sarah Zafir"
                       },
                       "story": {
-                        "yi": "ר' אליעזר זאב און חנה פייגא, די עלטערן פון באבע חיה שרה זאפיר ע\"ה (פון דער מצבה אין קרית יואל #784). חנה פייגא האללענדער טראגט איר נאמען. לויט די משפחה רעקארדס איז ר' אליעזר זאב (לאזער) געווען א גראס, און חנה פייגא איז געבוירן געווארן פאסטערנאק.",
+                        "yi": "ר' אליעזר זאב און חנה פייגא, די עלטערן פון באבא חיה שרה זאפיר ע\"ה (פון דער מצבה אין קרית יואל #784). חנה פייגא האללענדער טראגט איר נאמען. לויט די משפחה רעקארדס איז ר' אליעזר זאב (לאזער) געווען א גראס, און חנה פייגא איז געבוירן געווארן פאסטערנאק.",
                         "en": "R' Eliezer Zev and Chana Feiga, parents of Baba Chaya Sarah Zafir a\"h (Kiryas Yoel matzeiva #784). Chana Faiga Hollender carries her name. Family records give R' Eliezer Zev (Lazer) the surname Gross, and Chana Feiga's family name as Pasternak."
                       }
                     }
@@ -1892,8 +1892,8 @@
                   "key": "z3b",
                   "person": "yehoshua-esther-eimer",
                   "name": {
-                    "yi": "ר' יהושע ז\"ל און אסתר יענטא איימער ע\"ה",
-                    "en": "R' Shia z\"l & Esther Yenta Eimer a\"h"
+                    "yi": "ר' יהושע ז\"ל און אסתר יענטא (שטיינבערגער) איימער ע\"ה",
+                    "en": "R' Shia z\"l & Esther Yenta (Steinberger) Eimer a\"h"
                   }
                 }
               },

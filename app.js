@@ -26,7 +26,7 @@
     { id: "x9", kind: "places", src: "./photos/debrecen-road-sign.jpg", title: { yi: "וועג-שילד קיין דעברעצין", en: "Road sign to Debrecen" }, caption: { yi: "דעברעצין / Mikepércs / Nyíregyháza", en: "Debrecen / Mikepércs / Nyíregyháza" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x12", kind: "places", src: "./photos/aron-kodesh-1.jpg", title: { yi: "ארון קודש מיטן פרוכת לע\"נ ר' דוב הי\"ד", en: "Aron Kodesh with the memorial paroches" }, caption: { yi: "קרוין און טייטלביימער", en: "Crown & palms" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x14", kind: "matzeivos", src: "./photos/avraham-yitzchak-eisdorfer-matzeiva.jpg", title: { yi: "מצבה: ר' אברהם יצחק אייזדארפער ז\"ל", en: "Matzeiva: R' Avraham Yitzchak Eisdorfer z\"l" }, caption: { yi: "כ\"ב אדר א' תשע\"א", en: "22 Adar I 5771" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
-    { id: "x15", kind: "matzeivos", src: "./photos/matzeiva-chaya-sarah-zafir-784.jpg", title: { yi: "מצבה: באבע חיה שרה זאפיר ע\"ה", en: "Matzeiva: Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "קרית יואל (#784), כ\"ח כסלו תשס\"ב", en: "Kiryas Yoel (#784), 28 Kislev 5762" }, branch: { yi: "זאפיר", en: "Zafir" } },
+    { id: "x15", kind: "matzeivos", src: "./photos/matzeiva-chaya-sarah-zafir-784.jpg", title: { yi: "מצבה: באבא חיה שרה זאפיר ע\"ה", en: "Matzeiva: Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "קרית יואל (#784), כ\"ח כסלו תשס\"ב", en: "Kiryas Yoel (#784), 28 Kislev 5762" }, branch: { yi: "זאפיר", en: "Zafir" } },
     { id: "x16", kind: "matzeivos", src: "./photos/matzeiva-1893.jpg", title: { yi: "מצבה: ר' חיים יוסף ברייער (מאנטרעאל)", en: "Matzeiva: R' Chaim Yosef Breier (Montreal)" }, caption: { yi: "קרית יואל (#1893), כ\"ח אב תשנ\"ח", en: "Kiryas Yoel (#1893), 28 Av 5758" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x17", kind: "matzeivos", src: "./photos/matzeiva-1468.jpg", title: { yi: "מצבה: ר' אברהם ברייער", en: "Matzeiva: R' Avraham Breier" }, caption: { yi: "קרית יואל (#1468), ט\"ו כסלו תשע\"ב", en: "Kiryas Yoel (#1468), 15 Kislev 5772" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x21", kind: "documents", src: "./photos/crop_keywest-citizen_1962-10-19_p1_rabbi-slain.jpg", ratio: "858/1993", title: { yi: "צייטונג 1962, \"In Vicious Street Attack\" (Key West Citizen)", en: "1962 newspaper, \"In Vicious Street Attack\" (Key West Citizen)" }, caption: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 1, ר׳ בערנארד (דוב) אייזדארפער, 55 יאר אלט", en: "Key West Citizen, Oct 19, 1962, p. 1, Rabbi Bernard (Dov) Eisdorfer, 55" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" }, people: ["dov-eisdorfer"], url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=1" },
@@ -112,7 +112,7 @@
     "yehoshua-esther-eimer": pic("av-esther-yenta-eimer.jpg", "מרת אסתר יענטא איימער ע\"ה", "Esther Yenta Eimer a\"h"),
     "dovid-dov-zafir": pic("dovid-dov-zafir.jpg", "ר' דוד דוב זאפיר", "R' Dovid Dov Zafir"),
     "rivkah-zafir": pic("rivkah-zafir.jpg", "חיה רבקה זאפיר", "Chaya Rivkah Zafir"),
-    "chaya-sarah-zafir": pic("av-chaya-sarah-zafir.jpg", "באבע חיה שרה זאפיר ע\"ה", "Baba Chaya Sarah Zafir a\"h"),
+    "chaya-sarah-zafir": pic("av-chaya-sarah-zafir.jpg", "באבא חיה שרה זאפיר ע\"ה", "Baba Chaya Sarah Zafir a\"h"),
     "yaakov-zalman-hollender": pic("yaakov-zalman-hollender.jpg", "זיידע ר' יעקב זלמן האללענדער", "Zeide R' Yaakov Zalman Hollender"),
     "frimet-hollender": pic("frimet-hollender.jpg", "באבע פרומעט האללענדער", "Baba Frimet Hollender"),
     "w1": pic("yachet-eisdorfer.jpg", "באבע יכט אייזדארפער", "Baba Yachet Eisdorfer"),
@@ -1374,7 +1374,7 @@
       {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}}
     ],
     "z4b": [
-      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבע חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
+      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבא חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
     ],
     "z5a": [
       {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע ז\"ל און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia z\"l & Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
@@ -1400,7 +1400,7 @@
     ],
     "chaim-zafir": [
       {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}},
-      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבע חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
+      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבא חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
     ],
     "e_ap": [
       {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "sub": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999 (נומער 1051442)", "en": "Submitted by Shmuel Berenblut Kehati, 1999 (Item 1051442)"}},
@@ -1442,7 +1442,7 @@
     ["dovid-dov-zafir", ["ר' דוד דוב זאפיר", "ר' דוד דוב", "R' Dovid Dov Zafir", "R' Dovid Dov"]],
     ["rivkah-zafir", ["חיה רבקה (איימער)", "חיה רבקה זאפיר", "Chaya Rivkah (Eimer)", "Chaya Rivkah Zafir", "רבקה (איימער)", "רבקה זאפיר", "Rivkah (Eimer)", "Rivkah Zafir"]],
     ["chaim-zafir", ["ר' חיים זאפיר", "ר' חיים ז\"ל און חיה שרה זאפיר ע\"ה", "ר' חיים & חיה שרה זאפיר", "R' Chaim Zafir", "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h", "R' Chaim z\"l & Chaya Sarah Zafir a\"h"]],
-    ["chaya-sarah-zafir", ["באבע חיה שרה זאפיר", "באבע חיה שרה", "חיה שרה זאפיר", "Baba Chaya Sarah Zafir", "Baba Chaya Sarah", "Chaya Sarah Zafir"]],
+    ["chaya-sarah-zafir", ["באבא חיה שרה זאפיר", "באבא חיה שרה", "חיה שרה זאפיר", "Baba Chaya Sarah Zafir", "Baba Chaya Sarah", "Chaya Sarah Zafir"]],
     ["yehoshua-esther-eimer", ["ר' יהושע און אסתר יענטא איימער", "אסתר יענטא איימער", "ר' יהושע איימער", "R' Shia & Esther Yenta Eimer", "Esther Yenta Eimer", "R' Shia Eimer"]],
     ["moshe-dov-eisdorfer", ["ר' משה דוב אייזדארפער", "משה דוב", "R' Moshe Dov Eisdorfer", "Moshe Dov"]],
     ["esther-perl-eisdorfer", ["אסתר פערל אייזדארפער", "אסתר פערל", "Esther Perl Eisdorfer", "Esther Perl"]],
@@ -1485,7 +1485,7 @@
     ["chana-faiga-hollender", ["Chana Faiga Hollender", "חנה פייגא האללענדער"]],
     ["z4b", ["Chana Feiga (Pasternak)", "חנה פייגא (פאסטערנאק)", "Chana Feiga"]],
     ["z4a", ["R' Ephraim Tzvi & Henya Zafir", "ר' אפרים צבי און העניא זאפיר", "R' Ephraim Tzvi Zafir", "ר' אפרים צבי זאפיר"]],
-    ["chaim-zafir", ["R' Chaim z\"l & Baba Chaya Sarah", "R' Chaim & Baba Chaya Sarah Zafir", "ר' חיים און באבע חיה שרה זאפיר", "R' Chaim & Chaya Sarah Zafir", "ר' חיים און חיה שרה זאפיר", "Baba Chaya Sarah Zafir", "Baba Chaya Sarah", "Chaya Sarah Zafir", "באבע חיה שרה זאפיר", "באבע חיה שרה", "חיה שרה זאפיר"]],
+    ["chaim-zafir", ["R' Chaim z\"l & Baba Chaya Sarah", "R' Chaim & Baba Chaya Sarah Zafir", "ר' חיים און באבא חיה שרה זאפיר", "R' Chaim & Chaya Sarah Zafir", "ר' חיים און חיה שרה זאפיר", "Baba Chaya Sarah Zafir", "Baba Chaya Sarah", "Chaya Sarah Zafir", "באבא חיה שרה זאפיר", "באבא חיה שרה", "חיה שרה זאפיר"]],
     ["dovid-dov-zafir", ["R' Dovid Dov & Chaya Rivkah Zafir", "ר' דוד דוב און חיה רבקה זאפיר", "R' Dovid Dov & Rivkah Zafir", "ר' דוד דוב און רבקה זאפיר"]],
     ["rivkah-zafir", ["Bubby Chaya Rivkah Zafir's", "Bubby Chaya Rivkah Zafir", "Bubby Chaya Rivkah's", "Bubby Chaya Rivkah", "באבע חיה רבקה זאפיר'ס", "באבע חיה רבקה זאפיר", "Bubby Rivkah Zafir's", "Bubby Rivkah Zafir", "Bubby Rivkah's", "Bubby Rivkah", "באבע רבקה זאפיר'ס", "באבע רבקה זאפיר"]],
     ["yehoshua-esther-eimer", ["R' Shia z\"l & Esther Yenta Eimer", "ר' יהושע ז\"ל און אסתר יענטא איימער", "R' Shia & Esther Yenta Eimer", "ר' יהושע און אסתר יענטא איימער", "R' Shia Eimer", "ר' יהושע איימער", "R' Shia's", "R' Shia", "ר' יהושע'ס", "ר' יהושע", "Esther Yenta Eimer's", "אסתר יענטא איימער'ס"]],
@@ -1766,7 +1766,7 @@
     "matzeiva-1893.jpg": { id: "shlomo-zev-breuer", yi: "ר' חיים יוסף ברייער ז\"ל", en: "R' Chaim Yosef Breier z\"l" },
     "matzeiva-1468.jpg": { id: "moshe-bracha-breuer", yi: "ר' אברהם ברייער ז\"ל", en: "R' Avraham Breier z\"l" },
     "matzeiva-10099.jpg": { id: "moshe-bracha-breuer", yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breier z\"l" },
-    "matzeiva-chaya-sarah-zafir-784.jpg": { id: "chaim-zafir", yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" },
+    "matzeiva-chaya-sarah-zafir-784.jpg": { id: "chaim-zafir", yi: "באבא חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" },
     "matzeiva-laks-1793.jpg": { id: "avraham-david-laks", yi: "המקובל ר' אברהם דוד לאקס הי\"ד", en: "Mekubal R' Avraham David Laks הי\"ד" }
   };
   function galleryLinkLabel(g, id) {
@@ -2054,7 +2054,7 @@
     "h4b>mordechai-hersh-weiss": { en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss", yi: "ר' מרדכי צבי (הערש) הכהן ווייס" },
     "h4b-g>mordechai-hersh-weiss": { en: "Breindel Leah (Guttman) Weiss", yi: "בריינדל לאה (גוטמאן) ווייס" },
     "z4a>chaim-zafir": { en: "R' Chaim Zafir", yi: "ר' חיים זאפיר" },
-    "z4b>chaim-zafir": { en: "Baba Chaya Sarah (Gross) Zafir", yi: "באבע חיה שרה (גראס) זאפיר" },
+    "z4b>chaim-zafir": { en: "Baba Chaya Sarah (Gross) Zafir", yi: "באבא חיה שרה (גראס) זאפיר" },
     "z5a>yehoshua-esther-eimer": { en: "R' Shia Eimer", yi: "ר' יהושע איימער" },
     "z5b>yehoshua-esther-eimer": { en: "Esther Yenta (Steinberger) Eimer", yi: "אסתר יענטא (שטיינבערגער) איימער" },
     "z6a>z5a": { en: "R' Tzvi Eimer הי\"ד", yi: "ר' צבי איימער הי\"ד" },
@@ -2092,7 +2092,7 @@
     "mordechai-hersh-weiss>h4b": { en: "R' Yosef Chaim HaKohen Weiss (R' Mordechai Tzvi's father)", yi: "ר' יוסף חיים הכהן ווייס (ר' מרדכי צבי'ס טאטע)" },
     "mordechai-hersh-weiss>h4b-g": { en: "R' Yitzchok & Frimet Guttman (Breindel Leah's parents)", yi: "ר' יצחק און פרומעט גוטמאן (בריינדל לאה'ס עלטערן)" },
     "chaim-zafir>z4a": { en: "R' Ephraim Tzvi & Henya Zafir (R' Chaim's parents)", yi: "ר' אפרים צבי און העניא זאפיר (ר' חיים'ס עלטערן)" },
-    "chaim-zafir>z4b": { en: "R' Eliezer Zev (Gross) & Chana Feiga (Pasternak) (Baba Chaya Sarah's parents)", yi: "ר' אליעזר זאב (גראס) און חנה פייגא (פאסטערנאק) (באבע חיה שרה'ס עלטערן)" },
+    "chaim-zafir>z4b": { en: "R' Eliezer Zev (Gross) & Chana Feiga (Pasternak) (Baba Chaya Sarah's parents)", yi: "ר' אליעזר זאב (גראס) און חנה פייגא (פאסטערנאק) (באבא חיה שרה'ס עלטערן)" },
     "yehoshua-esther-eimer>z5a": { en: "R' Tzvi & Feiga Eimer הי\"ד (R' Shia's parents)", yi: "ר' צבי און פייגא איימער הי\"ד (ר' יהושע'ס עלטערן)" },
     "yehoshua-esther-eimer>z5b": { en: "R' Avraham Tzvi & Rivkah הי\"ד (Esther Yenta's parents)", yi: "ר' אברהם צבי און רבקה הי\"ד (אסתר יענטא'ס עלטערן)" },
     "z5a>z6a": { en: "R' Naftali Eimer (R' Tzvi's father)", yi: "ר' נפתלי איימער (ר' צבי'ס טאטע)" },
@@ -2455,8 +2455,8 @@
     { type: "yahrzeit", open: "sarah-hollender", m: "Nisan", d: 26, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "כ\"ו ניסן", en: "26 Nissan" } },
     { type: "yahrzeit", open: "getzil-hollender", m: "Kislev", d: 21, name: { yi: "ר' אליקים צבי (געציל) האללענדער ז\"ל", en: "R' Elyakim Tzvi (Getzil) Hollender z\"l" }, heb: { yi: "כ\"א כסלו", en: "21 Kislev" } },
     { type: "yahrzeit", open: "chaim-zafir", m: "Sivan", d: 21, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "כ\"א סיון", en: "21 Sivan" } },
-    { type: "yahrzeit", open: "chaim-zafir", m: "Kislev", d: 28, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ח כסלו", en: "28 Kislev" } },
-    { type: "yahrzeit", open: "yehoshua-esther-eimer", m: "Nisan", d: 10, name: { yi: "אסתר יענטא איימער ע\"ה", en: "Esther Yenta Eimer a\"h" }, heb: { yi: "י' ניסן", en: "10 Nissan" } },
+    { type: "yahrzeit", open: "chaim-zafir", m: "Kislev", d: 28, name: { yi: "באבא חיה שרה (גראס) זאפיר ע\"ה", en: "Baba Chaya Sarah (Gross) Zafir a\"h" }, heb: { yi: "כ\"ח כסלו", en: "28 Kislev" } },
+    { type: "yahrzeit", open: "yehoshua-esther-eimer", m: "Nisan", d: 10, name: { yi: "אסתר יענטא (שטיינבערגער) איימער ע\"ה", en: "Esther Yenta (Steinberger) Eimer a\"h" }, heb: { yi: "י' ניסן", en: "10 Nissan" } },
     { type: "yahrzeit", open: "yehoshua-esther-eimer", m: "Tevet", d: 17, name: { yi: "ר' יהושע איימער ז\"ל", en: "R' Shia Eimer z\"l" }, heb: { yi: "י\"ז טבת", en: "17 Tevet" } },
     { type: "yahrzeit", open: "dov-eisdorfer", m: "Tishrei", d: 20, name: { yi: "ר' דוב (בערל) אייזדארפער הי\"ד", en: "R' Dov (Berl) Eisdorfer הי\"ד" }, heb: { yi: "כ' תשרי", en: "20 Tishrei" } },
     { type: "yahrzeit", open: "rachel-eisdorfer", m: "Nisan", d: 24, name: { yi: "באבע רחל אייזדארפער (לעבאוויטש) ע\"ה", en: "Bubby Rachel Eisdorfer (Lebovits) a\"h" }, heb: { yi: "כ\"ד ניסן", en: "24 Nissan" } },
@@ -2482,7 +2482,7 @@
     { type: "birthday", open: "avraham-yitzchak-eisdorfer", m: "Nisan", d: 21, name: { yi: "ר' אברהם יצחק אייזדארפער ז\"ל", en: "R' Avraham Yitzchak Eisdorfer z\"l" }, heb: { yi: "כ\"א ניסן", en: "21 Nissan" }, born: 5706 },
     { type: "birthday", open: "dov-eisdorfer", m: "Iyyar", d: 3, name: { yi: "ר' דוב (בערל) אייזדארפער הי\"ד", en: "R' Dov (Berl) Eisdorfer הי\"ד" }, heb: { yi: "ג' אייר", en: "3 Iyar" }, born: 5667 },
     { type: "birthday", open: "chaim-zafir", m: "Elul", d: 15, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "ט\"ו אלול", en: "15 Elul" }, born: 5674 },
-    { type: "birthday", open: "chaim-zafir", m: "Av", d: 26, name: { yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" }, heb: { yi: "כ\"ו אב", en: "26 Av" }, born: 5682 },
+    { type: "birthday", open: "chaim-zafir", m: "Av", d: 26, name: { yi: "באבא חיה שרה (גראס) זאפיר ע\"ה", en: "Baba Chaya Sarah (Gross) Zafir a\"h" }, heb: { yi: "כ\"ו אב", en: "26 Av" }, born: 5682 },
     { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
     { type: "yahrzeit", open: "fraida-breuer", m: "Nisan", d: 9, name: { yi: "ר' שמחה וואלדמאן ז\"ל", en: "R' Simcha Waldman z\"l" }, heb: { yi: "ט' ניסן", en: "9 Nissan" }, note: { yi: "ברודער פון באבע פריידא", en: "Brother of Baba Fraida" } },
     {"type": "yahrzeit", "open": "mordechai-hersh-weiss", "m": "Tishrei", "d": 11, "name": {"yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "heb": {"yi": "י\"א תשרי", "en": "11 Tishrei"}, "note": {"yi": "טאטע פון באבע פרומעט (ווייס)", "en": "Father of Baba Frimet (Weiss)"}},
