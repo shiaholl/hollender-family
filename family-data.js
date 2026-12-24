@@ -417,8 +417,8 @@
         }
       ],
       "story": {
-        "yi": "זיין ווייב רבקה (איימער) איז פון בני ברק.",
-        "en": "His wife Rivkah (Eimer) is from Bnei Brak."
+        "yi": "זיין ווייב חיה רבקה (איימער) איז פון בני ברק.",
+        "en": "His wife Chaya Rivkah (Eimer) is from Bnei Brak."
       }
     },
     {
@@ -426,8 +426,8 @@
       "branch": "zafir",
       "gen": 3,
       "name": {
-        "yi": "רבקה זאפיר (איימער)",
-        "en": "Rivkah Zafir (Eimer)"
+        "yi": "חיה רבקה זאפיר (איימער)",
+        "en": "Chaya Rivkah Zafir (Eimer)"
       },
       "role": {
         "yi": "עלטער-באבע (איימער)",
@@ -1098,7 +1098,7 @@
     { id: "zlotchov", lat: 49.81, lng: 24.9, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ זלאטשאוו (Zlotchov)", en: "★ Zlotchov" }, detail: { yi: "דער זלאטשאווער מגיד", en: "The Zlotchover Maggid" }, people: { yi: "★ דער זלאטשאווער מגיד און ★ יושר דברי אמת", en: "★ Zlotchover Maggid & ★ Yosher Divrei Emes" }, note: { yi: 'גאלדענע קייט פון תלמידי הבעש"ט.', en: "Golden chain of early Chasidic masters." } },
     { id: "bnei-brak", lat: 32.08, lng: 34.83, category: { yi: "ארץ ישראל", en: "Israel" }, name: { yi: "בני ברק (Bnei Brak)", en: "Bnei Brak, Israel" }, detail: { yi: "זאפיר און איימער", en: "Zafir & Eimer" }, people: { yi: "ר' חיים זאפיר (1958 'שערים'), ר' יהושע און אסתר יענטא איימער", en: "R' Chaim Zafir (1958 She'arim), R' Shia & Esther Yenta Eimer" }, note: { yi: "אין בני ברק האבן די זאפיר און איימער משפחות איבערגעבויט נאך דער מלחמה.", en: "Postwar rebuilding home of the Zafir and Eimer families." } },
     { id: "montreal", lat: 45.5, lng: -73.57, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "מאנטרעאל (Montreal)", en: "Montreal, Canada" }, detail: { yi: "ברייער ברידער", en: "Breier brothers" }, people: { yi: `ר' שלמה זאב ברייער ז"ל און זיין ברודער ר' חיים יוסף ברייער (#1893)`, en: `Reb Shlomo Zev Breier z"l & brother R' Chaim Yosef Breier (#1893)` }, note: { yi: "ערשטע סטאנציע אין צפון-אמעריקע פאר דער ברייער משפחה.", en: "First North American home for the Breier brothers." } },
-    { id: "williamsburg", lat: 40.71, lng: -73.96, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "וויליאמסבורג (Williamsburg)", en: "Williamsburg, Brooklyn" }, detail: { yi: "האללענדער און זאפיר היים, און ר' דוב אייזדארפער הי\"ד (1962)", en: "Hollender & Zafir home, and R' Dov Eisdorfer הי\"ד (1962)" }, people: { yi: "ר' מתתיהו דוב און חנה פייגא האללענדער, ר' יעקב זלמן און פרומעט האללענדער, ר' דוד דוב און רבקה זאפיר, און ר' דוב און באבע רחל אייזדארפער", en: "R' Matisyahu Dov & Chana Faiga Hollender, R' Yaakov Zalman & Frimet Hollender, R' Dovid Dov & Rivkah Zafir, and R' Dov & Bubby Rachel Eisdorfer" }, note: { yi: "דא וואוינען יושע'ס עלטערן און ביידע זיידעס, און דא האט ר' דוב אייזדארפער געדינט דעם כלל מיט מסירות נפש ביז כ' תשרי תשכ\"ג.", en: "Home today of Shia's parents and both of his grandfathers, and where R' Dov Eisdorfer served the community until he was killed al kiddush Hashem on Oct 18, 1962." } },
+    { id: "williamsburg", lat: 40.71, lng: -73.96, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "וויליאמסבורג (Williamsburg)", en: "Williamsburg, Brooklyn" }, detail: { yi: "האללענדער און זאפיר היים, און ר' דוב אייזדארפער הי\"ד (1962)", en: "Hollender & Zafir home, and R' Dov Eisdorfer הי\"ד (1962)" }, people: { yi: "ר' מתתיהו דוב און חנה פייגא האללענדער, ר' יעקב זלמן און פרומעט האללענדער, ר' דוד דוב און חיה רבקה זאפיר, און ר' דוב און באבע רחל אייזדארפער", en: "R' Matisyahu Dov & Chana Faiga Hollender, R' Yaakov Zalman & Frimet Hollender, R' Dovid Dov & Chaya Rivkah Zafir, and R' Dov & Bubby Rachel Eisdorfer" }, note: { yi: "דא וואוינען יושע'ס עלטערן און ביידע זיידעס, און דא האט ר' דוב אייזדארפער געדינט דעם כלל מיט מסירות נפש ביז כ' תשרי תשכ\"ג.", en: "Home today of Shia's parents and both of his grandfathers, and where R' Dov Eisdorfer served the community until he was killed al kiddush Hashem on Oct 18, 1962." } },
     { id: "boro-park", lat: 40.63, lng: -73.99, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "בארא פארק (Boro Park)", en: "Boro Park, Brooklyn" }, detail: { yi: "ברייער היים", en: "Breier family home" }, people: { yi: "ר' שלמה זאב און חסיא פריידא תרצה ברייער", en: "Reb Shlomo Zev & Chasya Freida Tirtza Breier" }, note: { yi: "היים פון דער ברייער משפחה נאך מאנטרעאל.", en: "Home of Reb Shlomo Zev Breier after Montreal." } },
     { id: "kiryas-yoel", lat: 41.34, lng: -74.17, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "קרית יואל (Kiryas Yoel)", en: "Kiryas Yoel, NY" }, detail: { yi: "דער בית עולם פון אלע 4 צווייגן", en: "Resting place across all 4 branches" }, people: { yi: "ר' געציל און שרה האללענדער, ר' חיים און חיה שרה זאפיר, ר' דוב און רחל אייזדארפער, ר' שלמה זאב ברייער", en: "Hollender, Zafir, Eisdorfer, Laks, and Breier matzeivos" }, note: { yi: "די מצבות דא האבן געהאלפן באשטעטיגן דעם גאנצן יוחס.", en: "The matzeivos here helped confirm the whole family tree." } },
     { id: "monsey", lat: 41.1112, lng: -74.0685, category: { yi: "אמעריקע און קאנאדע", en: "North America" }, name: { yi: "מאנסי (Monsey, NY)", en: "Monsey, NY" }, detail: { yi: "היינטיגע היים פון יושע, יהודית און די קינדער, און פון יהודית'ס עלטערן", en: "Home today of Shia, Yides and the children, and of Yides's parents" }, people: { yi: "יושע, יהודית, אברהם יצחק און שלמה זאב, ר' משה דוב און אסתר פערל אייזדארפער", en: "Shia, Yides, Avrum Yitzchok & Shloma Zev, R' Moshe Dov & Esther Perl Eisdorfer" }, note: { yi: "דא וואוינען יושע, יהודית און די קינדער, און אויך יהודית'ס עלטערן.", en: "Home of Shia, Yides and the children, and Yides's parents." } }
@@ -1881,8 +1881,8 @@
                   "key": "z2b",
                   "person": "rivkah-zafir",
                   "name": {
-                    "yi": "רבקה (איימער)",
-                    "en": "Rivkah (Eimer)"
+                    "yi": "חיה רבקה (איימער)",
+                    "en": "Chaya Rivkah (Eimer)"
                   }
                 }
               },
@@ -1944,7 +1944,7 @@
                       },
                       "story": {
                         "yi": "ר' אברהם צבי שטיינבערגער בן ר' ישראל משה הי\"ד און זיין ווייב רבקה (שווארץ) בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
-                        "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Rivkah Zafir carries her name."
+                        "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Chaya Rivkah Zafir carries her name."
                       }
                     }
                   }
@@ -1968,8 +1968,8 @@
                         "en": "Father of R' Tzvi Eimer הי\"ד"
                       },
                       "story": {
-                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער. באבע רבקה זאפיר'ס זון נפתלי טראגט זיין נאמען.",
-                        "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer. Bubby Rivkah's son Naftali carries his name."
+                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער. באבע חיה רבקה זאפיר'ס זון נפתלי טראגט זיין נאמען.",
+                        "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer. Bubby Chaya Rivkah's son Naftali carries his name."
                       }
                     }
                   },
@@ -1989,8 +1989,8 @@
                         "en": "Father of Feiga Eimer הי\"ד"
                       },
                       "story": {
-                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: פייגא בת ר' יצחק אייזיק. באבע רבקה זאפיר'ס זון יצחק אייזיק טראגט זיין נאמען.",
-                        "en": "Recorded on the Bnei Brak Eimer matzeivos: Feiga bas R' Yitzchak Isaac. Bubby Rivkah's son Yitzchak Isaac carries his name."
+                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: פייגא בת ר' יצחק אייזיק. באבע חיה רבקה זאפיר'ס זון יצחק אייזיק טראגט זיין נאמען.",
+                        "en": "Recorded on the Bnei Brak Eimer matzeivos: Feiga bas R' Yitzchak Isaac. Bubby Chaya Rivkah's son Yitzchak Isaac carries his name."
                       }
                     }
                   },
