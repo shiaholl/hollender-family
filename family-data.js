@@ -16,8 +16,8 @@
   };
   // === 1. SHORT CARD TAGS (shown under names on Tree cards) ===
   var TAGS = {
-    "avrum-yitzchok": { yi: `געב' י' אלול תשע"ח`, en: "b. Aug 21, 2018" },
-    zev: { yi: `געב' ט"ו כסלו תשפ"ז`, en: "Born 15 Kislev 5787" },
+    "avrum-yitzchok": { yi: `געבוירן י' אלול תשע"ח`, en: "b. Aug 21, 2018" },
+    zev: { yi: `געבוירן ט"ו כסלו תשפ"ז`, en: "Born 15 Kislev 5787" },
     "shia-yides": { yi: "מאנסי", en: "Monsey" },
     "matisyahu-hollender": { yi: "האללענדער", en: "Hollender" },
     "chana-faiga-hollender": { yi: "זאפיר", en: "Zafir" },
@@ -103,7 +103,7 @@
     { id: "gp-e-1", side: "eisdorfer", name: { yi: "משה דוב", en: "Moshe Dov" }, parent: true },
     { id: "gp-e-3", side: "eisdorfer", name: { yi: "יוסף ישראל", en: "Yosef Yisrael" } },
     { id: "gp-e-2", side: "eisdorfer", name: { yi: "קלמן", en: "Kalman" } },
-    { id: "gp-e-4", side: "eisdorfer", name: { yi: "גענענדיל (פישביין)", en: "Genendel (Fishbein)" } },
+    { id: "gp-e-4", side: "eisdorfer", name: { yi: "גענענדל (פישביין)", en: "Genendel (Fishbein)" } },
     { id: "gp-e-5", side: "eisdorfer", name: { yi: "יחזקאל משולם (חזקי)", en: "Yechezkel Meshulam (Chesky)" } },
     { id: "gp-e-6", side: "eisdorfer", name: { yi: 'שבה רבקה חיה ע"ה', en: 'Sheva Rivkah Chaya a"h' } },
     { id: "gp-e-7", side: "eisdorfer", name: { yi: "יואל", en: "Yoel" } },
@@ -189,8 +189,8 @@
       dates: { yi: `געבוירן י' אלול תשע"ח / 21 אויגוסט 2018`, en: "Born 10 Elul 5778 / August 21, 2018" },
       towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       namesake: {
-        yi: `הייסט נאך אונזער זיידן ר' אברהם יצחק אייזדארפער ז"ל`,
-        en: `Named after our grandfather R' Avraham Yitzchak Eisdorfer z"l`
+        yi: `הייסט נאך זיין עלטער-זיידן ר' אברהם יצחק אייזדארפער ז"ל`,
+        en: `Named after his great-grandfather R' Avraham Yitzchak Eisdorfer z"l`
       },
       story: {
         yi: `אברהם יצחק טראגט דעם נאמען פון זיין עלטער-זיידן ר' אברהם יצחק אייזדארפער ז"ל, וועלכער איז געבוירן אין דעברעצין נאך דער מלחמה און אויפגעוואקסן צו זיין א שטאלצער איד.`,
@@ -246,7 +246,7 @@
         en: "Named after his paternal grandmother Sarah Hollender's brother, who was killed in the Holocaust הי\"ד"
       },
       story: {
-        yi: "זון פון ר' יעקב זלמן האללענדער און פרומעט געבוירן ווייס. פירט ווייטער די מסורה פון ראחאוו, פריעדמאן און לאקס.",
+        yi: "זון פון ר' יעקב זלמן האללענדער און פרומעט (ווייס). פירט ווייטער די מסורה פון ראחאוו, פריעדמאן און לאקס.",
         en: "Son of R' Yaakov Zalman Hollender & Frimet (Weiss), and carries on the Rahov Hollender, Friedman, and Laks family."
       }
     },
@@ -262,7 +262,7 @@
         en: "Named after her great-grandmother Chana Feiga (mother of Baba Chaya Sarah Zafir)"
       },
       story: {
-        yi: "טאכטער פון ר' דוד דוב זאפיר און רבקה געבוירן איימער.",
+        yi: "טאכטער פון ר' דוד דוב זאפיר און רבקה (איימער).",
         en: "Daughter of R' Dovid Dov Zafir & Rivkah (Eimer)."
       }
     },
@@ -278,8 +278,8 @@
         en: "Named Dov after his grandfather R' Dov Eisdorfer הי\"ד, with the added name Moshe after the Yismach Moshe"
       },
       story: {
-        yi: `זון פון ר' אברהם יצחק אייזדארפער ז"ל און יכט געבוירן וועבער, מיט א יוחס פון פאפא, אונגוואר, חוסט, און דעם רמ"א, מהר"ל, ש"ך און רש"י.`,
-        en: `Son of R' Avraham Yitzchak Eisdorfer z"l & Yachet (Weber), from Debrecen, Ungv\xE1r, Chust, and Pupa.`
+        yi: `זון פון ר' אברהם יצחק אייזדארפער ז"ל און יכט (וועבער), מיט א יוחס פון פאפא, אונגוואר, חוסט, און דעם רמ"א, מהר"ל, ש"ך און רש"י.`,
+        en: `Son of R' Avraham Yitzchak Eisdorfer z"l & Yachet (Weber), with a lineage going back to Pupa, Ungv\xE1r, Chust, and to the Rema, Maharal, Shach, and Rashi.`
       }
     },
     {
@@ -290,7 +290,7 @@
       role: { yi: "באבע (יודת'ס מאמע)", en: "Grandmother (Yides's mother)" },
       towns: { yi: "מאנסי, ניו יארק", en: "Monsey, NY" },
       story: {
-        yi: `טאכטער פון ר' שלמה זאב ברייער ז"ל און חסיא פריידא תרצה געבוירן וואלדמאן.`,
+        yi: `טאכטער פון ר' שלמה זאב ברייער ז"ל און חסיא פריידא תרצה (וואלדמאן).`,
         en: 'Daughter of Reb Shlomo Zev Breier z"l & Chasya Freida Tirtza (Waldman).'
       }
     },
@@ -317,7 +317,7 @@
       },
       "siblings": [
         {
-          "yi": "ישראל משה ע\"ה",
+          "yi": "ישראל משה ז\"ל",
           "en": "Yisroel Moshe z\"l"
         },
         {
@@ -343,7 +343,7 @@
         "en": "Frimet Hollender (Weiss)"
       },
       "role": {
-        "yi": "עלטער-באבע (געבוירן ווייס)",
+        "yi": "עלטער-באבע (ווייס)",
         "en": "Great-grandmother (Weiss)"
       },
       "towns": {
@@ -373,8 +373,8 @@
         "en": "Named after her maternal grandmother Frimet Guttman, her mother Breindel Leah's mother"
       },
       "story": {
-        "yi": "טאכטער פון ר' מרדכי צבי (הערש) הכהן ווייס (זון פון ר' יוסף חיים הכהן ווייס) און בריינדל לאה ווייס (גוטמאן) (טאכטער פון ר' יצחק גוטמאן און פרומעט גוטמאן). געבוירן ווייס, ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג. באבע פרומעט הייסט נאך איר באבע פרומעט גוטמאן, די מאמע פון איר מאמע בריינדל לאה.",
-        "en": "Daughter of R' Mordechai Tzvi (Hersh) HaKohen Weiss (son of R' Yosef Chaim HaKohen Weiss) & Breindel (Brandel) Leah Weiss (Guttman) (daughter of R' Yitzchok & Frimet Guttman). Born Weiss, wife of R' Yaakov Zalman Hollender in Williamsburg. Baba Frimet is named after her maternal grandmother Frimet Guttman, her mother Breindel Leah's mother."
+        "yi": "טאכטער פון ר' מרדכי צבי (הערש) הכהן ווייס (זון פון ר' יוסף חיים הכהן ווייס) און בריינדל לאה ווייס (גוטמאן) (טאכטער פון ר' יצחק גוטמאן און פרומעט גוטמאן). איר מיידל נאמען איז ווייס, און זי איז די ווייב פון ר' יעקב זלמן האללענדער אין וויליאמסבורג.",
+        "en": "Daughter of R' Mordechai Tzvi (Hersh) HaKohen Weiss (son of R' Yosef Chaim HaKohen Weiss) & Breindel (Brandel) Leah Weiss (Guttman) (daughter of R' Yitzchok & Frimet Guttman). Her maiden name was Weiss, and she was the wife of R' Yaakov Zalman Hollender in Williamsburg."
       }
     },
     {
@@ -382,8 +382,8 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס און בריינדל לאה ווייס (גוטמאן)",
-        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss & Breindel (Brandel) Leah Weiss (Guttman)"
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל און בריינדל לאה ווייס (גוטמאן) ע\"ה",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l & Breindel (Brandel) Leah Weiss (Guttman) a\"h"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און באבע (ווייס)",
@@ -398,8 +398,8 @@
         "en": "R' Mordechai Tzvi: 11 Tishrei · Breindel Leah: 11 Sivan"
       },
       "towns": {
-        "yi": "סאטמאר → קרית יואל (ר' מרדכי צבי: ב 12 - 41 · בריינדל לאה: א 30 - 40)",
-        "en": "Satmar → Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
+        "yi": "סאטמאר, קרית יואל (ר' מרדכי צבי: ב 12 - 41 · בריינדל לאה: א 30 - 40)",
+        "en": "Satmar, Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
       },
       "story": {
         "yi": "עלטערן פון פרומעט האללענדער (ווייס). ר' מרדכי צבי (הערש) הכהן ווייס איז געווען א כהן, פון סאטמאר, א זון פון ר' יוסף חיים הכהן ווייס. ער איז נפטר געווארן י\"א תשרי תשנ\"ו (5 אקטאבער 1995) און ליגט אין קרית יואל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. בריינדל (ברענדל) לאה ווייס (גוטמאן) איז געווען א טאכטער פון ר' יצחק גוטמאן און פרומעט גוטמאן. זי איז געבוירן געווארן ארום 1916-1917, נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998) צו 81 יאר, און ליגט אין קרית יואל. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
@@ -442,12 +442,12 @@
         "en": "Rivkah Zafir (Eimer)"
       },
       "role": {
-        "yi": "עלטער-באבע (געבוירן איימער)",
+        "yi": "עלטער-באבע (איימער)",
         "en": "Great-grandmother (Eimer)"
       },
       "towns": {
-        "yi": "בני ברק → וויליאמסבורג, ניו יארק",
-        "en": "Bnei Brak → Williamsburg, NY"
+        "yi": "בני ברק, וויליאמסבורג, ניו יארק",
+        "en": "Bnei Brak, Williamsburg, NY"
       },
       "siblings": [
         {
@@ -478,8 +478,8 @@
       },
       yahrzeit: { yi: "כ\"ב אדר א'", en: "22 Adar I" },
       "towns": {
-        "yi": "דעברעצין (32a Simonffy utca) → ניו יארק",
-        "en": "Debrecen (32a Simonffy utca) → New York"
+        "yi": "דעברעצין (32a Simonffy utca), ניו יארק",
+        "en": "Debrecen (32a Simonffy utca), New York"
       },
       "namesake": {
         "yi": "אונזער אברהם יצחק הייסט נאך אים!",
@@ -504,7 +504,7 @@
         "en": "Yachet Eisdorfer (Weber)"
       },
       "role": {
-        "yi": "עלטער-באבע (געבוירן וועבער)",
+        "yi": "עלטער-באבע (וועבער)",
         "en": "Great-grandmother (Weber)"
       },
       "dates": {
@@ -512,8 +512,8 @@
         "en": "Born 1947 in Antwerp, Belgium · married 1965 in Brooklyn"
       },
       "towns": {
-        "yi": "אנטווערפן, בעלגיע → ברוקלין, ניו יארק",
-        "en": "Antwerp, Belgium → Brooklyn, NY"
+        "yi": "אנטווערפן, בעלגיע, ברוקלין, ניו יארק",
+        "en": "Antwerp, Belgium, Brooklyn, NY"
       },
       "namesake": {
         "yi": "הייסט נאך איר באבע יכט מאן הי\"ד, די ווייב פון ר' יחזקאל משולם טעללער",
@@ -546,8 +546,8 @@
         "en": "~1928 Hungary, d. Oct 2021 (buried Kiryas Yoel)"
       },
       "towns": {
-        "yi": "אונגארן → מאנטרעאל → בארא פארק → קרית יואל",
-        "en": "Hungary → Montreal → Boro Park → Kiryas Yoel"
+        "yi": "אונגארן, מאנטרעאל, בארא פארק, קרית יואל",
+        "en": "Hungary, Montreal, Boro Park, Kiryas Yoel"
       },
       "namesake": {
         "yi": "אונזער שלמה זאב טראגט זיין נאמען!",
@@ -567,12 +567,12 @@
         "en": "Chasya Freida Tirtza Breier (Waldman)"
       },
       "role": {
-        "yi": "עלטער-באבע (געבוירן וואלדמאן)",
+        "yi": "עלטער-באבע (וואלדמאן)",
         "en": "Great-grandmother (Waldman)"
       },
       "towns": {
-        "yi": "מאנטרעאל → בארא פארק",
-        "en": "Montreal → Boro Park"
+        "yi": "מאנטרעאל, בארא פארק",
+        "en": "Montreal, Boro Park"
       },
       "siblings": [
         {
@@ -598,7 +598,7 @@
         "en": "2x Great-grandparents (Waldman)"
       },
       "dates": {
-        "yi": "ר' חיים: געב' ב' טבת תרע\"ד (31 דעצעמבער 1913) · יהודית (דייטש): געב' ב' ניסן תרע\"ב (20 מערץ 1912), נפ' כ\"ט אב תשנ\"א (9 אויגוסט 1991) · חתונה: ארום 1938",
+        "yi": "ר' חיים: געבוירן ב' טבת תרע\"ד (31 דעצעמבער 1913) · יהודית (דייטש): געבוירן ב' ניסן תרע\"ב (20 מערץ 1912), נפ' כ\"ט אב תשנ\"א (9 אויגוסט 1991) · חתונה: ארום 1938",
         "en": "R' Chaim: b. Dec 31, 1913 · Yides (Deutsch): b. Mar 20, 1912, d. Aug 9, 1991 · married circa 1938"
       },
       "yahrzeit": {
@@ -611,7 +611,7 @@
       },
       "siblings": [
         {
-          "yi": "מרדכי וואלדמאן (געב' 1910)",
+          "yi": "מרדכי וואלדמאן (געבוירן 1910)",
           "en": "Mordche Waldman (b. 1910)"
         }
       ],
@@ -633,7 +633,7 @@
         "en": "3x Great-grandparents (Waldman)"
       },
       "dates": {
-        "yi": "ר' זלמן לייב: תרמ\"ח-תש\"ד (1888-1944) · חיה פערל (גרינבוים): געב' כ\"ה תשרי תרמ\"ג (8 אקטאבער 1882), נפ' תש\"ד (1944)",
+        "yi": "ר' זלמן לייב: תרמ\"ח-תש\"ד (1888-1944) · חיה פערל (גרינבוים): געבוירן כ\"ה תשרי תרמ\"ג (8 אקטאבער 1882), נפ' תש\"ד (1944)",
         "en": "R' Zalmen Leib: 1888-1944 · Chaya Perel (Greenbaum): 1882-1944"
       },
       "towns": {
@@ -649,15 +649,15 @@
       "id": "yosef-greenbaum",
       "branch": "breuer",
       "name": {
-        "yi": "ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים",
-        "en": "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum"
+        "yi": "ר' יוסף ז\"ל און ראזא פרומעט רחל (בראון) גרינבוים ע\"ה",
+        "en": "R' Yosef z\"l & Roza Frimet Rachel (Braun) Greenbaum a\"h"
       },
       "role": {
         "yi": "עלטערן פון חיה פערל (גרינבוים) וואלדמאן הי\"ד",
         "en": "Parents of Chaya Perel (Greenbaum) Waldman הי\"ד"
       },
       "dates": {
-        "yi": "ר' יוסף: געב' י\"א תשרי תרט\"ו (3 אקטאבער 1854), נפ' כ\"ה תמוז תרע\"ה (7 יולי 1915) · ראזא פרומעט רחל (בראון): געב' י\"ח אייר תרי\"ג (26 מאי 1853)",
+        "yi": "ר' יוסף: געבוירן י\"א תשרי תרט\"ו (3 אקטאבער 1854), נפ' כ\"ה תמוז תרע\"ה (7 יולי 1915) · ראזא פרומעט רחל (בראון): געבוירן י\"ח אייר תרי\"ג (26 מאי 1853)",
         "en": "R' Yosef: b. Oct 3, 1854, d. Jul 7, 1915 · Roza Frimet Rachel (Braun): b. May 26, 1853"
       },
       "yahrzeit": {
@@ -677,15 +677,15 @@
       "id": "mordechai-grunbaum",
       "branch": "breuer",
       "name": {
-        "yi": "מרדכי (מארצעל) און פערל (פרידלענדער) גרינבוים",
-        "en": "Mordechai (Marczell) & Perel (Friedlander) Grünbaum"
+        "yi": "מרדכי (מארצעל) ז\"ל און פערל (פרידלענדער) גרינבוים ע\"ה",
+        "en": "Mordechai (Marczell) z\"l & Perel (Friedlander) Grünbaum a\"h"
       },
       "role": {
         "yi": "עלטערן פון ר' יוסף גרינבוים",
         "en": "Parents of R' Yosef Greenbaum"
       },
       "dates": {
-        "yi": "מרדכי: געב' תקפ\"ד (1824), נפ' ט\"ז תשרי תר\"ע (1 אקטאבער 1909) · פערל (פרידלענדער): געב' תקצ\"ו (1836)",
+        "yi": "מרדכי: געבוירן תקפ\"ד (1824), נפ' ט\"ז תשרי תר\"ע (1 אקטאבער 1909) · פערל (פרידלענדער): געבוירן תקצ\"ו (1836)",
         "en": "Mordechai: b. 1824, d. Oct 1, 1909 · Perel (Friedlander): b. 1836"
       },
       "yahrzeit": {
@@ -707,15 +707,15 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "ר' אליקים צבי (געציל) און שרה (פריעדמאן) האללענדער",
-        "en": "R' Elyakim Tzvi (Getzil) & Sarah (Friedman) Hollender"
+        "yi": "ר' אליקים צבי (געציל) ז\"ל און שרה (פריעדמאן) האללענדער ע\"ה",
+        "en": "R' Elyakim Tzvi (Getzil) z\"l & Sarah (Friedman) Hollender a\"h"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און עלטער-עלטער-באבע",
         "en": "2x Great-grandparents (Hollender / Friedman)"
       },
       "dates": {
-        "yi": "ר' געציל: ארום תרפ\"ח (~1928), נפ' כ\"א כסלו תשנ\"ז (1997) · שרה: געב' י\"ד שבט תרפ\"ט (25 יאנואר 1929), נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
+        "yi": "ר' געציל: ארום תרפ\"ח (~1928), נפ' כ\"א כסלו תשנ\"ז (1997) · שרה: געבוירן י\"ד שבט תרפ\"ט (25 יאנואר 1929), נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
         "en": "R' Getzil: ~1928, d. 21 Kislev 5757 (1997) · Sarah: b. Jan 25, 1929, d. 26 Nissan 5775 (Apr 15, 2015)"
       },
       "yahrzeit": {
@@ -723,12 +723,12 @@
         "en": "R' Getzil: 21 Kislev · Sarah: 26 Nissan"
       },
       "towns": {
-        "yi": "ראחאוו (מאראמאראש) → קרית יואל (#1732, #1211)",
-        "en": "Rahov (Maramures) → Kiryas Yoel (#1732, #1211)"
+        "yi": "ראחאוו (מאראמאראש), קרית יואל (#1732, #1211)",
+        "en": "Rahov (Maramures), Kiryas Yoel (#1732, #1211)"
       },
       "story": {
-        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו (זון פון ר' ישראל משה און אלטא גאלדא הי\"ד) און שרה געבוירן פריעדמאן (טאכטער פון ר' מרדכי פריעדמאן און גיטל לאקס). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! זייער אייניקל ר' מתתיהו דוב האללענדער הייסט נאך באבע שרה'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג. זייער אור-אייניקל שרה האללענדער, טאכטער פון ר' מתתיהו דוב, הייסט נאך באבע שרה.",
-        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Golda Hy\"d) and Sarah (Friedman) (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav! Their grandson R' Matisyahu Dov Hollender is named after Bubby Sarah's brother, who was killed in the Holocaust הי\"ד. Their great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after Bubby Sarah."
+        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו (זון פון ר' ישראל משה און אלטא מענצא גאלדא הי\"ד) און שרה (פריעדמאן) (טאכטער פון ר' מרדכי פריעדמאן און גיטל לאקס). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! זייער אייניקל ר' מתתיהו דוב האללענדער הייסט נאך באבע שרה'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג. זייער אור-אייניקל שרה האללענדער, טאכטער פון ר' מתתיהו דוב, הייסט נאך באבע שרה.",
+        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov (son of R' Yisrael Moshe & Alta Mentza Golda Hy\"d) and Sarah (Friedman) (daughter of R' Mordechai Friedman & Gittel Laks). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav! Their grandson R' Matisyahu Dov Hollender is named after Bubby Sarah's brother, who was killed in the Holocaust הי\"ד. Their great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after Bubby Sarah."
       }
     },
     {
@@ -736,15 +736,15 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "ר' אליקים צבי (געציל) האללענדער",
-        "en": "R' Elyakim Tzvi (Getzil) Hollender"
+        "yi": "ר' אליקים צבי (געציל) האללענדער ז\"ל",
+        "en": "R' Elyakim Tzvi (Getzil) Hollender z\"l"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע (ראחאוו)",
         "en": "2x Great-grandfather (from Rahov)"
       },
       "dates": {
-        "yi": "געב' ארום תרפ\"ח (~1928), נפ' כ\"א כסלו תשנ\"ז (1997)",
+        "yi": "געבוירן ארום תרפ\"ח (~1928), נפ' כ\"א כסלו תשנ\"ז (1997)",
         "en": "b. ~1928, d. 21 Kislev 5757 (1997)"
       },
       "yahrzeit": {
@@ -752,8 +752,8 @@
         "en": "21 Kislev"
       },
       "towns": {
-        "yi": "ראחאוו (מאראמאראש) → קרית יואל (#1732)",
-        "en": "Rahov (Maramureș) → Kiryas Yoel (#1732)"
+        "yi": "ראחאוו (מאראמאראש), קרית יואל (#1732)",
+        "en": "Rahov (Maramureș), Kiryas Yoel (#1732)"
       },
       "namesake": {
         "yi": "זיין אור-אייניקל אליקים צבי (הערשי) האללענדער הייסט נאך אים",
@@ -769,15 +769,15 @@
       "branch": "hollender",
       "gen": 4,
       "name": {
-        "yi": "שרה האללענדער (פריעדמאן)",
-        "en": "Sarah Hollender (Friedman)"
+        "yi": "שרה האללענדער (פריעדמאן) ע\"ה",
+        "en": "Sarah Hollender (Friedman) a\"h"
       },
       "role": {
         "yi": "עלטער-עלטער-באבע",
         "en": "2x Great-grandmother"
       },
       "dates": {
-        "yi": "געב' י\"ד שבט תרפ\"ט (25 יאנואר 1929), נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
+        "yi": "געבוירן י\"ד שבט תרפ\"ט (25 יאנואר 1929), נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
         "en": "b. Jan 25, 1929, d. 26 Nissan 5775 (Apr 15, 2015)"
       },
       "yahrzeit": {
@@ -793,7 +793,7 @@
         "en": "Her great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after her"
       },
       "story": {
-        "yi": "טאכטער פון ר' מרדכי פריעדמאן (שוחט) און גיטל געבוירן לאקס. דורך איר קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! איר אייניקל ר' מתתיהו דוב האללענדער הייסט נאך איר ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
+        "yi": "טאכטער פון ר' מרדכי פריעדמאן (שוחט) און גיטל (לאקס). דורך איר קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! איר אייניקל ר' מתתיהו דוב האללענדער הייסט נאך איר ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
         "en": "Daughter of R' Mordechai Friedman (shochet) & Gittel (Laks). Through her, the Hollender family goes back to R' Avraham David Laks הי\"ד and the Buczacz Rav! Her grandson R' Matisyahu Dov Hollender is named after her brother, who was killed in the Holocaust הי\"ד."
       },
       "image": {
@@ -814,15 +814,15 @@
       "branch": "zafir",
       "gen": 4,
       "name": {
-        "yi": "ר' חיים און באבע חיה שרה זאפיר",
-        "en": "R' Chaim & Baba Chaya Sarah Zafir"
+        "yi": "ר' חיים ז\"ל און באבע חיה שרה זאפיר ע\"ה",
+        "en": "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און באבע",
         "en": "2x Great-grandparents (Zafir)"
       },
       "dates": {
-        "yi": "ר' חיים: געב' ט\"ו אלול תרע\"ד (6 סעפטעמבער 1914), נפ' כ\"א סיון תשס\"ד (10 יוני 2004, 90) · חיה שרה: געב' כ\"ו אב תרפ\"ב (20 אויגוסט 1922), נפ' כ\"ח כסלו תשס\"ב (13 דעצעמבער 2001, 80)",
+        "yi": "ר' חיים: געבוירן ט\"ו אלול תרע\"ד (6 סעפטעמבער 1914), נפ' כ\"א סיון תשס\"ד (10 יוני 2004, 90) · חיה שרה: געבוירן כ\"ו אב תרפ\"ב (20 אויגוסט 1922), נפ' כ\"ח כסלו תשס\"ב (13 דעצעמבער 2001, 80)",
         "en": "R' Chaim: b. Sep 6, 1914, d. 21 Sivan 5764 (Jun 10, 2004, age 90) · Chaya Sarah: b. Aug 20, 1922, d. 28 Kislev 5762 (Dec 13, 2001, age 80)"
       },
       "yahrzeit": {
@@ -830,8 +830,8 @@
         "en": "R' Chaim: 21 Sivan · Chaya Sarah: 28 Kislev"
       },
       "towns": {
-        "yi": "רומעניע (געבורט) ← בני ברק ← ברוקלין ← סאטמאר בית החיים, קרית יואל (#184, #784)",
-        "en": "Romania (birth) → Bnei Brak → Brooklyn → Satmar Cemetery, Kiryas Yoel (#184, #784)"
+        "yi": "רומעניע (געבורט), בני ברק, ברוקלין, סאטמאר בית החיים, קרית יואל (#184, #784)",
+        "en": "Romania (birth), Bnei Brak, Brooklyn, Satmar Cemetery, Kiryas Yoel (#184, #784)"
       },
       "story": {
         "yi": "ר' חיים (בן ר' אפרים צבי און העניא) האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבע חיה שרה (בת ר' אליעזר זאב און חנה פייגא). א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
@@ -841,8 +841,8 @@
         "src": "./photos/chaim-zafir.jpg",
         "ratio": "1100/825",
         "alt": {
-          "yi": "ר' חיים און באבע חיה שרה זאפיר",
-          "en": "R' Chaim & Baba Chaya Sarah Zafir"
+          "yi": "ר' חיים ז\"ל און באבע חיה שרה זאפיר ע\"ה",
+          "en": "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h"
         },
         "caption": {
           "yi": "ר' חיים און באבע חיה שרה זאפיר (רעסטארירט בילד)",
@@ -854,18 +854,18 @@
       id: "yehoshua-esther-eimer",
       branch: "zafir",
       gen: 4,
-      name: { yi: "ר' יהושע און אסתר יענטא איימער", en: "R' Shia & Esther Yenta Eimer" },
+      name: { yi: "ר' יהושע ז\"ל און אסתר יענטא איימער ע\"ה", en: "R' Shia z\"l & Esther Yenta Eimer a\"h" },
       role: { yi: "עלטער-עלטער-זיידע און באבע", en: "2x Great-grandparents (Eimer)" },
-      dates: { yi: `ר' יהושע: געב' 15 אויגוסט 1912 (אונגארן), נפ' י"ז טבת תשנ"ב (24 דעצעמבער 1991) · אסתר יענטא: געב' נירבאטאר, אונגארן, נפ' י' ניסן תשמ"א (14 אפריל 1981) · ביידע באערדיגט אין בני ברק`, en: "R' Shia: b. Aug 15, 1912 (Hungary), d. Dec 24, 1991 (17 Tevet 5752), buried Bnei Brak · Esther Yenta: born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak" },
+      dates: { yi: `ר' יהושע: געבוירן 15 אויגוסט 1912 (אונגארן), נפ' י"ז טבת תשנ"ב (24 דעצעמבער 1991) · אסתר יענטא: געבוירן נירבאטאר, אונגארן, נפ' י' ניסן תשמ"א (14 אפריל 1981) · ביידע באערדיגט אין בני ברק`, en: "R' Shia: b. Aug 15, 1912 (Hungary), d. Dec 24, 1991 (17 Tevet 5752), buried Bnei Brak · Esther Yenta: born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak" },
       yahrzeit: { yi: "ר' יהושע: י\"ז טבת · אסתר יענטא: י' ניסן", en: "R' Shia: 17 Tevet · Esther Yenta: 10 Nissan" },
-      towns: { yi: "אונגארן (אסתר יענטא געבוירן אין נירבאטאר) ← בני ברק", en: "Hungary (Esther Yenta born in Nyírbátor) → Bnei Brak" },
+      towns: { yi: "אונגארן (אסתר יענטא געבוירן אין נירבאטאר), בני ברק", en: "Hungary (Esther Yenta born in Nyírbátor), Bnei Brak" },
       namesake: {
         "yi": "אסתר יענטא האללענדער, טאכטער פון חנה פייגא, הייסט נאך אסתר יענטא איימער ע\"ה",
         "en": "Esther Yenta Hollender, daughter of Chana Faiga, is named after Esther Yenta Eimer a\"h"
       },
       story: {
         yi: `ר' יהושע'ס עלטערן ר' צבי איימער בן ר' נפתלי (י"ב/י"ג אייר תש"ד) און פייגא (גונצלער) בת ר' יצחק אייזיק (כ"ח אייר תש"ד) מיט 9 קינדער זענען אומגעקומען ע"ק השם. אסתר יענטא'ס עלטערן: ר' אברהם צבי שטיינבערגער בן ר' ישראל משה (ג' סיון) און רבקה (שווארץ) בת ר' זאב דוב הי\"ד.`,
-        en: `R' Shia's parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) and 9 siblings perished in the Holocaust. Esther Yenta's parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov הי\"ד.`
+        en: `R' Shia's parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) perished in the Holocaust together with 9 of their children. Esther Yenta's parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov הי\"ד.`
       },
       image: {
         src: "./photos/esther-yenta-eimer-portrait.jpg",
@@ -882,19 +882,19 @@
       role: { yi: "עלטער-עלטער-זיידע", en: "2x Great-grandfather" },
       dates: { yi: "געבוירן ג' אייר תרס\"ז (17 אפריל 1907) אין אונגוואר · נפ' כ' תשרי תשכ\"ג (18 אקטאבער 1962)", en: "Born Apr 17, 1907 (3 Iyar 5667) in Ungvar · 20 Tishrei 5723 (Oct 18, 1962)" },
       yahrzeit: { yi: "כ' תשרי (חול המועד סוכות)", en: "20 Tishrei" },
-      towns: { yi: "אונגוואר → דעברעצין → וויליאמסבורג · באערדיגט בית משה בית החיים, וועסט באבילון, ניו יארק (2-18-13 #6)", en: "Ungv\xE1r → Debrecen → Williamsburg · buried Beth Moses Cemetery, West Babylon, NY (2-18-13 #6)" },
+      towns: { yi: "אונגוואר, דעברעצין, וויליאמסבורג · באערדיגט בית משה בית החיים, וועסט באבילון, ניו יארק (2-18-13 #6)", en: "Ungv\xE1r, Debrecen, Williamsburg · buried Beth Moses Cemetery, West Babylon, NY (2-18-13 #6)" },
       namesake: {
         yi: "זיין אייניקל ר' משה דוב אייזדארפער הייסט דוב נאך אים",
         en: "His grandson R' Moshe Dov Eisdorfer is named Dov after him"
       },
       story: {
-        yi: "זון פון ר' אברהם פנחס ← ר' קלונימוס מאיר מיאלניצא ← ר' אליהו צבי ← ר' נתן אברהם. איז אומגעקומען אין וויליאמסבורג בשעת ער האט געטראגן נדבות פאר א ישיבה; ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים. לויט די צייטונגען פון 1962 איז ער געווען 55 יאר אלט, געקומען קיין אמעריקע ארום 1948 מיט זיין ווייב און פינף קינדער, און געווען דער קאסירער פון ישיבה יטב לב דסאטמאר; ארום 10,000 אידן האבן אים מלווה געווען צו זיין לוויה. ער איז געבוירן געווארן דעם 17טן אפריל 1907 אין אונגוואר, און ליגט אין בית משה בית החיים אין וועסט באבילון, ניו יארק. ער האט געהאט אכט געשוויסטער: דריי האבן איבערגעלעבט, אלעזר אין ירושלים, יחזקאל שרגא אין וויליאמסבורג, און שרה לאנדאן אין ברוקלין; פיר זענען אומגעקומען אין 1944, און איינס איז אוועק אלס פיצל קינד.",
-        en: "Lineage: R' Avraham Pinchas (Ungv\xE1r/Yankowitz) ← R' Kalonymus Meir of Yolnitza ← R' Eliyahu Tzvi ← R' Natan Avraham. Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D’Satmar; about 10,000 mourners attended his funeral. He was born April 17, 1907 in Ungvar, and he rests at Beth Moses Cemetery in West Babylon, NY. He had eight siblings: three survived, Elazar in Jerusalem, Yechezkel Shraga in Williamsburg, and Sara Landau in Brooklyn; four perished in 1944, and one died as a baby."
+        yi: "זון פון ר' אברהם פנחס, ר' קלונימוס מאיר מיאלניצא, ר' אליהו צבי, ר' נתן אברהם. איז אומגעקומען אין וויליאמסבורג בשעת ער האט געטראגן נדבות פאר א ישיבה; ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים. לויט די צייטונגען פון 1962 איז ער געווען 55 יאר אלט, געקומען קיין אמעריקע ארום 1948 מיט זיין ווייב און פינף קינדער, און געווען דער קאסירער פון ישיבה יטב לב דסאטמאר; ארום 10,000 אידן האבן אים מלווה געווען צו זיין לוויה. ער איז געבוירן געווארן דעם 17טן אפריל 1907 אין אונגוואר, און ליגט אין בית משה בית החיים אין וועסט באבילון, ניו יארק. ער האט געהאט אכט געשוויסטער: דריי האבן איבערגעלעבט, אלעזר אין ירושלים, יחזקאל שרגא אין וויליאמסבורג, און שרה לאנדאן אין ברוקלין; פיר זענען אומגעקומען אין 1944, און איינס איז אוועק אלס פיצל קינד.",
+        en: "Lineage: R' Avraham Pinchas (Ungv\xE1r/Yankowitz), R' Kalonymus Meir of Yolnitza, R' Eliyahu Tzvi, R' Natan Avraham. Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D’Satmar; about 10,000 mourners attended his funeral. He was born April 17, 1907 in Ungvar, and he rests at Beth Moses Cemetery in West Babylon, NY. He had eight siblings: three survived, Elazar in Jerusalem, Yechezkel Shraga in Williamsburg, and Sara Landau in Brooklyn; four perished in 1944, and one died as a baby."
       },
       image: {
         src: "./photos/havdalah-with-r-dov.jpg",
         ratio: "1100/1075",
-        alt: { yi: "ר' דוב אייזדארפער מאכט הבדלה", en: "R' Dov Eisdorfer making Havdalah" },
+        alt: { yi: "ר' דוב אייזדארפער הי\"ד מאכט הבדלה", en: "R' Dov Eisdorfer הי\"ד making Havdalah" },
         caption: { yi: `ר' דוב אייזדארפער הי\"ד ביי הבדלה`, en: `R' Dov Eisdorfer הי\"ד making Havdalah` }
       }
     },
@@ -902,14 +902,14 @@
       id: "rachel-eisdorfer",
       branch: "eisdorfer",
       gen: 4,
-      name: { yi: "באבע רחל (ראזא) אייזדארפער (לעבאוויטש)", en: "Bubby Rachel (R\xF3za) Eisdorfer (Lebovits)" },
+      name: { yi: "באבע רחל (ראזא) אייזדארפער (לעבאוויטש) ע\"ה", en: "Bubby Rachel (R\xF3za) Eisdorfer (Lebovits) a\"h" },
       role: { yi: "עלטער-עלטער-באבע", en: "2x Great-grandmother" },
       dates: { yi: "געבוירן ב' סיון תרפ\"ב (29 מאי 1922) אין חוסט · חתונה תש\"א (1941) אין אונגוואר · נפ' כ\"ד ניסן תשע\"ג (4 אפריל 2013)", en: "Born May 29, 1922 (2 Sivan 5682) in Chust · married 1941 in Ungvar · d. 24 Nissan 5773 (Apr 4, 2013)" },
       yahrzeit: { yi: 'כ"ד ניסן', en: "24 Nissan" },
-      towns: { yi: "חוסט → דעברעצין → ניו יארק → קרית יואל (#1103)", en: "Chust → Debrecen → New York → Kiryas Yoel (#1103)" },
+      towns: { yi: "חוסט, דעברעצין, ניו יארק, קרית יואל (#1103)", en: "Chust, Debrecen, New York, Kiryas Yoel (#1103)" },
       story: {
-        yi: "טאכטער פון ר' יצחק הלוי לעבאוויטש מחוסט און לאה געבוירן לאקס (בת ר' משה בן ר' ישראל דוב לאקס). האט איבערגעלעבט די מלחמה באהאלטן אין א הייל! שפעטער חתונה געהאט מיט ר' יוסף ברוך גליקמאן.",
-        en: "Daughter of R' Yitzchak HaLevi Lebovits of Chust & Leah (Laks) (← R' Moshe ← R' Yisrael Dov Laks). Survived WWII hiding in a cave! Later remarried R' Yosef Baruch Gluckman."
+        yi: "טאכטער פון ר' יצחק הלוי לעבאוויטש מחוסט און לאה (לאקס) (בת ר' משה בן ר' ישראל דוב לאקס). האט איבערגעלעבט די מלחמה באהאלטן אין א הייל! שפעטער חתונה געהאט מיט ר' יוסף ברוך גליקמאן.",
+        en: "Daughter of R' Yitzchak HaLevi Lebovits of Chust & Leah (Laks) (daughter of R' Moshe, son of R' Yisrael Dov Laks). Survived WWII hiding in a cave! Later remarried R' Yosef Baruch Gluckman."
       },
       image: {
         src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg",
@@ -923,15 +923,15 @@
       "branch": "breuer",
       "gen": 4,
       "name": {
-        "yi": "ר' משה און ברכה איידל (ליכטמאן) ברייער",
-        "en": "R' Moshe & Bracha Eidel (Lichtman) Breier"
+        "yi": "ר' משה ז\"ל און ברכה איידל (ליכטמאן) ברייער ע\"ה",
+        "en": "R' Moshe z\"l & Bracha Eidel (Lichtman) Breier a\"h"
       },
       "role": {
         "yi": "עלטער-עלטער-זיידע און באבע",
         "en": "2x Great-grandparents (Breier)"
       },
       "dates": {
-        "yi": "ר' משה בן ר' חיים אריה: געב' תרס\"א (1901) סקערנעצא, נפ' אב תשל\"ג (אויגוסט 1973) ברוקלין, באערדיגט סאוט ברונסוויק, ניו דזשערזי (#10099) · ברכה איידל (ליכטמאן): געב' תרס\"ג (אויגוסט 1903), נפ' ט' ניסן תשמ\"ט (14 אפריל 1989), באערדיגט ניו דזשערזי (#10464), 86 יאר",
+        "yi": "ר' משה בן ר' חיים אריה: געבוירן תרס\"א (1901) סקערנעצא, נפ' אב תשל\"ג (אויגוסט 1973) ברוקלין, באערדיגט סאוט ברונסוויק, ניו דזשערזי (#10099) · ברכה איידל (ליכטמאן): געבוירן תרס\"ג (אויגוסט 1903), נפ' ט' ניסן תשמ\"ט (14 אפריל 1989), באערדיגט ניו דזשערזי (#10464), 86 יאר",
         "en": "R' Moshe ben R' Chaim Aryeh: b. 1901 Skernetza, d. Aug 1973 Brooklyn, buried South Brunswick, NJ (#10099) · Bracha Eidel (Lichtman): b. Aug 1903, d. 9 Nissan 5749 (Apr 14, 1989), buried NJ (#10464), age 86"
       },
       "yahrzeit": {
@@ -939,15 +939,15 @@
         "en": "R' Moshe: 20 Av · Bracha Eidel: 9 Nissan"
       },
       "towns": {
-        "yi": "סקערנעצא, טשעכאסלאוואקיי (ר' משה, געבורט) ← ברוקלין ← ניו דזשערזי · ברידער אין מאנטרעאל און קרית יואל",
-        "en": "Skernetza, Czechoslovakia (R' Moshe, birth) → Brooklyn → New Jersey · sons in Montreal & Kiryas Yoel"
+        "yi": "סקערנעצא, טשעכאסלאוואקיי (ר' משה, געבורט), ברוקלין, ניו דזשערזי · ברידער אין מאנטרעאל און קרית יואל",
+        "en": "Skernetza, Czechoslovakia (R' Moshe, birth), Brooklyn, New Jersey · sons in Montreal & Kiryas Yoel"
       },
       "namesake": {
-        "yi": "'ברכה איידל' איז א באליבטער פאמיליע-נאמען וואס גייט ווייטער אין דער משפחה!",
-        "en": "'Bracha Eidel' is a family name that keeps being passed on!"
+        "yi": "זייער אור-אור-אייניקל ברכה איידל (איידי) האללענדער טראגט איר נאמען!",
+        "en": "Their great-great-granddaughter Bracha Eidel (Idy) Hollender carries her name!"
       },
       "story": {
-        "yi": "עלטערן פון ר' שלמה זאב ברייער ז\"ל און זיינע ברידער ר' חיים יוסף ברייער (#1893, מאנטרעאל) און ר' אברהם ברייער (#1468). ר' חיים יוסף (נפטר כ\"ח אב תשנ\"ח) האט, ווי זיין מצבה דערציילט, אוועקגעגעבן זיין לעבן צו לערנען תורה מיט אידישע קינדער אין אמעריקע, ווען די וועגן פון אידישקייט דארט זענען נאך געווען וויסט. ר' אברהם (נפטר ט\"ו כסלו תשע\"ב, 77 יאר אלט) ווערט אויף זיין מצבה אנגערופן \"אבינו רועינו, ראש משפחתינו\". ער איז אויפגעוואקסן אין א צייט ווען יראי ה' זענען געווען ווייניג, האט מחנך געווען זיינע קינדער צו תורה און מצוות, און האט געשטיצט תורה און גמילות חסדים. ר' משה ברייער האט געלעבט פון 1901 ביז 1973. ברכה איידל, געבוירן ליכטמאן, איז געבוירן געווארן אין 1903 און איז נפטר געווארן ט' ניסן תשמ\"ט, 86 יאר אלט. איר טאטע איז געווען ר' ראובן אליעזר ליכטמאן הלוי. ר' חיים יוסף איז געבוירן געווארן אין 1930 און ר' אברהם אין 1934 אין טשעכאסלאוואקיי, און צוזאמען מיט ר' שלמה זאב זענען זיי געווען פון א משפחה פון 6 קינדער. ר' משה איז געבוירן געווארן אין 1901 אין סקערנעצא, טשעכאסלאוואקיי, און איז נפטר געווארן אין אויגוסט 1973 אין ברוקלין. ער ליגט אין סאוט ברונסוויק, ניו דזשערזי. זיינע עלטערן זענען געווען ר' חיים אריה ברייער (פון סקערנעצא) און פריידא באבע (מאסקאוויטש) ברייער (פון מארגערעטן, רומעניע), וואס זענען ביידע אומגעקומען אין אוישוויץ אין 1944. ברכה איידל איז געבוירן געווארן אין אויגוסט 1903, און איז נפטר געווארן דעם 14טן אפריל 1989. אירע עלטערן זענען געווען ר' ראובן אליעזר ליפמאן הלוי ליכטמאן (1869-1942) און פייגא (נידערמאן) ליכטמאן (נפטר געווארן 1943).",
+        "yi": "עלטערן פון ר' שלמה זאב ברייער ז\"ל און זיינע ברידער ר' חיים יוסף ברייער (#1893, מאנטרעאל) און ר' אברהם ברייער (#1468). ר' חיים יוסף (נפטר כ\"ח אב תשנ\"ח) האט, ווי זיין מצבה דערציילט, אוועקגעגעבן זיין לעבן צו לערנען תורה מיט אידישע קינדער אין אמעריקע, ווען די וועגן פון אידישקייט דארט זענען נאך געווען וויסט. ר' אברהם (נפטר ט\"ו כסלו תשע\"ב, 77 יאר אלט) ווערט אויף זיין מצבה אנגערופן \"אבינו רועינו, ראש משפחתינו\". ער איז אויפגעוואקסן אין א צייט ווען יראי ה' זענען געווען ווייניג, האט מחנך געווען זיינע קינדער צו תורה און מצוות, און האט געשטיצט תורה און גמילות חסדים. ר' משה ברייער האט געלעבט פון 1901 ביז 1973. ברכה איידל (ליכטמאן), איז געבוירן געווארן אין 1903 און איז נפטר געווארן ט' ניסן תשמ\"ט, 86 יאר אלט. איר טאטע איז געווען ר' ראובן אליעזר ליכטמאן הלוי. ר' חיים יוסף איז געבוירן געווארן אין 1930 און ר' אברהם אין 1934 אין טשעכאסלאוואקיי, און צוזאמען מיט ר' שלמה זאב זענען זיי געווען פון א משפחה פון 6 קינדער. ר' משה איז געבוירן געווארן אין 1901 אין סקערנעצא, טשעכאסלאוואקיי, און איז נפטר געווארן אין אויגוסט 1973 אין ברוקלין. ער ליגט אין סאוט ברונסוויק, ניו דזשערזי. זיינע עלטערן זענען געווען ר' חיים אריה ברייער (פון סקערנעצא) און פריידא באבע (מאסקאוויטש) ברייער (פון מארגערעטן, רומעניע), וואס זענען ביידע אומגעקומען אין אוישוויץ אין 1944. ברכה איידל איז געבוירן געווארן אין אויגוסט 1903, און איז נפטר געווארן דעם 14טן אפריל 1989. אירע עלטערן זענען געווען ר' ראובן אליעזר ליפמאן הלוי ליכטמאן (1869-1942) און פייגא (נידערמאן) ליכטמאן (נפטר געווארן 1943).",
         "en": "Parents of Reb Shlomo Zev Breier z\"l and his brothers R' Chaim Yosef Breier (#1893, Montreal) and R' Avraham Breier (#1468). R' Chaim Yosef (niftar 28 Av 5758), as his matzeiva tells, devoted his life to teaching Torah to Jewish children in America, when the ways of Yiddishkeit there were still bare. R' Avraham (niftar 15 Kislev 5772, at 77) is called on his matzeiva \"אבינו רועינו, ראש משפחתינו\", our father, our shepherd, the head of our family. He grew up in a time when God-fearing people were few, raised his children to Torah and mitzvos, and supported Torah and gemilus chesed. R' Moshe Breier lived from 1901 to 1973. Bracha Eidel (Lichtman) was born in 1903 and was niftar on 9 Nissan 5749, at 86. Her father was R' Reuven Eliezer Lichtman HaLevi. R' Chaim Yosef was born in 1930 and R' Avraham in 1934 in Czechoslovakia, and together with R' Shlomo Zev they were part of a family of 6 children. R' Moshe was born in 1901 in Skernetza, Czechoslovakia, and passed away in August 1973 in Brooklyn. He is buried in South Brunswick, NJ. His parents were R' Chaim Aryeh Breier (of Skernetza) and Freida Baba (Moskowitz) Breier (of Margereten, Romania), who were both murdered in Auschwitz in 1944. Bracha Eidel was born in August 1903 and passed away April 14, 1989. Her parents were R' Reuven Eliezer Lipman HaLevi Lichtman (1869-1942) and Feiga (Niederman) Lichtman (passed away 1943)."
       }
     },
@@ -957,16 +957,16 @@
       "branch": "hollender",
       "gen": 5,
       "name": {
-        "yi": "ר' ישראל משה און אלטא גאלדא האללענדער הי\"ד",
-        "en": "R' Yisrael Moshe & Alta Golda Hollender הי\"ד"
+        "yi": "ר' ישראל משה און אלטא מענצא גאלדא האללענדער הי\"ד",
+        "en": "R' Yisrael Moshe & Alta Mentza Golda Hollender הי\"ד"
       },
       "role": {
         "yi": "אור-עלטער-זיידע און באבע (ראחאוו)",
         "en": "3x Great-grandparents (Rahov)"
       },
       "dates": {
-        "yi": "ר' ישראל משה: כ' כסלו תש\"ה (6 דעצ' 1944) · אלטא גאלדא: כ\"ה אייר תש\"ד (18 מאי 1944)",
-        "en": "R' Yisrael Moshe: 20 Kislev 5705 (Dec 6, 1944) · Alta Golda: 25 Iyar 5704 (May 18, 1944)"
+        "yi": "ר' ישראל משה: כ' כסלו תש\"ה (6 דעצ' 1944) · אלטא מענצא גאלדא: כ\"ה אייר תש\"ד (18 מאי 1944)",
+        "en": "R' Yisrael Moshe: 20 Kislev 5705 (Dec 6, 1944) · Alta Mentza Golda: 25 Iyar 5704 (May 18, 1944)"
       },
       "yahrzeit": {
         "yi": "כ' כסלו · כ\"ה אייר",
@@ -986,7 +986,7 @@
       branch: "hollender",
       gen: 5,
       name: { yi: `המקובל ר' אברהם דוד און חיה רחל לאקס הי\"ד`, en: `Mekubal R' Avraham David & Chaya Rachel Laks הי\"ד` },
-      role: { yi: "אור-עלטער-זיידע (יושע'ס זייט → בוטשאטשער רב)", en: "3x Great-grandfather (Shia's link to Buczacz Rav)" },
+      role: { yi: "אור-עלטער-זיידע (פון יושע'ס זייט ביזן בוטשאטשער רב)", en: "3x Great-grandfather (Shia's link to Buczacz Rav)" },
       dates: { yi: `אומגעקומען ע"ק השם י"ח אלול תש"ד (6 סעפט' 1944) \xB7 חיה רחל: י"ד כסלו`, en: "Murdered 18 Elul 5704 (Sept 6, 1944) \xB7 Chaya Rachel: 14 Kislev" },
       yahrzeit: { yi: 'י"ח אלול \xB7 י"ד כסלו', en: "18 Elul \xB7 14 Kislev" },
       tzadik: true,
@@ -1011,15 +1011,15 @@
       tzadik: true,
       sharedRoot: true,
       story: {
-        yi: "דא קומען צוזאמען ביידע יוחס: יושע קומט אראפ דורך ר' מרדכי צבי → ר' אברהם דוד לאקס → גיטל פריעדמאן → שרה האללענדער; און יודת קומט אראפ דורך ר' משה לאקס → לאה לעבאוויטש → באבע רחל אייזדארפער!",
-        en: "Here both family trees meet: Shia descends via R' Mordechai Tzvi → R' Avraham David Laks → Gittel Friedman → Sarah Hollender; Yides descends via R' Moshe Laks → Leah Lebovits → Bubby Rachel Eisdorfer!"
+        yi: "דא קומען צוזאמען ביידע יוחס: יושע קומט אראפ דורך ר' מרדכי צבי, ר' אברהם דוד לאקס, גיטל פריעדמאן, שרה האללענדער; און יודת קומט אראפ דורך ר' משה לאקס, לאה לעבאוויטש, באבע רחל אייזדארפער!",
+        en: "Here both family trees meet: Shia descends via R' Mordechai Tzvi, R' Avraham David Laks, Gittel Friedman, Sarah Hollender; Yides descends via R' Moshe Laks, Leah Lebovits, Bubby Rachel Eisdorfer!"
       }
     },
     {
       id: "buczacz-rav",
       branch: "shared",
       gen: 6,
-      name: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: `★ The Buczacz Rav (R' Avraham David Wahrmann z"l)` },
+      name: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: `★ The Buczacz Rav (R' Avraham David Wahrmann zt\"l)` },
       role: { yi: "גאון וקדוש \xB7 געמיינזאמער זיידע פון יושע און יודת", en: "Tzadik & Gadol \xB7 Shared ancestor of both parents" },
       towns: { yi: "בוטשאטש, גאליציע", en: "Buczacz, Galicia" },
       tzadik: true,
@@ -1032,11 +1032,11 @@
     {
       id: "weber-yichus",
       branch: "eisdorfer",
-      gen: 6,
-      name: { yi: "ר' אברהם יודא און רחל (טעללער) וועבער", en: "R' Avraham Yuda & Ruchel (Teller) Weber" },
+      gen: 4,
+      name: { yi: "ר' אברהם יודא ז\"ל און רחל (טעללער) וועבער ע\"ה", en: "R' Avraham Yuda z\"l & Ruchel (Teller) Weber a\"h" },
       role: { yi: "עלטער-עלטער-זיידע און באבע (וועבער / פאפא)", en: "2x Great-grandparents (Weber / Pupa)" },
       dates: { yi: "ר' אברהם יודא ז\"ל: נפ' כ\"ח תמוז תש\"ע (10 יולי 2010), באערדיגט אין קרית פאפא בית החיים, אסינינג, ניו יארק · רחל (טעללער): געבוירן 1925 אין נאפקאר, אונגארן · נפ' תמוז תשע\"ח (יולי 2018) אין ברוקלין", en: "R' Avraham Yuda z\"l: passed away 28 Tammuz 5770 (July 10, 2010), buried at Kiryas Pupa Cemetery, Ossining, NY · Ruchel (Teller): born 1925 in Napkor, Hungary · passed away July 2018 in Brooklyn" },
-      towns: { yi: "פאפא (אונגארן) → קראקא → פראג → טרויעס", en: "Pupa (Hungary) → Krak\xF3w → Prague → Troyes" },
+      towns: { yi: "פאפא, אונגארן · ברוקלין, ניו יארק", en: "Pupa, Hungary · Brooklyn, NY" },
       tzadik: true,
       story: {
         yi: `דורך ר' אברהם יודא וועבער (מבוני קהילת פאפא) און טעללער-מייזעלס: ★ ר' פנחס סאמאטארער (נפ' 1843), ★ ר' שמואל צילץ (1802-1859), ★ דער ש"ך, ★ דער רמ"א, ★ דער מהר"ל מפראג, ★ מהר"ם פאדוא, ★ רש"י הקדוש ביז ★ דוד המלך! ר' אברהם יודא איז געבוירן געווארן אין בעקעס-טשאבע, אונגארן. רחל איז געבוירן געווארן אין 1925 אין נאפקאר, אונגארן, און איז נפטר געווארן אין יולי 2018 אין ברוקלין. פון אירע געשוויסטער האט איר ברודער ר' משה דוד טעללער איבערגעלעבט און געוואוינט אין תל אביב, און זעקס פון אירע געשוויסטער זענען אומגעקומען אין אוישוויץ.`,
@@ -1046,16 +1046,16 @@
   ];
   var NAMESAKES = [
     {
-      child: { yi: `אברהם יצחק (געבוירן י' אלול תשע"ח)`, en: "Avrum Yitzchok (Born 10 Elul 5778)" },
+      child: { yi: `אברהם יצחק (געבוירן י' אלול תשע"ח)`, en: "Avrum Yitzchok (b. 10 Elul 5778)" },
       after: { yi: `ר' אברהם יצחק אייזדארפער ז"ל`, en: `R' Avraham Yitzchak Eisdorfer z"l` },
       branch: "eisdorfer",
-      note: { yi: "געבוירן אין דעברעצין (1946), אונזער זיידע", en: "Born in Debrecen (1946), our grandfather" }
+      note: { yi: "געבוירן אין דעברעצין (1946), זיין עלטער-זיידע", en: "Born in Debrecen (1946), his great-grandfather" }
     },
     {
-      child: { yi: 'שלמה זאב (געבוירן ט"ו כסלו תשפ"ז)', en: "Shloma Zev (Born 15 Kislev 5787)" },
+      child: { yi: 'שלמה זאב (געבוירן ט"ו כסלו תשפ"ז)', en: "Shloma Zev (b. 15 Kislev 5787)" },
       after: { yi: `ר' שלמה זאב ברייער ז"ל`, en: 'Reb Shlomo Zev Breier z"l' },
       branch: "breuer",
-      note: { yi: "פון אונגארן → מאנטרעאל → בארא פארק", en: "Hungary → Montreal → Boro Park" }
+      note: { yi: "פון אונגארן, מאנטרעאל, בארא פארק", en: "Hungary, Montreal, Boro Park" }
     },
     {
       child: { yi: "זיידע ר' יעקב זלמן האללענדער", en: "Zeide R' Yaakov Zalman Hollender" },
@@ -1078,7 +1078,7 @@
     { id: "ungvar", lat: 48.62, lng: 22.29, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "אונגוואר (Ungv\xE1r)", en: "Ungv\xE1r (Uzhhorod)" }, detail: { yi: "אייזדארפער ווארצלען", en: "Eisdorfer roots" }, people: { yi: `ר' אברהם פנחס אייזדארפער, ר' דוב אייזדארפער הי\"ד`, en: `R' Avraham Pinchas Eisdorfer, R' Dov Eisdorfer הי\"ד` }, note: { yi: "אייזדארפער משפחה פון אונגוואר און יאנקאוויץ.", en: "Eisdorfer family origins in Ungv\xE1r & Yankowitz." } },
     { id: "debrecen", lat: 47.53, lng: 21.62, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "דעברעצין (Debrecen)", en: "Debrecen, Hungary" }, detail: { yi: "32a Simonffy utca, 1946", en: "32a Simonffy utca, 1946" }, people: { yi: "ר' דוב, באבע רחל, און ר' אברהם יצחק אייזדארפער", en: "R' Dov, Bubby Rachel, & R' Avraham Yitzchak Eisdorfer" }, note: { yi: `דא איז געבוירן ר' אברהם יצחק אייזדארפער ז"ל דעם 22סטן אפריל 1946.`, en: `Birthplace of R' Avraham Yitzchak Eisdorfer z"l on Apr 22, 1946.` } },
     { id: "buczacz", lat: 49.06, lng: 25.39, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ בוטשאטש (Buczacz)", en: "★ Buczacz, Galicia" }, detail: { yi: "געמיינזאמער ווארצל פון ביידע צדדים!", en: "Shared ancestral root of both sides!" }, people: { yi: `★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי"ע)`, en: "★ The Buczacz Rav (R' Avraham David Wahrmann)" }, note: { yi: "די שטאט וואו יושע'ס און יודת'ס יוחס קומען זיך צוזאמען.", en: "The town where Shia's and Yides's family trees meet." } },
-    { id: "pupa", lat: 47.33, lng: 17.47, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "פאפא (P\xE1pa)", en: "Pupa (P\xE1pa), Hungary" }, detail: { yi: "וועבער \xB7 מבוני קהילת פאפא", en: "Weber \xB7 early Pupa builders" }, people: { yi: `ר' אברהם יודא וועבער ← ★ רמ"א, ★ מהר"ל, ★ ש"ך, ★ רש"י`, en: "R' Avraham Yuda Weber ← ★ Rema, ★ Maharal, ★ Shach, ★ Rashi" }, note: { yi: "איינע פון אונגארן'ס בארימטסטע קהילות.", en: "One of Hungary's most renowned Torah communities." } },
+    { id: "pupa", lat: 47.33, lng: 17.47, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "פאפא (P\xE1pa)", en: "Pupa (P\xE1pa), Hungary" }, detail: { yi: "וועבער \xB7 מבוני קהילת פאפא", en: "Weber \xB7 early Pupa builders" }, people: { yi: `ר' אברהם יודא וועבער, ביז ★ רמ"א, ★ מהר"ל, ★ ש"ך, ★ רש"י`, en: "R' Avraham Yuda Weber, back to ★ Rema, ★ Maharal, ★ Shach, ★ Rashi" }, note: { yi: "איינע פון אונגארן'ס בארימטסטע קהילות.", en: "One of Hungary's most renowned Torah communities." } },
     { id: "premishlan", lat: 49.67, lng: 24.56, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ פרעמישלאן (Premishlan)", en: "★ Premishlan" }, detail: { yi: "חסידישער יחוס", en: "Chasidic yichus" }, people: { yi: '★ דער פרעמישלאנער רבי זי"ע', en: "★ The Premishlaner Rebbe" }, note: { yi: "א טייל פון דער בוטשאטשער-לאקס גאלדענער קייט.", en: "Part of the Buczacz-Laks golden chain." } },
     { id: "zlotchov", lat: 49.81, lng: 24.9, category: { yi: "אייראפע", en: "Europe" }, name: { yi: "★ זלאטשאוו (Zlotchov)", en: "★ Zlotchov" }, detail: { yi: "דער זלאטשאווער מגיד", en: "The Zlotchover Maggid" }, people: { yi: "★ דער זלאטשאווער מגיד און ★ יושר דברי אמת", en: "★ Zlotchover Maggid & ★ Yosher Divrei Emes" }, note: { yi: 'גאלדענע קייט פון תלמידי הבעש"ט.', en: "Golden chain of early Chasidic masters." } },
     { id: "bnei-brak", lat: 32.08, lng: 34.83, category: { yi: "ארץ ישראל", en: "Israel" }, name: { yi: "בני ברק (Bnei Brak)", en: "Bnei Brak, Israel" }, detail: { yi: "זאפיר און איימער", en: "Zafir & Eimer" }, people: { yi: "ר' חיים זאפיר (1958 'שערים'), ר' יהושע און אסתר יענטא איימער", en: "R' Chaim Zafir (1958 She'arim), R' Shia & Esther Yenta Eimer" }, note: { yi: "אין בני ברק האבן די זאפיר און איימער משפחות איבערגעבויט נאך דער מלחמה.", en: "Postwar rebuilding home of the Zafir and Eimer families." } },
@@ -1095,8 +1095,8 @@
       title: { yi: "★ דער בוטשאטשער רב, וואו ביידע צדדים טרעפן זיך", en: "★ The Buczacz Rav, Where Both Sides Meet" },
       branch: "shared",
       body: {
-        yi: `דאס שענסטע חידוש אין אונזער משפחה-געשיכטע: סיי טאטע יושע (דורך האללענדער ← פריעדמאן ← גיטל לאקס ← המקובל ר' אברהם דוד לאקס הי\"ד) און סיי מאמע יודת (דורך אייזדארפער ← באבע רחל לעבאוויטש ← לאה לאקס ← ר' משה לאקס) קומען צוריק צו ר' ישראל דוב לאקס און ★ דעם בוטשאטשער רב זי"ע, און פון דארט צום פרעמישלאנער, זלאטשאווער מגיד, ש"ך, תוספות יום טוב און נודע ביהודה!`,
-        en: `The most special find in our family tree: both Shia (Hollender ← Friedman ← Gittel Laks ← Mekubal R' Avraham David Laks הי\"ד) and Yides (Eisdorfer ← Bubby Rachel Lebovits ← Leah Laks ← R' Moshe Laks) meet back at R' Yisrael Dov Laks and ★ the Buczacz Rav, and from there the golden chain goes on to the Premishlaner, Zlotchover Maggid, Shach, Tosafos Yom Tov, and Noda BiYehuda.`
+        yi: `דאס שענסטע חידוש אין אונזער משפחה-געשיכטע: סיי טאטע יושע (דורך האללענדער, פריעדמאן, גיטל לאקס, המקובל ר' אברהם דוד לאקס הי\"ד) און סיי מאמע יודת (דורך אייזדארפער, באבע רחל לעבאוויטש, לאה לאקס, ר' משה לאקס) קומען צוריק צו ר' ישראל דוב לאקס און ★ דעם בוטשאטשער רב זי"ע, און פון דארט צום פרעמישלאנער, זלאטשאווער מגיד, ש"ך, תוספות יום טוב און נודע ביהודה!`,
+        en: `The most special find in our family tree: both Shia (Hollender, Friedman, Gittel Laks, Mekubal R' Avraham David Laks הי\"ד) and Yides (Eisdorfer, Bubby Rachel Lebovits, Leah Laks, R' Moshe Laks) meet back at R' Yisrael Dov Laks and ★ the Buczacz Rav, and from there the golden chain goes on to the Premishlaner, Zlotchover Maggid, Shach, Tosafos Yom Tov, and Noda BiYehuda.`
       }
     },
     {
@@ -1104,8 +1104,8 @@
       title: { yi: 'ראחאוו און די קדושים פון תש"ד-תש"ה', en: "Rahov & the Martyrs of 1944" },
       branch: "hollender",
       body: {
-        yi: `אין אייר-אלול תש"ד און כסלו תש"ה זענען אומגעקומען ע"ק השם אונזערע זיידעס און באבעס: ר' ישראל משה און אלטא גאלדא האללענדער פון ראחאוו, המקובל ר' אברהם דוד לאקס הי\"ד, און די איימער עלטערן מיט זייערע קינדער. פון יענע פינסטערע טעג זענען ארויס די גיבורים וואס האבן געבויט נייע אידישע הייזער.`,
-        en: `In 1944, our ancestors R' Yisrael Moshe & Alta Golda Hollender of Rahov, Mekubal R' Avraham David Laks הי\"ד, and the Eimer parents with nine children were murdered in the Holocaust. From their memory rose the survivors who rebuilt every branch of our family.`
+        yi: `אין אייר-אלול תש"ד און כסלו תש"ה זענען אומגעקומען ע"ק השם אונזערע זיידעס און באבעס: ר' ישראל משה און אלטא מענצא גאלדא האללענדער פון ראחאוו, המקובל ר' אברהם דוד לאקס הי\"ד, און די איימער עלטערן מיט זייערע קינדער. פון יענע פינסטערע טעג זענען ארויס די גיבורים וואס האבן געבויט נייע אידישע הייזער.`,
+        en: `In 1944, our ancestors R' Yisrael Moshe & Alta Mentza Golda Hollender of Rahov, Mekubal R' Avraham David Laks הי\"ד, and the Eimer parents with nine children were murdered in the Holocaust. From their memory rose the survivors who rebuilt every branch of our family.`
       }
     },
     {
@@ -1122,8 +1122,8 @@
       title: { yi: "ר' בערל'ס אפענע שטוב אין דעברעצין", en: "R' Berl's Open House in Debrecen" },
       branch: "eisdorfer",
       body: {
-        yi: "נאך די מלחמה זענען ר' בערל אייזדארפער ז\"ל און זיין פרוי געבליבן וואוינען אין דעברעצין, און זייער שטוב איז געווען אפן פאר יעדן. הונדערטער פליטים האבן דארט געטראפן א ווארימע אכסניא מיט נארהאפטיגע סעודות און ריינע בגדים, וואס האט זיי געגעבן דעם טרייב-קראפט צוריק אנצוהייבן א נייעם לעבן.",
-        en: "After the war, R' Berl Eisdorfer z\"l and his wife stayed on in Debrecen, and their home was open to everyone. Hundreds of refugees found a warm place to stay there, with hearty meals and clean clothes, which gave them the strength to start a new life again."
+        yi: "נאך די מלחמה זענען ר' בערל אייזדארפער הי\"ד און זיין פרוי געבליבן וואוינען אין דעברעצין, און זייער שטוב איז געווען אפן פאר יעדן. הונדערטער פליטים האבן דארט געטראפן א ווארימע אכסניא מיט נארהאפטיגע סעודות און ריינע בגדים, וואס האט זיי געגעבן דעם טרייב-קראפט צוריק אנצוהייבן א נייעם לעבן.",
+        en: "After the war, R' Berl Eisdorfer הי\"ד and his wife stayed on in Debrecen, and their home was open to everyone. Hundreds of refugees found a warm place to stay there, with hearty meals and clean clothes, which gave them the strength to start a new life again."
       }
     },
     {
@@ -1131,8 +1131,8 @@
       title: { yi: "די ירושה חפצים אנשטאט דאס פארמעגן", en: "The Family Heirlooms Instead of the Fortune" },
       branch: "eisdorfer",
       body: {
-        yi: "ווען אונגארן איז געווארן קאמוניסטיש, האט ר' בערל ז\"ל געוואלט פארלאזן אייראפע. ביים איבערלאזן אייראפע האט ער נישט געקענט מיטנעמען צופיל חפצים, אבער ער האט אויסגעקליבן מיטצונעמען די טייערע ירושה חפצים, זאגנדיג אז געלט וועט ער נאך קענען פארדינען אין אמעריקע, אבער די ירושה חפצים וועט ער קיינמאל נישט קענען צוריקבאקומען. אזוי האט ער מיטגענומען אן אלטע ירושה ספר תורה, א ש\"ס, א סלאוויטא תהלים, און א קובץ מיט חידושי תורה פון זיין טאטן הגה\"צ רבי אברהם פנחס זצ\"ל.",
-        en: "When Hungary became communist, R' Berl z\"l wanted to leave Europe. He couldn't take many belongings with him, so he chose to take the precious family heirlooms, saying that money he could always earn again in America, but the heirlooms he would never be able to get back. So he took along an old family Sefer Torah, a Shas, a Slavita Tehillim, and a volume of chiddushei Torah from his father, R' Avraham Pinchas ztz\"l."
+        yi: "ווען אונגארן איז געווארן קאמוניסטיש, האט ר' בערל הי\"ד געוואלט פארלאזן אייראפע. ביים איבערלאזן אייראפע האט ער נישט געקענט מיטנעמען צופיל חפצים, אבער ער האט אויסגעקליבן מיטצונעמען די טייערע ירושה חפצים, זאגנדיג אז געלט וועט ער נאך קענען פארדינען אין אמעריקע, אבער די ירושה חפצים וועט ער קיינמאל נישט קענען צוריקבאקומען. אזוי האט ער מיטגענומען אן אלטע ירושה ספר תורה, א ש\"ס, א סלאוויטא תהלים, און א קובץ מיט חידושי תורה פון זיין טאטן הגה\"צ רבי אברהם פנחס זצ\"ל.",
+        en: "When Hungary became communist, R' Berl הי\"ד wanted to leave Europe. He couldn't take many belongings with him, so he chose to take the precious family heirlooms, saying that money he could always earn again in America, but the heirlooms he would never be able to get back. So he took along an old family Sefer Torah, a Shas, a Slavita Tehillim, and a volume of chiddushei Torah from his father, R' Avraham Pinchas ztz\"l."
       }
     },
     {
@@ -1140,8 +1140,8 @@
       title: { yi: "\"שלום עליכם סאטמאר רב\"", en: "\"Shalom Aleichem, Satmar Rov!\"" },
       branch: "eisdorfer",
       body: {
-        yi: "אנקומענדיג קיין ניו יארק זענען ר' בערל'ס צוויי קינדער געווען אפגעשוואכט, און מען האט זיי איבערגעלאזט אין א שפיטאל. ר' בערל ז\"ל איז ווייטער געפארן קיין קאנאדע, און פון דארט האט אים די סאטמארער קהלה געשיקט שריפטן, אנגעבענדיג אז ער איז א רב אין זייער קהלה, און אזוי האט ער געקענט קומען קיין ניו יארק. גלייך ביים אנקומען איז ער מיט זיין יונגן זון ר' אברהם יצחק ז\"ל געגאנגען שלום נעמען פונעם סאטמארן רבי'ן זי\"ע. דער רבי האט אים באגריסט מיט א שמייכל: \"שלום עליכם סאטמאר רב!\" און דער קליינער אברהם יצחק האט מיט זיין קינדערליכע תמימות געפרעגט זיין טאטן, צו דער רבי איז אויך סאטמארער רב...",
-        en: "When they arrived in New York, R' Berl's two children were weak, and they were left in a hospital. R' Berl z\"l went on to Canada, and from there the Satmar kehillah sent him papers saying he was a rov in their kehillah, and with those he was able to come to New York. Right after arriving, he and his young son R' Avraham Yitzchak z\"l went to greet the Satmar Rebbe. The Rebbe greeted him with a smile: \"Shalom aleichem, Satmar Rov!\" And little Avraham Yitzchak, in his childlike innocence, asked his father if the Rebbe was also the Satmar Rov..."
+        yi: "אנקומענדיג קיין ניו יארק זענען ר' בערל'ס צוויי קינדער געווען אפגעשוואכט, און מען האט זיי איבערגעלאזט אין א שפיטאל. ר' בערל הי\"ד איז ווייטער געפארן קיין קאנאדע, און פון דארט האט אים די סאטמארער קהלה געשיקט שריפטן, אנגעבענדיג אז ער איז א רב אין זייער קהלה, און אזוי האט ער געקענט קומען קיין ניו יארק. גלייך ביים אנקומען איז ער מיט זיין יונגן זון ר' אברהם יצחק ז\"ל געגאנגען שלום נעמען פונעם סאטמארן רבי'ן זי\"ע. דער רבי האט אים באגריסט מיט א שמייכל: \"שלום עליכם סאטמאר רב!\" און דער קליינער אברהם יצחק האט מיט זיין קינדערליכע תמימות געפרעגט זיין טאטן, צו דער רבי איז אויך סאטמארער רב...",
+        en: "When they arrived in New York, R' Berl's two children were weak, and they were left in a hospital. R' Berl הי\"ד went on to Canada, and from there the Satmar kehillah sent him papers saying he was a rov in their kehillah, and with those he was able to come to New York. Right after arriving, he and his young son R' Avraham Yitzchak z\"l went to greet the Satmar Rebbe. The Rebbe greeted him with a smile: \"Shalom aleichem, Satmar Rov!\" And little Avraham Yitzchak, in his childlike innocence, asked his father if the Rebbe was also the Satmar Rov..."
       }
     },
     {
@@ -1149,8 +1149,8 @@
       title: { yi: "וואס דער רבי האט איינגערוימט ביי כל נדרי", en: "What the Rebbe Whispered at Kol Nidrei" },
       branch: "eisdorfer",
       body: {
-        yi: "איין יאר ביי כל נדרי, ווען דער סאטמארער רבי זי\"ע איז אריינגעקומען אין בית המדרש מיט א פנים ווי א מלאך אלקים, איז ער אנשטאט גלייך ארויפצוגיין צום עמוד, צוגעגאנגען צו ר' בערל ז\"ל און אים עפעס איינגערוימט. אלע ארום זענען געווארן נייגעריג, און טייל האבן אפילו אנגעטראגן געלט, אבי צו הערן וואס דער רבי האט געזאגט. שפעטער האט ר' בערל דערציילט: אינמיטן חודש אלול איז אן ארימאן געקומען צום רבי'ן אז ער דארף חתונה מאכן א קינד און האט נישט קיין געלט, און דער רבי האט געבעטן ר' בערל זאל עס נעמען אויף זיך. ר' בערל האט גלייך מסכים געווען, ער האט יעדן פון די וואס האבן אנגעטראגן געלט געבעטן זיך משתתף צו זיין, אליינס געגעבן א גרויסן סכום, און אין א קורצע צייט אריינגעטראגן דעם גאנצן סכום צום רבי'ן, וואס האט שטארק הנאה געהאט.",
-        en: "One year at Kol Nidrei, as the Satmar Rebbe came into the beis medrash with a face like an angel, instead of going straight up to begin, he walked over to R' Berl z\"l and whispered something to him. Everyone around got curious, and some even offered money just to hear what the Rebbe had said. Later R' Berl told them: in the middle of Elul, a poor man had come to the Rebbe because he needed to marry off a child and had no money, and the Rebbe asked R' Berl to take it upon himself. R' Berl agreed right away. He asked everyone who had offered him money to join in, gave a large sum himself, and within a short time brought the whole amount to the Rebbe, who was very pleased."
+        yi: "איין יאר ביי כל נדרי, ווען דער סאטמארער רבי זי\"ע איז אריינגעקומען אין בית המדרש מיט א פנים ווי א מלאך אלקים, איז ער אנשטאט גלייך ארויפצוגיין צום עמוד, צוגעגאנגען צו ר' בערל הי\"ד און אים עפעס איינגערוימט. אלע ארום זענען געווארן נייגעריג, און טייל האבן אפילו אנגעטראגן געלט, אבי צו הערן וואס דער רבי האט געזאגט. שפעטער האט ר' בערל דערציילט: אינמיטן חודש אלול איז אן ארימאן געקומען צום רבי'ן אז ער דארף חתונה מאכן א קינד און האט נישט קיין געלט, און דער רבי האט געבעטן ר' בערל זאל עס נעמען אויף זיך. ר' בערל האט גלייך מסכים געווען, ער האט יעדן פון די וואס האבן אנגעטראגן געלט געבעטן זיך משתתף צו זיין, אליינס געגעבן א גרויסן סכום, און אין א קורצע צייט אריינגעטראגן דעם גאנצן סכום צום רבי'ן, וואס האט שטארק הנאה געהאט.",
+        en: "One year at Kol Nidrei, as the Satmar Rebbe came into the beis medrash with a face like an angel, instead of going straight up to begin, he walked over to R' Berl הי\"ד and whispered something to him. Everyone around got curious, and some even offered money just to hear what the Rebbe had said. Later R' Berl told them: in the middle of Elul, a poor man had come to the Rebbe because he needed to marry off a child and had no money, and the Rebbe asked R' Berl to take it upon himself. R' Berl agreed right away. He asked everyone who had offered him money to join in, gave a large sum himself, and within a short time brought the whole amount to the Rebbe, who was very pleased."
       }
     },
     {
@@ -1158,8 +1158,8 @@
       title: { yi: "ר' בערל וויל זיך אפזאגן אלס טרעזשורער", en: "R' Berl Tries to Step Down as Treasurer" },
       branch: "eisdorfer",
       body: {
-        yi: "ר' אברהם יצחק ז\"ל איז אלס בחור געפארן לערנען אין דער נייטרא ישיבה אין מאנט-קיסקא. א צייט שפעטער האבן זיך געוויסע מענטשן אפגערעדט פארן רבי'ן אז ר' בערל שיקט זיין זון לערנען ערגעץ אנדערש. איז ר' בערל ז\"ל אנגעקומען צום רבי'ן אין שטוב מיט די ביכער פון דער קהלה און די שליסל פונעם אפיס, און געזאגט אז ער זאגט זיך אפ אלס טרעזשורער. דעם רבי'ן האט עס זייער פארדראסן, און ער האט געזאגט: \"ר' בערל, איר זענט דאך א קלוגער איד, איר ווייסט דאך יא ווי גוט עס איז א ישיבה אויסער די שטאט!\" און ער האט אים שטארק געבעטן ווייטער צו בלייבן אויף זיין פאזיציע.",
-        en: "As a bachur, R' Avraham Yitzchak z\"l went to learn in the Nitra Yeshiva in Mount Kisco. A while later, some people complained to the Rebbe that R' Berl was sending his son to learn somewhere else. So R' Berl z\"l came to the Rebbe's house holding the kehillah's books and the office keys, and said he was stepping down as treasurer. The Rebbe was very upset and said: \"R' Berl, you're a clever Jew, you know how good a yeshiva outside the city is!\" And he urged him to stay on in his position."
+        yi: "ר' אברהם יצחק ז\"ל איז אלס בחור געפארן לערנען אין דער נייטרא ישיבה אין מאנט-קיסקא. א צייט שפעטער האבן זיך געוויסע מענטשן אפגערעדט פארן רבי'ן אז ר' בערל שיקט זיין זון לערנען ערגעץ אנדערש. איז ר' בערל הי\"ד אנגעקומען צום רבי'ן אין שטוב מיט די ביכער פון דער קהלה און די שליסל פונעם אפיס, און געזאגט אז ער זאגט זיך אפ אלס טרעזשורער. דעם רבי'ן האט עס זייער פארדראסן, און ער האט געזאגט: \"ר' בערל, איר זענט דאך א קלוגער איד, איר ווייסט דאך יא ווי גוט עס איז א ישיבה אויסער די שטאט!\" און ער האט אים שטארק געבעטן ווייטער צו בלייבן אויף זיין פאזיציע.",
+        en: "As a bachur, R' Avraham Yitzchak z\"l went to learn in the Nitra Yeshiva in Mount Kisco. A while later, some people complained to the Rebbe that R' Berl was sending his son to learn somewhere else. So R' Berl הי\"ד came to the Rebbe's house holding the kehillah's books and the office keys, and said he was stepping down as treasurer. The Rebbe was very upset and said: \"R' Berl, you're a clever Jew, you know how good a yeshiva outside the city is!\" And he urged him to stay on in his position."
       }
     },
     {
@@ -1209,7 +1209,7 @@
     },
     {
       year: "1950s-2021",
-      title: { yi: "ר' שלמה זאב ברייער, אונגארן → מאנטרעאל → בארא פארק", en: "Reb Shlomo Zev Breier, Hungary → Montreal → Boro Park" },
+      title: { yi: "ר' שלמה זאב ברייער, אונגארן, מאנטרעאל, בארא פארק", en: "Reb Shlomo Zev Breier, Hungary, Montreal, Boro Park" },
       branch: "breuer",
       body: {
         yi: "זון פון ר' משה בן ר' חיים אריה און ברכה איידל ברייער. צוזאמען מיט זיינע ברידער ר' חיים יוסף (מאנטרעאל) און ר' אברהם האט ער איבערגעפלאנצט אונגארישע ערליכקייט אין קאנאדע און ניו יארק. אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל, און ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. און היינט טראגט אונזער שלמה זאב זיין נאמען!",
@@ -1220,11 +1220,11 @@
   // === 6. PICTURES GALLERY ===
   var GALLERY = [
     { id: "g18", kind: "portraits", src: "./photos/avrum-yitzchok.jpg", ratio: "1600/2400", title: { yi: "אברהם יצחק האללענדער", en: "Avrum Yitzchok Hollender" }, caption: { yi: "אונזער בכור", en: "Our eldest son" }, branch: { yi: "האללענדער", en: "Hollender" } },
-    { id: "g1", kind: "portraits", src: "./photos/chaim-zafir.jpg", ratio: "1100/825", title: { yi: "ר' חיים און באבע חיה שרה זאפיר", en: "R' Chaim & Baba Chaya Sarah Zafir" }, caption: { yi: "רעסטארירט פאמיליע-בילד", en: "Restored family portrait" }, branch: { yi: "זאפיר", en: "Zafir" } },
+    { id: "g1", kind: "portraits", src: "./photos/chaim-zafir.jpg", ratio: "1100/825", title: { yi: "ר' חיים ז\"ל און באבע חיה שרה זאפיר ע\"ה", en: "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "רעסטארירט פאמיליע-בילד", en: "Restored family portrait" }, branch: { yi: "זאפיר", en: "Zafir" } },
     { id: "g2", kind: "portraits", src: "./photos/esther-yenta-eimer-portrait.jpg", ratio: "864/887", title: { yi: 'מרת אסתר יענטא איימער ע"ה', en: 'Esther Yenta Eimer a"h' }, caption: { yi: "רעסטארירט פארטרעט (מאמע פון באבע זאפיר)", en: "Restored portrait (mother of Bubby Zafir)" }, branch: { yi: "איימער", en: "Eimer" } },
     { id: "g3", kind: "portraits", src: "./photos/esther-yenta-eimer-wedding.jpg", ratio: "1100/827", title: { yi: "חתונה בילד מיט אסתר יענטא איימער", en: "Vintage wedding photo with Esther Yenta Eimer" }, caption: { yi: "אין צענטער מיט דער גאלדענער קייט, רעכטס פון דער כלה", en: "Center with gold chain, right of the kallah" }, branch: { yi: "איימער", en: "Eimer" } },
-    { id: "g4", kind: "portraits", src: "./photos/havdalah-with-r-dov.jpg", ratio: "1100/1075", title: { yi: "ר' דוב אייזדארפער ביי הבדלה", en: "R' Dov Eisdorfer making Havdalah" }, caption: { yi: `א טייער היסטאריש בילד פון ר' דוב הי\"ד`, en: `Historic photo of R' Dov Eisdorfer הי\"ד` }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
-    { id: "g5", kind: "portraits", src: "./photos/learning-with-r-dov.jpg", ratio: "851/1100", title: { yi: "לערנען מיט ר' דוב אייזדארפער", en: "Learning with R' Dov Eisdorfer" }, caption: { yi: "ר' דוב לערנט מיט זיין זון ר' אברהם יצחק", en: "R' Dov learning with his son Avraham Yitzchak" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g4", kind: "portraits", src: "./photos/havdalah-with-r-dov.jpg", ratio: "1100/1075", title: { yi: "ר' דוב אייזדארפער הי\"ד ביי הבדלה", en: "R' Dov Eisdorfer הי\"ד making Havdalah" }, caption: { yi: `א טייער היסטאריש בילד פון ר' דוב הי\"ד`, en: `Historic photo of R' Dov Eisdorfer הי\"ד` }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
+    { id: "g5", kind: "portraits", src: "./photos/learning-with-r-dov.jpg", ratio: "851/1100", title: { yi: "לערנען מיט ר' דוב אייזדארפער הי\"ד", en: "Learning with R' Dov Eisdorfer הי\"ד" }, caption: { yi: "ר' דוב לערנט מיט זיין זון ר' אברהם יצחק", en: "R' Dov learning with his son Avraham Yitzchak" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "g6", kind: "portraits", src: "./photos/avraham-yitzchak-eisdorfer-portrait.jpg", ratio: "816/1100", title: { yi: `ר' אברהם יצחק אייזדארפער ז"ל`, en: `R' Avraham Yitzchak Eisdorfer z"l` }, caption: { yi: "נאך וועמען אונזער אברהם יצחק הייסט", en: "Avrum Yitzchok's namesake" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "g15", kind: "portraits", src: "./photos/yisroel-yosef-hollender.jpg", ratio: "1600/2400", title: { yi: "ישראל יוסף האללענדער", en: "Yisroel Yosef Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "g16", kind: "portraits", src: "./photos/mordechai-hollender.jpg", ratio: "1600/2400", title: { yi: "מרדכי האללענדער", en: "Mordechai Hollender" }, caption: { yi: "יושע'ס ברודער", en: "Shia's brother" }, branch: { yi: "האללענדער", en: "Hollender" } },
@@ -1239,16 +1239,16 @@
     { id: "g9", kind: "places", src: "./photos/debrecen-32-simonffy-house.jpg", ratio: "1100/624", title: { yi: "32a Simonffy utca, דעברעצין", en: "32a Simonffy utca, Debrecen" }, caption: { yi: "דאס הויז וואו ר' אברהם יצחק איז געבוירן", en: "The family house in Debrecen, Hungary" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "g10", kind: "matzeivos", src: "./photos/matzeiva-r-dov-eisdorfer-10713.jpg", ratio: "825/1100", title: { yi: `מצבה: ר' דוב אייזדארפער הי\"ד`, en: `Matzeiva: R' Dov Eisdorfer הי\"ד` }, caption: { yi: `כ' תשרי תשכ\"ג (#10713)`, en: "20 Tishrei 5723 (#10713)" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "g11", kind: "matzeivos", src: "./photos/matzeiva-chaim-zafir-184.jpg", ratio: "491/1100", title: { yi: `מצבה: ר' חיים זאפיר ז"ל`, en: `Matzeiva: R' Chaim Zafir z"l` }, caption: { yi: 'קרית יואל (#184), כ"א סיון תשס"ד', en: "Kiryas Yoel (#184), 21 Sivan 5764" }, branch: { yi: "זאפיר", en: "Zafir" } },
-    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "מצבה: שרה האללענדער (פריעדמאן)", en: "Matzeiva: Sarah Hollender (Friedman)" }, caption: { yi: 'קרית יואל (#1211), כ"ו ניסן תשע"ה', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "g12", kind: "matzeivos", src: "./photos/matzeiva-sarah-hollender-1211.jpg", ratio: "551/1100", title: { yi: "מצבה: שרה האללענדער (פריעדמאן) ע\"ה", en: "Matzeiva: Sarah Hollender (Friedman) a\"h" }, caption: { yi: 'קרית יואל (#1211), כ"ו ניסן תשע"ה', en: "Kiryas Yoel (#1211), 26 Nissan 5775" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "g13", kind: "matzeivos", src: "./photos/matzeiva-laks-1793.jpg", ratio: "544/1100", title: { yi: `מצבה: ר' יהוסף לאקס (הזכרה פאר ר' אברהם דוד הי\"ד)`, en: `Matzeiva: R' Yehosef Laks (memorializing R' Avraham David הי\"ד)` }, caption: { yi: 'קרית יואל (#1793), י"ח אלול תש"ד', en: "Kiryas Yoel (#1793), 18 Elul 5704" }, branch: { yi: "לאקס", en: "Laks" } },
     { id: "g14", kind: "matzeivos", src: "./photos/matzeiva-rachel-eisdorfer-1103.jpg", ratio: "578/1100", title: { yi: 'מצבה: באבע רחל אייזדארפער ע"ה', en: 'Matzeiva: Bubby Rachel Eisdorfer a"h' }, caption: { yi: 'קרית יואל (#1103), כ"ד ניסן תשע"ג', en: "Kiryas Yoel (#1103), 24 Nissan 5773" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     {"id": "g34", "kind": "portraits", "src": "./photos/zalmen-leib-waldman.jpg", "ratio": "1/1", "people": ["zalmen-leib-waldman"], "title": {"yi": "ר' זלמן לייב וואלדמאן הי\"ד", "en": "R' Zalmen Leib Waldman הי\"ד"}, "caption": {"yi": "געבוירן 1888 אין ביסטריץ, רומעניע, אומגעקומען אין אוישוויץ 1944", "en": "Born 1888 in Bistritz, Romania, murdered in Auschwitz 1944"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
     {"id": "g35", "kind": "portraits", "src": "./photos/chaya-perel-waldman.jpg", "ratio": "1/1", "people": ["zalmen-leib-waldman"], "title": {"yi": "חיה פערל וואלדמאן (גרינבוים) הי\"ד", "en": "Chaya Perel Waldman (Greenbaum) הי\"ד"}, "caption": {"yi": "געבוירן 8 אקטאבער 1882 אין האדנאנאש, אונגארן, אומגעקומען אין אוישוויץ 1944", "en": "Born October 8, 1882 in Hajdúnánás, Hungary, murdered in Auschwitz 1944"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
-    {"id": "g36", "kind": "portraits", "src": "./photos/yides-deutsch-waldman.jpg", "ratio": "1/1", "people": ["chaim-waldman"], "title": {"yi": "יהודית (דייטש) וואלדמאן", "en": "Yides (Deutsch) Waldman"}, "caption": {"yi": "געבוירן 20 מערץ 1912 אין סיגעט, רומעניע, נפטר געווארן 9 אויגוסט 1991 אין מאנטרעאל", "en": "Born March 20, 1912 in Sighet, Romania, passed away August 9, 1991 in Montreal"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
-    {"id": "g37", "kind": "portraits", "src": "./photos/mordechai-grunbaum.jpg", "ratio": "1/1", "people": ["mordechai-grunbaum"], "title": {"yi": "מרדכי (מארצעל) גרינבוים", "en": "Mordechai (Marczell) Grünbaum"}, "caption": {"yi": "געבוירן 1824 אין טעגלאש, אונגארן, נפטר געווארן 1 אקטאבער 1909, באערדיגט אין האדנאנאש", "en": "Born 1824 in Téglás, Hungary, passed away October 1, 1909, buried in Hajdúnánás"}, "branch": {"yi": "גרינבוים", "en": "Greenbaum"}},
+    {"id": "g36", "kind": "portraits", "src": "./photos/yides-deutsch-waldman.jpg", "ratio": "1/1", "people": ["chaim-waldman"], "title": {"yi": "יהודית (דייטש) וואלדמאן ע\"ה", "en": "Yides (Deutsch) Waldman a\"h"}, "caption": {"yi": "געבוירן 20 מערץ 1912 אין סיגעט, רומעניע, נפטר געווארן 9 אויגוסט 1991 אין מאנטרעאל", "en": "Born March 20, 1912 in Sighet, Romania, passed away August 9, 1991 in Montreal"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
+    {"id": "g37", "kind": "portraits", "src": "./photos/mordechai-grunbaum.jpg", "ratio": "1/1", "people": ["mordechai-grunbaum"], "title": {"yi": "מרדכי (מארצעל) גרינבוים ז\"ל", "en": "Mordechai (Marczell) Grünbaum z\"l"}, "caption": {"yi": "געבוירן 1824 אין טעגלאש, אונגארן, נפטר געווארן 1 אקטאבער 1909, באערדיגט אין האדנאנאש", "en": "Born 1824 in Téglás, Hungary, passed away October 1, 1909, buried in Hajdúnánás"}, "branch": {"yi": "גרינבוים", "en": "Greenbaum"}},
     {"id": "g33", "kind": "portraits", "src": "./photos/chaim-waldman.jpg", "ratio": "1/1", "people": ["chaim-waldman"], "title": {"yi": "ר' חיים וואלדמאן", "en": "R' Chaim Waldman"}, "caption": {"yi": "געבוירן 31 דעצעמבער 1913 אין מיהאפאלווא, רומעניע", "en": "Born December 31, 1913 in Mihafolvo, Romania"}, "branch": {"yi": "וואלדמאן", "en": "Waldman"}},
     {"id": "g32", "kind": "matzeivos", "src": "./photos/matzeiva-simcha-waldman-2339.jpg", "ratio": "1300/2600", "people": ["fraida-breuer", "chaim-waldman"], "title": {"yi": "מצבה: ר' שמחה וואלדמאן ז\"ל", "en": "Matzeiva: R' Simcha Waldman z\"l"}, "caption": {"yi": "קרית יואל (#2339), ט' ניסן תשע\"ו, בן הרה\"ח ר' חיים וואלדמאן ז\"ל, שם אמו יהודית", "en": "Kiryas Yoel (#2339), 9 Nissan 5776, son of R' Chaim Waldman z\"l, mother's name Yides"}, "branch": {"yi": "ברייער", "en": "Breier"}},
-    {"id": "g38", "kind": "matzeivos", "src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "ratio": "2014/4650", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss"}, "caption": {"yi": "קרית יואל (ב 12 - 41), י\"א תשרי תשנ\"ו, בן הרה\"ח ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
+    {"id": "g38", "kind": "matzeivos", "src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "ratio": "2014/4650", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "caption": {"yi": "קרית יואל (ב 12 - 41), י\"א תשרי תשנ\"ו, בן הרה\"ח ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
     {"id": "g39", "kind": "matzeivos", "src": "./photos/matzeiva-breindel-leah-weiss.jpg", "ratio": "2507/4873", "people": ["mordechai-hersh-weiss"], "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "caption": {"yi": "קרית יואל (א 30 - 40), י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומעט", "en": "Kiryas Yoel (א 30 - 40), 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}, "branch": {"yi": "האללענדער · ווייס", "en": "Hollender · Weiss"}},
     {"id":"g24","kind":"portraits","src":"./photos/noda-biyehuda-portrait.jpg","ratio":"190/210","people":["h8e"],"title":{"yi":"הגה\"ק בעל נודע ביהודה (ר' יחזקאל לנדא זצ\"ל)","en":"The Noda BiYehuda (R' Yechezkel Landau zt\"l)"},"caption":{"yi":"היסטארישע גראווירונג פון 18טן יארהונדערט (וויקימעדיא, רשות הרבים)","en":"Authentic 18th-century historical engraving (Wikimedia Commons, Public Domain)"},"branch":{"yi":"לאקס / צדיקים","en":"Laks / Tzadikim"}},
     {"id":"g25","kind":"places","src":"./photos/buczacz-great-synagogue.jpg","ratio":"960/1299","people":["buczacz-rav"],"title":{"yi":"די גרויסע שול אין בוטשאטש (פאר דער מלחמה)","en":"The Great Synagogue of Buczacz (pre-war)"},"caption":{"yi":"וואו דער בוטשאטשער רב זי\"ע האט געדינט אלס רב (וויקימעדיא, רשות הרבים)","en":"Where the Buczacz Rav zt\"l served as Rav (Wikimedia Commons, Public Domain)"},"branch":{"yi":"בוטשאטש","en":"Buczacz"}},
@@ -1304,8 +1304,8 @@
                   "key": "h3",
                   "person": "getzil-sarah-hollender",
                   "name": {
-                    "yi": "ר' אליקים צבי (געציל) און שרה (פריעדמאן) האללענדער",
-                    "en": "R' Elyakim Tzvi (Getzil) & Sarah (Friedman) Hollender"
+                    "yi": "ר' אליקים צבי (געציל) ז\"ל און שרה (פריעדמאן) האללענדער ע\"ה",
+                    "en": "R' Elyakim Tzvi (Getzil) z\"l & Sarah (Friedman) Hollender a\"h"
                   },
                   "tag": {
                     "yi": "ראחאוו · פריעדמאן",
@@ -1322,8 +1322,8 @@
                         "key": "h_ym",
                         "person": "yisrael-moshe-hollender",
                         "name": {
-                          "yi": "ר' ישראל משה און אלטא גאלדא האללענדער הי\"ד",
-                          "en": "R' Yisrael Moshe & Alta Golda Hollender הי\"ד"
+                          "yi": "ר' ישראל משה און אלטא מענצא גאלדא האללענדער הי\"ד",
+                          "en": "R' Yisrael Moshe & Alta Mentza Golda Hollender הי\"ד"
                         },
                         "tag": {
                           "yi": "ראחאוו · תש\"ד-תש\"ה",
@@ -1336,8 +1336,8 @@
                         {
                           "key": "h_yz0",
                           "name": {
-                            "yi": "ר' יעקב זלמן האללענדער",
-                            "en": "R' Yaakov Zalman Hollender"
+                            "yi": "ר' יעקב זלמן האללענדער ז\"ל",
+                            "en": "R' Yaakov Zalman Hollender z\"l"
                           },
                           "tag": {
                             "yi": "ראחאוו · דור 6",
@@ -1361,8 +1361,8 @@
                         {
                           "key": "h_am",
                           "name": {
-                            "yi": "ר' אברהם משה",
-                            "en": "R' Avraham Moshe"
+                            "yi": "ר' אברהם משה ז\"ל",
+                            "en": "R' Avraham Moshe z\"l"
                           },
                           "tag": {
                             "yi": "דור 6",
@@ -1370,12 +1370,12 @@
                           },
                           "detail": {
                             "role": {
-                              "yi": "טאטע פון אלטא גאלדא האללענדער הי\"ד",
-                              "en": "Father of Alta Golda Hollender הי\"ד"
+                              "yi": "טאטע פון אלטא מענצא גאלדא האללענדער הי\"ד",
+                              "en": "Father of Alta Mentza Golda Hollender הי\"ד"
                             },
                             "story": {
-                              "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט בפירוש: אמו אלטא גאלדא בת ר' אברהם משה. לויט די משפחה רעקארדס איז ר' אברהם משה געווען א שפינדל, און זיין ווייב האט געהייסן חיה דבורה.",
-                              "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his mother was Alta Golda bas R' Avraham Moshe. Family records list R' Avraham Moshe as a Schpindel, and his wife was Chaya Devorah."
+                              "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט בפירוש: אמו אלטא מענצא גאלדא בת ר' אברהם משה. לויט די משפחה רעקארדס איז ר' אברהם משה געווען א שפינדל, און זיין ווייב האט געהייסן חיה דבורה.",
+                              "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his mother was Alta Mentza Golda bas R' Avraham Moshe. Family records list R' Avraham Moshe as a Schpindel, and his wife was Chaya Devorah."
                             }
                           }
                         }
@@ -1387,8 +1387,8 @@
                       "node": {
                         "key": "h4",
                         "name": {
-                          "yi": "ר' מרדכי פריעדמאן און גיטל (לאקס)",
-                          "en": "R' Mordechai Friedman & Gittel (Laks)"
+                          "yi": "ר' מרדכי פריעדמאן ז\"ל און גיטל (לאקס)",
+                          "en": "R' Mordechai Friedman z\"l & Gittel (Laks)"
                         },
                         "tag": {
                           "yi": "שוחט",
@@ -1400,7 +1400,7 @@
                             "en": "Parents of Sarah Hollender"
                           },
                           "story": {
-                            "yi": "ר' מרדכי פריעדמאן, דער שוחט, און זיין ווייב גיטל געבוירן לאקס, די עלטערן פון שרה האללענדער. זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פריעדמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
+                            "yi": "ר' מרדכי פריעדמאן, דער שוחט, און זיין ווייב גיטל (לאקס), די עלטערן פון שרה האללענדער. זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פריעדמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
                             "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks), parents of Sarah Hollender. His great-great-grandson Mordechai Hollender, son of R' Matisyahu Dov, is named after him. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav. R' Mordechai Friedman lived from about 1902 to 2002 in New York. Gittel (also recorded as Gitty, Laks) was a daughter of R' Avraham Dovid Wahrman-Lax הי\"ד and Chaya Ruchel (Kirshenbaum)."
                           }
                         }
@@ -1421,8 +1421,8 @@
                       "node": {
                         "key": "h5b",
                         "name": {
-                          "yi": "ר' מרדכי צבי לאקס",
-                          "en": "R' Mordechai Tzvi Laks"
+                          "yi": "ר' מרדכי צבי לאקס ז\"ל",
+                          "en": "R' Mordechai Tzvi Laks z\"l"
                         },
                         "detail": {
                           "role": {
@@ -1441,8 +1441,8 @@
                         "key": "h6",
                         "person": "yisrael-dov-laks",
                         "name": {
-                          "yi": "ר' ישראל דוב לאקס",
-                          "en": "R' Yisrael Dov Laks"
+                          "yi": "ר' ישראל דוב לאקס ז\"ל",
+                          "en": "R' Yisrael Dov Laks z\"l"
                         },
                         "tag": {
                           "yi": "ביידע צדדים",
@@ -1532,8 +1532,8 @@
                         "key": "h8a",
                         "tzadik": true,
                         "name": {
-                          "yi": "★ ר' שמשון (נזירות שמשון) ← ★ ר' משולם פייבוש מזבארוז (יושר דברי אמת)",
-                          "en": "★ R' Shimshon (Neziros Shimshon) ← ★ R' Meshulam Feivish of Zbarazh"
+                          "yi": "★ ר' שמשון (נזירות שמשון), ★ ר' משולם פייבוש מזבארוז (יושר דברי אמת)",
+                          "en": "★ R' Shimshon (Neziros Shimshon), ★ R' Meshulam Feivish of Zbarazh"
                         },
                         "detail": {
                           "role": {
@@ -1560,8 +1560,8 @@
                         "key": "h8b",
                         "tzadik": true,
                         "name": {
-                          "yi": "★ בעל תוספות יום טוב ← ★ ר' יהודה החסיד",
-                          "en": "★ Tosafos Yom Tov ← ★ R' Yehuda HeChasid"
+                          "yi": "★ בעל תוספות יום טוב, ★ ר' יהודה החסיד",
+                          "en": "★ Tosafos Yom Tov, ★ R' Yehuda HeChasid"
                         },
                         "detail": {
                           "role": {
@@ -1588,8 +1588,8 @@
                         "key": "h8c",
                         "tzadik": true,
                         "name": {
-                          "yi": "★ ר' מרדכי מקרעמניץ ← ★ המגיד מזלאטשאוו",
-                          "en": "★ R' Mordechai of Kremnitz ← ★ The Zlotchover Maggid"
+                          "yi": "★ ר' מרדכי מקרעמניץ, ★ המגיד מזלאטשאוו",
+                          "en": "★ R' Mordechai of Kremnitz, ★ The Zlotchover Maggid"
                         },
                         "detail": {
                           "role": {
@@ -1616,8 +1616,8 @@
                         "key": "h8d",
                         "tzadik": true,
                         "name": {
-                          "yi": "★ ר' מאיר, ר' אהרן לייב און ר' מאיר הגדול מפרעמישלאן ← ★ סמ\"ק",
-                          "en": "★ R' Meir, R' Aharon Leib & R' Meir HaGadol of Premishlan ← ★ Semak"
+                          "yi": "★ ר' מאיר, ר' אהרן לייב און ר' מאיר הגדול מפרעמישלאן, ★ סמ\"ק",
+                          "en": "★ R' Meir, R' Aharon Leib & R' Meir HaGadol of Premishlan, ★ Semak"
                         },
                         "detail": {
                           "role": {
@@ -1688,8 +1688,8 @@
                   "key": "h3b",
                   "person": "mordechai-hersh-weiss",
                   "name": {
-                    "yi": "ר' מרדכי צבי (הערש) הכהן ווייס און בריינדל לאה (גוטמאן)",
-                    "en": "R' Mordechai Tzvi (Hersh) Weiss & Breindel Leah (Guttman)"
+                    "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל און בריינדל לאה (גוטמאן) ע\"ה",
+                    "en": "R' Mordechai Tzvi (Hersh) Weiss z\"l & Breindel Leah (Guttman) a\"h"
                   }
                 }
               },
@@ -1698,8 +1698,8 @@
                   {
                     "key": "h4b",
                     "name": {
-                      "yi": "ר' יוסף חיים הכהן ווייס",
-                      "en": "R' Yosef Chaim HaKohen Weiss"
+                      "yi": "ר' יוסף חיים הכהן ווייס ז\"ל",
+                      "en": "R' Yosef Chaim HaKohen Weiss z\"l"
                     },
                     "detail": {
                       "role": {
@@ -1715,8 +1715,8 @@
                   {
                     "key": "h4b-g",
                     "name": {
-                      "yi": "ר' יצחק און פרומעט גוטמאן",
-                      "en": "R' Yitzchok & Frimet Guttman"
+                      "yi": "ר' יצחק ז\"ל און פרומעט גוטמאן ע\"ה",
+                      "en": "R' Yitzchok z\"l & Frimet Guttman a\"h"
                     },
                     "detail": {
                       "role": {
@@ -1779,8 +1779,8 @@
                   "key": "z3a",
                   "person": "chaim-zafir",
                   "name": {
-                    "yi": "ר' חיים און חיה שרה זאפיר",
-                    "en": "R' Chaim & Chaya Sarah Zafir"
+                    "yi": "ר' חיים ז\"ל און חיה שרה זאפיר ע\"ה",
+                    "en": "R' Chaim z\"l & Chaya Sarah Zafir a\"h"
                   }
                 }
               },
@@ -1789,8 +1789,8 @@
                   {
                     "key": "z4a",
                     "name": {
-                      "yi": "ר' אפרים צבי און העניא זאפיר",
-                      "en": "R' Ephraim Tzvi & Henya Zafir"
+                      "yi": "ר' אפרים צבי ז\"ל און העניא זאפיר ע\"ה",
+                      "en": "R' Ephraim Tzvi z\"l & Henya Zafir a\"h"
                     },
                     "detail": {
                       "role": {
@@ -1806,8 +1806,8 @@
                   {
                     "key": "z4b",
                     "name": {
-                      "yi": "ר' אליעזר זאב (גראס) און חנה פייגא (פאסטערנאק)",
-                      "en": "R' Eliezer Zev (Gross) & Chana Feiga (Pasternak)"
+                      "yi": "ר' אליעזר זאב (גראס) ז\"ל און חנה פייגא (פאסטערנאק) ע\"ה",
+                      "en": "R' Eliezer Zev (Gross) z\"l & Chana Feiga (Pasternak) a\"h"
                     },
                     "detail": {
                       "role": {
@@ -1839,8 +1839,8 @@
                   "key": "z3b",
                   "person": "yehoshua-esther-eimer",
                   "name": {
-                    "yi": "ר' יהושע און אסתר יענטא איימער",
-                    "en": "R' Shia & Esther Yenta Eimer"
+                    "yi": "ר' יהושע ז\"ל און אסתר יענטא איימער ע\"ה",
+                    "en": "R' Shia z\"l & Esther Yenta Eimer a\"h"
                   }
                 }
               },
@@ -1903,8 +1903,8 @@
                   {
                     "key": "z6a",
                     "name": {
-                      "yi": "ר' נפתלי איימער",
-                      "en": "R' Naftali Eimer"
+                      "yi": "ר' נפתלי איימער ז\"ל",
+                      "en": "R' Naftali Eimer z\"l"
                     },
                     "tag": {
                       "yi": "דור 6 · בני ברק מצבה",
@@ -1924,8 +1924,8 @@
                   {
                     "key": "z6a2",
                     "name": {
-                      "yi": "ר' יצחק אייזיק",
-                      "en": "R' Yitzchak Isaac"
+                      "yi": "ר' יצחק אייזיק ז\"ל",
+                      "en": "R' Yitzchak Isaac z\"l"
                     },
                     "tag": {
                       "yi": "דור 6 · בני ברק מצבה",
@@ -1945,8 +1945,8 @@
                   {
                     "key": "z6b",
                     "name": {
-                      "yi": "ר' ישראל משה",
-                      "en": "R' Yisrael Moshe"
+                      "yi": "ר' ישראל משה ז\"ל",
+                      "en": "R' Yisrael Moshe z\"l"
                     },
                     "tag": {
                       "yi": "דור 6 · בני ברק מצבה",
@@ -1966,8 +1966,8 @@
                   {
                     "key": "z6b2",
                     "name": {
-                      "yi": "ר' זאב דוב",
-                      "en": "R' Zev Dov"
+                      "yi": "ר' זאב דוב ז\"ל",
+                      "en": "R' Zev Dov z\"l"
                     },
                     "tag": {
                       "yi": "דור 6 · בני ברק מצבה",
@@ -2045,8 +2045,8 @@
                     "key": "e_ap",
                     "tzadik": true,
                     "name": {
-                      "yi": "★ ר' אברהם פנחס און שבע (ראזענבוים) אייזדארפער",
-                      "en": "★ R' Avraham Pinchas & Sheva (Rosenbaum) Eisdorfer"
+                      "yi": "★ ר' אברהם פנחס און שבע (ראזענבוים) אייזדארפער הי\"ד",
+                      "en": "★ R' Avraham Pinchas & Sheva (Rosenbaum) Eisdorfer הי\"ד"
                     },
                     "tag": {
                       "yi": "אונגוואר / יענקאוויטץ",
@@ -2062,16 +2062,16 @@
                         "en": "Ungvar (Uzhhorod) & Yankowitz"
                       },
                       "story": {
-                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער הי\"ד, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ, געבוירן יאנואר 1881 אין אילניצע. זיין ווייב שבע (ראזענבוים) אייזדארפער הי\"ד איז געבוירן געווארן כ' נאוועמבער 1880 (י\"א כסלו תרמ\"א) אין אלשא-האראסטא / אילניצע. זיי האבן חתונה געהאט דעם 17טן פעברואר 1902 (י' אדר א' תרס\"ב) אין אילניצע, און ביידע זענען אומגעקומען צוזאמען דעם 19טן מאי 1944 אין אוישוויץ. זייער אור-אייניקל שבה רבקה חיה ע\"ה הייסט נאך שבע. שבע'ס עלטערן זענען געווען ר' ישעיה מנחם מענדל ראזענבוים (געבוירן ארום 1847, נפטר ו' אייר תרפ\"ד, 10 מאי 1924, אין אילניצע) און דרעזיל (פריעדמאן) (געבוירן ארום 1850, נפטר ה' אדר א' תרפ\"ז, 7 פעברואר 1927, אין דאמאץ), א טאכטער פון ר' אברהם אליהו און איטא. ר' ישעיה מנחם מענדל איז געווען א זון פון ר' שמואל און הני ליבא ראזענבוים. זיין אייניקל ר' אברהם יצחק טראגט זיין נאמען.",
-                        "en": "R' Avraham Pinchas Eisdorfer הי\"ד, Marbitz Torah in Ungvar and earlier shochet in Yankowitz, born January 1881 in Iloncza. His wife Sheva (Rosenbaum) Eisdorfer הי\"ד was born November 20, 1880 (11 Kislev 5641) in Alsó-Harasztó / Iloncza. They married on February 17, 1902 (10 Adar I 5662) in Iloncza, and both were murdered together on May 19, 1944 in Auschwitz. Their great-granddaughter Sheva Rivkah Chaya a\"h is named after Sheva. Sheva's parents were R' Yeshaya Menachem Mendel Rosenbaum (born about 1847, niftar 6 Iyar 5684, May 10, 1924, in Ilnice) and Drezil (Friedman) (born about 1850, niftar 5 Adar I 5687, February 7, 1927, in Damoc), a daughter of R' Avraham Eliyahu and Yitta. R' Yeshaya Menachem Mendel was a son of R' Shmuel and Hani Lieba Rosenbaum. His grandson R' Avraham Yitzchak was named after him."
+                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער הי\"ד, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ, געבוירן יאנואר 1881 אין אילניצע. זיין ווייב שבע (ראזענבוים) אייזדארפער הי\"ד איז געבוירן געווארן כ' נאוועמבער 1880 (י\"א כסלו תרמ\"א) אין אלשא-האראסטא / אילניצע. זיי האבן חתונה געהאט דעם 17טן פעברואר 1902 (י' אדר א' תרס\"ב) אין אילניצע, און ביידע זענען אומגעקומען צוזאמען דעם 19טן מאי 1944 אין אוישוויץ. זייער אור-אייניקל שבה רבקה חיה ע\"ה הייסט נאך שבע. שבע'ס עלטערן זענען געווען ר' ישעיה מנחם מענדל ראזענבוים (געבוירן ארום 1847, נפטר ו' אייר תרפ\"ד, 10 מאי 1924, אין אילניצע) און דרעזיל (פריעדמאן) (געבוירן ארום 1850, נפטר ה' אדר א' תרפ\"ז, 7 פעברואר 1927, אין דאמאץ), א טאכטער פון ר' אברהם אליהו און איטא. ר' ישעיה מנחם מענדל איז געווען א זון פון ר' שמואל און הני ליבא ראזענבוים.",
+                        "en": "R' Avraham Pinchas Eisdorfer הי\"ד, Marbitz Torah in Ungvar and earlier shochet in Yankowitz, born January 1881 in Iloncza. His wife Sheva (Rosenbaum) Eisdorfer הי\"ד was born November 20, 1880 (11 Kislev 5641) in Alsó-Harasztó / Iloncza. They married on February 17, 1902 (10 Adar I 5662) in Iloncza, and both were murdered together on May 19, 1944 in Auschwitz. Their great-granddaughter Sheva Rivkah Chaya a\"h is named after Sheva. Sheva's parents were R' Yeshaya Menachem Mendel Rosenbaum (born about 1847, niftar 6 Iyar 5684, May 10, 1924, in Ilnice) and Drezil (Friedman) (born about 1850, niftar 5 Adar I 5687, February 7, 1927, in Damoc), a daughter of R' Avraham Eliyahu and Yitta. R' Yeshaya Menachem Mendel was a son of R' Shmuel and Hani Lieba Rosenbaum."
                       }
                     }
                   },
                   {
                     "key": "e4",
                     "name": {
-                      "yi": "ר' יצחק הלוי לעבאוויטש און לאה (לאקס)",
-                      "en": "R' Yitzchak HaLevi Lebovits & Leah (Laks)"
+                      "yi": "ר' יצחק הלוי לעבאוויטש ז\"ל און לאה (לאקס)",
+                      "en": "R' Yitzchak HaLevi Lebovits z\"l & Leah (Laks)"
                     },
                     "tag": {
                       "yi": "חוסט",
@@ -2087,7 +2087,7 @@
                         "en": "Chust (Khust), Carpathian Ruthenia"
                       },
                       "story": {
-                        "yi": "ר' יצחק הלוי לעבאוויטש מחוסט (זון פון ר' יחיאל מיכל הלוי לעבאוויטש) און לאה געבוירן לאקס, די עלטערן פון באבע רחל. לאה איז געווען א טאכטער פון ר' משה לאקס, און אזוי קומט יודת'ס צד צו ר' ישראל דוב לאקס און צום בוטשאטשער רב.",
+                        "yi": "ר' יצחק הלוי לעבאוויטש מחוסט (זון פון ר' יחיאל מיכל הלוי לעבאוויטש) און לאה (לאקס), די עלטערן פון באבע רחל. לאה איז געווען א טאכטער פון ר' משה לאקס, און אזוי קומט יודת'ס צד צו ר' ישראל דוב לאקס און צום בוטשאטשער רב.",
                         "en": "R' Yitzchak HaLevi Lebovits of Chust (son of R' Yechiel Michel HaLevi Lebovits) & Leah (Laks), parents of Bubby Rachel. Leah was a daughter of R' Moshe Laks, connecting Yides's side to R' Yisrael Dov Laks and the Buczacz Rav."
                       }
                     }
@@ -2099,8 +2099,8 @@
                   {
                     "key": "e_km",
                     "name": {
-                      "yi": "ר' קלונימוס מאיר ← ר' אליהו צבי ← ר' נתן אברהם אייזדארפער",
-                      "en": "R' Kalonymus Meir ← R' Eliyahu Tzvi ← R' Nosson Avraham Eisdorfer"
+                      "yi": "ר' קלונימוס מאיר, ר' אליהו צבי, ר' נתן אברהם אייזדארפער",
+                      "en": "R' Kalonymus Meir, R' Eliyahu Tzvi, R' Nosson Avraham Eisdorfer"
                     },
                     "tag": {
                       "yi": "יולניצא · 3 דורות",
@@ -2124,8 +2124,8 @@
                   {
                     "key": "e5",
                     "name": {
-                      "yi": "ר' משה לאקס",
-                      "en": "R' Moshe Laks"
+                      "yi": "ר' משה לאקס ז\"ל",
+                      "en": "R' Moshe Laks z\"l"
                     },
                     "detail": {
                       "role": {
@@ -2145,8 +2145,8 @@
                   "key": "e6",
                   "person": "yisrael-dov-laks",
                   "name": {
-                    "yi": "ר' ישראל דוב לאקס",
-                    "en": "R' Yisrael Dov Laks"
+                    "yi": "ר' ישראל דוב לאקס ז\"ל",
+                    "en": "R' Yisrael Dov Laks z\"l"
                   },
                   "tag": {
                     "yi": "ביידע צדדים",
@@ -2159,8 +2159,8 @@
                   "key": "e6b",
                   "tzadik": true,
                   "name": {
-                    "yi": "★ ר' אברהם דוד ← ★ ר' ישראל ליב וואהרמאן",
-                    "en": "★ R' Avraham David ← ★ R' Yisrael Leib Wahrmann"
+                    "yi": "★ ר' אברהם דוד, ★ ר' ישראל ליב וואהרמאן",
+                    "en": "★ R' Avraham David, ★ R' Yisrael Leib Wahrmann"
                   },
                   "detail": {
                     "role": {
@@ -2229,8 +2229,8 @@
                   "person": "weber-yichus",
                   "tzadik": true,
                   "name": {
-                    "yi": "★ ר' אברהם יודא און רחל (טעללער) וועבער",
-                    "en": "★ R' Avraham Yuda & Ruchel (Teller) Weber"
+                    "yi": "★ ר' אברהם יודא ז\"ל און רחל (טעללער) וועבער ע\"ה",
+                    "en": "★ R' Avraham Yuda z\"l & Ruchel (Teller) Weber a\"h"
                   },
                   "tag": {
                     "yi": "מבוני קהילת פאפא",
@@ -2243,8 +2243,8 @@
                   {
                     "key": "w_ys",
                     "name": {
-                      "yi": "ר' ישראל און גענענדל וועבער",
-                      "en": "R' Yisrael & Genendel Weber"
+                      "yi": "ר' ישראל ז\"ל און גענענדל וועבער הי\"ד",
+                      "en": "R' Yisrael z\"l & Genendel Weber הי\"ד"
                     },
                     "tag": {
                       "yi": "בעקעס-טשאבע",
@@ -2260,7 +2260,7 @@
                         "en": "Bekescsaba, Hungary"
                       },
                       "story": {
-                        "yi": "ר' ישראל וועבער, מראשי הקהילה אין בעקעס-טשאבע, און זיין ווייב גענענדל. ער איז געווען אן איידעם ביי ר' אשר זאבעל (איידעם ביי ר' מרדכי אהרן מענצער, זון פון ר' ישכר דוב מענצער אב\"ד יאקא, זון פונעם מקובל ר' יצחק באנהארד מחבר פון 33 ספרים). ר' אשר זאבעל'ס טאטע ר' ישעיה יחיאל זאבעל איז געווען אן איידעם ביי ר' שמואל צילץ (אב\"ד יאקא און ראב\"ד ניקלסבורג), זון פון ר' משה ליב צילץ (ראב\"ד ניקלסבורג), איידעם פון ר' אברהם אבעלעס מסערדאהעלי ← ר' אלכסנדר מייזליש ← ר' רפאל בעל תוספת שבת ← הב\"ח, הרמ\"א, המשאת בנימין והחלקת מחוקק. זייער זון ר' אברהם יודא וועבער איז געבוירן געווארן אין בעקעס-טשאבע, אונגארן. גענענדל אלטמאן, זייער אייניקל, און גענענדל פישביין, זייער אור-אייניקל, טראגן גענענדל'ס נאמען.",
+                        "yi": "ר' ישראל וועבער, מראשי הקהילה אין בעקעס-טשאבע, און זיין ווייב גענענדל. ער איז געווען אן איידעם ביי ר' אשר זאבעל (איידעם ביי ר' מרדכי אהרן מענצער, זון פון ר' ישכר דוב מענצער אב\"ד יאקא, זון פונעם מקובל ר' יצחק באנהארד מחבר פון 33 ספרים). ר' אשר זאבעל'ס טאטע ר' ישעיה יחיאל זאבעל איז געווען אן איידעם ביי ר' שמואל צילץ (אב\"ד יאקא און ראב\"ד ניקלסבורג), זון פון ר' משה ליב צילץ (ראב\"ד ניקלסבורג), איידעם פון ר' אברהם אבעלעס מסערדאהעלי, ר' אלכסנדר מייזליש, ר' רפאל בעל תוספת שבת, הב\"ח, הרמ\"א, המשאת בנימין והחלקת מחוקק. זייער זון ר' אברהם יודא וועבער איז געבוירן געווארן אין בעקעס-טשאבע, אונגארן. גענענדל אלטמאן, זייער אייניקל, און גענענדל פישביין, זייער אור-אייניקל, טראגן גענענדל'ס נאמען.",
                         "en": "R' Yisrael Weber, communal leader of Bekescsaba, and his wife Genendel. He was a son-in-law of R' Asher Zabel. Through the Zabel marriage this line connects to R' Yissachar Dov Mentzer (ABD Jelka) and Kabbalist R' Yitzchak Banhard (33 seforim), and through R' Yeshaya Yechiel Zabel to R' Shmuel & R' Moshe Leib Tziltz (Ra'avad of Nikolsburg), R' Avraham Abeles of Szerdahely, R' Alexander Meisels, and R' Refael Baal Tosafos Shabbos (descendant of the Bach, Rema, Mas'as Binyamin & Chelkas Mechokek). Their son R' Avraham Yuda Weber was born in Bekescsaba, Hungary. Genendel Altman, their granddaughter, and Genendel Fishbein, their great-granddaughter, carry Genendel's name."
                       }
                     }
@@ -2268,8 +2268,8 @@
                   {
                     "key": "w_ymt",
                     "name": {
-                      "yi": "ר' יחזקאל משולם טעללער און יכט (מאן)",
-                      "en": "R' Yechezkel Meshulam Teller & Yachet (Mann)"
+                      "yi": "ר' יחזקאל משולם טעללער און יכט (מאן) הי\"ד",
+                      "en": "R' Yechezkel Meshulam Teller & Yachet (Mann) הי\"ד"
                     },
                     "tag": {
                       "yi": "נירעדהאזע",
@@ -2297,8 +2297,8 @@
                   {
                     "key": "w_yos",
                     "name": {
-                      "yi": "ר' יוסף ← ר' שמואל ← ר' אפרים וועבער",
-                      "en": "R' Yosef ← R' Shmuel ← R' Ephraim Weber"
+                      "yi": "ר' יוסף, ר' שמואל, ר' אפרים וועבער",
+                      "en": "R' Yosef, R' Shmuel, R' Ephraim Weber"
                     },
                     "tag": {
                       "yi": "מאקעווע · גזע הרמ\"א",
@@ -2323,8 +2323,8 @@
                     "key": "w_tel2",
                     "tzadik": true,
                     "name": {
-                      "yi": "ר' יודא דוב ← ר' יצחק אהרן ← ★ ר' יחזקאל משולם אב\"ד נירמאדע",
-                      "en": "R' Yuda Dov ← R' Yitzchak Aharon ← ★ R' Yechezkel Meshulam (ABD Nyirmada)"
+                      "yi": "ר' יודא דוב, ר' יצחק אהרן, ★ ר' יחזקאל משולם אב\"ד נירמאדע",
+                      "en": "R' Yuda Dov, R' Yitzchak Aharon, ★ R' Yechezkel Meshulam (ABD Nyirmada)"
                     },
                     "tag": {
                       "yi": "נירמאדע / קאמרן",
@@ -2341,7 +2341,7 @@
                       },
                       "story": {
                         "yi": "ר' יחזקאל משולם טעללער בן ר' יודא דוב בן ר' יצחק אהרן בן הגה\"צ ר' יחזקאל משולם אבדק\"ק נירמאדע (בן הגביר הצדיק ר' אליהו מקאמרן בן הצדיק ר' דוד). דער נירמאדער רב איז געווען אן איידעם ביי ר' פנחס סאמאטארער. די מאן משפחה אויף דעם צד: ר' יודא דוב טעללער האט חתונה געהאט מיט רחל ראזא (מאן) (געבוירן 1864 אין קארלאט, נפטר 3 סעפטעמבער 1903 אין נאדיקאלא), א טאכטער פון ר' אברהם (אבריש) מאן (געבוירן ארום 1838 אין אלפאר, נפטר 19 פעברואר 1921 אין נאדיקאלא) און אסתר רבקה (שווארץ) (געבוירן ארום 1839 אין קארלאט, נפטר 14 סעפטעמבער 1897 אין נאדיקאלא), א טאכטער פון ר' דוד. ר' אברהם איז געווען א זון פון ר' יעקב דוב בער מאן (געבוירן ארום 1814 אין פעלשעגאדי, נפטר 12 אקטאבער 1897 אין באלאדאגקאוואראליא) און מלכה מאלי (שווארץ) (געבוירן ארום 1815 אין אלפאר, נפטר 3 דעצעמבער 1893 אין באלאדאגקאוואראליא). ר' יעקב דוב בער איז געווען א זון פון ר' עקיבא מאן.",
-                        "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom -> R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer. The Mann family on this side: R' Yehuda Dov Teller married Rachel Rosa (Mann) (born 1864 in Korlat, niftar September 3, 1903 in Nagykallo), a daughter of R' Avraham (Abrish) Mann (born about 1838 in Alpar, niftar February 19, 1921 in Nagykallo) and Esther Rivka (Schwartz) (born about 1839 in Korlat, niftar September 14, 1897 in Nagykallo), a daughter of David. R' Avraham was a son of R' Yaakov Dov Ber Mann (born about 1814 in Felsogagy, niftar October 12, 1897 in Boldogkovaralja) and Malka Mali (Schwartz) (born about 1815 in Alpar, niftar December 3, 1893 in Boldogkovaralja). R' Yaakov Dov Ber was a son of R' Akiva Mann."
+                        "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom, R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer. The Mann family on this side: R' Yehuda Dov Teller married Rachel Rosa (Mann) (born 1864 in Korlat, niftar September 3, 1903 in Nagykallo), a daughter of R' Avraham (Abrish) Mann (born about 1838 in Alpar, niftar February 19, 1921 in Nagykallo) and Esther Rivka (Schwartz) (born about 1839 in Korlat, niftar September 14, 1897 in Nagykallo), a daughter of David. R' Avraham was a son of R' Yaakov Dov Ber Mann (born about 1814 in Felsogagy, niftar October 12, 1897 in Boldogkovaralja) and Malka Mali (Schwartz) (born about 1815 in Alpar, niftar December 3, 1893 in Boldogkovaralja). R' Yaakov Dov Ber was a son of R' Akiva Mann."
                       }
                     }
                   }
@@ -2404,8 +2404,8 @@
                     "en": "★ R' Naftali HaKohen Katz (Baal Semichas Chachamim)"
                   },
                   "tag": {
-                    "yi": "1649-1719 · רא\"ש ← ראב\"ן",
-                    "en": "1649-1719 · Rosh ← Ra'avan"
+                    "yi": "1649-1719 · רא\"ש, ראב\"ן",
+                    "en": "1649-1719 · Rosh, Ra'avan"
                   },
                   "detail": {
                     "role": {
@@ -2432,8 +2432,8 @@
                   "key": "w_ys2",
                   "tzadik": true,
                   "name": {
-                    "yi": "★ ר' יצחק כ\"ץ מסטעפאן ← ★ ר' נפתלי כ\"ץ מלובלין ← ר' יצחק מפראג",
-                    "en": "★ R' Yitzchak Katz of Stepan ← ★ R' Naftali Katz of Lublin ← R' Yitzchak of Prague"
+                    "yi": "★ ר' יצחק כ\"ץ מסטעפאן, ★ ר' נפתלי כ\"ץ מלובלין, ר' יצחק מפראג",
+                    "en": "★ R' Yitzchak Katz of Stepan, ★ R' Naftali Katz of Lublin, R' Yitzchak of Prague"
                   },
                   "tag": {
                     "yi": "שאול וואהל · מהר\"ם פדובה · מהרש\"ל",
@@ -2445,8 +2445,8 @@
                       "en": "Ancestors of the Semichas Chachamim (Memorial Book pp. 4-6)"
                     },
                     "story": {
-                      "yi": "ר' יצחק כ\"ץ מסטעפאן (איידעם ביי ר' יהודה וואהל קצנלבויגן בן ר' שאול וואהל מבריסק ← ר' שמואל יהודה ← המהר\"ם מפדובה ← מהר\"י מינץ ← ראבי\"ה; און אויך ביי ר' מנחם מענדל מרגליות ← ר' משה חריף מלבוב ← ר' שלום שכנא מלובלין ← מהרש\"ל השני), זון פון ר' נפתלי כ\"ץ מלובלין, זון פון ר' יצחק מפראג (איידעם פונעם מהר\"ל מפראג).",
-                      "en": "R' Yitzchak Katz of Stepan (married into the lines of R' Shaul Wahl of Brisk -> Maharam Padua -> Mahari Mintz -> Ra'avyah, and R' Moshe Charif of Lviv -> R' Shalom Shachna of Lublin -> Maharshal II), son of R' Naftali Katz of Lublin, son of R' Yitzchak Katz of Prague (son-in-law of the Maharal of Prague)."
+                      "yi": "ר' יצחק כ\"ץ מסטעפאן (איידעם ביי ר' יהודה וואהל קצנלבויגן בן ר' שאול וואהל מבריסק, ר' שמואל יהודה, המהר\"ם מפדובה, מהר\"י מינץ, ראבי\"ה; און אויך ביי ר' מנחם מענדל מרגליות, ר' משה חריף מלבוב, ר' שלום שכנא מלובלין, מהרש\"ל השני), זון פון ר' נפתלי כ\"ץ מלובלין, זון פון ר' יצחק מפראג (איידעם פונעם מהר\"ל מפראג).",
+                      "en": "R' Yitzchak Katz of Stepan (married into the lines of R' Shaul Wahl of Brisk, Maharam Padua, Mahari Mintz, Ra'avyah, and R' Moshe Charif of Lviv, R' Shalom Shachna of Lublin, Maharshal II), son of R' Naftali Katz of Lublin, son of R' Yitzchak Katz of Prague (son-in-law of the Maharal of Prague)."
                     }
                   }
                 }
@@ -2479,7 +2479,7 @@
                     },
                     "story": {
                       "yi": "רבינו יהודה ליוואי בן בצלאל, המהר\"ל מפראג זי\"ע, מחבר פון גור אריה, נצח ישראל און תפארת ישראל, וואס האט געדינט אין דער אלטניישול אין פראג. זיין טאכטער פאגעל איז געווען די ווייב פון ר' יצחק כ\"ץ מפראג, און זיין יחוס גייט צוריק ביז רב האי גאון און דוד המלך.",
-                      "en": "R' Yehuda Loew ben Bezalel, the Maharal of Prague zt\"l (c. 1520-1609), author of Gur Aryeh, Netzach Yisrael, and Tiferes Yisrael, who served at Prague's Altneuschul. His daughter married R' Yitzchak Katz of Prague, carrying the lineage back to Rav Hai Gaon and King David."
+                      "en": "R' Yehuda Loew ben Bezalel, the Maharal of Prague zt\"l (c. 1520-1609), author of Gur Aryeh, Netzach Yisrael, and Tiferes Yisrael, who served at Prague's Altneuschul. His daughter Vogel married R' Yitzchak Katz of Prague, carrying the lineage back to Rav Hai Gaon and King David."
                     }
                   }
                 }
@@ -2523,11 +2523,11 @@
                   "tzadik": true,
                   "gold": true,
                   "name": {
-                    "yi": "★ רש\"י ← ★ רב האי גאון ← ★ הלל הזקן ← ★ דוד המלך",
-                    "en": "★ Rashi ← ★ Rav Hai Gaon ← ★ Hillel HaZaken ← ★ King David"
+                    "yi": "★ רש\"י, ★ רב האי גאון, ★ הלל הזקן, ★ דוד המלך",
+                    "en": "★ Rashi, ★ Rav Hai Gaon, ★ Hillel HaZaken, ★ King David"
                   },
                   "tag": {
-                    "yi": "שלשלת הדורות",
+                    "yi": "די גאלדענע קייט",
                     "en": "Golden Chain"
                   },
                   "detail": {
@@ -2594,8 +2594,8 @@
                   "key": "b3",
                   "person": "moshe-bracha-breuer",
                   "name": {
-                    "yi": "ר' משה און ברכה איידל (ליכטמאן) ברייער",
-                    "en": "R' Moshe & Bracha Eidel (Lichtman) Breier"
+                    "yi": "ר' משה ז\"ל און ברכה איידל (ליכטמאן) ברייער ע\"ה",
+                    "en": "R' Moshe z\"l & Bracha Eidel (Lichtman) Breier a\"h"
                   }
                 }
               },
@@ -2625,8 +2625,8 @@
                   {
                     "key": "b4b",
                     "name": {
-                      "yi": "ר' ראובן אליעזר ליפמאן און פייגא (נידערמאן) ליכטמאן",
-                      "en": "R' Reuven Eliezer Lipman & Feiga (Niederman) Lichtman"
+                      "yi": "ר' ראובן אליעזר ליפמאן ז\"ל און פייגא (נידערמאן) ליכטמאן ע\"ה",
+                      "en": "R' Reuven Eliezer Lipman z\"l & Feiga (Niederman) Lichtman a\"h"
                     },
                     "tag": {
                       "yi": "דור 5 · מצבה #10464",
@@ -2638,8 +2638,8 @@
                         "en": "Parents of Bracha Eidel Breier"
                       },
                       "story": {
-                        "yi": "פארשריבן אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464): מרת ברכה איידל בת ר' ראובן אליעזר ליפמאן הלוי (נפטרה ט' ניסן תשמ\"ט), אשת ר' משה ברייער. אויפן משפחה רעקארד אויף Geni שטייט זי מיט איר מיידל נאמען ליכטמאן, אלס טאכטער פון ראובן אליעזר ליכטמאן. לויטן סווערדליק משפחה בוים איז ר' ראובן אליעזר ליפמאן הלוי ליכטמאן געלעבט פון 1869 ביז 1942, און זיין ווייב פייגא (נידערמאן) ליכטמאן איז נפטר געווארן אין 1943.",
-                        "en": "Recorded on Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464): Bracha Eidel bas R' Reuven Eliezer Lipman HaLevi (d. 9 Nissan 5749 / 1989), wife of R' Moshe Breier. The family Geni record lists her maiden name as Lichtman, as the daughter of Reuven Eliezer Lichtman. According to the Sverdlik family tree, R' Reuven Eliezer Lipman HaLevi Lichtman lived from 1869 to 1942, and his wife Feiga (Niederman) Lichtman passed away in 1943."
+                        "yi": "פארשריבן אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464): מרת ברכה איידל בת ר' ראובן אליעזר ליפמאן הלוי (נפטרה ט' ניסן תשמ\"ט), אשת ר' משה ברייער. איר מיידל נאמען איז געווען ליכטמאן. לויטן סווערדליק משפחה בוים איז ר' ראובן אליעזר ליפמאן הלוי ליכטמאן געלעבט פון 1869 ביז 1942, און זיין ווייב פייגא (נידערמאן) ליכטמאן איז נפטר געווארן אין 1943.",
+                        "en": "Recorded on Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464): Bracha Eidel bas R' Reuven Eliezer Lipman HaLevi (d. 9 Nissan 5749 / 1989), wife of R' Moshe Breier. Her maiden name was Lichtman. According to the Sverdlik family tree, R' Reuven Eliezer Lipman HaLevi Lichtman lived from 1869 to 1942, and his wife Feiga (Niederman) Lichtman passed away in 1943."
                       }
                     }
                   }
@@ -2649,8 +2649,8 @@
                 "node": {
                   "key": "b5",
                   "name": {
-                    "yi": "ר' חיים יעקב און ר' ליפמאן מאיהעל",
-                    "en": "R' Chaim Yaakov & R' Lipman of Ujhel"
+                    "yi": "ר' חיים יעקב ז\"ל און ר' ליפמאן מאיהעל ז\"ל",
+                    "en": "R' Chaim Yaakov z\"l & R' Lipman of Ujhel z\"l"
                   },
                   "tag": {
                     "yi": "פארשריבן אויף ברכה איידל'ס מצבה",
@@ -2666,8 +2666,8 @@
                       "en": "Ujhely (Hungary)"
                     },
                     "story": {
-                      "yi": "אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464) ווערט פארשריבן איר טאטע ר' ראובן אליעזר ליפמאן הלוי, איר זיידע ר' חיים יעקב, א תלמיד פונעם ייטב לב מסיגוט, און איר עלטער זיידע ר' ליפמאן פון אוהעל, וואס איז געווען פון די גדולי תלמידי וחסידי פונעם הייליגן ישמח משה (ר' משה טייטלבוים מאיהעל, 1759-1841) און פונעם הייליגן בני יששכר (ר' צבי אלימלך מדינאוו, 1783-1841). אויפן משפחה רעקארד אויף Geni שטייט איר מיידל נאמען ליכטמאן.",
-                      "en": "Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464) records her father R' Reuven Eliezer Lipman HaLevi, her grandfather R' Chaim Yaakov, a talmid of the Yetev Lev of Sighet, and her great-grandfather R' Lipman of Ujhel, who was one of the great talmidim and chassidim of the Yismach Moshe (R' Moshe Teitelbaum of Ujhely, 1759-1841) and the Bnei Yissaschar (R' Tzvi Elimelech of Dinov, 1783-1841). The family Geni record gives her maiden name as Lichtman."
+                      "yi": "אויף ברכה איידל ברייער'ס מצבה אינעם סאטמארן בית החיים אין ניו דזשערזי (#10464) ווערט פארשריבן איר טאטע ר' ראובן אליעזר ליפמאן הלוי, איר זיידע ר' חיים יעקב, א תלמיד פונעם ייטב לב מסיגוט, און איר עלטער זיידע ר' ליפמאן פון אוהעל, וואס איז געווען פון די גדולי תלמידי וחסידי פונעם הייליגן ישמח משה (ר' משה טייטלבוים מאיהעל, 1759-1841) און פונעם הייליגן בני יששכר (ר' צבי אלימלך מדינאוו, 1783-1841).",
+                      "en": "Bracha Eidel Breier's matzeiva in the Satmar cemetery in New Jersey (#10464) records her father R' Reuven Eliezer Lipman HaLevi, her grandfather R' Chaim Yaakov, a talmid of the Yetev Lev of Sighet, and her great-grandfather R' Lipman of Ujhel, who was one of the great talmidim and chassidim of the Yismach Moshe (R' Moshe Teitelbaum of Ujhely, 1759-1841) and the Bnei Yissaschar (R' Tzvi Elimelech of Dinov, 1783-1841)."
                     }
                   }
                 }
@@ -2680,7 +2680,7 @@
                   "person": "fraida-breuer",
                   "name": {
                     "yi": "חסיה פריידא תרצה (וואלדמאן)",
-                    "en": "Freida (Waldman)"
+                    "en": "Chasya Freida Tirtza (Waldman)"
                   }
                 }
               },
@@ -2713,8 +2713,8 @@
                   "key": "b5c",
                   "person": "yosef-greenbaum",
                   "name": {
-                    "yi": "ר' יוסף און ראזא פרומעט רחל (בראון) גרינבוים",
-                    "en": "R' Yosef & Roza Frimet Rachel (Braun) Greenbaum"
+                    "yi": "ר' יוסף ז\"ל און ראזא פרומעט רחל (בראון) גרינבוים ע\"ה",
+                    "en": "R' Yosef z\"l & Roza Frimet Rachel (Braun) Greenbaum a\"h"
                   },
                   "tag": {
                     "yi": "עלטערן פון חיה פערל (גרינבוים)",
@@ -2727,8 +2727,8 @@
                   "key": "b6c",
                   "person": "mordechai-grunbaum",
                   "name": {
-                    "yi": "מרדכי (מארצעל) און פערל (פרידלענדער) גרינבוים",
-                    "en": "Mordechai (Marczell) & Perel (Friedlander) Grünbaum"
+                    "yi": "מרדכי (מארצעל) ז\"ל און פערל (פרידלענדער) גרינבוים ע\"ה",
+                    "en": "Mordechai (Marczell) z\"l & Perel (Friedlander) Grünbaum a\"h"
                   },
                   "tag": {
                     "yi": "עלטערן פון ר' יוסף גרינבוים",
