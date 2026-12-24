@@ -654,7 +654,7 @@
       },
       "yahrzeit": {
         "yi": "ר' יוסף: כ\"ה תמוז",
-        "en": "R' Yosef: 25 Tamuz"
+        "en": "R' Yosef: 25 Tammuz"
       },
       "towns": {
         "yi": "ר' יוסף: האדנאנאש, אונגארן (געבורט און קבורה) · ראזא פרומעט רחל (בראון): נירמיהאלדי, אונגארן (געבורט)",
@@ -1129,7 +1129,7 @@
       branch: "eisdorfer",
       body: {
         yi: `באבע רחל (לעבאוויטש) פון חוסט האט זיך באהאלטן אין א הייל בשעת דער צווייטער וועלט-מלחמה און זיך געראטעוועט בנס. גלייך נאך דער מלחמה, דעם 22סטן אפריל 1946, האבן זי און ר' דוב אייזדארפער געבוירן זייער זון ר' אברהם יצחק ז"ל אויף 32a Simonffy utca אין דעברעצין, נאך וועמען אונזער אברהם יצחק הייסט!`,
-        en: `Bubby Rachel (Lebovits) of Chust survived WWII by hiding in a cave. Right after the war, on April 22, 1946, she and R' Dov Eisdorfer welcomed their son R' Avraham Yitzchak z"l at 32a Simonffy utca in Debrecen, who our Avrum Yitzchok is named after!`
+        en: `Bubby Rachel (Lebovits) of Chust survived WWII by hiding in a cave. Right after the war, on April 22, 1946, she and R' Dov Eisdorfer welcomed their son R' Avraham Yitzchak z"l, who our Avrum Yitzchok is named after, at 32a Simonffy utca in Debrecen!`
       }
     },
     {
@@ -1275,7 +1275,7 @@
     {"id":"g31","kind":"places","src":"./photos/rema-synagogue-krakow.jpg","ratio":"960/524","people":["w_rema"],"title":{"yi":"די רמ\"א שול אין קראקא (געבויט 1553)","en":"The Rema Synagogue in Krakow (built 1553)"},"caption":{"yi":"שול פון רבינו הרמ\"א זצ\"ל אין קאזימיעזש, קראקא (וויקימעדיא, CC BY-SA)","en":"Synagogue of the Rema zt\"l in Kazimierz, Krakow (Wikimedia Commons, CC BY-SA)"},"branch":{"yi":"וועבער / צדיקים","en":"Weber / Tzadikim"}},
     {"id": "n01", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-family.jpg", "ratio": "1598/2048", "people": ["dov-eisdorfer", "rachel-eisdorfer"], "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
     {"id": "n02", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-family-indoors.jpg", "ratio": "442/478", "people": ["dov-eisdorfer", "rachel-eisdorfer"], "title": {"yi": "ר' בערל אייזדארפער הי\"ד און באבע רחל מיט א טאכטער", "en": "R' Berl Eisdorfer הי\"ד and Bubby Rachel with a daughter"}},
-    {"id": "n03", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "ratio": "682/489", "people": ["dov-eisdorfer", "rachel-eisdorfer", "avraham-yitzchak-eisdorfer"], "title": {"yi": "זיידע ר' בערל אייזדארפער מיט זיין בן יחיד ר' אברהם יצחק קליין יונגעל", "en": "Zeide R' Berl Eisdorfer with his only son R' Avraham Yitzchak as a little boy"}},
+    {"id": "n03", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "ratio": "682/489", "people": ["dov-eisdorfer", "rachel-eisdorfer", "avraham-yitzchak-eisdorfer"], "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
     {"id": "n04", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-at-meeting.jpg", "ratio": "701/477", "people": ["dov-eisdorfer"], "title": {"yi": "זיידע ר' בערל ביי א מיטינג", "en": "Zeide R' Berl at a meeting"}},
     {"id": "n05", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-in-shop.jpg", "ratio": "632/385", "people": ["dov-eisdorfer"], "title": {"yi": "זיידע ר' בערל אין געשעפט מיט זיין שוואגער אהרן שמואל שמולאוויטש", "en": "Zeide R' Berl in the shop with his brother-in-law Aharon Shmuel Shmulevitz"}},
     {"id": "n06", "kind": "portraits", "src": "./photos/yachet-with-father-avraham-yuda-weber.jpg", "ratio": "1600/1067", "people": ["weber-yichus", "yachet-eisdorfer"], "title": {"yi": "באבע יכט מיט איר טאטע ר' אברהם יודא וועבער ז\"ל", "en": "Bubby Yachet with her father R' Avraham Yuda Weber z\"l"}},
@@ -1288,7 +1288,7 @@
     {"id": "n15", "kind": "matzeivos", "src": "./photos/matzeiva-feiga-lichtman.jpg", "ratio": "757/1600", "people": ["b4b"], "title": {"yi": "מצבה: פייגא (נידערמאן) ליכטמאן ע\"ה", "en": "Matzeiva: Feiga (Niederman) Lichtman a\"h"}, "caption": {"yi": "נפטרה כ\"ה אדר א' תשי\"ז", "en": "Passed away 25 Adar I 5717"}},
     {"id": "n16", "kind": "matzeivos", "src": "./photos/matzeiva-ruchel-weber.jpg", "ratio": "1110/1400", "people": ["weber-yichus"], "title": {"yi": "מצבה: רחל וועבער (טעללער) ע\"ה", "en": "Matzeiva: Ruchel Weber (Teller) a\"h"}, "caption": {"yi": "בת מוה\"ר יחזקאל משולם טעללער ז\"ל מק\"ק קאלוב - נאפקאר, אשת ר' אברהם יהודה וועבער ז\"ל", "en": "Daughter of R' Yechezkel Meshulam Teller z\"l of Kalov - Napkor, wife of R' Avraham Yehuda Weber z\"l"}},
     {"id": "n17", "kind": "matzeivos", "src": "./photos/matzeiva-mordechai-grunbaum.jpg", "ratio": "924/1217", "people": ["mordechai-grunbaum"], "title": {"yi": "מצבה: מרדכי (מארצעל) גרינבוים ז\"ל", "en": "Matzeiva: Mordechai (Marczell) Grünbaum z\"l"}},
-    {"id": "n18", "kind": "matzeivos", "src": "./photos/matzeiva-pinchas-samatarer.jpg", "ratio": "1238/1600", "people": ["w_rap"], "title": {"yi": "מצבה: ר' פנחס אריה הכהן ראפאפארט זצ\"ל (ר' פנחס סאמאטארער)", "en": "Matzeiva: R' Pinchas Aryeh HaKohen Rapoport zt\"l (R' Pinchas Samatarer)"}},
+    {"id": "n18", "kind": "matzeivos", "src": "./photos/matzeiva-pinchas-samatarer.jpg", "ratio": "1238/1600", "people": ["w_rap"], "title": {"yi": "מצבה: ר' פנחס אריה הכהן ראפופרט זצ\"ל (ר' פנחס סאמאטארער)", "en": "Matzeiva: R' Pinchas Aryeh HaKohen Rapoport zt\"l (R' Pinchas Samatarer)"}},
     {"id": "n19", "kind": "matzeivos", "src": "./photos/matzeiva-pinchas-samatarer-ohel.jpg", "ratio": "1200/1600", "people": ["w_rap"], "title": {"yi": "דער אוהל פון ר' פנחס סאמאטארער זצ\"ל", "en": "The ohel of R' Pinchas Samatarer zt\"l"}},
     {"id": "n20", "kind": "matzeivos", "src": "./photos/pinchas-samatarer-restoration-plaque.jpg", "ratio": "1080/1920", "people": ["w_rap", "moshe-dov-eisdorfer"], "title": {"yi": "טאוול: הרחבת אהל הגג מעל ציון הישמח משה והעמדת מקום להדלקת הנרות", "en": "Plaque: expansion of the roof of the Yismach Moshe's ohel and setting up a candle-lighting area"}, "caption": {"yi": "לע\"נ ר' פנחס סאמאטארער זצ\"ל, נדבת נכדו ר' משה דוב בן יכט אייזדארפער", "en": "Next to R' Pinchas Samatarer's kever, l'ilui nishmas R' Pinchas Samatarer zt\"l, donated by his descendant R' Moshe Dov ben Yachet Eisdorfer"}},
     {"id": "n21", "kind": "matzeivos", "src": "./photos/matzeiva-yechezkel-meshulam-teller.jpg", "ratio": "1536/2048", "people": ["w_ymt"], "title": {"yi": "מצבה לזכר ר' יחזקאל משולם טעללער הי\"ד און זיין ווייב יכט (מאן) הי\"ד", "en": "Memorial stone for R' Yechezkel Meshulam Teller הי\"ד and his wife Yachet (Mann) הי\"ד"}},

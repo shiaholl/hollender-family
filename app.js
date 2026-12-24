@@ -26,7 +26,7 @@
     { id: "x9", kind: "places", src: "./photos/debrecen-road-sign.jpg", title: { yi: "וועג-שילד קיין דעברעצין", en: "Road sign to Debrecen" }, caption: { yi: "דעברעצין / Mikepércs / Nyíregyháza", en: "Debrecen / Mikepércs / Nyíregyháza" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x12", kind: "places", src: "./photos/aron-kodesh-1.jpg", title: { yi: "ארון קודש מיטן פרוכת לע\"נ ר' דוב הי\"ד", en: "Aron Kodesh with the memorial paroches" }, caption: { yi: "קרוין און טייטלביימער", en: "Crown & palms" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
     { id: "x14", kind: "matzeivos", src: "./photos/avraham-yitzchak-eisdorfer-matzeiva.jpg", title: { yi: "מצבה: ר' אברהם יצחק אייזדארפער ז\"ל", en: "Matzeiva: R' Avraham Yitzchak Eisdorfer z\"l" }, caption: { yi: "כ\"ב אדר א' תשע\"א", en: "22 Adar I 5771" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" } },
-    { id: "x15", kind: "matzeivos", src: "./photos/matzeiva-chaya-sarah-zafir-784.jpg", title: { yi: "מצבה: באבא חיה שרה זאפיר ע\"ה", en: "Matzeiva: Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "קרית יואל (#784), כ\"ח כסלו תשס\"ב", en: "Kiryas Yoel (#784), 28 Kislev 5762" }, branch: { yi: "זאפיר", en: "Zafir" } },
+    { id: "x15", kind: "matzeivos", src: "./photos/matzeiva-chaya-sarah-zafir-784.jpg", title: { yi: "מצבה: באבע חיה שרה זאפיר ע\"ה", en: "Matzeiva: Baba Chaya Sarah Zafir a\"h" }, caption: { yi: "קרית יואל (#784), כ\"ח כסלו תשס\"ב", en: "Kiryas Yoel (#784), 28 Kislev 5762" }, branch: { yi: "זאפיר", en: "Zafir" } },
     { id: "x16", kind: "matzeivos", src: "./photos/matzeiva-1893.jpg", title: { yi: "מצבה: ר' חיים יוסף ברייער (מאנטרעאל)", en: "Matzeiva: R' Chaim Yosef Breier (Montreal)" }, caption: { yi: "קרית יואל (#1893), כ\"ח אב תשנ\"ח", en: "Kiryas Yoel (#1893), 28 Av 5758" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x17", kind: "matzeivos", src: "./photos/matzeiva-1468.jpg", title: { yi: "מצבה: ר' אברהם ברייער", en: "Matzeiva: R' Avraham Breier" }, caption: { yi: "קרית יואל (#1468), ט\"ו כסלו תשע\"ב", en: "Kiryas Yoel (#1468), 15 Kislev 5772" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x21", kind: "documents", src: "./photos/crop_keywest-citizen_1962-10-19_p1_rabbi-slain.jpg", ratio: "858/1993", title: { yi: "צייטונג 1962, \"In Vicious Street Attack\" (Key West Citizen)", en: "1962 newspaper, \"In Vicious Street Attack\" (Key West Citizen)" }, caption: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 1, ר׳ בערנארד (דוב) אייזדארפער, 55 יאר אלט", en: "Key West Citizen, Oct 19, 1962, p. 1, Rabbi Bernard (Dov) Eisdorfer, 55" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" }, people: ["dov-eisdorfer"], url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=1" },
@@ -86,8 +86,8 @@
     "sib-mordechai": pic("av-mordechai-hollender.jpg", "מרדכי האללענדער", "Mordechai Hollender"),
     "sib-yisrael-yosef": pic("av-yisroel-yosef-hollender.jpg", "ישראל יוסף האללענדער", "Yisrael Yosef Hollender"),
     "sib-esther-yenta": pic("av-esther-yenta-hollender.jpg", "אסתר יענטא האללענדער", "Esther Yenta Hollender"),
-    "sib-chaim-zanvil": pic("av-moshe-hollender.jpg", "חיים זאנוויל האללענדער", "Chaim Hollender"),
-    "sib-moshe": pic("av-chaim-zanvil-hollender.jpg", "משה האללענדער", "Moshe Hollender"),
+    "sib-chaim-zanvil": pic("av-chaim-zanvil-hollender.jpg", "חיים זאנוויל האללענדער", "Chaim Hollender"),
+    "sib-moshe": pic("av-moshe-hollender.jpg", "משה האללענדער", "Moshe Hollender"),
     "sib-sarah": pic("sarah-hollender.jpg", "שרה האללענדער", "Sarah Hollender"),
     "sib-shmuel-yoel": pic("shmuel-yoel-eisdorfer.jpg", "שמואל יואל אייזדארפער", "Shmuel Yoel Eisdorfer"),
     "sib-bracha-eidel": pic("bracha-eidel-eisdorfer-solo.png", "ברכה איידל (איידי) אייזדארפער", "Bracha Eidel (Idy) Eisdorfer"),
@@ -1210,7 +1210,7 @@
       {"src": "./photos/pinchas-samatarer-restoration-plaque.jpg", "title": {"yi": "טאוול: הרחבת אהל הגג מעל ציון הישמח משה והעמדת מקום להדלקת הנרות", "en": "Plaque: expansion of the roof of the Yismach Moshe's ohel and setting up a candle-lighting area"}, "sub": {"yi": "לע\"נ ר' פנחס סאמאטארער זצ\"ל, נדבת נכדו ר' משה דוב בן יכט אייזדארפער", "en": "Next to R' Pinchas Samatarer's kever, l'ilui nishmas R' Pinchas Samatarer zt\"l, donated by his descendant R' Moshe Dov ben Yachet Eisdorfer"}}
     ],
     "w_rap": [
-      {"src": "./photos/matzeiva-pinchas-samatarer.jpg", "title": {"yi": "מצבה: ר' פנחס אריה הכהן ראפאפארט זצ\"ל (ר' פנחס סאמאטארער)", "en": "Matzeiva: R' Pinchas Aryeh HaKohen Rapoport zt\"l (R' Pinchas Samatarer)"}},
+      {"src": "./photos/matzeiva-pinchas-samatarer.jpg", "title": {"yi": "מצבה: ר' פנחס אריה הכהן ראפופרט זצ\"ל (ר' פנחס סאמאטארער)", "en": "Matzeiva: R' Pinchas Aryeh HaKohen Rapoport zt\"l (R' Pinchas Samatarer)"}},
       {"src": "./photos/matzeiva-pinchas-samatarer-ohel.jpg", "title": {"yi": "דער אוהל פון ר' פנחס סאמאטארער זצ\"ל", "en": "The ohel of R' Pinchas Samatarer zt\"l"}},
       {"src": "./photos/pinchas-samatarer-restoration-plaque.jpg", "title": {"yi": "טאוול: הרחבת אהל הגג מעל ציון הישמח משה והעמדת מקום להדלקת הנרות", "en": "Plaque: expansion of the roof of the Yismach Moshe's ohel and setting up a candle-lighting area"}, "sub": {"yi": "לע\"נ ר' פנחס סאמאטארער זצ\"ל, נדבת נכדו ר' משה דוב בן יכט אייזדארפער", "en": "Next to R' Pinchas Samatarer's kever, l'ilui nishmas R' Pinchas Samatarer zt\"l, donated by his descendant R' Moshe Dov ben Yachet Eisdorfer"}},
     ],
@@ -1220,7 +1220,7 @@
     "rachel-eisdorfer": [
       {"src": "./photos/r-berl-eisdorfer-family.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
       {"src": "./photos/r-berl-eisdorfer-family-indoors.jpg", "title": {"yi": "ר' בערל אייזדארפער הי\"ד און באבע רחל מיט א טאכטער", "en": "R' Berl Eisdorfer הי\"ד and Bubby Rachel with a daughter"}},
-      {"src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "title": {"yi": "זיידע ר' בערל אייזדארפער מיט זיין בן יחיד ר' אברהם יצחק קליין יונגעל", "en": "Zeide R' Berl Eisdorfer with his only son R' Avraham Yitzchak as a little boy"}},
+      {"src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
     ],
     "mordechai-hersh-weiss": [
       {"src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "sub": {"yi": "קרית יואל (ב 12 - 41), נפטר י\"א תשרי תשנ\"ו, בן ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), niftar 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}},
@@ -1300,7 +1300,7 @@
     "dov-eisdorfer": [
       {"src": "./photos/r-berl-eisdorfer-family.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
       {"src": "./photos/r-berl-eisdorfer-family-indoors.jpg", "title": {"yi": "ר' בערל אייזדארפער הי\"ד און באבע רחל מיט א טאכטער", "en": "R' Berl Eisdorfer הי\"ד and Bubby Rachel with a daughter"}},
-      {"src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "title": {"yi": "זיידע ר' בערל אייזדארפער מיט זיין בן יחיד ר' אברהם יצחק קליין יונגעל", "en": "Zeide R' Berl Eisdorfer with his only son R' Avraham Yitzchak as a little boy"}},
+      {"src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
       {"src": "./photos/r-berl-eisdorfer-at-meeting.jpg", "title": {"yi": "זיידע ר' בערל ביי א מיטינג", "en": "Zeide R' Berl at a meeting"}},
       {"src": "./photos/r-berl-eisdorfer-in-shop.jpg", "title": {"yi": "זיידע ר' בערל אין געשעפט מיט זיין שוואגער אהרן שמואל שמולאוויטש", "en": "Zeide R' Berl in the shop with his brother-in-law Aharon Shmuel Shmulevitz"}},
       { src: "./photos/crop_keywest-citizen_1962-10-19_p1_rabbi-slain.jpg", title: { yi: "צייטונג 1962, \"In Vicious Street Attack\" (Key West Citizen)", en: "1962 newspaper, \"In Vicious Street Attack\" (Key West Citizen)" }, sub: { yi: "קי וועסט סיטיזען, 19 אקטאבער 1962, זייט 1, ר׳ בערנארד (דוב) אייזדארפער, 55 יאר אלט", en: "Key West Citizen, Oct 19, 1962, p. 1, Rabbi Bernard (Dov) Eisdorfer, 55" }, url: "https://www.loc.gov/resource/sn83016244/1962-10-19/ed-1/?sp=1" },
@@ -1370,7 +1370,7 @@
       {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}}
     ],
     "z4b": [
-      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבא חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
+      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבע חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
     ],
     "z5a": [
       {"src": "./photos/eimer-bnei-brak-matzeivos.jpg", "title": {"yi": "מצבות: ר' יהושע ז\"ל און אסתר יענטא איימער ע\"ה", "en": "Matzeivos: R' Shia z\"l & Esther Yenta Eimer a\"h"}, "sub": {"yi": "בני ברק", "en": "Bnei Brak"}},
@@ -1396,7 +1396,7 @@
     ],
     "chaim-zafir": [
       {"src": "./photos/matzeiva-chaim-zafir-184.jpg", "title": {"yi": "מצבה: ר' חיים זאפיר ז\"ל", "en": "Matzeiva: R' Chaim Zafir z\"l"}, "sub": {"yi": "קרית יואל (#184), כ\"א סיון תשס\"ד", "en": "Kiryas Yoel (#184), 21 Sivan 5764"}},
-      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבא חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
+      {"src": "./photos/matzeiva-chaya-sarah-zafir-784.jpg", "title": {"yi": "מצבה: באבע חיה שרה זאפיר ע\"ה", "en": "Matzeiva: Baba Chaya Sarah Zafir a\"h"}, "sub": {"yi": "קרית יואל (#784), כ\"ח כסלו תשס\"ב", "en": "Kiryas Yoel (#784), 28 Kislev 5762"}}
     ],
     "e_ap": [
       {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "sub": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999 (נומער 1051442)", "en": "Submitted by Shmuel Berenblut Kehati, 1999 (Item 1051442)"}},
@@ -1749,7 +1749,7 @@
     "matzeiva-1893.jpg": { id: "shlomo-zev-breuer", yi: "ר' חיים יוסף ברייער ז\"ל", en: "R' Chaim Yosef Breier z\"l" },
     "matzeiva-1468.jpg": { id: "moshe-bracha-breuer", yi: "ר' אברהם ברייער ז\"ל", en: "R' Avraham Breier z\"l" },
     "matzeiva-10099.jpg": { id: "moshe-bracha-breuer", yi: "ר' משה ברייער ז\"ל", en: "R' Moshe Breier z\"l" },
-    "matzeiva-chaya-sarah-zafir-784.jpg": { id: "chaim-zafir", yi: "באבא חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" },
+    "matzeiva-chaya-sarah-zafir-784.jpg": { id: "chaim-zafir", yi: "באבע חיה שרה זאפיר ע\"ה", en: "Baba Chaya Sarah Zafir a\"h" },
     "matzeiva-laks-1793.jpg": { id: "avraham-david-laks", yi: "המקובל ר' אברהם דוד לאקס הי\"ד", en: "Mekubal R' Avraham David Laks הי\"ד" }
   };
   function galleryLinkLabel(g, id) {
@@ -2191,7 +2191,7 @@
     var normSrc = function (u) { return String(u || "").split("?")[0].replace(/^\.\//, "").replace(/(^|\/)av-/, "$1"); };
     var shownSrc = {};
     // New round-avatar portraits whose full booklet page is already in this pop-up: keep them in the header only, not as big boxes.
-    var HEADER_ONLY = { "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] };
+    var HEADER_ONLY = { "avraham-yitzchak-eisdorfer": ["photos/av-avraham-yitzchak-eisdorfer.jpg"], "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] };
     (HEADER_ONLY[d.id] || []).forEach(function (u) { shownSrc[normSrc(u)] = true; });
     var px = POPUP_PHOTOS[d.id];
     if (px) {
@@ -2439,7 +2439,7 @@
     { type: "yahrzeit", open: "chaim-waldman", m: "Iyyar", d: 27, name: { yi: "יעקב (יאקאב) דייטש ז\"ל", en: "Yakov (Jakob) Deutsch z\"l" }, heb: { yi: "כ\"ז אייר", en: "27 Iyar" }, note: { yi: "טאטע פון יהודית (דייטש) וואלדמאן", en: "Father of Yides (Deutsch) Waldman" } },
     { type: "birthday", open: "chaim-waldman", m: "Iyyar", d: 17, name: { yi: "מינדל דייטש (באש) ע\"ה", en: "Mindel Deutsch (Basch) a\"h" }, heb: { yi: "י\"ז אייר", en: "17 Iyar" }, born: 5651, note: { yi: "מאמע פון יהודית (דייטש) וואלדמאן", en: "Mother of Yides (Deutsch) Waldman" } },
     { type: "birthday", open: "yosef-greenbaum", m: "Tishrei", d: 11, name: { yi: "ר' יוסף גרינבוים ז\"ל", en: "R' Yosef Greenbaum z\"l" }, heb: { yi: "י\"א תשרי", en: "11 Tishrei" }, born: 5615 },
-    { type: "yahrzeit", open: "yosef-greenbaum", m: "Tamuz", d: 25, name: { yi: "ר' יוסף גרינבוים ז\"ל", en: "R' Yosef Greenbaum z\"l" }, heb: { yi: "כ\"ה תמוז", en: "25 Tamuz" } },
+    { type: "yahrzeit", open: "yosef-greenbaum", m: "Tamuz", d: 25, name: { yi: "ר' יוסף גרינבוים ז\"ל", en: "R' Yosef Greenbaum z\"l" }, heb: { yi: "כ\"ה תמוז", en: "25 Tammuz" } },
     { type: "birthday", open: "yosef-greenbaum", m: "Iyyar", d: 18, name: { yi: "ראזא פרומעט רחל גרינבוים (בראון) ע\"ה", en: "Roza Frimet Rachel Greenbaum (Braun) a\"h" }, heb: { yi: "י\"ח אייר", en: "18 Iyar" }, born: 5613 },
     { type: "yahrzeit", open: "mordechai-grunbaum", m: "Tishrei", d: 16, name: { yi: "מרדכי (מארצעל) גרינבוים ז\"ל", en: "Mordechai (Marczell) Grünbaum z\"l" }, heb: { yi: "ט\"ז תשרי", en: "16 Tishrei" } },
     { type: "birthday", open: "e_ap", m: "Kislev", d: 11, name: { yi: "שבע (ראזענבוים) אייזדארפער הי\"ד", en: "Sheva (Rosenbaum) Eisdorfer הי\"ד" }, heb: { yi: "י\"א כסלו", en: "11 Kislev" }, born: 5641 },
