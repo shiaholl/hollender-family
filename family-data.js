@@ -411,10 +411,11 @@
         "en": "Williamsburg, NY"
       },
       "siblings": [
-        {
-          "yi": "יענקל",
-          "en": "Yankel"
-        }
+        { "yi": "העניא (קליין) ע\"ה", "en": "Henya (Klein) a\"h" },
+        { "yi": "חנה (צייגער)", "en": "Chana (Tzeiger)" },
+        { "yi": "רוחי (גלאזער)", "en": "Ruchy (Glazer)" },
+        { "yi": "אליעזר וואלף", "en": "Eliezer Volf" },
+        { "yi": "יענקל", "en": "Yankel" }
       ],
       "story": {
         "yi": "זיין ווייב חיה רבקה (איימער) איז פון בני ברק.",
@@ -438,10 +439,10 @@
         "en": "Bnei Brak, Williamsburg, NY"
       },
       "siblings": [
-        {
-          "yi": "פייגי (מיללער)",
-          "en": "Faigy (Miller)"
-        }
+        { "yi": "אברהם הערש (בארא פארק)", "en": "Avrum Hersh (Boro Park)" },
+        { "yi": "בערל (ארץ ישראל, צווילינג מיט פייגי)", "en": "Berel (Israel, twin with Faigy)" },
+        { "yi": "פייגי (מיללער, צווילינג מיט בערל)", "en": "Faigy (Miller, twin with Berel)" },
+        { "yi": "מרדכי (ארץ ישראל)", "en": "Mordechai (Israel)" }
       ]
     },
     {
