@@ -42,7 +42,14 @@
     {"id": "x29", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "caption": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999", "en": "Submitted by Shmuel Berenblut Kehati, 1999"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x30", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-2.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד: פנחס אברהם אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: Pinkas Abraham Eisdorfer הי\"ד"}, "caption": {"yi": "געב' 1881 אילניצע, געוואוינט אין אוזשהאראד", "en": "b. 1881 Ilnice, lived in Uzhorod"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x31", "kind": "documents", "src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "people": ["e_ap"], "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "caption": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן 2016", "en": "Lived in Debrecen, submitted 2016"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
-    {"id": "x38", "kind": "portraits", "src": "./photos/ruchel-weber.jpg", "people": ["weber-yichus"], "title": {"yi": "רחל וועבער ע\"ה", "en": "Ruchel Weber a\"h"}, "caption": {"yi": "ווייב פון ר' אברהם יודא וועבער", "en": "Wife of R' Avraham Yuda Weber"}, "branch": {"yi": "וועבער", "en": "Weber"}}
+    {"id": "x38", "kind": "portraits", "src": "./photos/ruchel-weber.jpg", "people": ["weber-yichus"], "title": {"yi": "רחל וועבער ע\"ה", "en": "Ruchel Weber a\"h"}, "caption": {"yi": "ווייב פון ר' אברהם יודא וועבער", "en": "Wife of R' Avraham Yuda Weber"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x40", "kind": "portraits", "src": "./photos/avraham-yuda-weber.jpg", "people": ["weber-yichus"], "title": {"yi": "ר' אברהם יודא וועבער ז\"ל", "en": "R' Avraham Yuda Weber z\"l"}, "caption": {"yi": "טאטע פון באבע יכט אייזדארפער (וועבער), פון דעם אייזדארפער ספר זכרון", "en": "Father of Bubby Yachet Eisdorfer (Weber), from the Eisdorfer memorial booklet"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x41", "kind": "portraits", "src": "./photos/yisrael-weber-bekescsaba.jpg", "people": ["w_ys"], "title": {"yi": "ר' ישראל וועבער ז\"ל פון בעקעס-טשאבע", "en": "R' Yisrael Weber z\"l of Bekescsaba"}, "caption": {"yi": "טאטע פון ר' אברהם יודא וועבער ז\"ל, פון דעם אייזדארפער ספר זכרון", "en": "Father of R' Avraham Yuda Weber z\"l, from the Eisdorfer memorial booklet"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x42", "kind": "portraits", "src": "./photos/asher-zabel.jpg", "people": ["w_ys"], "title": {"yi": "ר' אשר זאבעל ז\"ל", "en": "R' Asher Zabel z\"l"}, "caption": {"yi": "טאטע פון גענענדל וועבער און שווער פון ר' ישראל וועבער, פון דעם אייזדארפער ספר זכרון", "en": "Father of Genendel Weber and father-in-law of R' Yisrael Weber, from the Eisdorfer memorial booklet"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x43", "kind": "matzeivos", "src": "./photos/yisrael-weber-matzeiva.jpg", "people": ["yw-sib-yisrael"], "title": {"yi": "מצבה: ישראל וועבער ז\"ל", "en": "Matzeiva: Yisrael Weber z\"l"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, י' אייר תשס\"ד", "en": "Kiryas Pupa Cemetery, Ossining, NY, 10 Iyar 5764"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x44", "kind": "matzeivos", "src": "./photos/esther-weber-matzeiva.jpg", "people": ["yw-sib-yisrael"], "title": {"yi": "מצבה: אסתר (ווייס) וועבער ע\"ה", "en": "Matzeiva: Esther (Weiss) Weber a\"h"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"א אייר תשס\"א", "en": "Kiryas Pupa Cemetery, Ossining, NY, 21 Iyar 5761"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x45", "kind": "matzeivos", "src": "./photos/avraham-yuda-weber-matzeiva.jpg", "people": ["weber-yichus"], "title": {"yi": "מצבה: ר' אברהם יודא וועבער ז\"ל", "en": "Matzeiva: R' Avraham Yuda Weber z\"l"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"ח תמוז תש\"ע", "en": "Kiryas Pupa Cemetery, Ossining, NY, 28 Tammuz 5770"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x46", "kind": "matzeivos", "src": "./photos/drezil-rosenbaum-matzeiva.jpg", "people": ["e_ap"], "title": {"yi": "מצבה: דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Matzeiva: Drezil (Friedman) Rosenbaum a\"h"}, "caption": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, ה' אדר א' תרפ\"ז", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, 5 Adar I 5687"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
   ];
   // Gallery (בילדער) is strictly historical photos, archival documents and matzeivos.
   var MODERN_GALLERY = ["avrum-yitzchok.jpg", "yisroel-yosef-hollender.jpg", "mordechai-hollender.jpg", "esther-yenta-hollender.jpg", "shmuel-yoel-eisdorfer.jpg", "shimon-eisdorfer.jpg", "yaakov-yosef-eisdorfer.jpg", "chaim-zanvil-hollender.jpg", "moshe-hollender.jpg", "elyakim-tzvi-hollender.jpg", "hershy-henny-yitty.jpg", "moshe-avrum-chaim-group.jpg", "eisdorfer-brothers-group.jpg"];
@@ -107,6 +114,7 @@
     "frimet-hollender": pic("frimet-hollender.jpg", "באבע פרומעט האללענדער", "Baba Frimet Hollender"),
     "w1": pic("yachet-eisdorfer.jpg", "באבע יכט אייזדארפער", "Baba Yachet Eisdorfer"),
     "w2": pic("ruchel-weber.jpg", "רחל וועבער", "Ruchel Weber"),
+    "w_ys": pic("av-yisrael-weber-bekescsaba.jpg", "ר' ישראל וועבער ז\"ל", "R' Yisrael Weber z\"l"),
     "e3a": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "dov-eisdorfer": pic("av-dov-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "h8e": pic("noda-biyehuda-portrait.jpg", "בעל נודע ביהודה (גראווירונג)", "The Noda BiYehuda (18th-c. engraving)")
@@ -1158,14 +1166,14 @@
     "aye-sib-rivka": { id: "aye-sib-rivka", branch: "eisdorfer", name: { yi: "רבקה (פערלשטיין)", en: "Rivka (Perlstein)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, dates: { yi: "געבוירן תש\"ד (1944) אין דעברעצין · חתונה תשכ\"ג (1963) אין ברוקלין", en: "Born 1944 in Debrecen · married 1963 in Brooklyn" }, towns: { yi: "דעברעצין, אונגארן → ברוקלין, ניו יארק", en: "Debrecen, Hungary → Brooklyn, NY" }, story: { yi: "טאכטער פון ר' דוב הי\"ד און באבע רחל (לעבאוויטש) אייזדארפער, געבוירן אין דעברעצין אין 1944.", en: "Daughter of R' Dov הי\"ד and Bubby Rachel (Lebovits) Eisdorfer, born in Debrecen in 1944." } },
     "aye-sib-elisheva": { id: "aye-sib-elisheva", branch: "eisdorfer", name: { yi: "אלישבע (קורץ)", en: "Shavy (Kurtz)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, towns: { yi: "קווינס, ניו יארק", en: "Queens, NY" }, story: { yi: "טאכטער פון ר' דוב הי\"ד און באבע רחל (לעבאוויטש) אייזדארפער.", en: "Daughter of R' Dov הי\"ד and Bubby Rachel (Lebovits) Eisdorfer." } },
     "aye-sib-leah": { id: "aye-sib-leah", branch: "eisdorfer", name: { yi: "לאה (שענפעלד)", en: "Leah (Schonfeld)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, dates: { yi: "געבוירן תשי\"ג (1953) אין ברוקלין", en: "Born 1953 in Brooklyn" }, towns: { yi: "ברוקלין, ניו יארק", en: "Brooklyn, NY" }, story: { yi: "טאכטער פון ר' דוב הי\"ד און באבע רחל (לעבאוויטש) אייזדארפער, געבוירן אין ברוקלין אין 1953.", en: "Daughter of R' Dov הי\"ד and Bubby Rachel (Lebovits) Eisdorfer, born in Brooklyn in 1953." } },
-    "yw-sib-yisrael": { id: "yw-sib-yisrael", branch: "eisdorfer", name: { yi: "ישראל וועבער ז\"ל", en: "Yisrael Weber z\"l" }, role: { yi: "ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Brother of Bubby Yachet Eisdorfer (Weber)" }, towns: { yi: "ברוקלין, ניו יארק", en: "Brooklyn, NY" }, story: { yi: "זון פון ר' אברהם יודא און רחל (טעללער) וועבער.", en: "Son of R' Avraham Yuda and Ruchel (Teller) Weber." } },
+    "yw-sib-yisrael": { id: "yw-sib-yisrael", branch: "eisdorfer", name: { yi: "ישראל וועבער ז\"ל", en: "Yisrael Weber z\"l" }, role: { yi: "ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Brother of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "נפטר י' אייר תשס\"ד (1 מאי 2004)", en: "Passed away 10 Iyar 5764 (May 1, 2004)" }, towns: { yi: "ברוקלין, ניו יארק · באערדיגט אין קרית פאפא בית החיים, אסינינג, ניו יארק", en: "Brooklyn, NY · buried at Kiryas Pupa Cemetery, Ossining, NY" }, story: { yi: "זון פון ר' אברהם יודא און רחל (טעללער) וועבער. זיין ווייב אסתר (ווייס) וועבער ע\"ה איז נפטר געווארן כ\"א אייר תשס\"א (14 מאי 2001), און זי ליגט אויך אין קרית פאפא בית החיים, אסינינג, ניו יארק.", en: "Son of R' Avraham Yuda and Ruchel (Teller) Weber. His wife Esther (Weiss) Weber a\"h passed away 21 Iyar 5761 (May 14, 2001), and she is also buried at Kiryas Pupa Cemetery, Ossining, NY." } },
     "yw-sib-genendel": { id: "yw-sib-genendel", branch: "eisdorfer", name: { yi: "גענענדל (אלטמאן)", en: "Genendel (Altman)" }, role: { yi: "שוועסטער פון באבע יכט אייזדארפער (וועבער)", en: "Sister of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תש\"ל (1970) אין ברוקלין", en: "Married 1970 in Brooklyn" }, namesake: { yi: "הייסט נאך איר באבע גענענדל, די ווייב פון ר' ישראל וועבער", en: "Named after her grandmother Genendel, the wife of R' Yisrael Weber" }, story: { yi: "טאכטער פון ר' אברהם יודא און רחל (טעללער) וועבער.", en: "Daughter of R' Avraham Yuda and Ruchel (Teller) Weber." } },
     "yw-sib-yechezkel": { id: "yw-sib-yechezkel", branch: "eisdorfer", name: { yi: "יחזקאל משולם וועבער", en: "Yechezkel Meshulam Weber" }, role: { yi: "ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Brother of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תשל\"ח (1978) אין מאנהעטן", en: "Married 1978 in Manhattan" }, story: { yi: "זון פון ר' אברהם יודא און רחל (טעללער) וועבער.", en: "Son of R' Avraham Yuda and Ruchel (Teller) Weber." } }
   });
   Object.assign(FAMILIES, {
     "aye-sib-rivka": { spouse: { yi: "מאיר יחיאל פערלשטיין", en: "Meir Yechiel Perlstein" } },
     "aye-sib-leah": { spouse: { yi: "שמעון זעליג שענפעלד", en: "Shimon Zelig Schonfeld" } },
-    "yw-sib-yisrael": { spouse: { yi: "אסתר (ווייס)", en: "Esther (Weiss)" } },
+    "yw-sib-yisrael": { spouse: { yi: "אסתר (ווייס) וועבער ע\"ה", en: "Esther (Weiss) Weber a\"h" } },
     "yw-sib-genendel": { spouse: { yi: "יצחק אלטמאן", en: "Yitzchak Altman" } },
     "yw-sib-yechezkel": { spouse: { yi: "מרים (וואלדמאן)", en: "Miriam (Waldman)" } }
   });
@@ -1221,6 +1229,8 @@
     ],
     "weber-yichus": [
       { src: "./photos/ruchel-weber.jpg", title: { yi: "רחל וועבער", en: "Ruchel Weber" } },
+      { src: "./photos/avraham-yuda-weber.jpg", title: { yi: "ר' אברהם יודא וועבער ז\"ל", en: "R' Avraham Yuda Weber z\"l" }, sub: { yi: "פון דעם אייזדארפער ספר זכרון", en: "From the Eisdorfer memorial booklet" } },
+      { src: "./photos/avraham-yuda-weber-matzeiva.jpg", title: { yi: "מצבה: ר' אברהם יודא וועבער ז\"ל", en: "Matzeiva: R' Avraham Yuda Weber z\"l" }, sub: { yi: "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"ח תמוז תש\"ע (10 יולי 2010)", en: "Kiryas Pupa Cemetery, Ossining, NY, 28 Tammuz 5770 (July 10, 2010)" } },
     ],
     "getzil-sarah-hollender": [
       { src: "./photos/matzeiva-getzil-hollender.jpg", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" } },
@@ -1352,8 +1362,11 @@
     "e_ap": [
       {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-1.jpg", "title": {"yi": "יד ושם דף עד: ר' אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: R' Avraham Pinchas Eisdorfer הי\"ד"}, "sub": {"yi": "איינגעגעבן דורך שמואל בערנבלוט קהתי, 1999 (נומער 1051442)", "en": "Submitted by Shmuel Berenblut Kehati, 1999 (Item 1051442)"}},
       {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-2.jpg", "title": {"yi": "יד ושם דף עד: פנחס אברהם אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony: Pinkas Abraham Eisdorfer הי\"ד"}, "sub": {"yi": "געב' 1881 אילניצע, געוואוינט אין אוזשהאראד, איינגעגעבן דורך אברהם פנחס אייזדארפער (נומער 1287666)", "en": "b. 1881 Ilnice, lived in Uzhorod, submitted by Avraham Pinchas Eisdorfer (Item 1287666)"}},
-      {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "sub": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן דורך מלכה לענסער, 2016 (נומער 13258466)", "en": "Lived in Debrecen, submitted by Malky Lencz, 2016 (Item 13258466)"}}
-    ]
+      {"src": "./photos/yv-avraham-pinchas-eisdorfer-pot-3.jpg", "title": {"yi": "יד ושם דף עד (זכרון קדושים): אברהם פנחס אייזדארפער הי\"ד", "en": "Yad Vashem Page of Testimony (Zichron Kedoshim): Avrohom Pinchus Eisdorfer הי\"ד"}, "sub": {"yi": "געוואוינט אין דעברעצין, איינגעגעבן דורך מלכה לענסער, 2016 (נומער 13258466)", "en": "Lived in Debrecen, submitted by Malky Lencz, 2016 (Item 13258466)"}},
+      {"src": "./photos/drezil-rosenbaum-matzeiva.jpg", "title": {"yi": "מצבה: דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Matzeiva: Drezil (Friedman) Rosenbaum a\"h"}, "sub": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, ה' אדר א' תרפ\"ז (7 פעברואר 1927)", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, 5 Adar I 5687 (February 7, 1927)"}}
+    ],
+    "yw-sib-yisrael": [{"src": "./photos/yisrael-weber-matzeiva.jpg", "title": {"yi": "מצבה: ישראל וועבער ז\"ל", "en": "Matzeiva: Yisrael Weber z\"l"}, "sub": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, י' אייר תשס\"ד (1 מאי 2004)", "en": "Kiryas Pupa Cemetery, Ossining, NY, 10 Iyar 5764 (May 1, 2004)"}}, {"src": "./photos/esther-weber-matzeiva.jpg", "title": {"yi": "מצבה: אסתר (ווייס) וועבער ע\"ה", "en": "Matzeiva: Esther (Weiss) Weber a\"h"}, "sub": {"yi": "זיין ווייב, קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"א אייר תשס\"א (14 מאי 2001)", "en": "His wife, Kiryas Pupa Cemetery, Ossining, NY, 21 Iyar 5761 (May 14, 2001)"}}],
+    "w_ys": [{"src": "./photos/yisrael-weber-bekescsaba.jpg", "title": {"yi": "ר' ישראל וועבער ז\"ל פון בעקעס-טשאבע", "en": "R' Yisrael Weber z\"l of Bekescsaba"}, "sub": {"yi": "פון דעם אייזדארפער ספר זכרון", "en": "From the Eisdorfer memorial booklet"}}, {"src": "./photos/asher-zabel.jpg", "title": {"yi": "ר' אשר זאבעל ז\"ל", "en": "R' Asher Zabel z\"l"}, "sub": {"yi": "טאטע פון גענענדל וועבער, פון דעם אייזדארפער ספר זכרון", "en": "Father of Genendel Weber, from the Eisdorfer memorial booklet"}}],
   };
 
   // ---------- clickable person names (Stories, Photos, Map) ----------
@@ -1409,7 +1422,7 @@
     return arr;
   }
   function isWordChar(c) { return !!c && /[A-Za-z0-9֐-׿]/.test(c); }
-  function linkable(id) { return !!(person(id) || sibling(id) || chainNodes[id] || AVATARS[id]); }
+  function linkable(id) { return !!(person(id) || sibling(id) || chainNodes[id] || AVATARS[id] || EXTRA_PEOPLE[id]); }
   function personLinks(text) {
     text = String(text == null ? "" : text);
     var idx = nameIndex(), out = "", i = 0;
@@ -1479,6 +1492,7 @@
     var n = chainNodes[id];
     if (n) return t(n.name).replace(/^★\s*/, "");
     if (AVATARS[id]) return t(AVATARS[id].alt);
+    if (EXTRA_PEOPLE[id]) return t(EXTRA_PEOPLE[id].name);
     return id;
   }
   function galleryPeople(g) {
@@ -2200,6 +2214,10 @@
     { type: "yahrzeit", open: "fraida-breuer", m: "Nisan", d: 9, name: { yi: "ר' שמחה וואלדמאן ז\"ל", en: "R' Simcha Waldman z\"l" }, heb: { yi: "ט' ניסן", en: "9 Nissan" }, note: { yi: "ברודער פון באבע פריידא", en: "Brother of Baba Fraida" } },
     {"type": "yahrzeit", "open": "mordechai-hersh-weiss", "m": "Tishrei", "d": 11, "name": {"yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "heb": {"yi": "י\"א תשרי", "en": "11 Tishrei"}, "note": {"yi": "טאטע פון באבע פרומעט (ווייס)", "en": "Father of Baba Frimet (Weiss)"}},
     {"type": "yahrzeit", "open": "mordechai-hersh-weiss", "m": "Sivan", "d": 11, "name": {"yi": "בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "heb": {"yi": "י\"א סיון", "en": "11 Sivan"}, "note": {"yi": "מאמע פון באבע פרומעט (ווייס)", "en": "Mother of Baba Frimet (Weiss)"}},
+    {"type": "yahrzeit", "open": "yw-sib-yisrael", "m": "Iyyar", "d": 10, "name": {"yi": "ישראל וועבער ז\"ל", "en": "Yisrael Weber z\"l"}, "heb": {"yi": "י' אייר", "en": "10 Iyar"}, "note": {"yi": "ברודער פון באבע יכט אייזדארפער (וועבער)", "en": "Brother of Bubby Yachet Eisdorfer (Weber)"}},
+    {"type": "yahrzeit", "open": "yw-sib-yisrael", "m": "Iyyar", "d": 21, "name": {"yi": "אסתר (ווייס) וועבער ע\"ה", "en": "Esther (Weiss) Weber a\"h"}, "heb": {"yi": "כ\"א אייר", "en": "21 Iyar"}, "note": {"yi": "ווייב פון ישראל וועבער ז\"ל", "en": "Wife of Yisrael Weber z\"l"}},
+    {"type": "yahrzeit", "open": "weber-yichus", "m": "Tamuz", "d": 28, "name": {"yi": "ר' אברהם יודא וועבער ז\"ל", "en": "R' Avraham Yuda Weber z\"l"}, "heb": {"yi": "כ\"ח תמוז", "en": "28 Tammuz"}, "note": {"yi": "טאטע פון באבע יכט אייזדארפער (וועבער)", "en": "Father of Bubby Yachet Eisdorfer (Weber)"}},
+    {"type": "yahrzeit", "open": "e_ap", "m": "Adar1", "d": 5, "name": {"yi": "דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Drezil (Friedman) Rosenbaum a\"h"}, "heb": {"yi": "ה' אדר א'", "en": "5 Adar I"}, "note": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד"}},
   ];
   // ---------- ASS44: Dates tab grouped by steady Hebrew months (Tishrei to Elul), no Gregorian months, no ages ----------
   var HEB_MONTH_ORDER = [

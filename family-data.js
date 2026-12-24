@@ -1035,7 +1035,7 @@
       gen: 6,
       name: { yi: "ר' אברהם יודא און רחל (טעללער) וועבער", en: "R' Avraham Yuda & Ruchel (Teller) Weber" },
       role: { yi: "עלטער-עלטער-זיידע און באבע (וועבער / פאפא)", en: "2x Great-grandparents (Weber / Pupa)" },
-      dates: { yi: "רחל (טעללער): געבוירן 1925 אין נאפקאר, אונגארן · נפ' תמוז תשע\"ח (יולי 2018) אין ברוקלין", en: "Ruchel (Teller): born 1925 in Napkor, Hungary · passed away July 2018 in Brooklyn" },
+      dates: { yi: "ר' אברהם יודא ז\"ל: נפ' כ\"ח תמוז תש\"ע (10 יולי 2010), באערדיגט אין קרית פאפא בית החיים, אסינינג, ניו יארק · רחל (טעללער): געבוירן 1925 אין נאפקאר, אונגארן · נפ' תמוז תשע\"ח (יולי 2018) אין ברוקלין", en: "R' Avraham Yuda z\"l: passed away 28 Tammuz 5770 (July 10, 2010), buried at Kiryas Pupa Cemetery, Ossining, NY · Ruchel (Teller): born 1925 in Napkor, Hungary · passed away July 2018 in Brooklyn" },
       towns: { yi: "פאפא (אונגארן) → קראקא → פראג → טרויעס", en: "Pupa (Hungary) → Krak\xF3w → Prague → Troyes" },
       tzadik: true,
       story: {
