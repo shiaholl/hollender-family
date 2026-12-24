@@ -935,3 +935,8 @@ span.inline-person{border-radius:2px}
   .tracks.beside .card .nm, .tracks.beside .pair .card .nm, .tracks.beside .tracks.beside .pair .card .nm, .tracks.gp-tracks .pair .card .nm{font-size:8.5px!important}
   .tracks.beside .track .card, .tracks.gp-tracks .pair .card{padding-inline:2px}
 }
+
+/* ASS73: the Rosenbaum card sits under e_km in its own track; on narrow screens the pair above stacks, so stack these two tracks too */
+@media (max-width:1100px){
+  .tracks.stack-narrow{display:flex!important;flex-direction:column!important;gap:8px}
+}

@@ -2114,8 +2114,8 @@
                         "en": "Ungvar (Uzhhorod) & Yankowitz"
                       },
                       "story": {
-                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער הי\"ד, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ, געבוירן יאנואר 1881 אין אילניצע. זיין ווייב שבע (ראזענבוים) אייזדארפער הי\"ד איז געבוירן געווארן כ' נאוועמבער 1880 (י\"א כסלו תרמ\"א) אין אלשא-האראסטא / אילניצע. זיי האבן חתונה געהאט דעם 17טן פעברואר 1902 (י' אדר א' תרס\"ב) אין אילניצע, און ביידע זענען אומגעקומען צוזאמען דעם 19טן מאי 1944 אין אוישוויץ. זייער אור-אייניקל שבע רבקה חיה ע\"ה הייסט נאך שבע. שבע'ס עלטערן זענען געווען ר' ישעיה מנחם מענדל ראזענבוים (געבוירן ארום 1847, נפטר ו' אייר תרפ\"ד, 10 מאי 1924, אין אילניצע) און דרעזיל (פריעדמאן) (געבוירן ארום 1850, נפטר ה' אדר א' תרפ\"ז, 7 פעברואר 1927, אין דאמאץ), א טאכטער פון ר' אברהם אליהו און איטא. דרעזיל איז נפטר געווארן אין 1927 אין דאמאץ, ווען זי איז געקומען באזוכן איר טאכטער לאה רחל ווייס. אין דאמאץ האבן געוואוינט נאר צוויי אידישע משפחות און עס איז נישט געווען קיין אידישער בית החיים, האט מען איר באערדיגט אינדרויסן פון דעם פארקאן פונעם בית החיים. אין 1989 האבן איר אייניקל שרה (אייזדארפער) לאנדא און איר מאן אברהם צבי לאנדא פון ניו יארק געפונען די מצבה און איר צוריק אויפגעשטעלט אזוי ווי זי שטייט היינט. דאס איז די איינציגסטע אידישע מצבה אין דעם דארף. ר' ישעיה מנחם מענדל איז געווען א זון פון ר' שמואל און הני ליבא ראזענבוים.",
-                        "en": "R' Avraham Pinchas Eisdorfer הי\"ד, Marbitz Torah in Ungvar and earlier shochet in Yankowitz, born January 1881 in Iloncza. His wife Sheva (Rosenbaum) Eisdorfer הי\"ד was born November 20, 1880 (11 Kislev 5641) in Alsó-Harasztó / Iloncza. They married on February 17, 1902 (10 Adar I 5662) in Iloncza, and both were murdered together on May 19, 1944 in Auschwitz. Their great-granddaughter Sheva Rivkah Chaya a\"h is named after Sheva. Sheva's parents were R' Yeshaya Menachem Mendel Rosenbaum (born about 1847, niftar 6 Iyar 5684, May 10, 1924, in Ilnice) and Drezil (Friedman) (born about 1850, niftar 5 Adar I 5687, February 7, 1927, in Damoc), a daughter of R' Avraham Eliyahu and Yitta. Drezil passed away in 1927 in Damack, while she was visiting her daughter Leah Rachel Weiss. Only two Jewish families lived in Damack and there was no Jewish cemetery, so she was buried outside the fence of the cemetery. In 1989 her granddaughter Sarah (Eisdorfer) Landau and her husband Avraham Tzvi Landau of New York found the matzeiva and rebuilt it the way it stands today. It is the only Jewish gravestone in that village. R' Yeshaya Menachem Mendel was a son of R' Shmuel and Hani Lieba Rosenbaum."
+                        "yi": "הגה\"צ ר' אברהם פנחס אייזדארפער הי\"ד, מרביץ תורה בק\"ק אונגוואר און פריער שוחט ובודק אין יענקאוויטץ, געבוירן יאנואר 1881 אין אילניצע. זיין ווייב שבע (ראזענבוים) אייזדארפער הי\"ד איז געבוירן געווארן כ' נאוועמבער 1880 (י\"א כסלו תרמ\"א) אין אלשא-האראסטא / אילניצע. זיי האבן חתונה געהאט דעם 17טן פעברואר 1902 (י' אדר א' תרס\"ב) אין אילניצע, און ביידע זענען אומגעקומען צוזאמען דעם 19טן מאי 1944 אין אוישוויץ. זייער אור-אייניקל שבע רבקה חיה ע\"ה הייסט נאך שבע. שבע'ס עלטערן זענען געווען ר' ישעיה מנחם מענדל ראזענבוים און דרעזיל (פריעדמאן) ראזענבוים ע\"ה, און די מעשה פון דרעזיל'ס איינציגע מצבה אין דאמאץ שטייט אין זייער אייגענעם קארטל.",
+                        "en": "R' Avraham Pinchas Eisdorfer הי\"ד, Marbitz Torah in Ungvar and earlier shochet in Yankowitz, born January 1881 in Iloncza. His wife Sheva (Rosenbaum) Eisdorfer הי\"ד was born November 20, 1880 (11 Kislev 5641) in Alsó-Harasztó / Iloncza. They married on February 17, 1902 (10 Adar I 5662) in Iloncza, and both were murdered together on May 19, 1944 in Auschwitz. Their great-granddaughter Sheva Rivkah Chaya a\"h is named after Sheva. Sheva's parents were R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum, and the story of Drezil's lone matzeiva in Damack is told on their own card."
                       },
                       "siblingsTitle": {"yi": "געשוויסטער פון שבע (ראזענבוים)", "en": "Siblings of Sheva (Rosenbaum)"},
                       "siblings": [
@@ -2158,50 +2158,81 @@
                 ]
               },
               {
-                "pair": [
-                  {
-                    "key": "e_km",
-                    "name": {
-                      "yi": "ר' קלונימוס מאיר, ר' אליהו צבי, ר' נתן אברהם אייזדארפער",
-                      "en": "R' Kalonymus Meir, R' Eliyahu Tzvi, R' Nosson Avraham Eisdorfer"
-                    },
-                    "tag": {
-                      "yi": "יולניצא · 3 דורות",
-                      "en": "Yulnitza · 3 gens"
-                    },
-                    "detail": {
-                      "role": {
-                        "yi": "די עלטערע אייזדארפער דורות (עמוד 1 אין זכרון-בוך)",
-                        "en": "Earlier Eisdorfer paternal generations (Memorial Book p. 1)"
+                "tracks": [
+                  [
+                    { "node": {
+                      "key": "e_km",
+                      "name": {
+                        "yi": "ר' קלונימוס מאיר, ר' אליהו צבי, ר' נתן אברהם אייזדארפער",
+                        "en": "R' Kalonymus Meir, R' Eliyahu Tzvi, R' Nosson Avraham Eisdorfer"
                       },
-                      "town": {
-                        "yi": "יולניצא, קארפאטן",
-                        "en": "Yulnitza, Carpathian Ruthenia"
+                      "tag": {
+                        "yi": "יולניצא · 3 דורות",
+                        "en": "Yulnitza · 3 gens"
                       },
-                      "story": {
-                        "yi": "דריי עלטערע דורות פון דער אייזדארפער משפחה אויף עמוד 1 פונעם זכרון-בוך: ר' אברהם פנחס בן הרה\"ח ר' קלונימוס מאיר ז\"ל מיולניצא, בן הרה\"ח ר' אליהו צבי ז\"ל, בן הרה\"ח ר' נתן אברהם ז\"ל. ר' קלונימוס מאיר'ס ווייב איז געווען רבקה (פריעדמאן), די מאמע פון ר' אברהם פנחס.",
-                        "en": "Three earlier Eisdorfer paternal generations recorded on page 1 of the memorial book: R' Avraham Pinchas, son of R' Kalonymus Meir of Yulnitza, son of R' Eliyahu Tzvi, son of R' Nosson Avraham Eisdorfer. R' Kalonymus Meir's wife was Rivka (Friedman), the mother of R' Avraham Pinchas."
+                      "detail": {
+                        "role": {
+                          "yi": "די עלטערע אייזדארפער דורות (עמוד 1 אין זכרון-בוך)",
+                          "en": "Earlier Eisdorfer paternal generations (Memorial Book p. 1)"
+                        },
+                        "town": {
+                          "yi": "יולניצא, קארפאטן",
+                          "en": "Yulnitza, Carpathian Ruthenia"
+                        },
+                        "story": {
+                          "yi": "דריי עלטערע דורות פון דער אייזדארפער משפחה אויף עמוד 1 פונעם זכרון-בוך: ר' אברהם פנחס בן הרה\"ח ר' קלונימוס מאיר ז\"ל מיולניצא, בן הרה\"ח ר' אליהו צבי ז\"ל, בן הרה\"ח ר' נתן אברהם ז\"ל. ר' קלונימוס מאיר'ס ווייב איז געווען רבקה (פריעדמאן), די מאמע פון ר' אברהם פנחס.",
+                          "en": "Three earlier Eisdorfer paternal generations recorded on page 1 of the memorial book: R' Avraham Pinchas, son of R' Kalonymus Meir of Yulnitza, son of R' Eliyahu Tzvi, son of R' Nosson Avraham Eisdorfer. R' Kalonymus Meir's wife was Rivka (Friedman), the mother of R' Avraham Pinchas."
+                        }
                       }
-                    }
-                  },
-                  {
-                    "key": "e5",
-                    "name": {
-                      "yi": "ר' משה לאקס ז\"ל",
-                      "en": "R' Moshe Laks z\"l"
-                    },
-                    "detail": {
-                      "role": {
-                        "yi": "טאטע פון לאה לעבאוויטש",
-                        "en": "Father of Leah Lebovits"
+                    } },
+                    { "node": {
+                      "key": "e_ros",
+                      "name": {
+                        "yi": "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל און דרעזיל (פריעדמאן) ע\"ה",
+                        "en": "R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum"
                       },
-                      "story": {
-                        "yi": "דאס זכרון-בוך שרייבט אז ער איז געווען מגזע הגה\"ק בעל נודע ביהודה.",
-                        "en": "The memorial book notes he descended from the Noda BiYehuda."
+                      "tag": {
+                        "yi": "אילניצע · דאמאץ",
+                        "en": "Iloncza · Damack"
+                      },
+                      "detail": {
+                        "role": {
+                          "yi": "עלטערן פון שבע (ראזענבוים) אייזדארפער הי\"ד",
+                          "en": "Parents of Sheva (Rosenbaum) Eisdorfer הי\"ד"
+                        },
+                        "town": {
+                          "yi": "אילניצע און דאמאץ",
+                          "en": "Iloncza (Ilnice) & Damack"
+                        },
+                        "story": {
+                          "yi": "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל איז געבוירן געווארן ארום 1847, א זון פון ר' שמואל און הני ליבא ראזענבוים, און איז נפטר געווארן ו' אייר תרפ\"ד (10 מאי 1924) אין אילניצע. זיין ווייב דרעזיל (פריעדמאן) ע\"ה איז געבוירן געווארן ארום 1850, א טאכטער פון ר' אברהם אליהו און איטא, און זיי האבן געוואוינט אין אילניצע. דרעזיל איז נפטר געווארן ה' אדר א' תרפ\"ז (7 פעברואר 1927) אין דאמאץ, ווען זי איז געקומען באזוכן איר טאכטער לאה רחל ווייס. אין דאמאץ האבן געוואוינט נאר צוויי אידישע משפחות און עס איז נישט געווען קיין אידישער בית החיים, האט מען איר באערדיגט אינדרויסן פון דעם פארקאן פונעם בית החיים. איבער זעכציג יאר שפעטער, אין 1989, האבן איר אייניקל שרה (אייזדארפער) לאנדא און איר מאן אברהם צבי לאנדא פון ניו יארק געפונען די מצבה און איר צוריק אויפגעשטעלט אזוי ווי זי שטייט היינט. דאס איז די איינציגסטע אידישע מצבה אין דעם גאנצן דארף.",
+                          "en": "R' Yeshaya Menachem Mendel Rosenbaum z\"l was born about 1847, a son of R' Shmuel and Hani Lieba Rosenbaum, and passed away on 6 Iyar 5684 (May 10, 1924) in Iloncza. His wife Drezil (Friedman) a\"h was born about 1850, a daughter of R' Avraham Eliyahu and Yitta, and they lived in Iloncza. Drezil passed away on 5 Adar I 5687 (February 7, 1927) in Damack, while she was visiting her daughter Leah Rachel Weiss. Only two Jewish families lived in Damack and there was no Jewish cemetery, so she was buried outside the fence of the cemetery. Over sixty years later, in 1989, her granddaughter Sarah (Eisdorfer) Landau and her husband Avraham Tzvi Landau of New York found the matzeiva and rebuilt it the way it stands today. It is the only Jewish gravestone in the entire village."
+                        }
                       }
-                    }
-                  }
-                ]
+                    } }
+                  ],
+                  [
+                    { "node": {
+                      "key": "e5",
+                      "name": {
+                        "yi": "ר' משה לאקס ז\"ל",
+                        "en": "R' Moshe Laks z\"l"
+                      },
+                      "detail": {
+                        "role": {
+                          "yi": "טאטע פון לאה לעבאוויטש",
+                          "en": "Father of Leah Lebovits"
+                        },
+                        "story": {
+                          "yi": "דאס זכרון-בוך שרייבט אז ער איז געווען מגזע הגה\"ק בעל נודע ביהודה.",
+                          "en": "The memorial book notes he descended from the Noda BiYehuda."
+                        }
+                      }
+                    } }
+                  ]
+                ],
+                "beside": true,
+                "stackNarrow": true
               },
               {
                 "node": {
