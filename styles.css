@@ -973,3 +973,12 @@ span.inline-person{border-radius:2px}
 /* Keep 4-branch All view intact on family.balincony.com while fitting narrow 2-level nested parent boxes cleanly */
 .treebody.br-all .tracks.beside .tracks.beside .pair .card .nm{font-size:8px!important;line-height:1.2!important}
 .tpz-board.treebody.br-all .tracks.beside .tracks.beside .pair .card .nm{font-size:8.5px!important;line-height:1.2!important}
+
+/* ASS82: online archival sources under Documents */
+.online-sources{margin:22px 0 18px}
+.online-sources h3{font-size:19px;margin:0 0 6px}
+.online-sources .os-group{border:1px solid var(--border);border-radius:12px;background:var(--card);padding:10px 12px;margin-top:8px}
+.online-sources .os-group h4{margin:0 0 4px;font-size:15px}
+.online-sources ul{margin:0;padding-inline-start:18px}
+.online-sources li{margin:6px 0;font-size:13.5px}
+.online-sources a{display:inline-block;padding:3px 0}
