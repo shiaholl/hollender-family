@@ -84,7 +84,7 @@
   var GRAND_SIBLINGS = [
     { id: "gp-h-1", side: "hollender", name: { yi: "יוסף חיים משה", en: "Yosef Chaim Moshe" } },
     { id: "gp-h-2", side: "hollender", name: { yi: "מרים גיטל (ליכטענשטיין)", en: "Miriam Gittel (Lichtenstein)" } },
-    { id: "gp-h-3", side: "hollender", name: { yi: "פייגא פראדעל (אינדיג)", en: "Feiga Fradel (Indig)" } },
+    { id: "gp-h-3", side: "hollender", name: { yi: "פייגא פראדל (אינדיג)", en: "Feiga Fradel (Indig)" } },
     { id: "gp-h-4", side: "hollender", name: { yi: "מתתיהו דוב", en: "Matisyahu Dov" }, parent: true },
     { id: "gp-h-5", side: "hollender", name: { yi: "שיינדעל (רובינפעלד)", en: "Sheindel (Rubinfeld)" } },
     { id: "gp-h-6", side: "hollender", name: { yi: "ישראל אריה", en: "Yisrael Aryeh" } },
@@ -545,14 +545,14 @@
         "en": "Our Shloma Zev carries his name!"
       },
       "siblings": [
-        { "yi": "אסתר (גאטליב)", "en": "Esther (Gottlieb)" },
+        { "yi": "אסתר (גאטליעב)", "en": "Esther (Gottlieb)" },
         { "yi": "ר' חיים יוסף ברייער ז\"ל (מאנטרעאל)", "en": "R' Chaim Yosef Breier z\"l (Montreal)" },
         { "yi": "ר' יעקב ברייער (וויליאמסבורג)", "en": "R' Yaakov Breier (Williamsburg)" },
         { "yi": "ר' אברהם ברייער ז\"ל", "en": "R' Avraham Breier z\"l" },
         { "yi": "הענטשי (העכט)", "en": "Hentshy (Hecht)" }
       ],
       "story": {
-        "yi": "אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל (וואו זיין ברודער ר' חיים יוסף האט אויך געוואוינט), וואו ער איז געווען באקאנט אלס א גרויסער מתמיד און א איד מיט יראת שמים און חסידות. ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט פארברענגט זיינע טעג אין לערנען, געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. נפטר געווארן צו 93 יאר. ער איז געווען דער דריטער פון זעקס קינדער. זיין עלטסטע שוועסטער אסתר האט חתונה געהאט מיט בן ציון גאטליב, א זון פון א סטראפקאווער רב, וואס איז געווען א חזן. נאך איר איז געקומען זיין ברודער ר' חיים יוסף ברייער ז\"ל פון מאנטרעאל, דערנאך ר' שלמה זאב אליין, דערנאך זיין ברודער ר' יעקב ברייער, וואס האט געוואוינט אין וויליאמסבורג און איז געווען אן איידעם ביי זילבער. דערנאך זיין ברודער ר' אברהם ברייער ז\"ל, אן איידעם ביי ר' יעקב קליין פון קראסנא, און די יינגסטע איז געווען זיין שוועסטער הענטשי, וואס האט חתונה געהאט מיט העכט.",
+        "yi": "אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל (וואו זיין ברודער ר' חיים יוסף האט אויך געוואוינט), וואו ער איז געווען באקאנט אלס א גרויסער מתמיד און א איד מיט יראת שמים און חסידות. ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט פארברענגט זיינע טעג אין לערנען, געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. נפטר געווארן צו 93 יאר. ער איז געווען דער דריטער פון זעקס קינדער. זיין עלטסטע שוועסטער אסתר האט חתונה געהאט מיט בן ציון גאטליעב, א זון פון א סטראפקאווער רב, וואס איז געווען א חזן. נאך איר איז געקומען זיין ברודער ר' חיים יוסף ברייער ז\"ל פון מאנטרעאל, דערנאך ר' שלמה זאב אליין, דערנאך זיין ברודער ר' יעקב ברייער, וואס האט געוואוינט אין וויליאמסבורג און איז געווען אן איידעם ביי זילבער. דערנאך זיין ברודער ר' אברהם ברייער ז\"ל, אן איידעם ביי ר' יעקב קליין פון קראסנא, און די יינגסטע איז געווען זיין שוועסטער הענטשי, וואס האט חתונה געהאט מיט העכט.",
         "en": "As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal (alongside his brother R' Chaim Yosef), where he was known for his hasmada in learning and for his yiras Shamayim and chassidus. About 15 years before his petirah he moved to Boro Park, where he spent his days learning, gave shiurim in the Satmar Beis Medrash, and davened at the Volkoner Beis Medrash on 57th Street. He was niftar at 93. He was the third of six children. His oldest sister Esther married Bentzion Gottlieb, the son of a Stropkover Rav, who was a chazzan. After her came his brother R' Chaim Yosef Breier z\"l of Montreal, then R' Shlomo Zev himself, then his brother R' Yaakov Breier, who lived in Williamsburg and was a son-in-law of Silber. Then came his brother R' Avraham Breier z\"l, a son-in-law of R' Yaakov Klein of Krasna, and the youngest was his sister Hentshy, who married Hecht."
       }
     },
@@ -679,7 +679,7 @@
       "id": "mordechai-grunbaum",
       "branch": "breuer",
       "name": {
-        "yi": "מרדכי (מארצעל) ז\"ל און פערל (פרידלענדער) גרינבוים ע\"ה",
+        "yi": "מרדכי (מארצעל) ז\"ל און פערל (פריעדלענדער) גרינבוים ע\"ה",
         "en": "Mordechai (Marczell) z\"l & Perel (Friedlander) Grünbaum a\"h"
       },
       "role": {
@@ -687,7 +687,7 @@
         "en": "Parents of R' Yosef Greenbaum"
       },
       "dates": {
-        "yi": "מרדכי: געבוירן תקפ\"ד (1824), נפ' ט\"ז תשרי תר\"ע (1 אקטאבער 1909) · פערל (פרידלענדער): געבוירן תקצ\"ו (1836)",
+        "yi": "מרדכי: געבוירן תקפ\"ד (1824), נפ' ט\"ז תשרי תר\"ע (1 אקטאבער 1909) · פערל (פריעדלענדער): געבוירן תקצ\"ו (1836)",
         "en": "Mordechai: b. 1824, d. Oct 1, 1909 · Perel (Friedlander): b. 1836"
       },
       "yahrzeit": {
@@ -699,7 +699,7 @@
         "en": "Mordechai: Téglás, Hungary (birth) · Hajdúnánás, Hungary (burial) · Perel: Hajdúnánás, Hungary (birth)"
       },
       "story": {
-        "yi": "זייער זון ר' יוסף גרינבוים איז געווען דער רב פון האדנאנאש און מחבר פון ספר הכרמל. פערל איז אויך פארשריבן אלס דזשארדזשי, און איר פאמיליע נאמען אלס פארקאש-פרידלענדער.",
+        "yi": "זייער זון ר' יוסף גרינבוים איז געווען דער רב פון האדנאנאש און מחבר פון ספר הכרמל. פערל איז אויך פארשריבן אלס דזשארדזשי, און איר פאמיליע נאמען אלס פארקאש-פריעדלענדער.",
         "en": "Their son R' Yosef Greenbaum was the rabbi of Hajdúnánás and author of the sefer HaCarmel. Perel was also recorded as Györgyi, and her family name as Farkas-Friedlander."
       }
     },
@@ -897,14 +897,14 @@
         { "yi": "ר' שמואל הי\"ד (1902-1944, אומגעקומען אין אוישוויץ)", "en": "R' Shmuel הי\"ד (1902-1944, killed in Auschwitz)" },
         { "yi": "ר' זלמן לייב הי\"ד (געבוירן 1905)", "en": "R' Zalman Leib הי\"ד (born 1905)" },
         { "yi": "רבקה (דאווידאוויטש) הי\"ד (געבוירן 1906)", "en": "Rivka (Davidovitz) הי\"ד (born 1906)" },
-        { "yi": "חנה ליבא (ראטנשטיין) הי\"ד (געבוירן 1912)", "en": "Chana Liba (Rottenstein) הי\"ד (born 1912)" },
+        { "yi": "חנה ליבא (ראטענשטיין) הי\"ד (געבוירן 1912)", "en": "Chana Liba (Rottenstein) הי\"ד (born 1912)" },
         { "yi": "ר' אלעזר (בית וגן, ירושלים) (1916-2000)", "en": "R' Elazar (Bayit Vegan, Jerusalem) (1916-2000)" },
         { "yi": "ר' יחזקאל שרגא (וויליאמסבורג) (1920-2006)", "en": "R' Yechezkel Shraga (Williamsburg) (1920-2006)" },
         { "yi": "מענדל (1924, אוועק אלס פיצל קינד)", "en": "Mendel (1924, died as a baby)" },
         { "yi": "שרה (לאנדא) (וויליאמסבורג) (1925-1998)", "en": "Sarah (Landau) (Williamsburg) (1925-1998)" }
       ],
       story: {
-        yi: "אומגעקומען אין וויליאמסבורג בשעת ער האט געטראגן נדבות פאר א ישיבה; ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים. לויט די צייטונגען פון 1962 איז ער געווען 55 יאר אלט, געקומען קיין אמעריקע ארום 1948 מיט זיין ווייב און פינף קינדער, און געווען דער קאסירער פון ישיבה יטב לב דסאטמאר; ארום 10,000 אידן האבן אים מלווה געווען צו זיין לוויה. ער האט געהאט אכט געשוויסטער. דריי האבן איבערגעלעבט: ר' אלעזר, וואס האט געוואוינט מיט זיין ווייב בתיה אויף רחוב משולם ראט 4 אין בית וגן, ירושלים, ר' יחזקאל שרגא אין וויליאמסבורג, און זיין שוועסטער שרה לאנדא, ווייב פון אברהם הערש (צבי) לאנדא, דער בעל הבית פון Continental Sprinklers, אין וויליאמסבורג. זיין ברודער ר' שמואל איז אומגעקומען אין אוישוויץ, און אזוי אויך זיין ברודער ר' זלמן לייב, זיין שוועסטער רבקה (דאווידאוויטש) און זיין שוועסטער חנה ליבא (ראטנשטיין). זיין ברודער מענדל איז אוועק אלס פיצל קינד.",
+        yi: "אומגעקומען אין וויליאמסבורג בשעת ער האט געטראגן נדבות פאר א ישיבה; ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים. לויט די צייטונגען פון 1962 איז ער געווען 55 יאר אלט, געקומען קיין אמעריקע ארום 1948 מיט זיין ווייב און פינף קינדער, און געווען דער קאסירער פון ישיבה יטב לב דסאטמאר; ארום 10,000 אידן האבן אים מלווה געווען צו זיין לוויה. ער האט געהאט אכט געשוויסטער. דריי האבן איבערגעלעבט: ר' אלעזר, וואס האט געוואוינט מיט זיין ווייב בתיה אויף רחוב משולם ראט 4 אין בית וגן, ירושלים, ר' יחזקאל שרגא אין וויליאמסבורג, און זיין שוועסטער שרה לאנדא, ווייב פון אברהם הערש (צבי) לאנדא, דער בעל הבית פון Continental Sprinklers, אין וויליאמסבורג. זיין ברודער ר' שמואל איז אומגעקומען אין אוישוויץ, און אזוי אויך זיין ברודער ר' זלמן לייב, זיין שוועסטער רבקה (דאווידאוויטש) און זיין שוועסטער חנה ליבא (ראטענשטיין). זיין ברודער מענדל איז אוועק אלס פיצל קינד.",
         en: "Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D’Satmar; about 10,000 mourners attended his funeral. He had eight siblings. Three survived: R' Elazar, who lived with his wife Basya at Rechov Meshulam Rath 4 in Bayit Vegan, Jerusalem, R' Yechezkel Shraga in Williamsburg, and his sister Sarah Landau, wife of Avraham Hersh (Tzvi) Landau, the owner of Continental Sprinklers, in Williamsburg. His brother R' Shmuel was killed in Auschwitz, as were his brother R' Zalman Leib, his sister Rivka (Davidovitz) and his sister Chana Liba (Rottenstein). His brother Mendel died as a baby."
       },
       image: {
@@ -1345,7 +1345,7 @@
     {"id": "n02", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-family-indoors.jpg", "ratio": "442/478", "people": ["dov-eisdorfer", "rachel-eisdorfer"], "title": {"yi": "ר' בערל אייזדארפער הי\"ד און באבע רחל מיט א טאכטער", "en": "R' Berl Eisdorfer הי\"ד and Bubby Rachel with a daughter"}},
     {"id": "n03", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "ratio": "682/489", "people": ["dov-eisdorfer", "rachel-eisdorfer", "avraham-yitzchak-eisdorfer"], "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
     {"id": "n04", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-at-meeting.jpg", "ratio": "701/477", "people": ["dov-eisdorfer"], "title": {"yi": "זיידע ר' בערל ביי א מיטינג", "en": "Zeide R' Berl at a meeting"}},
-    {"id": "n05", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-in-shop.jpg", "ratio": "632/385", "people": ["dov-eisdorfer"], "title": {"yi": "זיידע ר' בערל אין געשעפט מיט זיין שוואגער אהרן שמואל שמולאוויטש", "en": "Zeide R' Berl in the shop with his brother-in-law Aharon Shmuel Shmulevitz"}},
+    {"id": "n05", "kind": "portraits", "src": "./photos/r-berl-eisdorfer-in-shop.jpg", "ratio": "632/385", "people": ["dov-eisdorfer"], "title": {"yi": "זיידע ר' בערל אין געשעפט מיט זיין שוואגער אהרן שמואל שמולעוויטש", "en": "Zeide R' Berl in the shop with his brother-in-law Aharon Shmuel Shmulevitz"}},
     {"id": "n06", "kind": "portraits", "src": "./photos/yachet-with-father-avraham-yuda-weber.jpg", "ratio": "1600/1067", "people": ["weber-yichus", "yachet-eisdorfer"], "title": {"yi": "באבע יכט מיט איר טאטע ר' אברהם יודא וועבער ז\"ל", "en": "Bubby Yachet with her father R' Avraham Yuda Weber z\"l"}},
     {"id": "n07", "kind": "portraits", "src": "./photos/shlomo-zev-breier-with-chaim-waldman.jpg", "ratio": "1175/944", "people": ["shlomo-zev-breuer", "chaim-waldman"], "title": {"yi": "ר' שלמה זאב ברייער ז\"ל מיט זיין שווער ר' חיים וואלדמאן", "en": "R' Shlomo Zev Breier z\"l with his father-in-law R' Chaim Waldman"}},
     {"id": "n08", "kind": "portraits", "src": "./photos/shlomo-zev-breier-chosson.jpg", "ratio": "672/666", "people": ["shlomo-zev-breuer", "moshe-bracha-breuer"], "title": {"yi": "חתן ר' שלמה ברייער", "en": "The chosson R' Shlomo Breier"}, "caption": {"yi": "חתן איז ר' שלמה ברייער, זיין פאטער ר' משה מיט ווייסע בארד אינטערן חתן, פאפא רב ויחי יוסף רעכטע זייט, לינקע זייט סאטמאר סיגעט רב בעל ברך משה", "en": "The chosson is R' Shlomo Breier, his father R' Moshe with the white beard behind the chosson, the Pupa Rav Vayechi Yosef on the right side, on the left side the Satmar-Sighet Rav, author of Berach Moshe"}},
@@ -2243,7 +2243,7 @@
                       "siblingsTitle": {"yi": "געשוויסטער פון שבע (ראזענבוים)", "en": "Siblings of Sheva (Rosenbaum)"},
                       "siblings": [
                         { "yi": "הערקא ראזענבוים (געבוירן 1873)", "en": "Herko Rosenbaum (born 1873)" },
-                        { "yi": "יעטא בראנע (ראטנשטיין) הי\"ד (אומגעקומען 1944)", "en": "Yetta Brane (Rottenstein) הי\"ד (1944)" },
+                        { "yi": "יעטא בראנע (ראטענשטיין) הי\"ד (אומגעקומען 1944)", "en": "Yetta Brane (Rottenstein) הי\"ד (1944)" },
                         { "yi": "חיים אייזיק ראזענבוים הי\"ד (אומגעקומען 1944)", "en": "Chajem Eizik Rosenbaum הי\"ד (1944)" },
                         { "yi": "עזריאל צבי הערשל ראזענבוים הי\"ד (אומגעקומען 1944)", "en": "Ezriel Zvi Hershel Rosenbaum הי\"ד (1944)" },
                         { "yi": "אברהם אליהו ראזענבוים (1886-1887)", "en": "Abraham Elya Rosenbaum (1886-1887)" },
@@ -3079,7 +3079,7 @@
                   "key": "b6c",
                   "person": "mordechai-grunbaum",
                   "name": {
-                    "yi": "מרדכי (מארצעל) ז\"ל און פערל (פרידלענדער) גרינבוים ע\"ה",
+                    "yi": "מרדכי (מארצעל) ז\"ל און פערל (פריעדלענדער) גרינבוים ע\"ה",
                     "en": "Mordechai (Marczell) z\"l & Perel (Friedlander) Grünbaum a\"h"
                   },
                   "tag": {
