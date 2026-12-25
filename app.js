@@ -1151,13 +1151,13 @@
     return yi() ? (f ? "שוועסטער פון " : "ברודער פון ") + aunt.yi : (f ? "Sister of " : "Brother of ") + aunt.en;
   }
   var FAMILIES = {
-    "sib-elyakim": { spouse: { yi: "העני האללענדער (גרין)", en: "Henny Hollender (Green)", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
+    "sib-elyakim": { spouse: { yi: "העני האללענדער (גרין)", en: "Henny Hollender (Green)", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יוטע", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
     "sib-bracha-eidel": { spouse: { yi: "שמילי בראדי", en: "Shmily Brody", img: "./photos/shmily-brody.jpg" }, children: [
       { yi: "חיים יואל", en: "Chaim Yoel" }, { yi: "שרה", en: "Sura" }, { yi: "אברהם יצחק", en: "Avrum Yitzchok" },
       { yi: "מרים", en: "Miriam" }, { yi: "רחל", en: "Ruchel" }, { yi: "יהודית", en: "Yides" } ] },
     "sib-yaakov-yosef": { single: true, children: [{ yi: "אברהם יצחק", en: "Avrum Yitzchok", img: "./photos/av-avrum-yitzchok-eisdorfer.jpg", full: "./photos/avrum-yitzchok-eisdorfer.jpg", cap: { yi: "אברהם יצחק אייזדארפער, זון פון יעקב יוסף (יאנקי) אייזדארפער", en: "Avrum Yitzchok Eisdorfer, Yanky's son" } }] },
     "sib-shmuel-yoel": { spouse: { yi: "ביילא אייזדארפער (ווירצבערגער)", en: "Beilu Eisdorfer (Wurtzberger)", img: "./photos/beilu-eisdorfer.jpg" }, children: [
-      { yi: "מרדכי", en: "Mordechai", img: "./photos/mordechai-yoely-eisdorfer.jpg?v=2" }, { yi: "יטי", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg?v=2" }, { yi: "ישעיה", en: "Shaya", img: "./photos/shaya-yoely-eisdorfer.jpg?v=2" },
+      { yi: "מרדכי", en: "Mordechai", img: "./photos/mordechai-yoely-eisdorfer.jpg?v=2" }, { yi: "יוטע", en: "Yitty", img: "./photos/yitty-yoely-eisdorfer.jpg?v=2" }, { yi: "ישעיה", en: "Shaya", img: "./photos/shaya-yoely-eisdorfer.jpg?v=2" },
       { yi: "רחל", en: "Ruchel", img: "./photos/ruchel-yoely-eisdorfer.jpg?v=2" }, { yi: "אייגי", en: "Aigy", img: "./photos/aigy-yoely-eisdorfer.jpg?v=2" } ] },
     "sib-shimon": { spouse: { yi: "גאלדי אייזדארפער (שפיצער)", en: "Goldy Eisdorfer (Spitzer)", img: "./photos/goldy-eisdorfer.jpg" }, children: [{ yi: "אלי", en: "Eli", img: "./photos/eli-eisdorfer.jpg" }] },
     "gp-z-1": { spouse: { yi: "חיה (סאמעט)", en: "Chaya (Samet)" } },

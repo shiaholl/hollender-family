@@ -356,7 +356,7 @@
           "en": "Zisha Weiss"
         },
         {
-          "yi": "פייגי בערגער",
+          "yi": "פייגא בערגער",
           "en": "Faigy Berger"
         }
       ],
@@ -442,8 +442,8 @@
       },
       "siblings": [
         { "yi": "אברהם הערש (בארא פארק)", "en": "Avrum Hersh (Boro Park)" },
-        { "yi": "בערל (ארץ ישראל, צווילינג מיט פייגי)", "en": "Berel (Israel, twin with Faigy)" },
-        { "yi": "פייגי (מיללער, צווילינג מיט בערל)", "en": "Faigy (Miller, twin with Berel)" },
+        { "yi": "בערל (ארץ ישראל, צווילינג מיט פייגא)", "en": "Berel (Israel, twin with Faigy)" },
+        { "yi": "פייגא (מיללער, צווילינג מיט בערל)", "en": "Faigy (Miller, twin with Berel)" },
         { "yi": "מרדכי (ארץ ישראל)", "en": "Mordechai (Israel)" }
       ]
     },
