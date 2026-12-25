@@ -947,3 +947,7 @@ span.inline-person{border-radius:2px}
 /* ASS75: children without their own card, shown as plain (non-clickable) pills next to the clickable ones */
 .rel-chip.rel-kid-plain{cursor:default;border-style:dashed;background:transparent}
 .modal.sheet.person-sheet .rel-chip.rel-kid-plain{background:transparent;border-style:dashed;border-color:color-mix(in srgb,var(--muted) 45%,var(--hair))}
+
+/* Non-clickable sibling pills use the same dashed border style as non-clickable child pills */
+.msib-chip:not(.msib-open){cursor:default;border-style:dashed;background:transparent}
+.modal.sheet.person-sheet .msib-chip:not(.msib-open){background:transparent;border-style:dashed;border-color:color-mix(in srgb,var(--muted) 45%,var(--hair))}
