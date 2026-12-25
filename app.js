@@ -1086,7 +1086,7 @@
       { id: "dov-eisdorfer", yi: "אייזדארפער, ר׳ דוב (בערנארד) אייזדארפער הי״ד, 1962", en: "Eisdorfer, R’ Dov (Bernard) Eisdorfer הי״ד, 1962" },
       { id: "chaim-zafir", yi: "זאפיר", en: "Zafir" }
     ];
-    h += '<section class="nsec archives"><h2>' + (yi() ? "ארכיוו מקורות" : "Archival sources") + '</h2><div class="arch-note">' + (yi() ? "צייטונגען פון Library of Congress און דפי-עד פון יד ושם, דרוקט צו עפענען דעם מקור." : "Library of Congress newspapers and Yad Vashem Pages of Testimony, click to open the original source.") + '</div>' + ARCH.map(function (g) {
+    h += '<section class="nsec archives"><h2>' + (yi() ? "ארכיוו מקורות" : "Archival sources") + '</h2><div class="arch-note">' + (yi() ? "צייטונגען פון Library of Congress און דפי-עד פון יד ושם." : "Library of Congress newspapers and Yad Vashem Pages of Testimony.") + '</div>' + ARCH.map(function (g) {
       return '<div class="arch-group" style="--b:' + COLORS[person(g.id).branch] + '"><h3>' + personLinks(yi() ? g.yi : g.en) + '</h3><ul>' + POPUP_SOURCES[g.id].map(function (x) { return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t(x)) + " ↗</a></li>"; }).join("") + "</ul></div>";
     }).join("") + "</section>";
     document.getElementById("stories").innerHTML = printTitle("stories") + h;
