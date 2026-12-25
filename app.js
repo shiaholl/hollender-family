@@ -1219,19 +1219,19 @@
   };
   // Great-grandparents' own siblings (Eisdorfer / Weber), opened from the Siblings chips in their pop-ups
   Object.assign(EXTRA_PEOPLE, {
-    "aye-sib-rivka": { id: "aye-sib-rivka", branch: "eisdorfer", name: { yi: "רבקה (פערלשטיין)", en: "Rivka (Perlstein)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, dates: { yi: "געבוירן תש\"ד (1944) אין דעברעצין · חתונה תשכ\"ג (1963) אין ברוקלין", en: "Born 1944 in Debrecen · married 1963 in Brooklyn" }, towns: { yi: "דעברעצין, אונגארן, ברוקלין, ניו יארק", en: "Debrecen, Hungary, Brooklyn, NY" } },
+    "aye-sib-rivka": { id: "aye-sib-rivka", branch: "eisdorfer", name: { yi: "רבקה (פערלשטיין)", en: "Rivka (Perlstein)" }, role: { yi: "עלטסטע שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Oldest sister of R' Avraham Yitzchak Eisdorfer z\"l" }, dates: { yi: "געבוירן תש\"ד (1944) אין דעברעצין, אינמיטן דער מלחמה · חתונה תשכ\"ג (1963) אין ברוקלין", en: "Born 1944 in Debrecen, during the war · married 1963 in Brooklyn" }, story: { yi: "רבקה איז געווען די עלטסטע שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל, געבוירן אינמיטן דער מלחמה.", en: "Rivka was the oldest sister of R' Avraham Yitzchak Eisdorfer z\"l, born during the war." }, towns: { yi: "דעברעצין, אונגארן, ברוקלין, ניו יארק", en: "Debrecen, Hungary, Brooklyn, NY" } },
     "aye-sib-elisheva": { id: "aye-sib-elisheva", branch: "eisdorfer", name: { yi: "אלישבע (קורץ)", en: "Shavy (Kurtz)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, towns: { yi: "קווינס, ניו יארק", en: "Queens, NY" } },
     "aye-sib-leah": { id: "aye-sib-leah", branch: "eisdorfer", name: { yi: "לאה (שענפעלד)", en: "Leah (Schonfeld)" }, role: { yi: "שוועסטער פון ר' אברהם יצחק אייזדארפער ז\"ל", en: "Sister of R' Avraham Yitzchak Eisdorfer z\"l" }, dates: { yi: "געבוירן תשי\"ג (1953) אין ברוקלין", en: "Born 1953 in Brooklyn" }, towns: { yi: "ברוקלין, ניו יארק", en: "Brooklyn, NY" } },
     "yw-sib-yisrael": { id: "yw-sib-yisrael", branch: "eisdorfer", name: { yi: "ישראל וועבער ז\"ל", en: "Yisrael Weber z\"l" }, role: { yi: "ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Brother of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "נפטר י' אייר תשס\"ד (1 מאי 2004)", en: "Passed away 10 Iyar 5764 (May 1, 2004)" }, towns: { yi: "ברוקלין, ניו יארק · באערדיגט אין קרית פאפא בית החיים, אסינינג, ניו יארק", en: "Brooklyn, NY · buried at Kiryas Pupa Cemetery, Ossining, NY" }, story: { yi: "זיין ווייב אסתר (ווייס) וועבער ע\"ה איז נפטר געווארן כ\"א אייר תשס\"א (14 מאי 2001), און זי ליגט אויך אין קרית פאפא בית החיים, אסינינג, ניו יארק.", en: "His wife Esther (Weiss) Weber a\"h passed away 21 Iyar 5761 (May 14, 2001), and she is also buried at Kiryas Pupa Cemetery, Ossining, NY." } },
-    "yw-sib-genendel": { id: "yw-sib-genendel", branch: "eisdorfer", name: { yi: "גענענדל (אלטמאן)", en: "Genendel (Altman)" }, role: { yi: "שוועסטער פון באבע יכט אייזדארפער (וועבער)", en: "Sister of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תש\"ל (1970) אין ברוקלין", en: "Married 1970 in Brooklyn" }, namesake: { yi: "הייסט נאך איר באבע גענענדל, די ווייב פון ר' ישראל וועבער", en: "Named after her grandmother Genendel, the wife of R' Yisrael Weber" } },
-    "yw-sib-yechezkel": { id: "yw-sib-yechezkel", branch: "eisdorfer", name: { yi: "יחזקאל משולם וועבער", en: "Yechezkel Meshulam Weber" }, role: { yi: "ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Brother of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תשל\"ח (1978) אין מאנהעטן", en: "Married 1978 in Manhattan" } }
+    "yw-sib-genendel": { id: "yw-sib-genendel", branch: "eisdorfer", name: { yi: "גענענדל (אלטמאן) ע\"ה", en: "Genendel (Altman) a\"h" }, role: { yi: "שוועסטער פון באבע יכט אייזדארפער (וועבער)", en: "Sister of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תש\"ל (1970) אין ברוקלין", en: "Married 1970 in Brooklyn" }, namesake: { yi: "הייסט נאך איר באבע גענענדל, די ווייב פון ר' ישראל וועבער", en: "Named after her grandmother Genendel, the wife of R' Yisrael Weber" }, story: { yi: "גענענדל (אלטמאן) ע\"ה איז נפטר געווארן. איר מאן יצחק אלטמאן לעבט.", en: "Genendel (Altman) a\"h has passed away. Her husband Yitzchak Altman is living." } },
+    "yw-sib-yechezkel": { id: "yw-sib-yechezkel", branch: "eisdorfer", name: { yi: "יחזקאל משולם וועבער", en: "Yechezkel Meshulam Weber" }, role: { yi: "יינגסטער ברודער פון באבע יכט אייזדארפער (וועבער)", en: "Youngest brother of Bubby Yachet Eisdorfer (Weber)" }, dates: { yi: "חתונה תשל\"ח (1978) אין מאנהעטן", en: "Married 1978 in Manhattan" }, story: { yi: "יחזקאל משולם וועבער איז דער יינגסטער ברודער פון באבע יכט אייזדארפער (וועבער). ער האט חתונה געהאט מיט מירי (מרים) וואלדמאן, די עלטסטע טאכטער פון ר' שמחה וואלדמאן ז\"ל, דער עלטסטער ברודער פון באבע חסיה פריידא תרצה ברייער (וואלדמאן). אזוי איז דא א טאפעלע משפחה פארבינדונג צווישן די וועבער און וואלדמאן צווייגן.", en: "Yechezkel Meshulam Weber is the youngest brother of Bubby Yachet Eisdorfer (Weber). He is married to Miry (Miriam) Waldman, the oldest daughter of R' Simcha Waldman z\"l, the oldest brother of Bubby Chasya Freida Tirtza Breier (Waldman). That marriage makes a double family connection between the Weber and Waldman branches." } }
   });
   Object.assign(FAMILIES, {
     "aye-sib-rivka": { spouse: { yi: "מאיר יחיאל פערלשטיין", en: "Meir Yechiel Perlstein" } },
     "aye-sib-leah": { spouse: { yi: "שמעון זעליג שענפעלד", en: "Shimon Zelig Schonfeld" } },
     "yw-sib-yisrael": { spouse: { yi: "אסתר (ווייס) וועבער ע\"ה", en: "Esther (Weiss) Weber a\"h" } },
     "yw-sib-genendel": { spouse: { yi: "יצחק אלטמאן", en: "Yitzchak Altman" } },
-    "yw-sib-yechezkel": { spouse: { yi: "מרים (וואלדמאן)", en: "Miriam (Waldman)" } }
+    "yw-sib-yechezkel": { spouse: { yi: "מירי (מרים) (וואלדמאן)", en: "Miry (Miriam) Waldman" } }
   });
 
   function familyBlock(id) {
@@ -1264,8 +1264,8 @@
       {"src": "./photos/matzeiva-pinchas-samatarer-ohel.jpg", "title": {"yi": "דער אוהל פון ר' פנחס סאמאטארער זצ\"ל", "en": "The ohel of R' Pinchas Samatarer zt\"l"}},
       {"src": "./photos/pinchas-samatarer-restoration-plaque.jpg", "title": {"yi": "טאוול: הרחבת אהל הגג מעל ציון הישמח משה והעמדת מקום להדלקת הנרות", "en": "Plaque: expansion of the roof of the Yismach Moshe's ohel and setting up a candle-lighting area"}, "sub": {"yi": "לע\"נ ר' פנחס סאמאטארער זצ\"ל, נדבת נכדו ר' משה דוב בן יכט אייזדארפער", "en": "Next to R' Pinchas Samatarer's kever, l'ilui nishmas R' Pinchas Samatarer zt\"l, donated by his descendant R' Moshe Dov ben Yachet Eisdorfer"}},
     ],
-    "w_ymt": [
-      {"src": "./photos/matzeiva-yechezkel-meshulam-teller.jpg", "title": {"yi": "מצבה לזכר ר' יחזקאל משולם טעללער הי\"ד און זיין ווייב יכט (מאן) הי\"ד", "en": "Memorial stone for R' Yechezkel Meshulam Teller הי\"ד and his wife Yachet (Mann) הי\"ד"}},
+    "w_tel2": [
+      {"src": "./photos/matzeiva-yechezkel-meshulam-teller.jpg", "title": {"yi": "מצבה פון ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע, בן ר' אליהו טעללער זצ\"ל, אין נירמאדע", "en": "Matzeiva of R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada, son of R' Eliyahu Teller zt\"l, in Nyirmada"}},
     ],
     "rachel-eisdorfer": [
       {"src": "./photos/r-berl-eisdorfer-family.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
@@ -1575,7 +1575,9 @@
     ["w_ys", ["R' Yisrael & Genendel Weber", "ר' ישראל און גענענדל וועבער", "R' Yisrael Weber", "ר' ישראל וועבער"]],
     ["w_ymt", ["R' Yechezkel Meshulam Teller & Yachet (Mann)", "ר' יחזקאל משולם טעללער און יכט (מאן)", "R' Yechezkel Meshulam Teller", "ר' יחזקאל משולם טעללער", "Yachet (Mann)", "יכט (מאן)", "Yachet Mann", "יכט מאן", "באבע יכט מאן"]],
     ["w_yos", ["R' Yosef Weber", "ר' יוסף וועבער", "R' Ephraim Weber", "ר' אפרים וועבער"]],
-    ["w_tel2", ["R' Yuda Dov Teller", "ר' יודא דוב טעללער", "R' Yehuda Dov Teller", "Rachel Rosa (Mann)", "רחל ראזא (מאן)"]],
+    ["w_tel_yd", ["R' Yuda Dov & Rachel Rosa (Mann) Teller", "ר' יודא דוב און רחל ראזא (מאן) טעללער", "R' Yuda Dov Teller", "ר' יודא דוב טעללער", "R' Yehuda Dov Teller", "Rachel Rosa (Mann)", "רחל ראזא (מאן)", "Rachel Rosa (Mann) Teller", "רחל ראזא (מאן) טעללער"]],
+    ["w_tel_ya", ["R' Yitzchak Aharon Teller", "ר' יצחק אהרן טעללער"]],
+    ["w_tel2", ["R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada", "ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע", "Nyirmada Rav", "נירמאדער רב"]],
     ["w_man1", ["R' Menachem Tzvi HaLevi Mann & Rivka (Guttman)", "ר' מנחם צבי הלוי מאן און רבקה (גוטמאן)", "R' Menachem Tzvi HaLevi Mann", "ר' מנחם צבי הלוי מאן", "R' Menachem Tzvi Mann", "ר' מנחם צבי מאן", "Menachem Tzvi HaLevi Mann", "מנחם צבי הלוי מאן", "Rivka (Guttman)", "רבקה (גוטמאן)"]],
     ["w_man2", ["R' Yaakov Dov & Malka Mann", "ר' יעקב דוב און מלכה מאן", "R' Yaakov Dov Ber Mann", "ר' יעקב דוב בער מאן", "R' Yaakov Dov Mann", "ר' יעקב דוב מאן", "Yaakov Dov Ber & Malka Mann", "Malka Mali (Schwartz)", "מלכה מאלי (שווארץ)", "Malka Mann", "מלכה מאן", "R' Avraham (Abrish) Mann", "ר' אברהם (אבריש) מאן", "R' Akiva Mann HaLevi", "ר' עקיבא מאן הלוי", "R' Akiva Mann", "ר' עקיבא מאן", "R' Chaim Mann", "ר' חיים מאן"]],
     ["w_rap", ["R' Pinchas Aryeh HaKohen Rapoport", "ר' פנחס אריה הכהן ראפופרט", "R' Pinchas Aryeh Rapoport", "R' Pinchas Samatarer", "ר' פנחס סאמאטארער"]],
@@ -2070,8 +2072,10 @@
     "weber-yichus": { parents: ["w_ys", "w_ymt"], children: ["yachet-eisdorfer"] },
     "w_ys": { parents: ["w_yos"], children: ["weber-yichus"] },
     "w_yos": { parents: ["w_rema"], children: ["w_ys"] },
-    "w_ymt": { parents: ["w_tel2", "w_man1"], children: ["weber-yichus"] },
-    "w_tel2": { parents: ["w_rap"], children: ["w_ymt"] },
+    "w_ymt": { parents: ["w_tel_yd", "w_man1"], children: ["weber-yichus"] },
+    "w_tel_yd": { parents: ["w_tel_ya"], children: ["w_ymt"] },
+    "w_tel_ya": { parents: ["w_tel2"], children: ["w_tel_yd"] },
+    "w_tel2": { parents: ["w_rap"], children: ["w_tel_ya"] },
     "w_man1": { parents: ["w_man2"], children: ["w_ymt"] },
     "w_man2": { children: ["w_man1"] },
     "w_rap": { parents: ["w_yk"], children: ["w_tel2"] },
@@ -2165,8 +2169,10 @@
     "e_ros>e_ap": { en: "Sheva (Rosenbaum) Eisdorfer הי\"ד", yi: "שבע (ראזענבוים) אייזדארפער הי\"ד" },
     "e_ap>e_km": { en: "R' Kalonymus Meir, R' Eliyahu Tzvi, R' Nosson Avraham Eisdorfer (R' Avraham Pinchas's side)", yi: "ר' קלונימוס מאיר, ר' אליהו צבי, ר' נתן אברהם אייזדארפער (ר' אברהם פנחס'ס צד)" },
     "e_ap>e_ros": { en: "R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum (Sheva's parents)", yi: "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל און דרעזיל (פריעדמאן) ע\"ה (שבע'ס עלטערן)" },
-    "w_tel2>w_ymt": { en: "R' Yechezkel Meshulam Teller הי\"ד", yi: "ר' יחזקאל משולם טעללער הי\"ד" },
-    "w_ymt>w_tel2": { en: "R' Yuda Dov, R' Yitzchak Aharon, R' Yechezkel Meshulam (ABD Nyirmada) (Teller line)", yi: "ר' יודא דוב, ר' יצחק אהרן, ר' יחזקאל משולם אב\"ד נירמאדע (טעללער)" },
+    "w_tel_yd>w_ymt": { en: "R' Yechezkel Meshulam Teller הי\"ד", yi: "ר' יחזקאל משולם טעללער הי\"ד" },
+    "w_ymt>w_tel_yd": { en: "R' Yuda Dov & Rachel Rosa (Mann) Teller", yi: "ר' יודא דוב און רחל ראזא (מאן) טעללער" },
+    "w_tel2>w_rap": { en: "R' Pinchas Aryeh HaKohen Rapoport (R' Pinchas Samatarer), his father-in-law", yi: "ר' פנחס אריה הכהן ראפופרט (ר' פנחס סאמאטארער), זיין שווער" },
+    "w_rap>w_tel2": { en: "R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada (son-in-law)", yi: "ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע (איידעם)" },
     "w_ymt>w_man1": { en: "R' Menachem Tzvi HaLevi Mann & Rivka (Guttman) (Yachet's parents)", yi: "ר' מנחם צבי הלוי מאן און רבקה (גוטמאן) הי\"ד (יכט'ס עלטערן)" },
     "w_man1>w_ymt": { en: "Yachet (Mann) Teller הי\"ד", yi: "יכט (מאן) טעללער הי\"ד" },
     "w_man1>w_man2": { en: "R' Yaakov Dov & Malka Mann (grandparents)", yi: "ר' יעקב דוב און מלכה מאן (זיידע און באבע)" },

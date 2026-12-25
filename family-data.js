@@ -508,12 +508,12 @@
       },
       "siblings": [
         { "yi": "ישראל וועבער ז\"ל", "en": "Yisrael Weber z\"l", "open": "yw-sib-yisrael" },
-        { "yi": "גענענדל (אלטמאן)", "en": "Genendel (Altman)", "open": "yw-sib-genendel" },
+        { "yi": "גענענדל (אלטמאן) ע\"ה", "en": "Genendel (Altman) a\"h", "open": "yw-sib-genendel" },
         { "yi": "יחזקאל משולם וועבער", "en": "Yechezkel Meshulam Weber", "open": "yw-sib-yechezkel" }
       ],
       "story": {
-        "yi": "אירע עלטערן, די וועבערס, זענען געווען מבוני קהילת פאפא, מיט א יחוס צום רמ\"א, מהר\"ל, ש\"ך און רש\"י.",
-        "en": "Her parents, the Webers, were early builders of Pupa, with lineage to the Rema, Maharal, Shach, and Rashi."
+        "yi": "אירע עלטערן, די וועבערס, זענען געווען מבוני קהילת פאפא, מיט א יחוס צום רמ\"א, מהר\"ל, ש\"ך און רש\"י. איר יינגסטער ברודער יחזקאל משולם וועבער האט חתונה געהאט מיט מירי (מרים) וואלדמאן, די עלטסטע טאכטער פון ר' שמחה וואלדמאן ז\"ל, דער עלטסטער ברודער פון באבע חסיה פריידא תרצה ברייער (וואלדמאן). די חתונה איז א טאפעלע משפחה פארבינדונג צווישן די וועבער און וואלדמאן צווייגן.",
+        "en": "Her parents, the Webers, were early builders of Pupa, with lineage to the Rema, Maharal, Shach, and Rashi. Her youngest brother Yechezkel Meshulam Weber is married to Miry (Miriam) Waldman, the oldest daughter of R' Simcha Waldman z\"l, the oldest brother of Bubby Chasya Freida Tirtza Breier (Waldman). That marriage is a double family connection between the Weber and Waldman branches."
       }
     },
     {
@@ -545,12 +545,15 @@
         "en": "Our Shloma Zev carries his name!"
       },
       "siblings": [
+        { "yi": "אסתר (גאטליב)", "en": "Esther (Gottlieb)" },
         { "yi": "ר' חיים יוסף ברייער ז\"ל (מאנטרעאל)", "en": "R' Chaim Yosef Breier z\"l (Montreal)" },
-        { "yi": "ר' אברהם ברייער ז\"ל", "en": "R' Avraham Breier z\"l" }
+        { "yi": "ר' יעקב ברייער (וויליאמסבורג)", "en": "R' Yaakov Breier (Williamsburg)" },
+        { "yi": "ר' אברהם ברייער ז\"ל", "en": "R' Avraham Breier z\"l" },
+        { "yi": "הענטשי (העכט)", "en": "Hentshy (Hecht)" }
       ],
       "story": {
-        "yi": "אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל (וואו זיין ברודער ר' חיים יוסף האט אויך געוואוינט), וואו ער איז געווען באקאנט אלס א גרויסער מתמיד און א איד מיט יראת שמים און חסידות. ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט פארברענגט זיינע טעג אין לערנען, געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. נפטר געווארן צו 93 יאר.",
-        "en": "As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal (alongside his brother R' Chaim Yosef), where he was known for his hasmada in learning and for his yiras Shamayim and chassidus. About 15 years before his petirah he moved to Boro Park, where he spent his days learning, gave shiurim in the Satmar Beis Medrash, and davened at the Volkoner Beis Medrash on 57th Street. He was niftar at 93."
+        "yi": "אלס בחור איז ער ארויס פון אונגארן אויף דער לעצטער שיף פאר די מלחמה, מיט די ברכה פונעם סאטמארן רבי'ן. דאס רוב פון זיין לעבן האט ער געוואוינט אין מאנטרעאל (וואו זיין ברודער ר' חיים יוסף האט אויך געוואוינט), וואו ער איז געווען באקאנט אלס א גרויסער מתמיד און א איד מיט יראת שמים און חסידות. ארום 15 יאר פאר זיין פטירה האט ער זיך אריבערגעצויגן קיין בארא פארק, וואו ער האט פארברענגט זיינע טעג אין לערנען, געזאגט שיעורים אינעם סאטמארן בית המדרש און געדאווענט אינעם וואלקאנער בית המדרש אויף 57סטע גאס. נפטר געווארן צו 93 יאר. ער איז געווען דער דריטער פון זעקס קינדער. זיין עלטסטע שוועסטער אסתר האט חתונה געהאט מיט בן ציון גאטליב, א זון פון א סטראפקאווער רב, וואס איז געווען א חזן. נאך איר איז געקומען זיין ברודער ר' חיים יוסף ברייער ז\"ל פון מאנטרעאל, דערנאך ר' שלמה זאב אליין, דערנאך זיין ברודער ר' יעקב ברייער, וואס האט געוואוינט אין וויליאמסבורג און איז געווען אן איידעם ביי זילבער. דערנאך זיין ברודער ר' אברהם ברייער ז\"ל, אן איידעם ביי ר' יעקב קליין פון קראסנא, און די יינגסטע איז געווען זיין שוועסטער הענטשי, וואס האט חתונה געהאט מיט העכט.",
+        "en": "As a bachur he left Hungary on the last boat before the war, with the Satmar Rebbe's bracha. He lived most of his life in Montreal (alongside his brother R' Chaim Yosef), where he was known for his hasmada in learning and for his yiras Shamayim and chassidus. About 15 years before his petirah he moved to Boro Park, where he spent his days learning, gave shiurim in the Satmar Beis Medrash, and davened at the Volkoner Beis Medrash on 57th Street. He was niftar at 93. He was the third of six children. His oldest sister Esther married Bentzion Gottlieb, the son of a Stropkover Rav, who was a chazzan. After her came his brother R' Chaim Yosef Breier z\"l of Montreal, then R' Shlomo Zev himself, then his brother R' Yaakov Breier, who lived in Williamsburg and was a son-in-law of Silber. Then came his brother R' Avraham Breier z\"l, a son-in-law of R' Yaakov Klein of Krasna, and the youngest was his sister Hentshy, who married Hecht."
       }
     },
     {
@@ -573,11 +576,15 @@
         {
           "yi": "ר' שמחה וואלדמאן ז\"ל",
           "en": "R' Simcha Waldman z\"l"
+        },
+        {
+          "yi": "ישראל מאיר וואלדמאן (לעיקוואוד)",
+          "en": "Yisrael Meir Waldman (Lakewood)"
         }
       ],
       "story": {
-        "yi": "איר ברודער ר' שמחה וואלדמאן ז\"ל איז נפטר געווארן ט' ניסן תשע\"ו (אפריל 2016) און ליגט אין קרית יואל.",
-        "en": "Her brother R' Simcha Waldman z\"l was niftar 9 Nissan 5776 (April 2016) and is buried in Kiryas Yoel."
+        "yi": "איר ברודער ר' שמחה וואלדמאן ז\"ל איז נפטר געווארן ט' ניסן תשע\"ו (אפריל 2016) און ליגט אין קרית יואל. איר יינגערער ברודער ישראל מאיר וואלדמאן וואוינט אין לעיקוואוד. די עלטסטע טאכטער פון איר עלטסטן ברודער ר' שמחה וואלדמאן ז\"ל, מירי (מרים) וואלדמאן, האט חתונה געהאט מיט יחזקאל משולם וועבער, דער יינגסטער ברודער פון באבע יכט אייזדארפער (וועבער). דאס איז א שיינע טאפעלע משפחה פארבינדונג צווישן די וואלדמאן און וועבער צווייגן.",
+        "en": "Her brother R' Simcha Waldman z\"l was niftar 9 Nissan 5776 (April 2016) and is buried in Kiryas Yoel. Her younger brother Yisrael Meir Waldman lives in Lakewood. Her oldest brother R' Simcha Waldman z\"l's oldest daughter, Miry (Miriam) Waldman, is married to Yechezkel Meshulam Weber, the youngest brother of Bubby Yachet Eisdorfer (Weber). That is a warm double family connection between the Waldman and Weber branches."
       }
     },
     {
@@ -611,8 +618,8 @@
         }
       ],
       "story": {
-        "yi": "זיי זענען אויך געווען די עלטערן פון ר' שמחה וואלדמאן ז\"ל. זייער אור-אייניקל יהודית האללענדער הייסט נאך יהודית וואלדמאן. אירע עלטערן: יעקב (יאקאב) דייטש איז געבוירן געווארן י\"ז אב תרמ\"ה (29 יולי 1885) אין סיגעט, און איז געווען א בעל מלאכה. ער האט חתונה געהאט מיט מינדל (באש) דעם 16טן יוני 1910 אין סיגעט, און איז נפטר געווארן כ\"ז אייר תש\"ד (20 מאי 1944) אין סיגעט. מינדל (באש) איז געבוירן געווארן י\"ז אייר תרנ\"א (25 מאי 1891) אין סיגעט, און איז נפטר געווארן אין סיגעט.",
-        "en": "They were also the parents of R' Simcha Waldman z\"l. Their great-granddaughter Yides Hollender is named after Yides Waldman. Her parents: Yakov (Jakob) Deutsch was born July 29, 1885 in Sighet, and was a tradesman. He married Mindel (Basch) on June 16, 1910 in Sighet, and passed away May 20, 1944 in Sighet. Mindel (Basch) was born May 25, 1891 in Sighet, and passed away in Sighet."
+        "yi": "זיי זענען אויך געווען די עלטערן פון ר' שמחה וואלדמאן ז\"ל און פון ישראל מאיר וואלדמאן. זייער אור-אייניקל יהודית האללענדער הייסט נאך יהודית וואלדמאן. אירע עלטערן: יעקב (יאקאב) דייטש איז געבוירן געווארן י\"ז אב תרמ\"ה (29 יולי 1885) אין סיגעט, און איז געווען א בעל מלאכה. ער האט חתונה געהאט מיט מינדל (באש) דעם 16טן יוני 1910 אין סיגעט, און איז נפטר געווארן כ\"ז אייר תש\"ד (20 מאי 1944) אין סיגעט. מינדל (באש) איז געבוירן געווארן י\"ז אייר תרנ\"א (25 מאי 1891) אין סיגעט, און איז נפטר געווארן אין סיגעט.",
+        "en": "They were also the parents of R' Simcha Waldman z\"l and of Yisrael Meir Waldman. Their great-granddaughter Yides Hollender is named after Yides Waldman. Her parents: Yakov (Jakob) Deutsch was born July 29, 1885 in Sighet, and was a tradesman. He married Mindel (Basch) on June 16, 1910 in Sighet, and passed away May 20, 1944 in Sighet. Mindel (Basch) was born May 25, 1891 in Sighet, and passed away in Sighet."
       }
     },
     {
@@ -897,8 +904,8 @@
         { "yi": "שרה (לאנדא) (וויליאמסבורג) (1925-1998)", "en": "Sarah (Landau) (Williamsburg) (1925-1998)" }
       ],
       story: {
-        yi: "זון פון ר' אברהם פנחס, ר' קלונימוס מאיר מיאלניצא, ר' אליהו צבי, ר' נתן אברהם. איז אומגעקומען אין וויליאמסבורג בשעת ער האט געטראגן נדבות פאר א ישיבה; ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים. לויט די צייטונגען פון 1962 איז ער געווען 55 יאר אלט, געקומען קיין אמעריקע ארום 1948 מיט זיין ווייב און פינף קינדער, און געווען דער קאסירער פון ישיבה יטב לב דסאטמאר; ארום 10,000 אידן האבן אים מלווה געווען צו זיין לוויה. ער האט געהאט אכט געשוויסטער. דריי האבן איבערגעלעבט: ר' אלעזר, וואס האט געוואוינט מיט זיין ווייב בתיה אויף משולם ראט 4 אין בית וגן, ירושלים, ר' יחזקאל שרגא אין וויליאמסבורג, און זיין שוועסטער שרה לאנדא, ווייב פון אברהם צבי, אין וויליאמסבורג. זיין ברודער ר' שמואל איז אומגעקומען אין אוישוויץ, און אזוי אויך זיין ברודער ר' זלמן לייב, זיין שוועסטער רבקה (דאווידאוויטש) און זיין שוועסטער חנה ליבא (ראטנשטיין). זיין ברודער מענדל איז אוועק אלס פיצל קינד.",
-        en: "Lineage: R' Avraham Pinchas (Ungv\xE1r/Yankowitz), R' Kalonymus Meir of Yolnitza, R' Eliyahu Tzvi, R' Natan Avraham. Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D’Satmar; about 10,000 mourners attended his funeral. He had eight siblings. Three survived: R' Elazar, who lived with his wife Basya on Meshulam Roth St. 4 in Bayit Vegan, Jerusalem, R' Yechezkel Shraga in Williamsburg, and his sister Sarah Landau, wife of Avraham Tzvi, in Williamsburg. His brother R' Shmuel was killed in Auschwitz, as were his brother R' Zalman Leib, his sister Rivka (Davidovitz) and his sister Chana Liba (Rottenstein). His brother Mendel died as a baby."
+        yi: "זון פון ר' אברהם פנחס, ר' קלונימוס מאיר מיאלניצא, ר' אליהו צבי, ר' נתן אברהם. איז אומגעקומען אין וויליאמסבורג בשעת ער האט געטראגן נדבות פאר א ישיבה; ניו יארק'ס מעיאר ראבערט וואגנער האט געשיקט א טעלעגראמע פון ניחום אבלים. לויט די צייטונגען פון 1962 איז ער געווען 55 יאר אלט, געקומען קיין אמעריקע ארום 1948 מיט זיין ווייב און פינף קינדער, און געווען דער קאסירער פון ישיבה יטב לב דסאטמאר; ארום 10,000 אידן האבן אים מלווה געווען צו זיין לוויה. ער האט געהאט אכט געשוויסטער. דריי האבן איבערגעלעבט: ר' אלעזר, וואס האט געוואוינט מיט זיין ווייב בתיה אויף רחוב משולם ראט 4 אין בית וגן, ירושלים, ר' יחזקאל שרגא אין וויליאמסבורג, און זיין שוועסטער שרה לאנדא, ווייב פון אברהם הערש (צבי) לאנדא, דער בעל הבית פון Continental Sprinklers, אין וויליאמסבורג. זיין ברודער ר' שמואל איז אומגעקומען אין אוישוויץ, און אזוי אויך זיין ברודער ר' זלמן לייב, זיין שוועסטער רבקה (דאווידאוויטש) און זיין שוועסטער חנה ליבא (ראטנשטיין). זיין ברודער מענדל איז אוועק אלס פיצל קינד.",
+        en: "Lineage: R' Avraham Pinchas (Ungv\xE1r/Yankowitz), R' Kalonymus Meir of Yolnitza, R' Eliyahu Tzvi, R' Natan Avraham. Murdered in Williamsburg while carrying yeshiva donations; NYC Mayor Robert F. Wagner sent a condolence telegram. 1962 newspaper reports say he was 55, came to America around 1948 with his wife and five children, and served as treasurer of Yeshiva Yetev Lev D’Satmar; about 10,000 mourners attended his funeral. He had eight siblings. Three survived: R' Elazar, who lived with his wife Basya at Rechov Meshulam Rath 4 in Bayit Vegan, Jerusalem, R' Yechezkel Shraga in Williamsburg, and his sister Sarah Landau, wife of Avraham Hersh (Tzvi) Landau, the owner of Continental Sprinklers, in Williamsburg. His brother R' Shmuel was killed in Auschwitz, as were his brother R' Zalman Leib, his sister Rivka (Davidovitz) and his sister Chana Liba (Rottenstein). His brother Mendel died as a baby."
       },
       image: {
         src: "./photos/havdalah-with-r-dov.jpg",
@@ -1343,7 +1350,7 @@
     {"id": "n18", "kind": "matzeivos", "src": "./photos/matzeiva-pinchas-samatarer.jpg", "ratio": "1238/1600", "people": ["w_rap"], "title": {"yi": "מצבה: ר' פנחס אריה הכהן ראפופרט זצ\"ל (ר' פנחס סאמאטארער)", "en": "Matzeiva: R' Pinchas Aryeh HaKohen Rapoport zt\"l (R' Pinchas Samatarer)"}},
     {"id": "n19", "kind": "matzeivos", "src": "./photos/matzeiva-pinchas-samatarer-ohel.jpg", "ratio": "1200/1600", "people": ["w_rap"], "title": {"yi": "דער אוהל פון ר' פנחס סאמאטארער זצ\"ל", "en": "The ohel of R' Pinchas Samatarer zt\"l"}},
     {"id": "n20", "kind": "matzeivos", "src": "./photos/pinchas-samatarer-restoration-plaque.jpg", "ratio": "1080/1920", "people": ["w_rap", "moshe-dov-eisdorfer"], "title": {"yi": "טאוול: הרחבת אהל הגג מעל ציון הישמח משה והעמדת מקום להדלקת הנרות", "en": "Plaque: expansion of the roof of the Yismach Moshe's ohel and setting up a candle-lighting area"}, "caption": {"yi": "לע\"נ ר' פנחס סאמאטארער זצ\"ל, נדבת נכדו ר' משה דוב בן יכט אייזדארפער", "en": "Next to R' Pinchas Samatarer's kever, l'ilui nishmas R' Pinchas Samatarer zt\"l, donated by his descendant R' Moshe Dov ben Yachet Eisdorfer"}},
-    {"id": "n21", "kind": "matzeivos", "src": "./photos/matzeiva-yechezkel-meshulam-teller.jpg", "ratio": "1536/2048", "people": ["w_ymt"], "title": {"yi": "מצבה לזכר ר' יחזקאל משולם טעללער הי\"ד און זיין ווייב יכט (מאן) הי\"ד", "en": "Memorial stone for R' Yechezkel Meshulam Teller הי\"ד and his wife Yachet (Mann) הי\"ד"}},
+    {"id": "n21", "kind": "matzeivos", "src": "./photos/matzeiva-yechezkel-meshulam-teller.jpg", "ratio": "1536/2048", "people": ["w_tel2"], "title": {"yi": "מצבה פון ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע, בן ר' אליהו טעללער זצ\"ל, אין נירמאדע", "en": "Matzeiva of R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada, son of R' Eliyahu Teller zt\"l, in Nyirmada"}},
   ];
   // === 7. TREE COLUMNS (4 branches; Gen 3 grandparents split into side-by-side tracks) ===
   var COLUMNS = [
@@ -2486,8 +2493,8 @@
                         "en": "Nyiregyhaza & Ujfeherto, Hungary"
                       },
                       "story": {
-                        "yi": "ר' יחזקאל משולם טעללער מנירעדהאזע, דער שווער פון ר' אברהם יודא וועבער, איז געבוירן געווארן אין 1899 אין נאדיקאלא און איז אומגעקומען כ\"ג אייר תש\"ד (16 מאי 1944) אין אוישוויץ. זיין ווייב יכט (מאן) הי\"ד איז געבוירן געווארן דעם 24טן אקטאבער 1898 אין געבע (נאדיקאלא), אונגארן, און איז אומגעקומען ג' סיון תש\"ד (25 מאי 1944) אין אוישוויץ. באבע יכט אייזדארפער הייסט נאך איר. יכט און ר' יחזקאל משולם זענען געווען ערשטע קוזינען, ווייל יכט'ס טאטע ר' מנחם צבי הלוי מאן הי\"ד און ר' יחזקאל משולם'ס מאמע רחל ראזא (מאן) זענען געווען געשוויסטער. יכט'ס עלטערן, ר' מנחם צבי הלוי מאן און רבקה (גוטמאן) הי\"ד, האבן זייער אייגענעם קארטל, און ר' יחזקאל משולם'ס עלטערן זענען געווען ר' יודא דוב טעללער און רחל ראזא (מאן).",
-                        "en": "R' Yechezkel Meshulam Teller of Nyiregyhaza, father-in-law of R' Avraham Yuda Weber, was born in 1899 in Nagykallo and was murdered on 23 Iyar 5704 (May 16, 1944) in Auschwitz. His wife Yachet (Mann) הי\"ד was born on October 24, 1898 in Gebe (Nagykallo), Hungary, and was murdered on 3 Sivan 5704 (May 25, 1944) in Auschwitz. Bubby Yachet Eisdorfer is named after her. Yachet and R' Yechezkel Meshulam were first cousins, because Yachet's father R' Menachem Tzvi HaLevi Mann הי\"ד and R' Yechezkel Meshulam's mother Rachel Rosa (Mann) were brother and sister. Yachet's parents, R' Menachem Tzvi HaLevi Mann & Rivka (Guttman) הי\"ד, have their own card, and R' Yechezkel Meshulam's parents were R' Yuda Dov Teller and Rachel Rosa (Mann)."
+                        "yi": "ר' יחזקאל משולם טעללער מנירעדהאזע, דער שווער פון ר' אברהם יודא וועבער, איז געבוירן געווארן אין 1899 אין נאדיקאלא און איז אומגעקומען כ\"ג אייר תש\"ד (16 מאי 1944) אין אוישוויץ. זיין ווייב יכט (מאן) הי\"ד איז געבוירן געווארן דעם 24טן אקטאבער 1898 אין געבע (נאדיקאלא), אונגארן, און איז אומגעקומען ג' סיון תש\"ד (25 מאי 1944) אין אוישוויץ. באבע יכט אייזדארפער הייסט נאך איר. יכט און ר' יחזקאל משולם זענען געווען ערשטע קוזינען, ווייל יכט'ס טאטע ר' מנחם צבי הלוי מאן הי\"ד און ר' יחזקאל משולם'ס מאמע רחל ראזא (מאן) זענען געווען געשוויסטער. יכט'ס עלטערן, ר' מנחם צבי הלוי מאן און רבקה (גוטמאן) הי\"ד, האבן זייער אייגענעם קארטל, און ר' יחזקאל משולם'ס עלטערן זענען געווען ר' יודא דוב טעללער און רחל ראזא (מאן). וויבאלד זיי זענען אומגעקומען אין אוישוויץ, האבן זיי נישט קיין מצבה.",
+                        "en": "R' Yechezkel Meshulam Teller of Nyiregyhaza, father-in-law of R' Avraham Yuda Weber, was born in 1899 in Nagykallo and was murdered on 23 Iyar 5704 (May 16, 1944) in Auschwitz. His wife Yachet (Mann) הי\"ד was born on October 24, 1898 in Gebe (Nagykallo), Hungary, and was murdered on 3 Sivan 5704 (May 25, 1944) in Auschwitz. Bubby Yachet Eisdorfer is named after her. Yachet and R' Yechezkel Meshulam were first cousins, because Yachet's father R' Menachem Tzvi HaLevi Mann הי\"ד and R' Yechezkel Meshulam's mother Rachel Rosa (Mann) were brother and sister. Yachet's parents, R' Menachem Tzvi HaLevi Mann & Rivka (Guttman) הי\"ד, have their own card, and R' Yechezkel Meshulam's parents were R' Yuda Dov Teller and Rachel Rosa (Mann). Since they perished in Auschwitz, they have no matzeiva."
                       },
                     }
                   }
@@ -2560,7 +2567,7 @@
                           {
                             "yi": "רחל ראזא (מאן) טעללער (1864-1903), די מאמע פון ר' יחזקאל משולם טעללער",
                             "en": "Rachel Rosa (Mann) Teller (1864-1903), mother of R' Yechezkel Meshulam Teller",
-                            "open": "w_tel2"
+                            "open": "w_tel_yd"
                           },
                           {
                             "yi": "לאה לינא (פאללאק) (געבוירן 1866 אין קארלאט, נפטר ד' ניסן תרע\"ז, 1917, אין ירושלים, באערדיגט אויפן הר הזיתים)",
@@ -2601,28 +2608,78 @@
                   ],
                   [
                     { "node": {
-                      "key": "w_tel2",
-                      "tzadik": true,
+                      "key": "w_tel_yd",
                       "name": {
-                        "yi": "ר' יודא דוב, ר' יצחק אהרן, ★ ר' יחזקאל משולם אב\"ד נירמאדע",
-                        "en": "R' Yuda Dov, R' Yitzchak Aharon, ★ R' Yechezkel Meshulam (ABD Nyirmada)"
+                        "yi": "ר' יודא דוב און רחל ראזא (מאן) טעללער",
+                        "en": "R' Yuda Dov & Rachel Rosa (Mann) Teller"
                       },
                       "tag": {
-                        "yi": "נירמאדע / קאמרן",
-                        "en": "Nyirmada / Komarom"
+                        "yi": "נירמאדע · איהעל",
+                        "en": "Nyirmada · Ujhely"
                       },
                       "detail": {
                         "role": {
-                          "yi": "טעללער רבנים קייט",
-                          "en": "Teller rabbinic chain"
+                          "yi": "עלטערן פון ר' יחזקאל משולם טעללער הי\"ד",
+                          "en": "Parents of R' Yechezkel Meshulam Teller הי\"ד"
                         },
                         "town": {
-                          "yi": "נירמאדע און קאמרן",
-                          "en": "Nyirmada & Komarom"
+                          "yi": "נירמאדע, נאדיקאלא און איהעל",
+                          "en": "Nyirmada, Nagykallo & Ujhely"
                         },
                         "story": {
-                          "yi": "ר' יחזקאל משולם טעללער בן ר' יודא דוב בן ר' יצחק אהרן בן הגה\"צ ר' יחזקאל משולם אבדק\"ק נירמאדע (בן הגביר הצדיק ר' אליהו מקאמרן בן הצדיק ר' דוד). דער נירמאדער רב איז געווען אן איידעם ביי ר' פנחס סאמאטארער. ר' יודא דוב טעללער (געבוירן ארום 1861 אין נירמאדע, נפטר כ\"ד אייר תרפ\"ו, 8 מאי 1926, אין איהעל) האט חתונה געהאט מיט רחל ראזא (מאן) (געבוירן 1864 אין קארלאט, נפטר י\"א אלול תרס\"ג, 3 סעפטעמבער 1903, אין נאדיקאלא). רחל ראזא איז געווען א שוועסטער פון ר' מנחם צבי הלוי מאן הי\"ד, און די מאן משפחה האט אירע אייגענע קארטלעך.",
-                          "en": "R' Yechezkel Meshulam Teller, son of R' Yuda Dov, son of R' Yitzchak Aharon, son of R' Yechezkel Meshulam, Av Beis Din of Nyirmada (son of R' Eliyahu of Komarom, R' David). The Nyirmada Rav was son-in-law of R' Pinchas Samatarer. R' Yuda Dov Teller (born about 1861 in Nyirmada, niftar 24 Iyar 5686, May 8, 1926, in Ujhely) married Rachel Rosa (Mann) (born 1864 in Korlat, niftar 11 Elul 5663, September 3, 1903, in Nagykallo). Rachel Rosa was a sister of R' Menachem Tzvi HaLevi Mann הי\"ד, and the Mann family has its own cards."
+                          "yi": "ר' יודא דוב טעללער (געבוירן ארום 1861 אין נירמאדע, נפטר כ\"ד אייר תרפ\"ו, 8 מאי 1926, אין איהעל) און זיין ווייב רחל ראזא (מאן) (געבוירן 1864 אין קארלאט, נפטר י\"א אלול תרס\"ג, 3 סעפטעמבער 1903, אין נאדיקאלא) זענען געווען די עלטערן פון ר' יחזקאל משולם טעללער הי\"ד פון נירעדהאזע. רחל ראזא איז געווען א שוועסטער פון ר' מנחם צבי הלוי מאן הי\"ד, אזוי אז יכט (מאן) און ר' יחזקאל משולם זענען געווען ערשטע קוזינען. די מאן משפחה האט אירע אייגענע קארטלעך. ר' יודא דוב איז געווען א זון פון ר' יצחק אהרן טעללער.",
+                          "en": "R' Yuda Dov Teller (born about 1861 in Nyirmada, niftar 24 Iyar 5686, May 8, 1926, in Ujhely) and his wife Rachel Rosa (Mann) (born 1864 in Korlat, niftar 11 Elul 5663, September 3, 1903, in Nagykallo) were the parents of R' Yechezkel Meshulam Teller הי\"ד of Nyiregyhaza. Rachel Rosa was a sister of R' Menachem Tzvi HaLevi Mann הי\"ד, so Yachet (Mann) and R' Yechezkel Meshulam were first cousins. The Mann family has its own cards. R' Yuda Dov was a son of R' Yitzchak Aharon Teller."
+                        }
+                      }
+                    } },
+                    { "node": {
+                      "key": "w_tel_ya",
+                      "name": {
+                        "yi": "ר' יצחק אהרן טעללער",
+                        "en": "R' Yitzchak Aharon Teller"
+                      },
+                      "tag": {
+                        "yi": "טעללער",
+                        "en": "Teller"
+                      },
+                      "detail": {
+                        "role": {
+                          "yi": "טאטע פון ר' יודא דוב טעללער · זון פונעם נירמאדער רב",
+                          "en": "Father of R' Yuda Dov Teller · son of the Nyirmada Rav"
+                        },
+                        "town": {
+                          "yi": "נירמאדע",
+                          "en": "Nyirmada"
+                        },
+                        "story": {
+                          "yi": "ר' יצחק אהרן טעללער איז געווען דער טאטע פון ר' יודא דוב טעללער, און א זון פון הגה\"צ ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע.",
+                          "en": "R' Yitzchak Aharon Teller was the father of R' Yuda Dov Teller, and a son of R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada."
+                        }
+                      }
+                    } },
+                    { "node": {
+                      "key": "w_tel2",
+                      "tzadik": true,
+                      "name": {
+                        "yi": "★ ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע",
+                        "en": "★ R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada"
+                      },
+                      "tag": {
+                        "yi": "נירמאדער רב",
+                        "en": "Nyirmada Rav"
+                      },
+                      "detail": {
+                        "role": {
+                          "yi": "אב\"ד נירמאדע · זון פון ר' אליהו טעללער זצ\"ל · איידעם ביי ר' פנחס סאמאטארער",
+                          "en": "Av Beis Din of Nyirmada · son of R' Eliyahu Teller zt\"l · son-in-law of R' Pinchas Samatarer"
+                        },
+                        "town": {
+                          "yi": "נירמאדע, אונגארן",
+                          "en": "Nyirmada, Hungary"
+                        },
+                        "story": {
+                          "yi": "הגה\"צ ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע, איז געווען א זון פון ר' אליהו טעללער זצ\"ל פון קאמרן, אזוי ווי עס שטייט אויף זיין מצבה אין נירמאדע: \"מוהר\"ר יחזקאל משולם זצ\"ל בן הרב הגה\"צ ר' אליהו טעללער זצ\"ל מק\"ק קאמארן\", און \"אב\"ד פה ק\"ק ניר מאדא והגלילות\". ער איז געווען אן איידעם ביי ר' פנחס אריה הכהן ראפופרט (ר' פנחס סאמאטארער). זיין זון איז געווען ר' יצחק אהרן טעללער. די מצבה אין נירמאדע איז זיינע. זיין אפשטאמיגער ר' יחזקאל משולם טעללער הי\"ד פון נירעדהאזע, וואס האט געהייסן נאך אים, איז אומגעקומען אין דער מלחמה און האט נישט קיין מצבה.",
+                          "en": "R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada, was a son of R' Eliyahu Teller zt\"l of Komarom, as his matzeiva in Nyirmada says: \"מוהר\"ר יחזקאל משולם זצ\"ל בן הרב הגה\"צ ר' אליהו טעללער זצ\"ל מק\"ק קאמארן\", and \"אב\"ד פה ק\"ק ניר מאדא והגלילות\". He was a son-in-law of R' Pinchas Aryeh HaKohen Rapoport (R' Pinchas Samatarer). His son was R' Yitzchak Aharon Teller. The matzeiva in Nyirmada is his. His descendant R' Yechezkel Meshulam Teller הי\"ד of Nyiregyhaza, who was named after him, perished in the war and has no matzeiva."
                         }
                       }
                     } }
