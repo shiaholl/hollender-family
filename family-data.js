@@ -378,20 +378,20 @@
         "en": "2x Great-grandparents (Weiss)"
       },
       "dates": {
-        "yi": "ר' מרדכי צבי: נפטר י\"א תשרי תשנ\"ו (5 אקטאבער 1995) · בריינדל לאה (גוטמאן): געבוירן ארום תרע\"ז (1916-1917), נפטר י\"א סיון תשנ\"ח (5 יוני 1998), 81 יאר אלט",
-        "en": "R' Mordechai Tzvi: niftar 11 Tishrei 5756 (Oct 5, 1995) · Breindel Leah (Guttman): born ~1916-1917, niftar 11 Sivan 5758 (June 5, 1998), age 81"
+        "yi": "ר' מרדכי צבי: געבוירן ח' ניסן תר\"ע (17 אפריל 1910), נפטר י\"א תשרי תשנ\"ו (5 אקטאבער 1995), 85 יאר אלט · בריינדל לאה (גוטמאן, סערענא): געבוירן 2 סעפטעמבער 1918 (לויט איר אימיגראציע פערמיט), נפטר י\"א סיון תשנ\"ח (5 יוני 1998)",
+        "en": "R' Mordechai Tzvi: born Apr 17, 1910 (8 Nisan 5670), niftar 11 Tishrei 5756 (Oct 5, 1995), age 85 · Breindel Leah (Guttman, civil name Serena): born Sept 2, 1918 (per 1966 INS permit), niftar 11 Sivan 5758 (June 5, 1998)"
       },
       "yahrzeit": {
         "yi": "ר' מרדכי צבי: י\"א תשרי · בריינדל לאה: י\"א סיון",
         "en": "R' Mordechai Tzvi: 11 Tishrei · Breindel Leah: 11 Sivan"
       },
       "towns": {
-        "yi": "סאטמאר, קרית יואל (ר' מרדכי צבי: ב 12 - 41 · בריינדל לאה: א 30 - 40)",
-        "en": "Satmar, Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
+        "yi": "סאטמאר, וויליאמסבורג (119 ראטלעדזש סט.), קרית יואל (ר' מרדכי צבי: ב 12 - 41 · בריינדל לאה: א 30 - 40)",
+        "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
       },
       "story": {
-        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס איז געווען א כהן, פון סאטמאר. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
-        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss was a Kohen from Satmar. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman."
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, זון פון ר' יוסף חיים הכהן ווייס און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל און פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף אכט יאר, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, son of R' Yosef Chaim HaKohen Weiss and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was a talmid of the Keren L'Dovid zt\"l and of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for eight years and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman."
       }
     },
     {
@@ -1188,6 +1188,15 @@
       }
     },
     {
+      year: "1950s",
+      title: { yi: "אכט יאר אין קאמוניסטישער תפיסה, קיין איין נאמען נישט ארויסגעגעבן", en: "Eight Years in Communist Prison, Not One Name Given" },
+      branch: "hollender",
+      body: {
+        yi: "נאך דער צווייטער וועלט מלחמה איז ר' מרדכי הערש ווייס ז\"ל געבליבן אין סאטמאר, רומעניע, וואו ער האט מיט מסירת נפש אנגעהאלטן אידישקייט אונטער דער שווערער קאמוניסטישער רעגירונג און געדינט אלס מלמד פאר אידישע קינדער. צוליב זיין ארבעט פאר חינוך און הצלת ישראל האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף גאנצע אכט יאר. זיי האבן אים אנגעבאטן לייכטערע באהאנדלונג אויב ער וועט אויסזאגן די נעמען פון אנדערע עסקנים און אידן, אבער ער האט זיך פעסט אפגעזאגט. זיי האבן אים געשלאגן מכות רצח, און ער האט בעסער געליטן שווערע יסורים איידער איבערצוגעבן אפילו איין איד אין די אכזריותדיגע הענט פון דער רעגירונג. אין יענע יארן איז ער אויך געווען שטארק נאענט צום סקולענער רבי'ן זצ\"ל, וועלכער האט אים שטארק מחשיב געווען פאר זיינע גרויסע מעשים פאר כלל ישראל.",
+        en: "After the Second World War, R' Mordechai Hersh Weiss z\"l stayed on in Satmar, Romania, keeping Yiddishkeit alive under the harsh Communist regime and serving as a melamed for young Jewish children. Because of his devotion to Torah education and helping fellow Jews, the authorities imprisoned him for eight full years. They pressed him to give up the names of other Jews and activists, beating him mercilessly when he refused. He chose to endure brutal suffering rather than hand even a single Jew over to the regime. During those years he also stood close to the Skulener Rebbe zt\"l, who held him in deep esteem for his quiet heroism in hatzalas Yisrael."
+      }
+    },
+    {
       year: "1950s-1962",
       title: { yi: "ר' בערל וויל זיך אפזאגן אלס טרעזשורער", en: "R' Berl Tries to Step Down as Treasurer" },
       branch: "eisdorfer",
@@ -1215,6 +1224,15 @@
       }
     },
     {
+      year: "1962",
+      title: { yi: "ארויס פון רומעניע קיין וויליאמסבורג", en: "Out of Romania to Williamsburg" },
+      branch: "hollender",
+      body: {
+        yi: "דעם 24סטן אפריל 1962 (תשכ\"ב) האט ר' מרדכי הערש ווייס באקומען זיין רומענישן רייזע-דאקומענט (Certificat de Calatorie) צו פארן דורך בעלגיע, און בחסדי השם ארויסגעקומען פון הינטערן אייזערנעם פארהאנג אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג. דארט איז ער געווארן פון די ותיקי המתפללים אין סאטמארער בית המדרש, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט, געווען מרביץ תורה אלס מלמד אין דער וויזניצער תלמוד תורה, און זיך אפגעגעבן מיט צדקה און זאמלען פושקעס פאר מוסדות יטב לב אין ארץ ישראל.",
+        en: "On April 24, 1962 (5722), R' Mordechai Hersh Weiss received his Romanian travel certificate (Certificat de Calatorie) to depart via Belgium, finally leaving Communist Romania for the free world. He and his wife Breindel Leah (Guttman) settled at 119 Rutledge St. in Williamsburg. There he became one of the steady fixtures of the Satmar Beis Medrash, attending shiurim morning and evening, teaching Torah as a melamed in the Vizhnitzer Talmud Torah, and faithfully collecting pushkes for Mosdos Yitav Lev in Eretz Yisrael."
+      }
+    },
+    {
       year: "1962-1963",
       title: { yi: "\"איצט וועל איך זיין דיין נאנטסטער מענטש\"", en: "\"Now I Will Be Your Closest Person\"" },
       branch: "eisdorfer",
@@ -1239,6 +1257,15 @@
       body: {
         yi: "ווען דער נייטרא רב זצ\"ל פלעגט קומען קיין בארא פארק אויף שבתים און אקציעס פאר דער ישיבה, איז ער איינגעשטאנען ביי ר' אברהם יצחק ז\"ל. ר' אברהם יצחק האט זיך מיט זיין גאנצע משפחה אראפגעצויגן אויפן אונטערשטן שטאק, און איבערגעגעבן זיין גאנצע דירה פארן רב. איין יאר האט ער עקסטער איינגעקויפט טיש און בענקלעך און זיי אראפגעשטעלט ביים וואלד, כדי דער רב זאל דארט קענען זיצן און לערנען. ווען די בני משפחה האבן געפרעגט פארוואס, עס איז דאך שוין דא א טיש און בענקלעך אויפן גאניק, האט ער געענטפערט מיט א פשטות: אויב דער רב וועט זיך וועלן זיצן אונטער די ביימער, וויל ער נישט אז ער זאל זיך דארפן מטריח זיין צו שלעפן א בענקל ביז צום וואלד.",
         en: "When the Nitra Rav ztz\"l came to Boro Park for Shabbosim and events for the yeshiva, he stayed at R' Avraham Yitzchak z\"l's home. R' Avraham Yitzchak and his whole family moved down to the lower floor and gave their whole apartment over to the Rav. One year he bought an extra table and benches and set them up by the woods, so the Rav could sit and learn there. When the family asked why, since there was already a table and benches on the porch, he answered simply: if the Rav wants to sit under the trees, he doesn't want him to have to bother dragging a bench all the way to the woods."
+      }
+    },
+    {
+      year: "1995",
+      title: { yi: "זיין לעצטער יום כיפור", en: "His Final Yom Kippur" },
+      branch: "hollender",
+      body: {
+        yi: "אין זיינע לעצטע יארן האט ר' מרדכי הערש ווייס געליטן פון א סטראוק, אבער ער האט געקעמפט מיט זיין מחלה בחרוף נפש און קיינמאל נישט נאכגעלאזט פון זיין תקיפות און פלייס אין תורה ותפילה, אפילו זייענדיג שוואך איז ער ווייטער געקומען צו די שיעורים. ערב יום כיפור תשנ\"ו, צו 85 יאר, איז ער נאך געווען ביי כל נדרי אין סאטמארער בית המדרש. שחרית האט ער געדאוונט מיט א מנין ביי זיך אין שטוב און געהאט אן עליה לתורה. גלייך נאך שחרית האט ער זיך דערפילט שלעכט, מ'האט אים אפגעפירט אין שפיטאל, און ממחרת יום הכיפורים, י\"א תשרי תשנ\"ו (5 אקטאבער 1995), איז ער נפטר געווארן בשיבה טובה.",
+        en: "In his final years R' Mordechai Hersh Weiss suffered from a stroke, yet he met his illness with quiet grit and never slacked in his tefillah or his daily shiurim. On Yom Kippur 5756 (October 1995), at age 85, he still made it to the Satmar Beis Medrash for Kol Nidrei. The next morning he davened Shacharis with a minyan at home and was called up for an aliyah to the Torah. Right after Shacharis he felt unwell and was taken to the hospital, where he passed away the very next day, 11 Tishrei 5756 (October 5, 1995)."
       }
     },
     {
@@ -1760,8 +1787,8 @@
                         "en": "3x Great-grandfather (Weiss)"
                       },
                       "story": {
-                        "yi": "זיידע פון פרומעט האללענדער (ווייס).",
-                        "en": "Grandfather of Frimet Hollender (Weiss)."
+                        "yi": "טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר, און איידעם פון ר' אליעזר בערבשטער ז\"ל. זיידע פון פרומעט האללענדער (ווייס).",
+                        "en": "Father of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar, and son-in-law of R' Eliezer Berbeshter z\"l. Grandfather of Frimet Hollender (Weiss)."
                       }
                     }
                   },

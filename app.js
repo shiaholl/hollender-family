@@ -49,9 +49,13 @@
     {"id": "x43", "kind": "matzeivos", "src": "./photos/yisrael-weber-matzeiva.jpg", "people": ["yw-sib-yisrael"], "title": {"yi": "מצבה: ישראל וועבער ז\"ל", "en": "Matzeiva: Yisrael Weber z\"l"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, י' אייר תשס\"ד", "en": "Kiryas Pupa Cemetery, Ossining, NY, 10 Iyar 5764"}, "branch": {"yi": "וועבער", "en": "Weber"}},
     {"id": "x44", "kind": "matzeivos", "src": "./photos/esther-weber-matzeiva.jpg", "people": ["yw-sib-yisrael"], "title": {"yi": "מצבה: אסתר (ווייס) וועבער ע\"ה", "en": "Matzeiva: Esther (Weiss) Weber a\"h"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"א אייר תשס\"א", "en": "Kiryas Pupa Cemetery, Ossining, NY, 21 Iyar 5761"}, "branch": {"yi": "וועבער", "en": "Weber"}},
     {"id": "x45", "kind": "matzeivos", "src": "./photos/avraham-yuda-weber-matzeiva.jpg", "people": ["weber-yichus"], "title": {"yi": "מצבה: ר' אברהם יודא וועבער ז\"ל", "en": "Matzeiva: R' Avraham Yuda Weber z\"l"}, "caption": {"yi": "קרית פאפא בית החיים, אסינינג, ניו יארק, כ\"ח תמוז תש\"ע", "en": "Kiryas Pupa Cemetery, Ossining, NY, 28 Tammuz 5770"}, "branch": {"yi": "וועבער", "en": "Weber"}},
-    {"id": "x46", "kind": "matzeivos", "src": "./photos/matzeiva-drezil-rosenbaum-damack.jpg", "people": ["e_ros", "e_ap"], "title": {"yi": "מצבה: דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Matzeiva: Drezil (Friedman) Rosenbaum a\"h"}, "caption": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, ה' אדר א' תרפ\"ז", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, 5 Adar I 5687"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},,
+    {"id": "x46", "kind": "matzeivos", "src": "./photos/matzeiva-drezil-rosenbaum-damack.jpg", "people": ["e_ros", "e_ap"], "title": {"yi": "מצבה: דרעזיל (פריעדמאן) ראזענבוים ע\"ה", "en": "Matzeiva: Drezil (Friedman) Rosenbaum a\"h"}, "caption": {"yi": "מאמע פון שבע (ראזענבוים) אייזדארפער הי\"ד, ה' אדר א' תרפ\"ז", "en": "Mother of Sheva (Rosenbaum) Eisdorfer הי\"ד, 5 Adar I 5687"}, "branch": {"yi": "אייזדארפער", "en": "Eisdorfer"}},
     {"id": "x47", "kind": "matzeivos", "src": "./photos/matzeiva-yaakov-dov-mann.jpg", "ratio": "587/697", "people": ["w_man2"], "title": {"yi": "מצבה: ר' יעקב דוב בער מאן הלוי ז\"ל", "en": "Matzeiva: R' Yaakov Dov Ber Mann HaLevi z\"l"}, "caption": {"yi": "בן מו\"ה עקיבא סג\"ל, נפטר ב' דחוה\"מ סוכות תרנ\"ח, באלאדאגקאוואראליא", "en": "Son of R' Akiva Segal, passed away 2nd day of Chol HaMoed Sukkos 5658, Boldogkovaralja"}, "branch": {"yi": "וועבער", "en": "Weber"}},
-    {"id": "x48", "kind": "matzeivos", "src": "./photos/matzeiva-malka-mann.jpg", "ratio": "587/744", "people": ["w_man2"], "title": {"yi": "מצבה: מלכה מאן ע\"ה", "en": "Matzeiva: Malka Mann a\"h"}, "caption": {"yi": "מרת מלכה בת מו\"ה אברהם הלוי, כ\"ד כסלו תרנ\"ד, באלאדאגקאוואראליא", "en": "Malka bas R' Avraham HaLevi, 24 Kislev 5654, Boldogkovaralja"}, "branch": {"yi": "וועבער", "en": "Weber"}}
+    {"id": "x48", "kind": "matzeivos", "src": "./photos/matzeiva-malka-mann.jpg", "ratio": "587/744", "people": ["w_man2"], "title": {"yi": "מצבה: מלכה מאן ע\"ה", "en": "Matzeiva: Malka Mann a\"h"}, "caption": {"yi": "מרת מלכה בת מו\"ה אברהם הלוי, כ\"ד כסלו תרנ\"ד, באלאדאגקאוואראליא", "en": "Malka bas R' Avraham HaLevi, 24 Kislev 5654, Boldogkovaralja"}, "branch": {"yi": "וועבער", "en": "Weber"}},
+    {"id": "x49", "kind": "portraits", "src": "./photos/mordechai-hersh-weiss-portrait.jpg", "ratio": "912/792", "people": ["mordechai-hersh-weiss"], "title": {"yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "caption": {"yi": "עלטער-עלטער-זיידע (ווייס), אין זיין שטריימל", "en": "2x Great-grandfather (Weiss), wearing his shtreimel"}, "branch": {"yi": "ווייס", "en": "Weiss"}},
+    {"id": "x50", "kind": "portraits", "src": "./photos/mordechai-weiss-shabbos-table.jpg", "ratio": "864/648", "people": ["mordechai-hersh-weiss"], "title": {"yi": "ר' מרדכי הערש ווייס ז\"ל ביים שבת טיש", "en": "R' Mordechai Hersh Weiss z\"l at the Shabbos Table"}, "caption": {"yi": "ר' מרדכי הערש ווייס ז\"ל אין שטריימל ביים שבת טיש מיט א קליינעם אייניקל", "en": "R' Mordechai Hersh Weiss z\"l in his shtreimel at the Shabbos table with a young grandchild"}, "branch": {"yi": "ווייס", "en": "Weiss"}},
+    {"id": "x51", "kind": "documents", "src": "./photos/doc-mordechai-weiss-romania-1962.jpg", "ratio": "737/921", "people": ["mordechai-hersh-weiss"], "title": {"yi": "רומענישער רייזע-דאקומענט (1962): ר' מרדכי הערש ווייס", "en": "Romanian Travel Certificate (1962): R' Mordechai Hersh Weiss"}, "caption": {"yi": "Certificat de Calatorie פאר Weisz Maximilian, געבוירן 17 אפריל 1910, ארויסגעגעבן 24 אפריל 1962 אין סאטמאר צו פארן קיין בעלגיע", "en": "Certificat de Calatorie for Weisz Maximilian, born April 17, 1910, issued April 24, 1962 in Satu Mare for travel to Belgium"}, "branch": {"yi": "ווייס", "en": "Weiss"}},
+    {"id": "x52", "kind": "documents", "src": "./photos/doc-breindel-leah-weiss-permit-1966.jpg", "ratio": "768/860", "people": ["mordechai-hersh-weiss"], "title": {"yi": "אמעריקאנער אימיגראציע פערמיט (1966): בריינדל לאה (סערענא) ווייס", "en": "U.S. INS Re-entry Permit (1966): Breindel Leah (Serena) Weiss"}, "caption": {"yi": "ארויסגעגעבן 23 מאי 1966 אין ניו יארק פאר Serena Weisz, 119 Rutledge St., Brooklyn, געבוירן 2 סעפטעמבער 1918", "en": "Issued May 23, 1966 in NYC for Serena Weisz, 119 Rutledge St., Brooklyn, born Sept 2, 1918"}, "branch": {"yi": "ווייס", "en": "Weiss"}}
   ];
   // Gallery (בילדער) is strictly historical photos, archival documents and matzeivos.
   var MODERN_GALLERY = ["avrum-yitzchok.jpg", "yisroel-yosef-hollender.jpg", "mordechai-hollender.jpg", "esther-yenta-hollender.jpg", "shmuel-yoel-eisdorfer.jpg", "shimon-eisdorfer.jpg", "yaakov-yosef-eisdorfer.jpg", "chaim-zanvil-hollender.jpg", "moshe-hollender.jpg", "elyakim-tzvi-hollender.jpg", "hershy-henny-yitty.jpg", "moshe-avrum-chaim-group.jpg", "eisdorfer-brothers-group.jpg"];
@@ -124,6 +128,8 @@
     "w_ys": pic("av-yisrael-weber-bekescsaba.jpg", "ר' ישראל וועבער ז\"ל", "R' Yisrael Weber z\"l"),
     "e3a": pic("av-r-berl-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "dov-eisdorfer": pic("av-r-berl-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
+    "mordechai-hersh-weiss": pic("av-mordechai-hersh-weiss.jpg", "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"),
+    "breindel-leah-weiss": pic("av-breindel-leah-weiss.jpg", "בריינדל לאה ווייס (גוטמאן) ע\"ה", "Breindel Leah Weiss (Guttman) a\"h"),
     "h8e": pic("noda-biyehuda-portrait.jpg", "בעל נודע ביהודה (גראווירונג)", "The Noda BiYehuda (18th-c. engraving)")
   };
   // Portrait captions in the profile sheet: everyday name in English, formal name in Yiddish.
@@ -164,7 +170,8 @@
     "weber-yichus": ["weber-yichus-h", "w2"],
     "w2": ["weber-yichus-h", "w2"],
     "moshe-bracha-breuer": ["moshe-breuer-h", "bracha-breuer-w"],
-    "b3": ["moshe-breuer-h", "bracha-breuer-w"]
+    "b3": ["moshe-breuer-h", "bracha-breuer-w"],
+    "mordechai-hersh-weiss": ["mordechai-hersh-weiss", "breindel-leah-weiss"]
   };
   function coupleKey(id) {
     if (COUPLES[id]) return id;
@@ -561,15 +568,16 @@
     zlotchov: ["h8c"],
     "bnei-brak": ["chaim-zafir", "yehoshua-esther-eimer"],
     montreal: ["shlomo-zev-breuer"],
-    williamsburg: ["matisyahu-hollender", "chana-faiga-hollender", "yaakov-zalman-hollender", "frimet-hollender", "dovid-dov-zafir", "rivkah-zafir", "dov-eisdorfer", "rachel-eisdorfer"],
+    williamsburg: ["matisyahu-hollender", "chana-faiga-hollender", "yaakov-zalman-hollender", "frimet-hollender", "mordechai-hersh-weiss", "dovid-dov-zafir", "rivkah-zafir", "dov-eisdorfer", "rachel-eisdorfer"],
     "boro-park": ["shlomo-zev-breuer", "fraida-breuer"],
-    "kiryas-yoel": ["getzil-hollender", "sarah-hollender", "chaim-zafir", "rachel-eisdorfer", "shlomo-zev-breuer"],
+    "kiryas-yoel": ["getzil-hollender", "sarah-hollender", "mordechai-hersh-weiss", "chaim-zafir", "rachel-eisdorfer", "shlomo-zev-breuer"],
     monsey: ["sib-shia", "sib-yides", "moshe-dov-eisdorfer", "esther-perl-eisdorfer"]
   };
   var MAP_CHIP = {
     "h_yz0": { yi: "ר' יעקב זלמן (ראחאוו)", en: "R' Yaakov Zalman (Rahov)" },
     "yisrael-moshe-hollender": { yi: "ר' ישראל משה", en: "R' Yisrael Moshe" },
     "getzil-hollender": { yi: "ר' געציל", en: "R' Getzil" },
+    "mordechai-hersh-weiss": { yi: "ר' מרדכי הערש ווייס", en: "R' Mordechai Hersh Weiss" },
     "e4": { yi: "ר' יצחק לעבאוויטש און לאה", en: "R' Yitzchak Lebovits & Leah" },
     "rachel-eisdorfer": { yi: "באבע רחל", en: "Bubby Rachel" },
     "e_ap": { yi: "ר' אברהם פנחס", en: "R' Avraham Pinchas" },
@@ -1227,6 +1235,9 @@
       {"src": "./photos/r-berl-eisdorfer-with-wife-and-son.jpg", "title": {"yi": "ר' בערל (דוב) אייזדארפער הי\"ד מיט זיין ווייב באבע רחל און די קינדער", "en": "R' Berl (Dov) Eisdorfer הי\"ד with his wife Bubby Rachel and the children"}},
     ],
     "mordechai-hersh-weiss": [
+      {"src": "./photos/mordechai-weiss-shabbos-table.jpg", "title": {"yi": "ר' מרדכי הערש ווייס ז\"ל ביים שבת טיש", "en": "R' Mordechai Hersh Weiss z\"l at the Shabbos Table"}, "sub": {"yi": "אין זיין שטריימל ביים שבת טיש מיט א קליינעם אייניקל", "en": "In his shtreimel at the Shabbos table with a young grandchild"}},
+      {"src": "./photos/doc-mordechai-weiss-romania-1962.jpg", "title": {"yi": "רומענישער רייזע-דאקומענט (1962): Weisz Maximilian", "en": "Romanian Travel Certificate (1962): Weisz Maximilian"}, "sub": {"yi": "געבוירן 17 אפריל 1910, ארויסגעגעבן 24 אפריל 1962 אין סאטמאר צו פארן קיין בעלגיע", "en": "Born Apr 17, 1910, issued Apr 24, 1962 in Satu Mare for travel to Belgium"}},
+      {"src": "./photos/doc-breindel-leah-weiss-permit-1966.jpg", "title": {"yi": "אמעריקאנער אימיגראציע פערמיט (1966): Serena Weisz", "en": "U.S. INS Re-entry Permit (1966): Serena Weisz"}, "sub": {"yi": "בריינדל לאה ווייס (גוטמאן), 119 Rutledge St., Brooklyn, געבוירן 2 סעפטעמבער 1918", "en": "Breindel Leah Weiss (Guttman), 119 Rutledge St., Brooklyn, born Sept 2, 1918"}},
       {"src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg", "title": {"yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "sub": {"yi": "קרית יואל (ב 12 - 41), נפטר י\"א תשרי תשנ\"ו, בן ר' יוסף חיים הכהן ווייס, פון סאטמאר", "en": "Kiryas Yoel (ב 12 - 41), niftar 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"}},
       {"src": "./photos/matzeiva-breindel-leah-weiss.jpg", "title": {"yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "sub": {"yi": "קרית יואל (א 30 - 40), נפטר י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומעט", "en": "Kiryas Yoel (א 30 - 40), niftar 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"}}
     ],
@@ -2284,7 +2295,7 @@
     var normSrc = function (u) { return String(u || "").split("?")[0].replace(/^\.\//, "").replace(/(^|\/)av-/, "$1"); };
     var shownSrc = {};
     // New round-avatar portraits whose full booklet page is already in this pop-up: keep them in the header only, not as big boxes.
-    var HEADER_ONLY = { "avraham-yitzchak-eisdorfer": ["photos/av-avraham-yitzchak-eisdorfer.jpg"], "yachet-eisdorfer": ["photos/yachet-eisdorfer.jpg"], "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] };
+    var HEADER_ONLY = { "avraham-yitzchak-eisdorfer": ["photos/av-avraham-yitzchak-eisdorfer.jpg"], "yachet-eisdorfer": ["photos/yachet-eisdorfer.jpg"], "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] , "mordechai-hersh-weiss": ["photos/av-mordechai-hersh-weiss.jpg", "photos/mordechai-hersh-weiss-portrait.jpg", "photos/av-breindel-leah-weiss.jpg"] };
     (HEADER_ONLY[d.id] || []).forEach(function (u) { shownSrc[normSrc(u)] = true; });
     var px = POPUP_PHOTOS[d.id];
     if (px) {
