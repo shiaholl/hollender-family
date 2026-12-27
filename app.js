@@ -2177,6 +2177,7 @@
     "w_mah>w_yp": { en: "R' Yitzchak Katz of Prague zt\"l (son-in-law)", yi: "ר' יצחק כ\"ץ מפראג זצ\"ל (איידעם)" },
     "e_ap>e_ros": { en: "R' Yeshaya Menachem Mendel & Drezil (Friedman) Rosenbaum (Sheva's parents)", yi: "ר' ישעיה מנחם מענדל ראזענבוים ז\"ל און דרעזיל (פריעדמאן) ע\"ה (שבע'ס עלטערן)" },
     "w_tel_yd>w_ymt": { en: "R' Yechezkel Meshulam Teller הי\"ד", yi: "ר' יחזקאל משולם טעללער הי\"ד" },
+    "w_tel_ya>w_tel_yd": { en: "R' Yuda Dov Teller", yi: "ר' יודא דוב טעללער" },
     "w_ymt>w_tel_yd": { en: "R' Yuda Dov & Rachel Rosa (Mann) Teller", yi: "ר' יודא דוב און רחל ראזא (מאן) טעללער" },
     "w_tel2>w_rap": { en: "R' Pinchas Aryeh HaKohen Rapoport (R' Pinchas Samatarer), his father-in-law", yi: "ר' פנחס אריה הכהן ראפופרט (ר' פנחס סאמאטארער), זיין שווער" },
     "w_rap>w_tel2": { en: "R' Yechezkel Meshulam Teller zt\"l, Av Beis Din of Nyirmada (son-in-law)", yi: "ר' יחזקאל משולם טעללער זצ\"ל, אב\"ד נירמאדע (איידעם)" },
