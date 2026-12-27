@@ -2354,8 +2354,7 @@
                     } }
                   ]
                 ],
-                "beside": true,
-                "stackNarrow": true
+                "beside": true
               },
               {
                 "node": {
@@ -2694,8 +2693,7 @@
                     } }
                   ]
                 ],
-                "beside": true,
-                "stackNarrow": true
+                "beside": true
               },
               {
                 "node": {
@@ -8536,8 +8534,7 @@
                     }
                   ]
                 ],
-                "beside": true,
-                "stackNarrow": true
+                "beside": true
               },
               {
                 "node": {
@@ -8973,8 +8970,7 @@
                     }
                   ]
                 ],
-                "beside": true,
-                "stackNarrow": true
+                "beside": true
               },
               {
                 "node": {
