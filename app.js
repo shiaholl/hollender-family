@@ -2073,9 +2073,12 @@
     "yaakov-zalman-hollender": { parents: ["getzil-hollender", "sarah-hollender"], spouse: ["frimet-hollender"] },
     "frimet-hollender": { parents: ["mordechai-hersh-weiss"], spouse: ["yaakov-zalman-hollender"] },
     "mordechai-hersh-weiss": { parents: ["h4b", "h4b-g"], children: ["frimet-hollender"] },
-    "h4b": { parents: ["h5b-eb"], children: ["mordechai-hersh-weiss"] },
+    "h4b": { parents: ["h5b-mw", "h5b-eb"], children: ["mordechai-hersh-weiss"] },
     "h5b-eb": { children: ["h4b"] },
-    "h4b-g": { children: ["mordechai-hersh-weiss"] },
+    "h5b-mw": { children: ["h4b"] },
+    "h4b-g": { parents: ["h5b-gp", "h5b-kl"], children: ["mordechai-hersh-weiss"] },
+    "h5b-gp": { children: ["h4b-g"] },
+    "h5b-kl": { children: ["h4b-g"] },
     "dovid-dov-zafir": { parents: ["chaim-zafir"], spouse: ["rivkah-zafir"] },
     "rivkah-zafir": { parents: ["yehoshua-esther-eimer"], spouse: ["dovid-dov-zafir"] },
     "leah-klein": { parents: ["gp-e-6"] },
@@ -2099,7 +2102,8 @@
     "h_yz0": { children: ["yisrael-moshe-hollender"] },
     "h_am": { children: ["yisrael-moshe-hollender"] },
     "sarah-hollender": { parents: ["h4"], spouse: ["getzil-hollender"], children: ["yaakov-zalman-hollender"] },
-    "h4": { parents: ["avraham-david-laks"], children: ["sarah-hollender"] },
+    "h4": { parents: ["h5f", "avraham-david-laks"], children: ["sarah-hollender"] },
+    "h5f": { children: ["h4"] },
     "avraham-david-laks": { parents: ["h5b"], children: ["h4"] },
     "h5b": { parents: ["yisrael-dov-laks"], children: ["avraham-david-laks"] },
     "yisrael-dov-laks": { parents: ["h6b"], children: ["h5b", "e5"] },
@@ -2335,7 +2339,13 @@
     }
     if (!KIDS_SKIP_PULL[id]) childIds.forEach(function (c) {
       var groups = cardSiblingGroups(c);
-      if (groups) { groups.forEach(function (g) { if (g.forParent && g.forParent !== id) return; (g.siblings || []).forEach(add); }); return; }
+      if (groups) {
+        groups.forEach(function (g) { if (g.forParent && g.forParent !== id) return; (g.siblings || []).forEach(add); });
+        // A grouped list (half-siblings) sits beside the plain siblings list; include those too unless they belong to the other spouse's parents.
+        var plain = cardSiblings(c);
+        if (plain && plain.length && !(SPOUSE_SIBS_OF[c] && SPOUSE_SIBS_OF[c].parent !== id)) plain.forEach(add);
+        return;
+      }
       var sibs = cardSiblings(c);
       if (!sibs || !sibs.length) return;
       if (SPOUSE_SIBS_OF[c] && SPOUSE_SIBS_OF[c].parent !== id) return;
@@ -2729,6 +2739,9 @@
     { type: "birthday", open: "chaim-zafir", m: "Elul", d: 15, name: { yi: "ר' חיים זאפיר ז\"ל", en: "R' Chaim Zafir z\"l" }, heb: { yi: "ט\"ו אלול", en: "15 Elul" }, born: 5674 },
     { type: "birthday", open: "chaim-zafir", m: "Av", d: 26, name: { yi: "באבא חיה שרה (גראס) זאפיר ע\"ה", en: "Baba Chaya Sarah (Gross) Zafir a\"h" }, heb: { yi: "כ\"ו אב", en: "26 Av" }, born: 5682 },
     { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
+    { type: "birthday", open: "h4b", m: "Av", d: 2, name: { yi: "ר' יוסף חיים הכהן ווייס ז\"ל", en: "R' Yosef Chaim HaKohen Weiss z\"l" }, heb: { yi: "ב' אב", en: "2 Av" }, born: 5634 },
+    { type: "birthday", open: "h4b-g", m: "Tamuz", d: 16, name: { yi: "ר' יצחק גוטמאן ז\"ל", en: "R' Yitzchok Guttman z\"l" }, heb: { yi: "ט\"ז תמוז", en: "16 Tamuz" }, born: 5649 },
+    { type: "yahrzeit", open: "h5b-mw", m: "Shevat", d: 5, name: { yi: "שיינדל ווייס ע\"ה", en: "Shindel Weisz a\"h" }, heb: { yi: "ה' שבט", en: "5 Shevat" }, note: { yi: "מאמע פון ר' יוסף חיים הכהן ווייס", en: "Mother of R' Yosef Chaim HaKohen Weiss" } },
     { type: "yahrzeit", open: "fraida-breuer", m: "Nisan", d: 9, name: { yi: "ר' שמחה וואלדמאן ז\"ל", en: "R' Simcha Waldman z\"l" }, heb: { yi: "ט' ניסן", en: "9 Nissan" }, note: { yi: "ברודער פון באבע פריידא", en: "Brother of Baba Fraida" } },
     {"type": "yahrzeit", "open": "mordechai-hersh-weiss", "m": "Tishrei", "d": 11, "name": {"yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"}, "heb": {"yi": "י\"א תשרי", "en": "11 Tishrei"}, "note": {"yi": "טאטע פון באבע פרומעט (ווייס)", "en": "Father of Baba Frimet (Weiss)"}},
     {"type": "yahrzeit", "open": "mordechai-hersh-weiss", "m": "Sivan", "d": 11, "name": {"yi": "בריינדל לאה ווייס (גוטמאן) ע\"ה", "en": "Breindel (Brandel) Leah Weiss (Guttman) a\"h"}, "heb": {"yi": "י\"א סיון", "en": "11 Sivan"}, "note": {"yi": "מאמע פון באבע פרומעט (ווייס)", "en": "Mother of Baba Frimet (Weiss)"}},
