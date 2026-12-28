@@ -35,6 +35,7 @@
     { id: "x24", kind: "documents", src: "./photos/crop_phoenix-jewish-news_1962-11-09_p1_jta.jpg", ratio: "878/1346", title: { yi: "צייטונג 1962, JTA באריכט (Phoenix Jewish News)", en: "1962 newspaper, JTA follow-up (Phoenix Jewish News)" }, caption: { yi: "פעניקס דזשואיש ניוס, 9 נאוועמבער 1962, זייט 1, בארויבט פון $2,000 ישיבה-נדבות פאר שמחת תורה", en: "Phoenix Jewish News, Nov 9, 1962, p. 1, robbed of $2,000 in yeshiva donations for Simchas Torah" }, branch: { yi: "אייזדארפער", en: "Eisdorfer" }, people: ["dov-eisdorfer"], url: "https://www.loc.gov/resource/sn78001213/1962-11-09/ed-1/?sp=1" },
     { id: "x19", kind: "portraits", src: "./photos/hollender-vintage-wedding.jpg", ratio: "900/1122", title: { yi: "חתונה בילד, ר' יעקב זלמן און פרומעט האללענדער", en: "Wedding photo, R' Yaakov Zalman & Frimet Hollender" }, caption: { yi: "ר' יעקב זלמן און פרומעט (ווייס) האללענדער", en: "R' Yaakov Zalman & Frimet (Weiss) Hollender" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x20", kind: "portraits", src: "./photos/hollender-vintage-family.jpg", ratio: "880/1444", title: { yi: "אלטע משפחה בילד, ר' געציל (אליקים צבי) און שרה האללענדער מיט זייערע זין", en: "Vintage family photo, R' Getzil (Elyakim Tzvi) & Sarah Hollender with their sons" }, caption: { yi: "ר' געציל און שרה האללענדער מיט זייערע זין (ר' יעקב זלמן איז דער ערשטער יונגל פון רעכטס)", en: "R' Getzil & Sarah Hollender with their sons (R' Yaakov Zalman is the first boy from the right)" }, branch: { yi: "האללענדער", en: "Hollender" } },
+    { id: "x77", kind: "portraits", src: "./photos/sarah-hollender-friedman-portrait.jpg", ratio: "700/824", people: ["sarah-hollender"], title: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, caption: { yi: "עלטער-עלטער-באבע (פריעדמאן)", en: "2x Great-grandmother (Friedman)" }, branch: { yi: "האללענדער", en: "Hollender" } },
     { id: "x18", kind: "matzeivos", src: "./photos/matzeiva-10099.jpg", title: { yi: "מצבה: ר' משה ברייער בן ר' חיים אריה", en: "Matzeiva: R' Moshe Breier ben R' Chaim Aryeh" }, caption: { yi: "סאטמארער בית החיים, ניו דזשערזי (#10099), כ' אב תשל\"ג", en: "Satmar cemetery, New Jersey (#10099), 20 Av 5733" }, branch: { yi: "ברייער", en: "Breier" } },
     { id: "x25", kind: "matzeivos", src: "./photos/matzeiva-getzil-hollender.jpg", ratio: "1206/2580", title: { yi: "מצבה: ר' אליקים צבי (געציל) האללענדער", en: "Matzeiva: R' Elyakim Tzvi (Getzil) Hollender" }, caption: { yi: 'קרית יואל (#1732), כ"א כסלו תשנ"ז', en: "Kiryas Yoel (#1732), 21 Kislev 5757" }, branch: { yi: "האללענדער", en: "Hollender" } },
     {"id": "x26", "kind": "matzeivos", "src": "./photos/matzeiva-bracha-eidel-breuer-10464.jpg", "people": ["moshe-bracha-breuer", "b4b", "b5", "b6"], "title": {"yi": "מצבה: מרת ברכה איידל ברייער ע\"ה", "en": "Matzeiva: Bracha Eidel Breier a\"h"}, "caption": {"yi": "סאטמארער בית החיים, ניו דזשערזי (#10464), ט' ניסן תשמ\"ט, מיט איר יחוס צום ישמח משה און בני יששכר", "en": "Satmar cemetery, New Jersey (#10464), 9 Nissan 5749, with her Yismach Moshe and Bnei Yissaschar lineage"}, "branch": {"yi": "ברייער", "en": "Breier"}},
@@ -158,6 +159,7 @@
     "dov-eisdorfer": pic("av-r-berl-eisdorfer.jpg", "ר' דוב אייזדארפער הי\"ד", "R' Dov Eisdorfer הי\"ד"),
     "mordechai-hersh-weiss": pic("av-mordechai-hersh-weiss.jpg", "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"),
     "breindel-leah-weiss": pic("av-breindel-leah-weiss.jpg", "בריינדל לאה ווייס (גוטמאן) ע\"ה", "Breindel Leah Weiss (Guttman) a\"h"),
+    "sarah-hollender": pic("av-sarah-hollender-friedman.jpg", "שרה האללענדער (פריעדמאן) ע\"ה", "Sarah Hollender (Friedman) a\"h"),
     "h8e": pic("noda-biyehuda-portrait.jpg", "בעל נודע ביהודה (גראווירונג)", "The Noda BiYehuda (18th-c. engraving)")
   };
   // Portrait captions in the profile sheet: everyday name in English, formal name in Yiddish.
@@ -198,7 +200,8 @@
     "w2": ["weber-yichus-h", "w2"],
     "moshe-bracha-breuer": ["moshe-breuer-h", "bracha-breuer-w"],
     "b3": ["moshe-breuer-h", "bracha-breuer-w"],
-    "mordechai-hersh-weiss": ["mordechai-hersh-weiss", "breindel-leah-weiss"]
+    "mordechai-hersh-weiss": ["mordechai-hersh-weiss", "breindel-leah-weiss"],
+    "getzil-sarah-hollender": ["getzil-hollender", "sarah-hollender"]
   };
   function coupleKey(id) {
     if (COUPLES[id]) return id;
@@ -2482,7 +2485,7 @@
     var normSrc = function (u) { return String(u || "").split("?")[0].replace(/^\.\//, "").replace(/(^|\/)av-/, "$1"); };
     var shownSrc = {};
     // New round-avatar portraits whose full booklet page is already in this pop-up: keep them in the header only, not as big boxes.
-    var HEADER_ONLY = { "avraham-yitzchak-eisdorfer": ["photos/av-avraham-yitzchak-eisdorfer.jpg"], "yachet-eisdorfer": ["photos/yachet-eisdorfer.jpg"], "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] , "mordechai-hersh-weiss": ["photos/av-mordechai-hersh-weiss.jpg", "photos/mordechai-hersh-weiss-portrait.jpg", "photos/av-breindel-leah-weiss.jpg"] };
+    var HEADER_ONLY = { "avraham-yitzchak-eisdorfer": ["photos/av-avraham-yitzchak-eisdorfer.jpg"], "yachet-eisdorfer": ["photos/yachet-eisdorfer.jpg"], "moshe-bracha-breuer": ["photos/moshe-breier-portrait.jpg", "photos/bracha-eidel-breier-portrait.jpg"], "b4b": ["photos/feiga-niederman-lichtman.jpg"] , "mordechai-hersh-weiss": ["photos/av-mordechai-hersh-weiss.jpg", "photos/mordechai-hersh-weiss-portrait.jpg", "photos/av-breindel-leah-weiss.jpg"], "getzil-sarah-hollender": ["photos/av-sarah-hollender-friedman.jpg"] };
     (HEADER_ONLY[d.id] || []).forEach(function (u) { shownSrc[normSrc(u)] = true; });
     var px = POPUP_PHOTOS[d.id];
     if (px) {
