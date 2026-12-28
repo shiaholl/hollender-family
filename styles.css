@@ -987,3 +987,21 @@ span.inline-person{border-radius:2px}
 /* Non-clickable family children pills use the same dashed border style */
 span.fam-kid{cursor:default;border-style:dashed;background:transparent}
 .modal.sheet.person-sheet span.fam-kid{background:transparent;border-style:dashed;border-color:color-mix(in srgb,var(--muted) 45%,var(--border))}
+
+/* ASS94: on family.balincony.com the Hollender branch holds both the Hollender and Weiss lines, so the new split
+   parent cards (h5f, h5b-mw | h5b-eb, h5b-gp | h5b-kl) were squeezed to about 33px in the All view.
+   Give the All view board a wider fixed width and a bigger share to the Hollender column, so those side-by-side
+   parent cards are about as wide as on hollender.balincony.com. Desktop and tablet scroll the tree sideways
+   inside #tree; phones use the wider pan-and-zoom board. */
+@media screen and (min-width:768px){
+  #tree:has(> .treebody.br-all){overflow-x:auto;overflow-y:hidden;padding-bottom:6px}
+  .treebody.br-all{width:1560px!important;max-width:none!important;margin-inline:auto}
+  .treebody.br-all .sides{grid-template-columns:1.5fr 1fr!important}
+  .treebody.br-all .sides > .side:first-child > .cols2{grid-template-columns:1.7fr 1fr!important}
+  .treebody.br-all .sides > .side:first-child > .cols2 > .col:first-child .tracks.beside .card .nm,
+  .treebody.br-all .sides > .side:first-child > .cols2 > .col:first-child .tracks.beside .pair .card .nm{font-size:10.5px!important;line-height:1.25!important}
+  .treebody.br-all .sides > .side:first-child > .cols2 > .col:first-child .tracks.beside .track .card{padding-inline:4px!important}
+}
+.tpz-stage > .treebody.tpz-board.br-all{width:1700px!important}
+.tpz-board.br-all .sides{grid-template-columns:1.55fr 1fr!important}
+.tpz-board.br-all .sides > .side:first-child > .cols2{grid-template-columns:1.75fr 1fr!important}
