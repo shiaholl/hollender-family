@@ -1005,3 +1005,19 @@ span.fam-kid{cursor:default;border-style:dashed;background:transparent}
 .tpz-stage > .treebody.tpz-board.br-all{width:1700px!important}
 .tpz-board.br-all .sides{grid-template-columns:1.55fr 1fr!important}
 .tpz-board.br-all .sides > .side:first-child > .cols2{grid-template-columns:1.75fr 1fr!important}
+
+/* ASS95: Weiss side-by-side parent tracks (h5b-hn -> Honig | Schenker, h5b-gp -> Guttmann/Zupnick | Tischler) */
+.tracks.beside.w12, .tpz-board .tracks.two.w12{grid-template-columns:1fr 2fr!important}
+.tracks.beside.w21, .tpz-board .tracks.two.w21{grid-template-columns:2fr 1fr!important}
+.tracks.beside .tracks.beside{gap:4px!important}
+.tracks.beside .tracks.beside .card{padding-inline:3px!important}
+@media screen and (min-width:768px){
+  .treebody.br-all{width:2020px!important}
+  .treebody.br-all .sides{grid-template-columns:1.7fr 1fr!important}
+  .treebody.br-all .sides > .side:first-child > .cols2{grid-template-columns:2.15fr 1fr!important}
+  .treebody.br-all .sides > .side:first-child > .cols2 > .col:first-child > .chain > .tracks.beside{grid-template-columns:1fr 1.35fr!important}
+}
+.tpz-stage > .treebody.tpz-board.br-all{width:2060px!important}
+.tpz-board.br-all .sides{grid-template-columns:1.7fr 1fr!important}
+.tpz-board.br-all .sides > .side:first-child > .cols2{grid-template-columns:2.15fr 1fr!important}
+.tpz-board.br-all .sides > .side:first-child > .cols2 > .col:first-child > .chain > .tracks.beside{grid-template-columns:1fr 1.35fr!important}
