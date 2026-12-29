@@ -989,7 +989,7 @@ span.fam-kid{cursor:default;border-style:dashed;background:transparent}
 .modal.sheet.person-sheet span.fam-kid{background:transparent;border-style:dashed;border-color:color-mix(in srgb,var(--muted) 45%,var(--border))}
 
 /* ASS94: on family.balincony.com the Hollender branch holds both the Hollender and Weiss lines, so the new split
-   parent cards (h5f, h5b-mw | h5b-eb, h5b-gp | h5b-kl) were squeezed to about 33px in the All view.
+   parent cards (h5f, h5b-mw | h5b-hn, h5b-gp | h5b-kl) were squeezed to about 33px in the All view.
    Give the All view board a wider fixed width and a bigger share to the Hollender column, so those side-by-side
    parent cards are about as wide as on hollender.balincony.com. Desktop and tablet scroll the tree sideways
    inside #tree; phones use the wider pan-and-zoom board. */
